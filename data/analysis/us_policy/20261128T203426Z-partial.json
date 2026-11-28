@@ -1,0 +1,98 @@
+{
+  "as_of": "2026-11-28T20:34:26Z",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "scope_jst": "11月28日03:39〜11月29日05:34、一覧中心で網羅せず",
+      "missing": "個別発表の網羅照合未了"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "scope_jst": "11月28日03:39〜11月29日05:34、一覧中心で網羅せず",
+      "missing": "入札結果・動的表未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "scope_jst": "11月28日03:39〜11月29日05:34、一覧中心で網羅せず",
+      "missing": "買戻し結果・動的表未取得"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "scope_jst": "11月28日03:39〜11月29日05:34、一覧中心で網羅せず",
+      "missing": "臨時会合の網羅未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "scope_jst": "11月28日03:39〜11月29日05:34、一覧中心で網羅せず",
+      "missing": "個別売買結果未取得"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "scope_jst": "11月28日03:39〜11月29日05:34、一覧中心で網羅せず",
+      "missing": "個別政策文書未照合"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "scope_jst": "11月28日03:39〜11月29日05:34、一覧中心で網羅せず",
+      "missing": "個別制裁文書未照合"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "scope_jst": "11月28日03:39〜11月29日05:34、一覧中心で網羅せず",
+      "missing": "概況PDF再取得失敗"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "scope_jst": "11月28日03:39〜11月29日05:34、一覧中心で網羅せず",
+      "missing": "州別認証未確認"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "scope_jst": "11月28日03:39〜11月29日05:34、一覧中心で網羅せず",
+      "missing": "個別投資政策未確認"
+    }
+  ],
+  "missing_sources": [
+    "個別発表の網羅照合未了",
+    "入札結果・動的表未取得",
+    "買戻し結果・動的表未取得",
+    "臨時会合の網羅未確認",
+    "個別売買結果未取得",
+    "個別政策文書未照合",
+    "個別制裁文書未照合",
+    "概況PDF再取得失敗",
+    "州別認証未確認",
+    "個別投資政策未確認"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [
+    "仮に原油供給が減り需要が一定なら物価上昇と成長下押しの経路がある。実際の供給障害は未確認。"
+  ],
+  "historical_comparisons": [
+    "2007〜09年は信用・需要収縮の事例。後年史料であり当時の実質金利・インフレ・流動性・エネルギー構造の比較は不足。"
+  ],
+  "scenarios": {
+    "days": "USDJPY・EURUSD・金は両側資料不足で判断保留",
+    "weeks": "判断保留",
+    "months": "判断保留"
+  },
+  "invalidations": [
+    "供給・需要や両国実質金利の実測が仮説と反する場合"
+  ],
+  "review_after": "2026-11-29T20:34:26Z",
+  "review_status": "期限到来分の個別分析と価格・反証データの照合未完了",
+  "database_sync": "直近30件にある2026-11-28T13:05:50Z開始のUS knowledge database syncはfailure",
+  "pc_notification": "未確認"
+}
