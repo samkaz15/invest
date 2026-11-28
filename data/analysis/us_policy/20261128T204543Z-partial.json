@@ -1,0 +1,119 @@
+{
+  "as_of": "2026-11-28T20:45:43Z",
+  "document_ids": [
+    "eia-wpsr-20261125-summary-20261120"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2026-11-28T20:45:43Z",
+      "scope": "直近の一覧確認。前回報告の暫定期間2026-11-28 03:39 JST以降を引継ぎ。各源の最新保存公表時刻からの完全差分は未検証",
+      "missing": "一覧のみ、個別資料及び既存全件照合未了"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2026-11-28T20:45:43Z",
+      "scope": "直近の一覧確認。前回報告の暫定期間2026-11-28 03:39 JST以降を引継ぎ。各源の最新保存公表時刻からの完全差分は未検証",
+      "missing": "動的入札結果表未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2026-11-28T20:45:43Z",
+      "scope": "直近の一覧確認。前回報告の暫定期間2026-11-28 03:39 JST以降を引継ぎ。各源の最新保存公表時刻からの完全差分は未検証",
+      "missing": "動的買戻し結果表未取得"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2026-11-28T20:45:43Z",
+      "scope": "直近の一覧確認。前回報告の暫定期間2026-11-28 03:39 JST以降を引継ぎ。各源の最新保存公表時刻からの完全差分は未検証",
+      "missing": "臨時会合や個別資料の網羅確認未了"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2026-11-28T20:45:43Z",
+      "scope": "直近の一覧確認。前回報告の暫定期間2026-11-28 03:39 JST以降を引継ぎ。各源の最新保存公表時刻からの完全差分は未検証",
+      "missing": "購入・売却の個別実績表未取得"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2026-11-28T20:45:43Z",
+      "scope": "直近の一覧確認。前回報告の暫定期間2026-11-28 03:39 JST以降を引継ぎ。各源の最新保存公表時刻からの完全差分は未検証",
+      "missing": "個別政策文書の網羅照合未了"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2026-11-28T20:45:43Z",
+      "scope": "直近の一覧確認。前回報告の暫定期間2026-11-28 03:39 JST以降を引継ぎ。各源の最新保存公表時刻からの完全差分は未検証",
+      "missing": "個別制裁資料未照合"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2026-11-28T20:45:43Z",
+      "scope": "直近の一覧確認。前回報告の暫定期間2026-11-28 03:39 JST以降を引継ぎ。各源の最新保存公表時刻からの完全差分は未検証",
+      "missing": "概況PDF取得失敗、1頁残部及び2–8頁・図表・脚注未確認"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2026-11-28T20:45:43Z",
+      "scope": "直近の一覧確認。前回報告の暫定期間2026-11-28 03:39 JST以降を引継ぎ。各源の最新保存公表時刻からの完全差分は未検証",
+      "missing": "州当局の速報・認証の確認未了"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2026-11-28T20:45:43Z",
+      "scope": "直近の一覧確認。前回報告の暫定期間2026-11-28 03:39 JST以降を引継ぎ。各源の最新保存公表時刻からの完全差分は未検証",
+      "missing": "個別投資政策の網羅確認未了"
+    }
+  ],
+  "missing_sources": [
+    "一覧のみ、個別資料及び既存全件照合未了",
+    "動的入札結果表未取得",
+    "動的買戻し結果表未取得",
+    "臨時会合や個別資料の網羅確認未了",
+    "購入・売却の個別実績表未取得",
+    "個別政策文書の網羅照合未了",
+    "個別制裁資料未照合",
+    "概況PDF取得失敗、1頁残部及び2–8頁・図表・脚注未確認",
+    "州当局の速報・認証の確認未了",
+    "個別投資政策の網羅確認未了"
+  ],
+  "facts": [
+    "EIAの11月20日終了週の週次概要は既存JSONの原文と今回確認した本文が一致。商業原油在庫は前週比110万バレル増。発表時刻不明。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：他の条件が一定なら原油在庫の持続的な増加は需給を緩め物価圧力を抑え得るが、一週だけでは価格方向は不明。"
+  ],
+  "historical_comparisons": [
+    "1973年は石油供給制約の後年解説。今回の単週在庫増とは事象が異なる。双方の当初インフレ、実質金利、流動性、財政、米国のエネルギー構造の比較に必要な当時公表値が不足。後年解説は当時の情報として扱わない。"
+  ],
+  "scenarios": {
+    "days": "USDJPY、EURUSD、金は両側金利・需給資料不足のため保留",
+    "weeks": "同上",
+    "months": "同上"
+  },
+  "invalidations": [
+    "原油の供給・需要や在庫の持続性が想定に反する場合は見直す。"
+  ],
+  "review_after": "2026-11-29T20:45:43Z",
+  "review_status": "期限到来分の個別照合未完了。価格・反証データ不足は未評価。",
+  "database_sync": "今回未確認。前回記録では2026-11-28T13:05:50Z開始の同期は失敗。",
+  "pc_notification": "未確認",
+  "retry": [
+    "10源の個別一次資料・表を確認",
+    "EIA概況PDFを再取得し未読ページと図表を目視",
+    "メール経路を含むURL・公表時刻・ハッシュの網羅照合",
+    "期限到来レビュー",
+    "DB同期を確認"
+  ]
+}
