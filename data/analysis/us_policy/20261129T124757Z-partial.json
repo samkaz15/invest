@@ -1,0 +1,152 @@
+{
+  "as_of": "2026-11-29T21:47:57+09:00",
+  "document_ids": [
+    "eia-wpsr-20261125-summary-20261120"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "coverage": "一覧確認、完全性未検証"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "一覧確認、完全性未検証"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "coverage": "一覧確認、完全性未検証"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "一覧確認、完全性未検証"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "一覧確認、完全性未検証"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "一覧確認、完全性未検証"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "一覧確認、完全性未検証"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "一覧確認、完全性未検証"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "coverage": "一覧確認、完全性未検証"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "coverage": "一覧確認、完全性未検証"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "window": "前回 2026-11-29 21:32 JST 以降および24時間重複",
+      "missing": "個別資料・表の網羅と既存文書との全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "window": "前回 2026-11-29 21:32 JST 以降および24時間重複",
+      "missing": "個別資料・表の網羅と既存文書との全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "window": "前回 2026-11-29 21:32 JST 以降および24時間重複",
+      "missing": "個別資料・表の網羅と既存文書との全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "window": "前回 2026-11-29 21:32 JST 以降および24時間重複",
+      "missing": "個別資料・表の網羅と既存文書との全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "window": "前回 2026-11-29 21:32 JST 以降および24時間重複",
+      "missing": "個別資料・表の網羅と既存文書との全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "window": "前回 2026-11-29 21:32 JST 以降および24時間重複",
+      "missing": "個別資料・表の網羅と既存文書との全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "window": "前回 2026-11-29 21:32 JST 以降および24時間重複",
+      "missing": "個別資料・表の網羅と既存文書との全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "window": "前回 2026-11-29 21:32 JST 以降および24時間重複",
+      "missing": "個別資料・表の網羅と既存文書との全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "window": "前回 2026-11-29 21:32 JST 以降および24時間重複",
+      "missing": "個別資料・表の網羅と既存文書との全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "window": "前回 2026-11-29 21:32 JST 以降および24時間重複",
+      "missing": "個別資料・表の網羅と既存文書との全件照合未完",
+      "retry": true
+    }
+  ],
+  "facts": [
+    "EIA週報は11月20日終了週の商業原油在庫が前週比110万バレル増と公表。既存記録あり。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "仮に供給超過が持続する場合、エネルギー価格、物価、成長、金利期待・資金需給へ波及し得る。"
+  ],
+  "historical_comparisons": [
+    "1973年石油危機は供給制約を比較する初期要約。回顧資料であり当時の利用可能情報と区別。実質金利・流動性・エネルギー構造の当時値未取得。"
+  ],
+  "scenarios": {
+    "days": "通貨双方の資料不足によりUSD/JPY、EUR/USD等判断保留",
+    "weeks": "同保留",
+    "months": "同保留"
+  },
+  "invalidations": [
+    "供給途絶、需要回復や在庫減"
+  ],
+  "review_after": null,
+  "review_status": "過去の到来分の抽出・事後検証は未完",
+  "sync_status": "DB反映未確認、PC通知未確認",
+  "status": "partial"
+}
