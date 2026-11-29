@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-11-29 04:41:39 UTC",
+  "document_ids": [
+    "eia-wpsr-20261125-summary-20261120"
+  ],
+  "sources_checked": [
+    "EIA週間サマリー本文",
+    "OFAC制裁リスト更新一覧",
+    "NY連銀国債業務概要",
+    "財務省プレス入口リダイレクト"
+  ],
+  "missing_sources": [
+    "Treasury press",
+    "Treasury auctions",
+    "Treasury buybacks",
+    "FOMC",
+    "NY Fed operations tables",
+    "White House",
+    "OFAC other categories",
+    "FEC state certification",
+    "CFIUS",
+    "EIA tables and PDF"
+  ],
+  "facts": [
+    "米EIA 11月20日終了週 原油商業在庫110万バレル増、商業石油在庫合計240万バレル減"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "持続的供給需要変化→エネルギー価格→物価・景気→金利期待・資金需給"
+  ],
+  "historical_comparisons": [
+    "1973-74年石油危機: 回顧史料、当時vintageと現代の対照未取得"
+  ],
+  "scenarios": {
+    "days": "通貨両側の資料不足により保留",
+    "weeks": "通貨両側の資料不足により保留",
+    "months": "通貨両側の資料不足により保留"
+  },
+  "invalidations": [
+    "供給障害・需要増・在庫減"
+  ],
+  "review_after": null,
+  "review_status": "時系列及び過去分析の照合未完",
+  "retry": true
+}
