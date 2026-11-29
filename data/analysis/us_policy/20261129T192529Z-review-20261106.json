@@ -1,0 +1,17 @@
+{
+  "id": "20261129T192529Z-review-20261106",
+  "as_of": "2026-11-29T19:25:29Z",
+  "original_analysis_id": "20261106T060838Z-e5cb5c48",
+  "original_analysis_path": "data/analysis/us_policy/20261106T060838Z-e5cb5c48.json",
+  "review_after": "2026-11-13T06:08:38Z",
+  "status": "partial",
+  "fact": "EIAの11月6日終了週の表ではSPRを除く商業原油在庫が前週の4億980万バレルから4億1440万バレルへ470万バレル増加。表の端数処理により表示値の差と増加幅は完全一致しない。",
+  "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCESTUS1&f=W",
+  "published_date": "2026-11-12",
+  "published_time": "不明",
+  "evidence_limit": "当時の次回統計の在庫増という要素を確認。需要低下、他の反証条件、価格・金利の事後経路は未検証。反証条件の全体成立や予測精度の検証と断定しない。",
+  "retry": [
+    "需要指標、入札結果、停戦及び制裁の条件を確認",
+    "その他の期限到来分析を抽出し既存レビューと照合"
+  ]
+}

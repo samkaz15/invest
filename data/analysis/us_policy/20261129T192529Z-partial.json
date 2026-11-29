@@ -1,0 +1,271 @@
+{
+  "id": "20261129T192529Z-partial",
+  "as_of": "2026-11-29T19:25:29Z",
+  "initial_run": false,
+  "coverage_status": "partial",
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "requested_from": "2026-11-28T18:30:39Z",
+      "requested_to": "2026-11-29T19:25:29Z",
+      "status": "unverified",
+      "note": "今回の差分は未確認。新着なしとは判定しない。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "requested_from": "2026-11-28T18:30:39Z",
+      "requested_to": "2026-11-29T19:25:29Z",
+      "status": "partial",
+      "note": "入口のみ確認。個別資料・表と差分の網羅は未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "requested_from": "2026-11-28T18:30:39Z",
+      "requested_to": "2026-11-29T19:25:29Z",
+      "status": "unverified",
+      "note": "今回の差分は未確認。新着なしとは判定しない。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "requested_from": "2026-11-28T18:30:39Z",
+      "requested_to": "2026-11-29T19:25:29Z",
+      "status": "unverified",
+      "note": "今回の差分は未確認。新着なしとは判定しない。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "requested_from": "2026-11-28T18:30:39Z",
+      "requested_to": "2026-11-29T19:25:29Z",
+      "status": "partial",
+      "note": "入口のみ確認。個別資料・表と差分の網羅は未完。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "requested_from": "2026-11-28T18:30:39Z",
+      "requested_to": "2026-11-29T19:25:29Z",
+      "status": "unverified",
+      "note": "今回の差分は未確認。新着なしとは判定しない。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "requested_from": "2026-11-28T18:30:39Z",
+      "requested_to": "2026-11-29T19:25:29Z",
+      "status": "partial",
+      "note": "入口のみ確認。個別資料・表と差分の網羅は未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "requested_from": "2026-11-28T18:30:39Z",
+      "requested_to": "2026-11-29T19:25:29Z",
+      "status": "partial",
+      "note": "過去レビュー用の11月6日終了週在庫表の一部を確認。差分期間の網羅、添付PDF全ページ・翻訳・目視確認は未完。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "requested_from": "2026-11-28T18:30:39Z",
+      "requested_to": "2026-11-29T19:25:29Z",
+      "status": "unverified",
+      "note": "今回の差分は未確認。新着なしとは判定しない。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "requested_from": "2026-11-28T18:30:39Z",
+      "requested_to": "2026-11-29T19:25:29Z",
+      "status": "unverified",
+      "note": "今回の差分は未確認。新着なしとは判定しない。"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "requested_from": "2026-11-28T18:30:39Z",
+      "requested_to": "2026-11-29T19:25:29Z",
+      "status": "unverified",
+      "note": "今回の差分は未確認。新着なしとは判定しない。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "requested_from": "2026-11-28T18:30:39Z",
+      "requested_to": "2026-11-29T19:25:29Z",
+      "status": "partial",
+      "note": "入口のみ確認。個別資料・表と差分の網羅は未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "requested_from": "2026-11-28T18:30:39Z",
+      "requested_to": "2026-11-29T19:25:29Z",
+      "status": "unverified",
+      "note": "今回の差分は未確認。新着なしとは判定しない。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "requested_from": "2026-11-28T18:30:39Z",
+      "requested_to": "2026-11-29T19:25:29Z",
+      "status": "unverified",
+      "note": "今回の差分は未確認。新着なしとは判定しない。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "requested_from": "2026-11-28T18:30:39Z",
+      "requested_to": "2026-11-29T19:25:29Z",
+      "status": "partial",
+      "note": "入口のみ確認。個別資料・表と差分の網羅は未完。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "requested_from": "2026-11-28T18:30:39Z",
+      "requested_to": "2026-11-29T19:25:29Z",
+      "status": "unverified",
+      "note": "今回の差分は未確認。新着なしとは判定しない。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "requested_from": "2026-11-28T18:30:39Z",
+      "requested_to": "2026-11-29T19:25:29Z",
+      "status": "partial",
+      "note": "入口のみ確認。個別資料・表と差分の網羅は未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "requested_from": "2026-11-28T18:30:39Z",
+      "requested_to": "2026-11-29T19:25:29Z",
+      "status": "partial",
+      "note": "過去レビュー用の11月6日終了週在庫表の一部を確認。差分期間の網羅、添付PDF全ページ・翻訳・目視確認は未完。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "requested_from": "2026-11-28T18:30:39Z",
+      "requested_to": "2026-11-29T19:25:29Z",
+      "status": "unverified",
+      "note": "今回の差分は未確認。新着なしとは判定しない。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "requested_from": "2026-11-28T18:30:39Z",
+      "requested_to": "2026-11-29T19:25:29Z",
+      "status": "unverified",
+      "note": "今回の差分は未確認。新着なしとは判定しない。"
+    }
+  ],
+  "document_ids": [],
+  "deduplication": "既存メール経路を含む全面照合未完。新規文書ゼロは新着なしを意味しない。",
+  "facts": [
+    {
+      "label": "FACT",
+      "text": "EIAの11月6日終了週の表ではSPRを除く商業原油在庫が前週の4億980万バレルから4億1440万バレルへ470万バレル増加。表の端数処理により表示値の差と増加幅は完全一致しない。",
+      "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCESTUS1&f=W"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "label": "INFERENCE",
+      "text": "在庫増が持続すれば需給逼迫を和らげる可能性があるが、単週では原因や価格方向を確定できない。供給・需要の変化は物価・景気を経て金利期待と資金需給に波及し得る。"
+    }
+  ],
+  "historical_comparisons": [
+    {
+      "case_id": "oil-shock-1973-1974",
+      "status": "incomplete",
+      "note": "供給制約の比較候補。当初のインフレ、実質金利、流動性、エネルギー構造の両時点比較は未完。当時の週次在庫増を禁輸と同一視しない。"
+    }
+  ],
+  "scenarios": [
+    "日・週・月とも追加の需給・価格・金利資料が必要。供給障害、需要変化、在庫反転を見直し条件とする。"
+  ],
+  "currency_pairs": [
+    {
+      "pair": "USDJPY",
+      "status": "判断保留",
+      "reason": "相手国を含む同時点の金利・景気資料が不足"
+    },
+    {
+      "pair": "EURUSD",
+      "status": "判断保留",
+      "reason": "相手国を含む同時点の金利・景気資料が不足"
+    },
+    {
+      "pair": "USDCHF",
+      "status": "判断保留",
+      "reason": "相手国を含む同時点の金利・景気資料が不足"
+    },
+    {
+      "pair": "USDCAD",
+      "status": "判断保留",
+      "reason": "相手国を含む同時点の金利・景気資料が不足"
+    },
+    {
+      "pair": "AUDUSD",
+      "status": "判断保留",
+      "reason": "相手国を含む同時点の金利・景気資料が不足"
+    }
+  ],
+  "review_status": "1件について部分レビューを別レコードへ追記。その他の期限到来分と既存レビューの網羅確認は未完。",
+  "review_path": "data/analysis/us_policy/20261129T192529Z-review-20261106.json",
+  "retry_queue": [
+    {
+      "url": "https://home.treasury.gov/news/press-releases",
+      "reason": "今回の差分は未確認。新着なしとは判定しない。"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "reason": "入口のみ確認。個別資料・表と差分の網羅は未完。"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "reason": "今回の差分は未確認。新着なしとは判定しない。"
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "reason": "今回の差分は未確認。新着なしとは判定しない。"
+    },
+    {
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "reason": "入口のみ確認。個別資料・表と差分の網羅は未完。"
+    },
+    {
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "reason": "今回の差分は未確認。新着なしとは判定しない。"
+    },
+    {
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "reason": "入口のみ確認。個別資料・表と差分の網羅は未完。"
+    },
+    {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "reason": "過去レビュー用の11月6日終了週在庫表の一部を確認。差分期間の網羅、添付PDF全ページ・翻訳・目視確認は未完。"
+    },
+    {
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "reason": "今回の差分は未確認。新着なしとは判定しない。"
+    },
+    {
+      "url": "https://www.cfius.gov/",
+      "reason": "今回の差分は未確認。新着なしとは判定しない。"
+    }
+  ],
+  "postgres_status": "未確認",
+  "pc_status": "実機未確認",
+  "morning_summary_status": "反映未確認",
+  "github_status": "このレコードの存在はGitHub保存の証拠。DB反映とは別。"
+}
