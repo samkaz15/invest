@@ -1,0 +1,122 @@
+{
+  "as_of": "2026-11-30T00:14:29+09:00",
+  "status": "partial",
+  "document_ids": [
+    "eia-wpsr-20261125-summary-20261120"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "scope": "入口；EIAのみ週報本文を追加確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "scope": "入口；EIAのみ週報本文を追加確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "scope": "入口；EIAのみ週報本文を追加確認"
+    },
+    {
+      "id": "fed_fomc",
+      "scope": "入口；EIAのみ週報本文を追加確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "scope": "入口；EIAのみ週報本文を追加確認"
+    },
+    {
+      "id": "white_house",
+      "scope": "入口；EIAのみ週報本文を追加確認"
+    },
+    {
+      "id": "ofac",
+      "scope": "入口；EIAのみ週報本文を追加確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "scope": "入口；EIAのみ週報本文を追加確認"
+    },
+    {
+      "id": "fec_results",
+      "scope": "入口；EIAのみ週報本文を追加確認"
+    },
+    {
+      "id": "cfius",
+      "scope": "入口；EIAのみ週報本文を追加確認"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "scope": "前回23:01 JST以降・24時間重複の個別一次資料と既存記録の完全照合は未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "scope": "前回23:01 JST以降・24時間重複の個別一次資料と既存記録の完全照合は未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "scope": "前回23:01 JST以降・24時間重複の個別一次資料と既存記録の完全照合は未完",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "scope": "前回23:01 JST以降・24時間重複の個別一次資料と既存記録の完全照合は未完",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "scope": "前回23:01 JST以降・24時間重複の個別一次資料と既存記録の完全照合は未完",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "scope": "前回23:01 JST以降・24時間重複の個別一次資料と既存記録の完全照合は未完",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "scope": "前回23:01 JST以降・24時間重複の個別一次資料と既存記録の完全照合は未完",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "scope": "前回23:01 JST以降・24時間重複の個別一次資料と既存記録の完全照合は未完",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "scope": "前回23:01 JST以降・24時間重複の個別一次資料と既存記録の完全照合は未完",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "scope": "前回23:01 JST以降・24時間重複の個別一次資料と既存記録の完全照合は未完",
+      "retry": true
+    }
+  ],
+  "facts": [
+    "EIAの11月20日終了週：商業原油在庫は前週比110万バレル増の4億1890万バレル。既存週報本文と一致。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：供給超過が継続すればエネルギー価格、物価・景気、金利期待と資金需給に影響し得る。単週の在庫増は持続を示さない。"
+  ],
+  "historical_comparisons": [
+    "1973年供給制約と現在は原因・エネルギー構造を区別。初期ケースは後年の回顧で当時値の確認は未完。"
+  ],
+  "scenarios": {
+    "days": "米国と相手国の資料不足によりUSD/JPY等は判断保留",
+    "weeks": "同保留",
+    "months": "同保留"
+  },
+  "invalidations": [
+    "供給途絶、需要増、原油在庫の減少"
+  ],
+  "review_after": null,
+  "review_status": "既存review_after到来分の抽出未完",
+  "sync_status": "PostgreSQL反映、朝まとめへの提供およびPC通知は未確認"
+}
