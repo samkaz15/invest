@@ -1,0 +1,38 @@
+{
+  "id": "20261129T234733Z-review",
+  "as_of": "2026-11-29T23:47:33Z",
+  "status": "partial",
+  "coverage": "前回2026-11-29T22:34:15Z以降を確認対象。全情報源の網羅は未完。",
+  "sources_checked": [
+    {
+      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/20261111182723.html",
+      "status": "公式議事要点の本文を確認し、同会議の別資料と区別して新規記録。"
+    },
+    {
+      "url": "https://www.boj.or.jp/whatsnew/index.htm",
+      "status": "ニュース一覧取得。表示上の最新は11月27日。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "11月30日掲載の懇談会議事要点を確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/measures/mkt_ope/ope_f/index.htm",
+      "status": "入口のみ。個別売買実績は未取得。"
+    }
+  ],
+  "new_documents": [
+    "mof-20261130-jgb-investor-meeting101-minutes"
+  ],
+  "missing_parts": [
+    "日銀売買オペ個別実績",
+    "その他資料とPDFの全件照合",
+    "総裁挨拶・2年債入札結果は発表後再確認"
+  ],
+  "retry_queue": [
+    "日銀売買実績を取得",
+    "総裁挨拶・入札結果を発表後に確認",
+    "財務省・日銀個別資料の全件照合"
+  ],
+  "notification_status": "Mac実機での通知は未確認。"
+}

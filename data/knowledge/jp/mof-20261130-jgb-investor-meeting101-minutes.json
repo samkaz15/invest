@@ -1,0 +1,29 @@
+{
+  "id": "mof-20261130-jgb-investor-meeting101-minutes",
+  "title_ja": "国債投資家懇談会、発行年限と物価連動債を議論",
+  "summary_ja": "財務省の国債投資家懇談会で発行年限や物価連動債を議論し、変動利付債は１〜３月の発行を見送る当局案が示されました。",
+  "source_url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/20261111182723.html",
+  "published_at": null,
+  "published_date_jst": "2026-11-30",
+  "published_time_note": "財務省新着一覧の掲載日。具体的な公表時刻は不明。会合は11月27日。",
+  "retrieved_at": "2026-11-29T23:47:33Z",
+  "notification_eligible": true,
+  "document_type": "国債投資家懇談会の議事要点",
+  "facts_ja": [
+    "11月27日に開催された懇談会の議事要点を11月30日付で掲載。",
+    "当局は翌年度の物価連動債に主幹事方式を部分導入する検討を提案した。参加者からは流動性向上に資するなら賛成との意見があった。",
+    "参加者から現行発行額・年限構成の概ね維持を適当とする意見が多く、短期化や超長期債の発行額について複数の意見が示された。",
+    "当局は新たな変動利付国債を2027年1〜3月に発行せず、2027年6月を目途とするヒアリングで需要を再確認する案を示した。参加者から特段の意見は聞かれなかった。これは当局案であり最終決定ではない。"
+  ],
+  "inference_ja": [
+    "将来の年限構成や物価連動債の流動性が変更されれば国債需給や実質金利に影響し得るが、正式な発行計画と市場の織り込みが未確認のため金・ドル円の方向は判断できない。"
+  ],
+  "content_scope": "公式議事要点HTMLの要約。全文複製なし。",
+  "missing_parts": [
+    "実際の公表時刻は不明。個々の参加者の属性や発言全文は公表要点に記載されていない。"
+  ],
+  "rights_status": "財務省利用規約を確認。原文全文は複製せず、要約と出典URLを記録。https://www.mof.go.jp/about_mof/notice/index.html",
+  "related_document_ids": [
+    "mof-20261127-jgb-investor-meeting101-p9"
+  ]
+}
