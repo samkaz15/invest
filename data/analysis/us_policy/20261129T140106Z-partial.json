@@ -1,0 +1,98 @@
+{
+  "as_of": "2026-11-29T23:01:06+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口のみ"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "coverage": "入口のみ"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "入口のみ"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "入口のみ"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "scope": "前回21:47 JST以降と重複期間の個別データは未取得・網羅未確認",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "scope": "前回21:47 JST以降と重複期間の個別データは未取得・網羅未確認",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "scope": "前回21:47 JST以降と重複期間の個別データは未取得・網羅未確認",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "scope": "前回21:47 JST以降と重複期間の個別データは未取得・網羅未確認",
+      "retry": true
+    },
+    {
+      "id": "treasury_news",
+      "scope": "本実行未確認。前回からの差分・重複期間の確認要",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "scope": "本実行未確認。前回からの差分・重複期間の確認要",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "scope": "本実行未確認。前回からの差分・重複期間の確認要",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "scope": "本実行未確認。前回からの差分・重複期間の確認要",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "scope": "本実行未確認。前回からの差分・重複期間の確認要",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "scope": "本実行未確認。前回からの差分・重複期間の確認要",
+      "retry": true
+    }
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [
+    "1973年石油危機の初期ケースは後年の回顧であり当時の情報として使用不可。初期インフレ、実質金利、流動性、エネルギー構造は未比較。"
+  ],
+  "scenarios": {
+    "days": "通貨の両側の資料不足で判断保留",
+    "weeks": "判断保留",
+    "months": "判断保留"
+  },
+  "invalidations": [],
+  "review_after": null,
+  "review_status": "既存分析の期限到来分の抽出は未完",
+  "sync_status": "PostgreSQL反映、朝のまとめへの提供、PC通知は未確認"
+}
