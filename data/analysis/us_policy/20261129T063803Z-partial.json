@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-11-29T15:38:03+09:00",
+  "document_ids": [
+    "eia-wpsr-20261125-summary-20261120"
+  ],
+  "sources_checked": [
+    "財務省プレス",
+    "財務省入札",
+    "FRB",
+    "NY連銀",
+    "ホワイトハウス",
+    "OFAC",
+    "EIA",
+    "FEC",
+    "CFIUS"
+  ],
+  "missing_sources": [
+    "財務省買戻し取得エラー",
+    "10情報源の個別本文と表の網羅",
+    "EIA概況PDFの全ページ原文・訳・図表",
+    "メール経路の全件照合"
+  ],
+  "facts": [
+    "EIA 11月20日週のSPR在庫2億7350万バレル、前週比290万バレル減。取引量ではない"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "供給需要→エネルギー価格→物価・景気→金利期待"
+  ],
+  "historical_comparisons": [
+    "1973–74年ケースは後年回顧、当時vintage未取得"
+  ],
+  "scenarios": {
+    "days": "通貨両側の資料不足で保留",
+    "weeks": "通貨両側の資料不足で保留",
+    "months": "通貨両側の資料不足で保留"
+  },
+  "invalidations": [
+    "供給障害・需要増・在庫減"
+  ],
+  "review_after": null,
+  "review_status": "過去対象未抽出",
+  "retry": true
+}
