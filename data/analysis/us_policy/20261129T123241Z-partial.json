@@ -1,0 +1,96 @@
+{
+  "as_of": "2026-11-29T21:32:41+09:00",
+  "status": "partial",
+  "input_document_ids": [
+    "eia-wpsr-20261125-summary-20261120"
+  ],
+  "document_ids": [
+    "eia-wpsr-20261125-summary-20261120"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    {
+      "source": "treasury_news",
+      "coverage": "入口のみ。前回からの差分と24時間重複期間の個別資料・表の網羅、照合は未完了",
+      "retry": true
+    },
+    {
+      "source": "treasury_auctions",
+      "coverage": "入口のみ。前回からの差分と24時間重複期間の個別資料・表の網羅、照合は未完了",
+      "retry": true
+    },
+    {
+      "source": "treasury_buybacks",
+      "coverage": "入口のみ。前回からの差分と24時間重複期間の個別資料・表の網羅、照合は未完了",
+      "retry": true
+    },
+    {
+      "source": "fed_fomc",
+      "coverage": "入口のみ。前回からの差分と24時間重複期間の個別資料・表の網羅、照合は未完了",
+      "retry": true
+    },
+    {
+      "source": "nyfed_operations",
+      "coverage": "入口のみ。前回からの差分と24時間重複期間の個別資料・表の網羅、照合は未完了",
+      "retry": true
+    },
+    {
+      "source": "white_house",
+      "coverage": "入口のみ。前回からの差分と24時間重複期間の個別資料・表の網羅、照合は未完了",
+      "retry": true
+    },
+    {
+      "source": "ofac",
+      "coverage": "入口のみ。前回からの差分と24時間重複期間の個別資料・表の網羅、照合は未完了",
+      "retry": true
+    },
+    {
+      "source": "eia_petroleum",
+      "coverage": "入口のみ。前回からの差分と24時間重複期間の個別資料・表の網羅、照合は未完了",
+      "retry": true
+    },
+    {
+      "source": "fec_results",
+      "coverage": "入口のみ。前回からの差分と24時間重複期間の個別資料・表の網羅、照合は未完了",
+      "retry": true
+    },
+    {
+      "source": "cfius",
+      "coverage": "入口のみ。前回からの差分と24時間重複期間の個別資料・表の網羅、照合は未完了",
+      "retry": true
+    }
+  ],
+  "facts": [
+    "EIA 11月20日終了週の商業原油在庫は前週比110万バレル増の4億1890万バレル。11月25日公表、時刻は要確認。既存記録と重複。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：供給超過が持続すると仮定すれば、エネルギー価格から物価・景気、金利期待、資金需給に波及し得る。"
+  ],
+  "historical_comparisons": [
+    "1973年石油危機は供給制約を比べる初期資料。後年の回顧であり当時の予測入力に使用しない。vintage・エネルギー構造・実質金利・流動性の比較は未完。"
+  ],
+  "scenarios": {
+    "days": "米日双方の資料不足のためUSD/JPY保留",
+    "weeks": "同保留",
+    "months": "同保留",
+    "other_pairs": "双方の資料不足で判断保留"
+  },
+  "invalidations": [
+    "供給障害、需要変化、在庫減で供給超過仮説を再検討"
+  ],
+  "review_after": null,
+  "review_status": "過去の期限到来分は抽出未完了",
+  "sync_status": "GitHub保存後のDB同期は未確認、PC通知未確認"
+}
