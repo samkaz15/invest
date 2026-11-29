@@ -1,0 +1,88 @@
+{
+  "as_of": "2026-11-30T01:44:39+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    "treasury_news",
+    "white_house",
+    "ofac",
+    "eia_petroleum"
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "checked": "入口確認のみ",
+      "scope": "前回01:11 JST以降及び24時間重複の個別文書・表、既存メール経路照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "checked": "本実行未確認",
+      "scope": "前回01:11 JST以降及び24時間重複の個別文書・表、既存メール経路照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "checked": "本実行未確認",
+      "scope": "前回01:11 JST以降及び24時間重複の個別文書・表、既存メール経路照合未完",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "checked": "本実行未確認",
+      "scope": "前回01:11 JST以降及び24時間重複の個別文書・表、既存メール経路照合未完",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "checked": "本実行未確認",
+      "scope": "前回01:11 JST以降及び24時間重複の個別文書・表、既存メール経路照合未完",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "checked": "入口確認のみ",
+      "scope": "前回01:11 JST以降及び24時間重複の個別文書・表、既存メール経路照合未完",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "checked": "入口確認のみ",
+      "scope": "前回01:11 JST以降及び24時間重複の個別文書・表、既存メール経路照合未完",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "checked": "入口確認のみ",
+      "scope": "前回01:11 JST以降及び24時間重複の個別文書・表、既存メール経路照合未完",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "checked": "本実行未確認",
+      "scope": "前回01:11 JST以降及び24時間重複の個別文書・表、既存メール経路照合未完",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "checked": "本実行未確認",
+      "scope": "前回01:11 JST以降及び24時間重複の個別文書・表、既存メール経路照合未完",
+      "retry": true
+    }
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [
+    "1973年石油危機は後年の回顧を含む初期要約。当初の物価・実質金利・流動性・エネルギー構造との比較未完。"
+  ],
+  "scenarios": {
+    "days": "米国・相手国の資料不足で通貨ペアは判断保留",
+    "weeks": "判断保留",
+    "months": "判断保留"
+  },
+  "invalidations": [],
+  "review_after": null,
+  "review_status": "既存の到来分は未抽出",
+  "sync_status": "PostgreSQL反映、朝まとめ提供、PC通知は未確認"
+}
