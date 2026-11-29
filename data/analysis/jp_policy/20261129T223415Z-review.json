@@ -1,0 +1,40 @@
+{
+  "id": "20261129T223415Z-review",
+  "as_of": "2026-11-29T22:34:15Z",
+  "coverage": "前回2026-11-29T22:08:00Z以降を対象。個別オペ実績などの網羅未完。",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/whatsnew/index.htm",
+      "status": "公式カレンダーから正しいニュース一覧を取得。最新表示11月27日の講演・会見は既存記録あり。従前使った新着一覧URLのアクセス問題を代替経路で解消。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/calendar",
+      "status": "11月30日10:05の総裁挨拶は予定。本文・発言は未公表。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261120b.htm",
+      "status": "2年債の11月30日入札予定と発行予定額を公式表で確認。既存mof-20261120-jgb2-auction-planと一致、入札結果ではない。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "status": "一覧を取得。個別PDF全頁未確認。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "一覧を取得。個別発表の全件照合未完。"
+    }
+  ],
+  "new_documents": [],
+  "missing_parts": [
+    "日銀の個別オペ実績",
+    "発表前の総裁挨拶・2年債入札結果",
+    "PDF・表を含む既存発表との差分網羅"
+  ],
+  "retry_queue": [
+    "総裁挨拶・入札結果の発表後に本文を取得",
+    "日銀オペ実績を取得",
+    "財務省発表と既存記録の照合"
+  ],
+  "notification_status": "Mac実機未確認。GitHub保存と区別。"
+}
