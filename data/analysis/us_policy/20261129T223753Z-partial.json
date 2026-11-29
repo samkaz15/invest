@@ -1,0 +1,283 @@
+{
+  "id": "20261129T223753Z-partial",
+  "as_of": "2026-11-29T22:37:53Z",
+  "document_ids": [
+    "treasury-mail-20261123-iran-shadow-banking-partial"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "requested_from": "2026-11-28T21:44:31Z",
+      "requested_to": "2026-11-29T22:37:53Z",
+      "status": "partial",
+      "note": "11月23日の対イラン制裁一次本文の一部を再確認。メール経路の部分記録あり。公表時刻、残り本文・図の翻訳、全件差分照合は未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "requested_from": "2026-11-28T21:44:31Z",
+      "requested_to": "2026-11-29T22:37:53Z",
+      "status": "partial",
+      "note": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "requested_from": "2026-11-28T21:44:31Z",
+      "requested_to": "2026-11-29T22:37:53Z",
+      "status": "partial",
+      "note": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "requested_from": "2026-11-28T21:44:31Z",
+      "requested_to": "2026-11-29T22:37:53Z",
+      "status": "partial",
+      "note": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "requested_from": "2026-11-28T21:44:31Z",
+      "requested_to": "2026-11-29T22:37:53Z",
+      "status": "partial",
+      "note": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "requested_from": "2026-11-28T21:44:31Z",
+      "requested_to": "2026-11-29T22:37:53Z",
+      "status": "partial",
+      "note": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "requested_from": "2026-11-28T21:44:31Z",
+      "requested_to": "2026-11-29T22:37:53Z",
+      "status": "partial",
+      "note": "一覧の最新表示は11月23日。個別指定と期間外を含む完全照合は未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "requested_from": "2026-11-28T21:44:31Z",
+      "requested_to": "2026-11-29T22:37:53Z",
+      "status": "partial",
+      "note": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "requested_from": "2026-11-28T21:44:31Z",
+      "requested_to": "2026-11-29T22:37:53Z",
+      "status": "partial",
+      "note": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "requested_from": "2026-11-28T21:44:31Z",
+      "requested_to": "2026-11-29T22:37:53Z",
+      "status": "partial",
+      "note": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "requested_from": "2026-11-28T21:44:31Z",
+      "requested_to": "2026-11-29T22:37:53Z",
+      "status": "partial",
+      "note": "11月23日の対イラン制裁一次本文の一部を再確認。メール経路の部分記録あり。公表時刻、残り本文・図の翻訳、全件差分照合は未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "requested_from": "2026-11-28T21:44:31Z",
+      "requested_to": "2026-11-29T22:37:53Z",
+      "status": "partial",
+      "note": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "requested_from": "2026-11-28T21:44:31Z",
+      "requested_to": "2026-11-29T22:37:53Z",
+      "status": "partial",
+      "note": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "requested_from": "2026-11-28T21:44:31Z",
+      "requested_to": "2026-11-29T22:37:53Z",
+      "status": "partial",
+      "note": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "requested_from": "2026-11-28T21:44:31Z",
+      "requested_to": "2026-11-29T22:37:53Z",
+      "status": "partial",
+      "note": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "requested_from": "2026-11-28T21:44:31Z",
+      "requested_to": "2026-11-29T22:37:53Z",
+      "status": "partial",
+      "note": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "requested_from": "2026-11-28T21:44:31Z",
+      "requested_to": "2026-11-29T22:37:53Z",
+      "status": "partial",
+      "note": "一覧の最新表示は11月23日。個別指定と期間外を含む完全照合は未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "requested_from": "2026-11-28T21:44:31Z",
+      "requested_to": "2026-11-29T22:37:53Z",
+      "status": "partial",
+      "note": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "requested_from": "2026-11-28T21:44:31Z",
+      "requested_to": "2026-11-29T22:37:53Z",
+      "status": "partial",
+      "note": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "requested_from": "2026-11-28T21:44:31Z",
+      "requested_to": "2026-11-29T22:37:53Z",
+      "status": "partial",
+      "note": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    }
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "document_id": "treasury-mail-20261123-iran-shadow-banking-partial",
+      "text": "11月23日、財務省はイラン関連金融ネットワークへの制裁を発表。関連主体の取引実態は政府の説明であり独立検証していない。",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0699"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "label": "INFERENCE",
+      "text": "制裁が石油取引・資金決済を実際に制約すれば供給や取引費用に影響し、物価・景気・金利に波及し得る。代替経路と需要に依存し方向は確定しない。"
+    }
+  ],
+  "historical_comparisons": [
+    {
+      "case_id": "oil-shock-1973-1974",
+      "status": "partial",
+      "text": "当時は禁輸・減産で供給制約。今回の金融制裁と実際の物量への効果は同一ではない。当初の実質金利・物価・流動性・エネルギー構造比較は未完。後年の解説を当時の情報に混ぜない。"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "判断保留",
+      "conditions": "取引量・供給・需要と各国金利の追加資料を待つ"
+    }
+  ],
+  "currency_pairs": [
+    {
+      "pair": "USDJPY",
+      "status": "判断保留",
+      "reason": "両通貨の同時点資料が不足"
+    },
+    {
+      "pair": "EURUSD",
+      "status": "判断保留",
+      "reason": "両通貨の同時点資料が不足"
+    },
+    {
+      "pair": "USDCHF",
+      "status": "判断保留",
+      "reason": "両通貨の同時点資料が不足"
+    },
+    {
+      "pair": "USDCAD",
+      "status": "判断保留",
+      "reason": "両通貨の同時点資料が不足"
+    },
+    {
+      "pair": "AUDUSD",
+      "status": "判断保留",
+      "reason": "両通貨の同時点資料が不足"
+    }
+  ],
+  "invalidations": [
+    "制裁適用範囲の変更",
+    "代替経路や供給増",
+    "需要減退"
+  ],
+  "review_after": null,
+  "review_status": "期限到来の全分析と既存レビューの照合は未完",
+  "retry_queue": [
+    {
+      "url": "https://home.treasury.gov/news/press-releases",
+      "reason": "11月23日の対イラン制裁一次本文の一部を再確認。メール経路の部分記録あり。公表時刻、残り本文・図の翻訳、全件差分照合は未完。"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "reason": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "reason": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "reason": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    },
+    {
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "reason": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    },
+    {
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "reason": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    },
+    {
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "reason": "一覧の最新表示は11月23日。個別指定と期間外を含む完全照合は未完。"
+    },
+    {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "reason": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    },
+    {
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "reason": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    },
+    {
+      "url": "https://www.cfius.gov/",
+      "reason": "入口を取得。期間内の個別資料・表・既存文書との網羅照合未完。"
+    },
+    {
+      "url": "https://home.treasury.gov/news/press-releases/sb0699",
+      "reason": "本文残り・ネットワーク図の確認と翻訳を完了し、補完は新IDとsupersedesで保存。"
+    }
+  ],
+  "postgres_status": "未確認",
+  "pc_status": "実機未確認",
+  "morning_summary_status": "提供未確認"
+}
