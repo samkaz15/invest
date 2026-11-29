@@ -1,0 +1,46 @@
+{
+  "as_of": "2026-11-29T15:08:46+09:00",
+  "document_ids": [
+    "eia-wpsr-20261125-summary-20261120"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "各源の期間全体の個別資料・表の網羅",
+    "米国債入札・買戻しとNY連銀の個別結果",
+    "州の認証",
+    "EIA PDF全8ページの原文・訳文・図表確認",
+    "メール経路との全件照合"
+  ],
+  "facts": [
+    "EIA商業原油在庫は11月20日週に110万バレル増"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "供給需要→エネルギー価格→物価・景気→金利期待・流動性"
+  ],
+  "historical_comparisons": [
+    "1973–74年: 回顧史料、当時のvintageと現状比較未取得"
+  ],
+  "scenarios": {
+    "days": "両通貨の資料不足、判断保留",
+    "weeks": "両通貨の資料不足、判断保留",
+    "months": "両通貨の資料不足、判断保留"
+  },
+  "invalidations": [
+    "供給障害や需要増、在庫減"
+  ],
+  "review_after": null,
+  "review_status": "未評価、価格データ及び対象抽出未完",
+  "retry": true
+}
