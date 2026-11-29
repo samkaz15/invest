@@ -1,0 +1,40 @@
+{
+  "id": "20261129T204541Z-review",
+  "as_of": "2026-11-29T20:45:41Z",
+  "coverage": "前回2026-11-29T20:24:14Z以降の差分を確認対象。一次資料の網羅未完。",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261127.htm",
+      "status": "本文と表を確認、既存mof-20261127-tbill1422-auction-resultと一致"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/reference/buy-back/index.htm",
+      "status": "一覧確認。11月27日の10月15日買入消却告示は既存mof-20261127-buyback-announcement-oct15-319に記録。今回PDFは再読していない。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "status": "決定事項一覧を確認。掲載上の最新は11月13日。PDF個別内容・全ての臨時決定は未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/measures/mkt_ope/ope_f/index.htm",
+      "status": "入口を確認、個別オペ結果は未取得。"
+    },
+    {
+      "url": "https://www.boj.or.jp/announcements/release_2026/index.htm",
+      "status": "再取得失敗"
+    }
+  ],
+  "new_documents": [],
+  "missing_parts": [
+    "日銀新着一覧へのアクセス",
+    "講演・会見・会合の個別資料とPDFの網羅",
+    "日銀オペ実績と財務省発行・買戻しの全件照合"
+  ],
+  "retry_queue": [
+    "日銀新着一覧へのアクセス再試行",
+    "日銀個別オペ実績とPDFを取得",
+    "財務省の個別文書と既存レコードを全件照合"
+  ],
+  "notification_status": "Mac実機未確認。GitHub保存と区別。"
+}
