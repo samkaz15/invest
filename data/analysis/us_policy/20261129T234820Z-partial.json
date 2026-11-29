@@ -1,0 +1,251 @@
+{
+  "id": "20261129T234820Z-partial",
+  "as_of": "2026-11-29T23:48:20Z",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "requested_from": "2026-11-28T22:37:53Z",
+      "requested_to": "2026-11-29T23:48:20Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "requested_from": "2026-11-28T22:37:53Z",
+      "requested_to": "2026-11-29T23:48:20Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "requested_from": "2026-11-28T22:37:53Z",
+      "requested_to": "2026-11-29T23:48:20Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "requested_from": "2026-11-28T22:37:53Z",
+      "requested_to": "2026-11-29T23:48:20Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "requested_from": "2026-11-28T22:37:53Z",
+      "requested_to": "2026-11-29T23:48:20Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "requested_from": "2026-11-28T22:37:53Z",
+      "requested_to": "2026-11-29T23:48:20Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "requested_from": "2026-11-28T22:37:53Z",
+      "requested_to": "2026-11-29T23:48:20Z",
+      "status": "partial",
+      "note": "一覧最新表示は11月23日。既存指定記録との網羅的比較未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "requested_from": "2026-11-28T22:37:53Z",
+      "requested_to": "2026-11-29T23:48:20Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "requested_from": "2026-11-28T22:37:53Z",
+      "requested_to": "2026-11-29T23:48:20Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "requested_from": "2026-11-28T22:37:53Z",
+      "requested_to": "2026-11-29T23:48:20Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "requested_from": "2026-11-28T22:37:53Z",
+      "requested_to": "2026-11-29T23:48:20Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "requested_from": "2026-11-28T22:37:53Z",
+      "requested_to": "2026-11-29T23:48:20Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "requested_from": "2026-11-28T22:37:53Z",
+      "requested_to": "2026-11-29T23:48:20Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "requested_from": "2026-11-28T22:37:53Z",
+      "requested_to": "2026-11-29T23:48:20Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "requested_from": "2026-11-28T22:37:53Z",
+      "requested_to": "2026-11-29T23:48:20Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "requested_from": "2026-11-28T22:37:53Z",
+      "requested_to": "2026-11-29T23:48:20Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "requested_from": "2026-11-28T22:37:53Z",
+      "requested_to": "2026-11-29T23:48:20Z",
+      "status": "partial",
+      "note": "一覧最新表示は11月23日。既存指定記録との網羅的比較未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "requested_from": "2026-11-28T22:37:53Z",
+      "requested_to": "2026-11-29T23:48:20Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "requested_from": "2026-11-28T22:37:53Z",
+      "requested_to": "2026-11-29T23:48:20Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "requested_from": "2026-11-28T22:37:53Z",
+      "requested_to": "2026-11-29T23:48:20Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    }
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "判断保留",
+      "reason": "新規一次資料と同時点データの照合未完"
+    }
+  ],
+  "currency_pairs": [
+    {
+      "pair": "USDJPY",
+      "status": "判断保留"
+    },
+    {
+      "pair": "EURUSD",
+      "status": "判断保留"
+    },
+    {
+      "pair": "USDCHF",
+      "status": "判断保留"
+    },
+    {
+      "pair": "USDCAD",
+      "status": "判断保留"
+    },
+    {
+      "pair": "AUDUSD",
+      "status": "判断保留"
+    }
+  ],
+  "invalidations": [],
+  "review_after": null,
+  "review_status": "期限到来分の網羅確認は未完。",
+  "retry_queue": [
+    {
+      "url": "https://home.treasury.gov/news/press-releases",
+      "reason": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "reason": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "reason": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "reason": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "reason": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "reason": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "reason": "一覧最新表示は11月23日。既存指定記録との網羅的比較未完。"
+    },
+    {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "reason": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "reason": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    },
+    {
+      "url": "https://www.cfius.gov/",
+      "reason": "入口取得。対象期間の個別一次資料・表と既存記録の完全照合未完。"
+    }
+  ],
+  "postgres_status": "未確認",
+  "pc_status": "実機未確認",
+  "morning_summary_status": "提供未確認",
+  "deduplication": "既存11月27日財務省メール記録は存在するが個別一次表と未照合。新規ゼロと同義ではない。"
+}
