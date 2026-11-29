@@ -1,0 +1,22 @@
+{
+  "as_of_utc": "2026-11-29 04:13:44 UTC",
+  "coverage": "partial",
+  "known_fact": "EIA: 2026-11-20週、商業原油在庫は前週比110万バレル増",
+  "existing_document": "data/knowledge/us/eia-wpsr-20261125-summary-20261120.json",
+  "source_url": "https://ir.eia.gov/wpsr/summary.txt",
+  "missing": [
+    "各情報源の期間網羅・個別本文と動的表",
+    "EIA PDF",
+    "既存メール経路全件照合",
+    "通貨両側の資料",
+    "review_after到来分の事後レビュー",
+    "同期と朝のまとめへの反映確認"
+  ],
+  "inference": "原油の供給需要変化が持続すれば物価・景気・金利期待に影響し得る。方向の断定はできない。",
+  "scenarios": {
+    "day": "資料不足により判断保留",
+    "week": "資料不足により判断保留",
+    "month": "資料不足により判断保留"
+  },
+  "retry": true
+}
