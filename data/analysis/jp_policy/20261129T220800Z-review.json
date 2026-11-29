@@ -1,0 +1,44 @@
+{
+  "id": "20261129T220800Z-review",
+  "as_of": "2026-11-29T22:08:00Z",
+  "coverage": "前回2026-11-29T20:45:41Z以降を確認対象。資料の網羅は未完。",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261127.htm",
+      "status": "11月27日公表の本文・表を再確認。既存mof-20261127-tbill1422-auction-resultに一致。11月30日は発行日で入札日ではない。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/koen_2026/index.htm",
+      "status": "一覧を取得。個別資料の差分は未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "status": "一覧取得。個別PDFの全頁は未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/measures/mkt_ope/ope_f/index.htm",
+      "status": "入口取得。個別売買実績未取得。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2611.htm",
+      "status": "一覧取得。個別の全件照合は未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/announcements/release_2026/index.htm",
+      "status": "アクセス失敗。正しい新着一覧の所在も要再確認。"
+    }
+  ],
+  "new_documents": [],
+  "missing_parts": [
+    "日銀新着一覧",
+    "総裁会見・審議委員発言・政策会合の個別文書とPDF全頁",
+    "日銀売買オペ実績と財務省国債発行・買戻しの全件"
+  ],
+  "retry_queue": [
+    "日銀の有効な新着一覧を確認",
+    "個別オペ実績・PDF取得",
+    "財務省の個別発表と既存記録の全件照合"
+  ],
+  "notification_status": "Mac実機未確認。GitHub保存と区別。"
+}
