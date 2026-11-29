@@ -1,0 +1,48 @@
+{
+  "id": "20261129T202414Z-review",
+  "as_of": "2026-11-29T20:24:14Z",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261127.htm",
+      "status": "個別本文と表を確認、既存レコードと一致",
+      "existing_id": "mof-20261127-tbill1422-auction-result"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261127.htm",
+      "status": "個別本文確認、既存の通知記録あり",
+      "existing_id": "mof-20261127-liquidity466-auction-notice"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/koen_2026/index.htm",
+      "status": "一覧取得、個別差分の網羅確認未完"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/measures/mkt_ope/index.htm",
+      "status": "入口取得、個別オペ実績未確認"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "一覧取得、個別資料の全件照合未完"
+    },
+    {
+      "url": "https://www.boj.or.jp/announcements/release_2026/index.htm",
+      "status": "取得失敗"
+    }
+  ],
+  "coverage": "前回実行時刻未確認。11月27日以降の一部を確認、全期間差分は未完。",
+  "missing_parts": [
+    "日銀会見・会合・売買オペ個別資料とPDF全頁",
+    "財務省国債資料の全件照合",
+    "最新の前回実行時刻の特定"
+  ],
+  "new_documents": [],
+  "new_document_count_interpretation": "新着なしの証明ではない",
+  "retry_queue": [
+    "日銀の新着一覧取得失敗の再試行",
+    "日銀オペと会合の個別結果及びPDFを取得",
+    "財務省の個別公表と既存記録の全件照合"
+  ],
+  "notification_status": "Mac実機未確認",
+  "github_status": "この履歴の存在をもって保存確認。Mac配信は別。"
+}
