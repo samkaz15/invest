@@ -1,0 +1,96 @@
+{
+  "as_of": "2026-11-30T03:30:39+09:00",
+  "status": "partial",
+  "document_ids": [
+    "eia-wpsr-20261125-summary-20261120"
+  ],
+  "sources_checked": [
+    "treasury_buybacks",
+    "nyfed_operations",
+    "ofac",
+    "eia_petroleum"
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "status": "本実行未確認",
+      "window": "前回2026-11-30 01:44 JST以降、既存記録との24時間重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "本実行未確認",
+      "window": "前回2026-11-30 01:44 JST以降、既存記録との24時間重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "入口確認、個別資料の網羅未完",
+      "window": "前回2026-11-30 01:44 JST以降、既存記録との24時間重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "status": "本実行未確認",
+      "window": "前回2026-11-30 01:44 JST以降、既存記録との24時間重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口確認、個別資料の網羅未完",
+      "window": "前回2026-11-30 01:44 JST以降、既存記録との24時間重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "status": "本実行未確認",
+      "window": "前回2026-11-30 01:44 JST以降、既存記録との24時間重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "status": "入口確認、個別資料の網羅未完",
+      "window": "前回2026-11-30 01:44 JST以降、既存記録との24時間重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "入口確認、個別資料の網羅未完",
+      "window": "前回2026-11-30 01:44 JST以降、既存記録との24時間重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "status": "本実行未確認",
+      "window": "前回2026-11-30 01:44 JST以降、既存記録との24時間重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "status": "本実行未確認",
+      "window": "前回2026-11-30 01:44 JST以降、既存記録との24時間重複照合未完",
+      "retry": true
+    }
+  ],
+  "facts": [
+    "EIA週報：11月20日終了週の商業原油在庫は前週比110万バレル増、商業石油在庫全体は240万バレル減。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "在庫変化が持続すれば需給からエネルギー価格・物価・政策金利期待・資金需給に波及し得るが、単週では方向を確定できない。"
+  ],
+  "historical_comparisons": [
+    "1973年石油危機の供給制約との比較は初期ケース。後年の回顧を当時の情報に混ぜず、当初の物価・実質金利・流動性・エネルギー構造は未比較。"
+  ],
+  "scenarios": {
+    "days": "米国・相手国双方の情報不足で通貨ペア保留",
+    "weeks": "同保留",
+    "months": "同保留"
+  },
+  "invalidations": [
+    "供給障害・需要増・在庫反転"
+  ],
+  "review_after": null,
+  "review_status": "到来分の抽出未完",
+  "sync_status": "PostgreSQL反映、朝まとめ、PC通知未確認"
+}
