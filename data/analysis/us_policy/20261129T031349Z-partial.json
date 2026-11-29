@@ -1,0 +1,114 @@
+{
+  "as_of": "2026-11-29T03:13:49Z",
+  "document_ids": [
+    "eia-wpsr-20261125-summary-20261120"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "scope_jst": "11月28日03:39〜11月29日12:13の暫定範囲、一覧中心。源別最終保存時刻からの完全差分は未完",
+      "missing": "個別資料と既存全件の照合未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "scope_jst": "11月28日03:39〜11月29日12:13の暫定範囲、一覧中心。源別最終保存時刻からの完全差分は未完",
+      "missing": "動的入札結果表未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "scope_jst": "11月28日03:39〜11月29日12:13の暫定範囲、一覧中心。源別最終保存時刻からの完全差分は未完",
+      "missing": "動的買戻し結果表未取得"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "scope_jst": "11月28日03:39〜11月29日12:13の暫定範囲、一覧中心。源別最終保存時刻からの完全差分は未完",
+      "missing": "臨時会合を含む個別資料の網羅確認未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "scope_jst": "11月28日03:39〜11月29日12:13の暫定範囲、一覧中心。源別最終保存時刻からの完全差分は未完",
+      "missing": "FRB個別売買結果未取得"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "scope_jst": "11月28日03:39〜11月29日12:13の暫定範囲、一覧中心。源別最終保存時刻からの完全差分は未完",
+      "missing": "個別政策文書全件照合未完"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "scope_jst": "11月28日03:39〜11月29日12:13の暫定範囲、一覧中心。源別最終保存時刻からの完全差分は未完",
+      "missing": "個別制裁文書未照合"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "scope_jst": "11月28日03:39〜11月29日12:13の暫定範囲、一覧中心。源別最終保存時刻からの完全差分は未完",
+      "missing": "概況PDF取得失敗、1頁残部と2〜8頁未確認"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "scope_jst": "11月28日03:39〜11月29日12:13の暫定範囲、一覧中心。源別最終保存時刻からの完全差分は未完",
+      "missing": "州別速報・認証未確認"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "scope_jst": "11月28日03:39〜11月29日12:13の暫定範囲、一覧中心。源別最終保存時刻からの完全差分は未完",
+      "missing": "個別投資政策未照合"
+    }
+  ],
+  "missing_sources": [
+    "個別資料と既存全件の照合未完",
+    "動的入札結果表未取得",
+    "動的買戻し結果表未取得",
+    "臨時会合を含む個別資料の網羅確認未完",
+    "FRB個別売買結果未取得",
+    "個別政策文書全件照合未完",
+    "個別制裁文書未照合",
+    "概況PDF取得失敗、1頁残部と2〜8頁未確認",
+    "州別速報・認証未確認",
+    "個別投資政策未照合"
+  ],
+  "facts": [
+    "EIA週次概要本文は既存記録の原文と一致。商業原油在庫は前週比110万バレル増。公表時刻不明。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：在庫増が持続し他の条件が一定なら需給緩和を通じ物価圧力が低下し得るが、単週値のみで価格方向は決まらない。"
+  ],
+  "historical_comparisons": [
+    "1973年供給制約は後年史料による事例で今回の単週在庫増と異なる。初期インフレ・実質金利・流動性・財政・エネルギー構造の比較データ不足。"
+  ],
+  "scenarios": {
+    "days": "USDJPY、EURUSD、金は両側資料不足で判断保留",
+    "weeks": "保留",
+    "months": "保留"
+  },
+  "invalidations": [
+    "供給、需要、実質金利が仮定に反する場合"
+  ],
+  "review_after": "2026-11-30T03:13:49Z",
+  "review_status": "期限到来分の個別事後レビュー未完",
+  "retry": [
+    "個別資料と既存全件の照合未完",
+    "動的入札結果表未取得",
+    "動的買戻し結果表未取得",
+    "臨時会合を含む個別資料の網羅確認未完",
+    "FRB個別売買結果未取得",
+    "個別政策文書全件照合未完",
+    "個別制裁文書未照合",
+    "概況PDF取得失敗、1頁残部と2〜8頁未確認",
+    "州別速報・認証未確認",
+    "個別投資政策未照合"
+  ],
+  "database_sync": "今回未確認。前回記録では11月28日22:05 JST開始同期が失敗",
+  "pc_notification": "実機未確認"
+}
