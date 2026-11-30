@@ -1,0 +1,30 @@
+{
+  "id": "treasury-20261130-real-long-term-observation",
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_long_term&field_tdr_date_value=2026",
+  "title_en": "Daily Treasury Real Long-Term Rates — November 30, 2026",
+  "title_ja": "米財務省の長期実質金利平均（11月30日）",
+  "published_at": null,
+  "published_date": "2026-11-30",
+  "published_at_note": "観測日。公式の更新時刻は未確認。",
+  "received_at": "2026-11-30T21:57:08Z",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "treasuries",
+    "real_interest_rates",
+    "gold"
+  ],
+  "original_text": "Date | LT Real Average (10> Yrs)\n11/27/2026 | 3.20\n11/30/2026 | 3.18\nLong Term Real Rate Average: The Long-Term Real Rate Average is the unweighted average of bid real yields on all outstanding TIPS with remaining maturities of more than 10 years and is intended as a proxy for long-term real rates.",
+  "translation_ja": "日付｜長期実質金利平均（残存10年超）\n2026年11月27日｜3.20％\n2026年11月30日｜3.18％\n長期実質金利平均は、残存期間10年超のすべての発行残高のある米物価連動国債（TIPS）の実質買い気配利回りの単純平均であり、長期実質金利の代用指標を意図している。",
+  "facts_ja": [
+    "11月30日の長期実質金利平均は3.18％。11月27日は3.20％。"
+  ],
+  "inference_ja": "実質金利が低下し他の条件が一定なら無利子資産の機会費用を下げ得るが、金価格の方向を保証しない。",
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "2026年全期間の表と全脚注の翻訳は未完了。今回確認した対象は11月27日・30日の行と定義。公表時刻は不明。"
+  ],
+  "notification_eligible": false,
+  "observation_date": "2026-11-30",
+  "associated_email_id": "treasury-20261130-real-long-term-update-mail"
+}
