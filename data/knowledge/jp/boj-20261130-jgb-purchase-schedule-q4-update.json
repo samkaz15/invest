@@ -1,0 +1,39 @@
+{
+  "id": "boj-20261130-jgb-purchase-schedule-q4-update",
+  "title_ja": "日銀、12月の長期国債買入れ予定日を公表",
+  "summary_ja": "日銀は12月の長期国債買入れ日程を公表しました。月間オファー額の目安は合計2兆3000億円です。",
+  "source_url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
+  "published_at": null,
+  "published_date_jst": "2026-11-30",
+  "published_time_note": "実際の公表時刻は不明。10月30日版は11月30日17時の公表を予定としていた。",
+  "retrieved_at": "2026-11-30T11:19:05Z",
+  "notification_eligible": true,
+  "document_type": "日銀国債買入れ予定",
+  "topics": [
+    "jgb",
+    "monetary_policy",
+    "interest_rates"
+  ],
+  "facts_ja": [
+    "日銀は2026年10〜12月の長期国債買入れ四半期予定を更新し、12月のオファー日程を追加した。月間オファー額の目安は計2兆3000億円。",
+    "12月は残存1年以下が2日、1年超3年以下が2・9日、3年超5年以下が9・16日、5年超10年以下が16・23日、10年超25年以下が9・23日、25年超が2・16日、物価連動債が23日。",
+    "1回当たりの予定額は目安で、市場動向により回数が変わり得る。オファー予定であり、買入実績や売却ではない。"
+  ],
+  "inference_ja": [
+    "買入日程は市場の国債需給の確認材料となる。入札や民間需要、市場の織り込み次第で金利や日米金利差への影響は変わり、金・ドル円の方向はこの資料だけでは判断できない。"
+  ],
+  "content_scope": "公式PDFの要約。日本語原文の全文複製はしない。",
+  "missing_parts": [
+    "実際の公表時刻は不明。買入れの実行額・落札結果は未取得。",
+    "再配布規約の取得に失敗したためPDF原本や図表の再配布は行わない。"
+  ],
+  "pdf": {
+    "page_count": 1,
+    "visual_review_complete": true,
+    "source_url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261130a.pdf"
+  },
+  "rights_status": "再配布条件未確認。日本銀行の全文・PDF・図表は複製せず要約とURLのみ。",
+  "related_sources": [
+    "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261030c.pdf"
+  ]
+}
