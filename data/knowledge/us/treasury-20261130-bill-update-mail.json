@@ -1,0 +1,26 @@
+{
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_bill_rates&field_tdr_date_value=2026",
+  "published_at": null,
+  "topics": [
+    "treasuries"
+  ],
+  "inference_ja": "金利の変化は資金需給に影響し得るが、相場の方向はこれだけでは判断できない。",
+  "id": "treasury-20261130-bill-update-mail",
+  "title_en": "U.S. Department of the Treasury Daily Treasury Bill Rates Update",
+  "title_ja": "米財務省の短期国債利回り更新通知",
+  "received_at": "2026-11-30T21:56:27Z",
+  "original_text": "You are subscribed to Daily Treasury Bill Rates for U.S. Department of the Treasury. This information has recently been updated, and is now available.",
+  "translation_ja": "米財務省の「短期国債利回り」を購読しています。この情報は最近更新され、利用できるようになりました。",
+  "facts_ja": [
+    "短期国債利回り表の更新が通知された。",
+    "11月30日の4週・6週・8週・13週・17週・26週・52週の割引率と各利付換算は順に4.12、4.19、4.10、4.17、4.12、4.20、4.21、4.31、4.28、4.40、4.36、4.52、4.42、4.64％。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米財務省が11月30日の短期国債利回りを更新し公表、13週の割引率は4.21％。",
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "リンク先の年間表・脚注全体の翻訳は未完了。公表時刻は不明。"
+  ],
+  "linked_document_id": "treasury-20261130-bill-observation"
+}

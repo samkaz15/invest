@@ -1,0 +1,26 @@
+{
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_long_term_rate&field_tdr_date_value=2026",
+  "published_at": null,
+  "topics": [
+    "treasuries"
+  ],
+  "inference_ja": "金利の変化は資金需給に影響し得るが、相場の方向はこれだけでは判断できない。",
+  "id": "treasury-20261130-long-term-update-mail",
+  "title_en": "U.S. Department of the Treasury Daily Treasury Long-Term Rates Update",
+  "title_ja": "米財務省の長期国債利回り更新通知",
+  "received_at": "2026-11-30T21:56:36Z",
+  "original_text": "You are subscribed to Daily Treasury Long-Term Rates for U.S. Department of the Treasury. This information has recently been updated, and is now available.",
+  "translation_ja": "米財務省の「長期国債利回り」を購読しています。この情報は最近更新され、利用できるようになりました。",
+  "facts_ja": [
+    "長期国債利回り表の更新が通知された。",
+    "11月30日の残存10年超総合と20年固定満期は順に5.30、5.35％。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米財務省が11月30日の長期国債利回りを更新し公表、20年は年5.35％だった。",
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "リンク先の年間表・脚注全体の翻訳は未完了。公表時刻は不明。"
+  ],
+  "linked_document_id": "treasury-20261130-long-term-observation"
+}
