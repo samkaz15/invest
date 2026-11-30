@@ -1,0 +1,161 @@
+{
+  "id": "20261130T084920Z-partial",
+  "as_of": "2026-11-30T08:49:20Z",
+  "document_ids": [
+    "eia-wpsr-20261125-summary-20261120"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "requested_from": "2026-11-29T07:50:48Z",
+      "requested_until": "2026-11-30T08:49:20Z",
+      "entry_status": "取得",
+      "coverage": "入口のみ。対象期間内の個別本文・表の網羅確認未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "requested_from": "2026-11-29T07:50:48Z",
+      "requested_until": "2026-11-30T08:49:20Z",
+      "entry_status": "取得",
+      "coverage": "入口のみ。対象期間内の個別本文・表の網羅確認未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "requested_from": "2026-11-29T07:50:48Z",
+      "requested_until": "2026-11-30T08:49:20Z",
+      "entry_status": "取得",
+      "coverage": "入口のみ。対象期間内の個別本文・表の網羅確認未完",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "requested_from": "2026-11-29T07:50:48Z",
+      "requested_until": "2026-11-30T08:49:20Z",
+      "entry_status": "取得",
+      "coverage": "入口のみ。対象期間内の個別本文・表の網羅確認未完",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "requested_from": "2026-11-29T07:50:48Z",
+      "requested_until": "2026-11-30T08:49:20Z",
+      "entry_status": "取得",
+      "coverage": "入口のみ。対象期間内の個別本文・表の網羅確認未完",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "requested_from": "2026-11-29T07:50:48Z",
+      "requested_until": "2026-11-30T08:49:20Z",
+      "entry_status": "取得",
+      "coverage": "入口のみ。対象期間内の個別本文・表の網羅確認未完",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "requested_from": "2026-11-29T07:50:48Z",
+      "requested_until": "2026-11-30T08:49:20Z",
+      "entry_status": "取得",
+      "coverage": "入口のみ。対象期間内の個別本文・表の網羅確認未完",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "requested_from": "2026-11-29T07:50:48Z",
+      "requested_until": "2026-11-30T08:49:20Z",
+      "entry_status": "取得",
+      "coverage": "既存11月25日概要本文を再照合。週報表と別PDFは未確認。",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "requested_from": "2026-11-29T07:50:48Z",
+      "requested_until": "2026-11-30T08:49:20Z",
+      "entry_status": "取得",
+      "coverage": "入口のみ。対象期間内の個別本文・表の網羅確認未完",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "requested_from": "2026-11-29T07:50:48Z",
+      "requested_until": "2026-11-30T08:49:20Z",
+      "entry_status": "取得",
+      "coverage": "入口のみ。対象期間内の個別本文・表の網羅確認未完",
+      "retry": true
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    {
+      "document_id": "eia-wpsr-20261125-summary-20261120",
+      "fact": "11月20日終了週の米商業原油在庫は前週比110万バレル増の4億1890万バレル。公表11月25日、時刻不明。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "在庫増が持続し他の条件が一定なら需給緩和を通じてエネルギー物価圧力を抑え得る。製油能力、輸入、世界供給や需要によって変化する。"
+  ],
+  "historical_comparisons": [
+    {
+      "case": "oil-shock-1973-1974",
+      "common": "エネルギー需給が物価に影響する経路",
+      "difference": "当時は禁輸・供給制約。今回の既存資料は単週在庫増でショックの同一性は示せない。",
+      "missing": "当初の実質金利、インフレ、流動性、政策余地、エネルギー輸出入の当時値は未照合。史料は後年の回顧で当時の情報に使わない。"
+    }
+  ],
+  "scenarios": {
+    "days": "需給の追加資料不足で判断保留",
+    "weeks": "在庫増が続き需要が一定なら価格圧力緩和の可能性。反対に供給減や需要増なら成立しない。",
+    "months": "政策と相手国の資料不足により判断保留",
+    "pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDはいずれも相手通貨側の資料不足で方向保留"
+  },
+  "invalidations": [
+    "在庫減少への反転",
+    "世界供給制約や需要増が在庫増の影響を上回る"
+  ],
+  "review_after": null,
+  "review_status": "既存分析の期限到来分の網羅確認未完",
+  "dedup": "EIA概要は既存文書と本文照合。メール経路・全内容ハッシュ照合は未完。",
+  "retry_queue": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius",
+    "mail_dedup",
+    "eia_pdf",
+    "due_reviews",
+    "historical_baseline"
+  ],
+  "postgres_sync": "unverified",
+  "morning_summary_delivery": "unverified",
+  "pc_notification": "unverified"
+}
