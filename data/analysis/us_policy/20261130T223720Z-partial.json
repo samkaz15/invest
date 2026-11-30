@@ -1,0 +1,125 @@
+{
+  "as_of": "2026-11-30T22:37:20Z",
+  "document_ids": [
+    "treasury-20261130-nominal-curve-observation",
+    "treasury-20261130-real-curve-observation"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "attempted_start": "2026-11-29T21:17:05Z",
+      "attempted_end": "2026-11-30T22:37:20Z",
+      "status": "partial_retry",
+      "missing": "発表一覧のみ。個別の全本文・添付は未確認。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "attempted_start": "2026-11-29T21:17:05Z",
+      "attempted_end": "2026-11-30T22:37:20Z",
+      "status": "partial_retry",
+      "missing": "結果一覧のみ。11月30日の13週・26週結果PDF取得失敗。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "attempted_start": "2026-11-29T21:17:05Z",
+      "attempted_end": "2026-11-30T22:37:20Z",
+      "status": "partial_retry",
+      "missing": "買戻し一覧のみ。個別結果・表は未取得。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "attempted_start": "2026-11-29T21:17:05Z",
+      "attempted_end": "2026-11-30T22:37:20Z",
+      "status": "partial_retry",
+      "missing": "会合一覧のみ。個別文書・PDFは未確認。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "attempted_start": "2026-11-29T21:17:05Z",
+      "attempted_end": "2026-11-30T22:37:20Z",
+      "status": "partial_retry",
+      "missing": "案内のみ。個別の国債購入・売却結果表は未確認。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "attempted_start": "2026-11-29T21:17:05Z",
+      "attempted_end": "2026-11-30T22:37:20Z",
+      "status": "partial_retry",
+      "missing": "一覧のみ。個別政策文書の網羅確認未完了。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "attempted_start": "2026-11-29T21:17:05Z",
+      "attempted_end": "2026-11-30T22:37:20Z",
+      "status": "partial_retry",
+      "missing": "一覧のみ。個別の制裁・一般許可は未確認。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "attempted_start": "2026-11-29T21:17:05Z",
+      "attempted_end": "2026-11-30T22:37:20Z",
+      "status": "partial_retry",
+      "missing": "週次一覧のみ。今回、個別週報の本文・表は未確認。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "attempted_start": "2026-11-29T21:17:05Z",
+      "attempted_end": "2026-11-30T22:37:20Z",
+      "status": "partial_retry",
+      "missing": "FEC案内のみ。州選挙当局による認証資料は未確認。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "attempted_start": "2026-11-29T21:17:05Z",
+      "attempted_end": "2026-11-30T22:37:20Z",
+      "status": "partial_retry",
+      "missing": "トップページのみ。個別投資政策・PDFは未確認。"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "2026-11-30 米10年名目4.93%、10年実質2.78%。公式表で確認。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "金利と実質金利→資金需給・無利子資産の機会費用"
+  ],
+  "historical_comparisons": [
+    "1973–74回顧ケース、同時点資料不足"
+  ],
+  "scenarios": {
+    "days": "実質金利と金需要",
+    "weeks": "国債発行と投資家需要",
+    "months": "エネルギー需給と物価"
+  },
+  "invalidations": [
+    "実質金利や需要が仮定と反対",
+    "公式入札結果が仮説と異なる"
+  ],
+  "review_after": null,
+  "review_status": "既存の到来分未特定",
+  "db_sync": "最新確認済みの同期はfailure",
+  "pc_notification": "unverified",
+  "morning_summary": "unverified"
+}
