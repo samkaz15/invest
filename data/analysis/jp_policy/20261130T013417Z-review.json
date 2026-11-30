@@ -1,0 +1,34 @@
+{
+  "id": "20261130T013417Z-review",
+  "as_of": "2026-11-30T01:34:17Z",
+  "status": "partial",
+  "coverage": "前回2026-11-30T01:11:43Z以降。全ソースの個別資料の網羅は未完。",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/about/press/koen_2026/ko261130a.htm",
+      "status": "総裁挨拶の政策関連本文を確認し新規保存。図表全頁未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/whatsnew/index.htm",
+      "status": "総裁挨拶が11月30日に掲載。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "一覧取得。12月国債償還予定Excelは前回取得不可。"
+    }
+  ],
+  "new_documents": [
+    "boj-20261130-ueda-nagoya-speech"
+  ],
+  "missing_parts": [
+    "総裁挨拶PDF・図表の全頁検証",
+    "財務省12月国債償還予定Excel",
+    "日銀オペ実績・国債入札の個別結果"
+  ],
+  "retry_queue": [
+    "https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf",
+    "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202612.xlsx",
+    "総裁会見、国債入札結果と日銀オペ"
+  ],
+  "notification_status": "Mac実機の通知は未確認。"
+}
