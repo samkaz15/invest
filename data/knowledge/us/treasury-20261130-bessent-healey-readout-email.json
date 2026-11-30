@@ -1,0 +1,29 @@
+{
+  "id": "treasury-20261130-bessent-healey-readout-email",
+  "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4349577",
+  "title_en": "READOUT: Secretary Bessent’s Meeting with UK Chancellor of the Exchequer John Healey",
+  "title_ja": "米財務長官と英国財務相の会談概要",
+  "published_at": null,
+  "published_date": "2026-11-30",
+  "published_at_note": "メールの発表日。実際の公表時刻は不明。",
+  "received_at": "2026-12-01T05:34:12+09:00",
+  "topics": [
+    "other_us",
+    "international_policy"
+  ],
+  "original_text": "LONDON – Today, Secretary of the Treasury Scott Bessent met with UK Chancellor of the Exchequer John Healey. They reaffirmed the strength of the U.S.-UK economic partnership and discussed opportunities to advance shared economic priorities that deliver for American workers, farmers, and businesses.\n\nSecretary Bessent and Chancellor Healey also discussed the UK’s plans for its 2027 G20 presidency. The Secretary welcomed the opportunity to continue working closely with Chancellor Healey.",
+  "translation_ja": "ロンドン発――本日、スコット・ベッセント米財務長官は、ジョン・ヒーリー英国財務相と会談した。両氏は米英経済パートナーシップの強さを再確認し、米国の労働者、農業従事者、企業に成果をもたらす共通の経済上の優先事項を推進する機会について協議した。\n\nベッセント長官とヒーリー財務相は、英国が2027年に務めるG20議長国の計画についても協議した。長官はヒーリー財務相と引き続き緊密に協力する機会を歓迎した。",
+  "facts_ja": [
+    "米財務省の受信メールによると、両財務相は米英経済関係と2027年の英国G20議長国計画を協議した。",
+    "公開リンク先は今回取得できず、公開本文・公表時刻は未確認。"
+  ],
+  "inference_ja": "具体的な措置や金・国債・原油・関税への直接的な影響は本文から確認できない。",
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "公開資料URLの取得に失敗。公開文書本文とメールとの差分、添付資料の有無は未確認。次回再試行。"
+  ],
+  "notification_eligible": false,
+  "source_type": "treasury_email",
+  "retrieved_at": "2026-11-30T20:35:20Z"
+}
