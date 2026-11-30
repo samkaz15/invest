@@ -1,0 +1,130 @@
+{
+  "run_id": "20261130T075048Z",
+  "status": "partial",
+  "retrieved_at": "2026-11-30T07:50:48Z",
+  "period_start": "2026-11-29T06:38:00Z",
+  "period_end": "2026-11-30T07:50:48Z",
+  "sources": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "requested_from": "2026-11-29T06:38:00Z",
+      "requested_until": "2026-11-30T07:50:48Z",
+      "status": "partial_index_only",
+      "missing": "期間内の個別文書・表を網羅的に確認できていない",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "requested_from": "2026-11-29T06:38:00Z",
+      "requested_until": "2026-11-30T07:50:48Z",
+      "status": "partial_index_only",
+      "missing": "期間内の個別文書・表を網羅的に確認できていない",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "requested_from": "2026-11-29T06:38:00Z",
+      "requested_until": "2026-11-30T07:50:48Z",
+      "status": "partial_index_only",
+      "missing": "期間内の個別文書・表を網羅的に確認できていない",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "requested_from": "2026-11-29T06:38:00Z",
+      "requested_until": "2026-11-30T07:50:48Z",
+      "status": "partial_index_only",
+      "missing": "期間内の個別文書・表を網羅的に確認できていない",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "requested_from": "2026-11-29T06:38:00Z",
+      "requested_until": "2026-11-30T07:50:48Z",
+      "status": "partial_index_only",
+      "missing": "期間内の個別文書・表を網羅的に確認できていない",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "requested_from": "2026-11-29T06:38:00Z",
+      "requested_until": "2026-11-30T07:50:48Z",
+      "status": "partial_index_only",
+      "missing": "期間内の個別文書・表を網羅的に確認できていない",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "requested_from": "2026-11-29T06:38:00Z",
+      "requested_until": "2026-11-30T07:50:48Z",
+      "status": "partial_index_only",
+      "missing": "期間内の個別文書・表を網羅的に確認できていない",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "requested_from": "2026-11-29T06:38:00Z",
+      "requested_until": "2026-11-30T07:50:48Z",
+      "status": "partial_existing_summary_verified",
+      "missing": "週報本文表・8ページ概況PDF全体および期間内の網羅確認未完",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "requested_from": "2026-11-29T06:38:00Z",
+      "requested_until": "2026-11-30T07:50:48Z",
+      "status": "partial_index_only",
+      "missing": "期間内の個別文書・表を網羅的に確認できていない",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "requested_from": "2026-11-29T06:38:00Z",
+      "requested_until": "2026-11-30T07:50:48Z",
+      "status": "partial_index_only",
+      "missing": "期間内の個別文書・表を網羅的に確認できていない",
+      "retry": true
+    }
+  ],
+  "existing_documents": [
+    "data/knowledge/us/eia-wpsr-20261125-summary-20261120.json"
+  ],
+  "deduplication": "EIA同一本文を既存文書と照合。メール経路の網羅照合・内容ハッシュ照合は未完。新規文書なしと断定しない。",
+  "facts": [
+    "EIAの11月20日終了週の商業原油在庫は前週比110万バレル増の4億1890万バレル。既存の11月25日付文書の概要と一致。"
+  ],
+  "inference": "他条件一定で在庫増が持続すれば原油需給を緩和し得るが単週変動から価格方向は決められない。",
+  "currency_assessment": "両通貨側の資料不足により判断保留",
+  "scenarios": "日・週・月はいずれも追加資料不足のため保留",
+  "history": "1973年石油危機の供給制約は比較の候補だが、当初の物価・金利・流動性・エネルギー構造の確認不足につき結論保留。3件は初期要約。",
+  "review": "期限到来分の網羅確認未完",
+  "retry_queue": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius",
+    "email_dedup",
+    "historical_baseline",
+    "due_reviews",
+    "eia_pdf"
+  ],
+  "postgres_sync": "unverified",
+  "morning_summary_delivery": "unverified",
+  "pc_notification": "unverified"
+}
