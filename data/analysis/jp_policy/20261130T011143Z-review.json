@@ -1,0 +1,38 @@
+{
+  "id": "20261130T011143Z-review",
+  "as_of": "2026-11-30T01:11:43Z",
+  "coverage": "前回2026-11-29T23:47:33Z以降の差分。全資料の網羅は未完。",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/whatsnew/index.htm",
+      "status": "ニュース一覧を取得。表示は11月27日までで、予定の11月30日10時05分の総裁挨拶本文は取得できず。検索反映の遅延を排除できない。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "11月30日付の12月国債償還予定額、11月27日国債金利CSV、既存登録済み投資家懇談会議事要点を確認。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202612.xlsx",
+      "status": "Excel本体取得失敗。形式が検索手段で非対応。額・内訳未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/measures/mkt_ope/ope_f/index.htm",
+      "status": "入口取得、個別オペ結果未確認。"
+    }
+  ],
+  "new_documents": [],
+  "missing_parts": [
+    "植田総裁11月30日挨拶の本文・図表",
+    "12月国債償還予定額のExcel表",
+    "国債金利CSVの実数値及び既存記録との差分",
+    "日銀オペ実績と財務省発表の全件"
+  ],
+  "retry_queue": [
+    "総裁挨拶の本文を公式サイトで再取得",
+    "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202612.xlsx を取得可能な手段で再試行",
+    "11月27日国債金利CSVを取得し既存と照合",
+    "日銀オペ実績と財務省個別発表を再確認"
+  ],
+  "notification_status": "Mac実機未確認。GitHub保存と区別。"
+}
