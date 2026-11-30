@@ -1,0 +1,128 @@
+{
+  "as_of": "2026-11-30T21:17:05Z",
+  "document_ids": [
+    "treasury-20261130-bessent-healey-readout-email"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "attempted_start": "2026-11-29T20:17:01Z",
+      "attempted_end": "2026-11-30T21:17:05Z",
+      "status": "partial_retry",
+      "missing": "財務省の発表一覧を確認。米英会談は別経路の既存メールを参照、公開原文取得未完了。その他個別発表は網羅未確認。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "attempted_start": "2026-11-29T20:17:01Z",
+      "attempted_end": "2026-11-30T21:17:05Z",
+      "status": "partial_retry",
+      "missing": "入札一覧に数値表なし。11月30日の13週・26週の公式PDF再取得に失敗。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "attempted_start": "2026-11-29T20:17:01Z",
+      "attempted_end": "2026-11-30T21:17:05Z",
+      "status": "partial_retry",
+      "missing": "一覧のみ、個別買戻し実績と表未確認。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "attempted_start": "2026-11-29T20:17:01Z",
+      "attempted_end": "2026-11-30T21:17:05Z",
+      "status": "partial_retry",
+      "missing": "会合一覧のみ、個別発表・PDF未確認。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "attempted_start": "2026-11-29T20:17:01Z",
+      "attempted_end": "2026-11-30T21:17:05Z",
+      "status": "partial_retry",
+      "missing": "案内のみ、SOMAの個別購入・売却の結果表未確認。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "attempted_start": "2026-11-29T20:17:01Z",
+      "attempted_end": "2026-11-30T21:17:05Z",
+      "status": "partial_retry",
+      "missing": "11月30日の上院への人事指名本文を確認。指名であり承認・就任ではない。その他個別文書は未確認。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "attempted_start": "2026-11-29T20:17:01Z",
+      "attempted_end": "2026-11-30T21:17:05Z",
+      "status": "partial_retry",
+      "missing": "一覧のみ、個別制裁・一般許可未確認。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "attempted_start": "2026-11-29T20:17:01Z",
+      "attempted_end": "2026-11-30T21:17:05Z",
+      "status": "partial_retry",
+      "missing": "一覧のみ、直近の石油週報本文・表を今回再取得していない。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "attempted_start": "2026-11-29T20:17:01Z",
+      "attempted_end": "2026-11-30T21:17:05Z",
+      "status": "partial_retry",
+      "missing": "FEC案内のみ、各州認証の原資料未確認。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "attempted_start": "2026-11-29T20:17:01Z",
+      "attempted_end": "2026-11-30T21:17:05Z",
+      "status": "partial_retry",
+      "missing": "トップページのみ、個別発表とPDF未確認。"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "米財務省メール：米英財務相が経済関係と英国の2027年G20議長国計画を協議。",
+    "11月30日の上院への人事指名をホワイトハウスが公表。"
+  ],
+  "reported": [
+    {
+      "source": "https://yielddocket.com/treasury-auctions/week-of-2026-11-30/",
+      "claim": "11月30日13週物投資利回り4.325%、26週物4.531%と報道。公式PDF取得失敗。"
+    }
+  ],
+  "causal_channels": [
+    "供給・需要→物価・景気→金利・資金需給"
+  ],
+  "historical_comparisons": [
+    "1973–74年回顧ケース。初期状態資料不足で判断保留。"
+  ],
+  "scenarios": {
+    "days": "入札需要と発行の関係",
+    "weeks": "エネルギー供給と需要",
+    "months": "物価・所得・政策反応"
+  },
+  "invalidations": [
+    "公式落札表が需要仮説と相違",
+    "原油供給と需要が逆方向"
+  ],
+  "review_after": null,
+  "review_status": "到来分未確認・再試行",
+  "sync_status": "PostgreSQL・PC通知・朝まとめ取込未確認"
+}
