@@ -1,0 +1,122 @@
+{
+  "as_of": "2026-11-30T20:17:01Z",
+  "document_ids": [
+    "eia-wpsr-20261125-summary-20261120"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "attempted_start": "2026-11-29T19:33:02Z",
+      "attempted_end": "2026-11-30T20:17:01Z",
+      "status": "partial_retry",
+      "gap": "一覧のみ、個別発表本文は未確認。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "attempted_start": "2026-11-29T19:33:02Z",
+      "attempted_end": "2026-11-30T20:17:01Z",
+      "status": "partial_retry",
+      "gap": "一覧の結果表は取得できず。Fiscal Data検索プレビューは11月30日の13週・26週の結果ファイル名を示すが、直接開いたページは異なる取得状態で、両PDFもアクセス不能。結果値は未確認。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "attempted_start": "2026-11-29T19:33:02Z",
+      "attempted_end": "2026-11-30T20:17:01Z",
+      "status": "partial_retry",
+      "gap": "案内のみ、個別結果と表未確認。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "attempted_start": "2026-11-29T19:33:02Z",
+      "attempted_end": "2026-11-30T20:17:01Z",
+      "status": "partial_retry",
+      "gap": "会合一覧のみ、個別文書とPDF未確認。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "attempted_start": "2026-11-29T19:33:02Z",
+      "attempted_end": "2026-11-30T20:17:01Z",
+      "status": "partial_retry",
+      "gap": "案内のみ、個別の国債オペ結果と表未確認。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "attempted_start": "2026-11-29T19:33:02Z",
+      "attempted_end": "2026-11-30T20:17:01Z",
+      "status": "partial_retry",
+      "gap": "一覧のみ、個別政策文書未確認。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "attempted_start": "2026-11-29T19:33:02Z",
+      "attempted_end": "2026-11-30T20:17:01Z",
+      "status": "partial_retry",
+      "gap": "一覧のみ、個別制裁・一般許可の適用日未確認。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "attempted_start": "2026-11-29T19:33:02Z",
+      "attempted_end": "2026-11-30T20:17:01Z",
+      "status": "partial_retry",
+      "gap": "11月25日公表の20日終了週概況本文を再取得、詳細表とPDF未確認。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "attempted_start": "2026-11-29T19:33:02Z",
+      "attempted_end": "2026-11-30T20:17:01Z",
+      "status": "partial_retry",
+      "gap": "FEC案内のみ、州による認証資料未確認。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "attempted_start": "2026-11-29T19:33:02Z",
+      "attempted_end": "2026-11-30T20:17:01Z",
+      "status": "partial_retry",
+      "gap": "トップページのみ、個別発表とPDF未確認。"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "EIA 11月20日終了週の商業原油在庫は4億1890万バレルで前週比110万バレル増、11月25日公表。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "供給・需要→物価・景気→金利・資金需給"
+  ],
+  "historical_comparisons": [
+    "1973–74年回顧ケース、初期状態と当時の資料不足で比較保留"
+  ],
+  "scenarios": {
+    "days": "供給・需要の変化を確認",
+    "weeks": "国債入札需要と供給を確認",
+    "months": "持続的エネルギー高と景気・政策の反応を確認"
+  },
+  "invalidations": [
+    "供給・需要や落札結果が仮定と逆"
+  ],
+  "review_after": null,
+  "review_status": "既存レビュー対象の確認未完了",
+  "dedup": "EIA既存本文との主要値一致。メールとハッシュ照合未完了",
+  "external_sync": "未確認"
+}
