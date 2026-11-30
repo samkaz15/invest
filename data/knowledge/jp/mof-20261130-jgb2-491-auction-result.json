@@ -1,0 +1,34 @@
+{
+  "id": "mof-20261130-jgb2-491-auction-result",
+  "title_ja": "2年国債第491回の入札結果",
+  "summary_ja": "2年国債第491回の価格競争入札は、募入決定額2兆1236億円、平均利回り1.820％でした。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130.htm",
+  "published_at": null,
+  "published_date_jst": "2026-11-30",
+  "published_time_note": "発表時刻は公式本文で確認できず。",
+  "retrieved_at": "2026-11-30T04:17:06Z",
+  "notification_eligible": true,
+  "document_type": "国債入札結果",
+  "topics": [
+    "jgb",
+    "auction",
+    "interest_rates"
+  ],
+  "facts_ja": [
+    "表面利率1.8％。価格競争入札の応募額7兆3855億円、募入決定額2兆1236億円、最高利回り1.831％、平均利回り1.820％。",
+    "非競争入札の応募額・募入決定額は各8億200万円。国債市場特別参加者の第I非価格競争入札の募入決定額は6751億円。",
+    "発行日2026年12月1日、償還期限2028年12月1日。第II非価格競争入札は午後2時からの予定で、その結果は含まれない。",
+    "財務省の入札結果であり、日銀の国債買入れ・売却ではない。"
+  ],
+  "inference_ja": [
+    "入札需要と市場の事前織り込み、他の発行・買入状況により利回りや需給への影響は変わり得る。結果単独では金・ドル円の方向は判断できない。"
+  ],
+  "content_scope": "公式本文・表の要約。全文は複製しない。",
+  "missing_parts": [
+    "公式の具体的な公表時刻は不明。第II非価格競争入札結果と市場の事前織り込みは未確認。"
+  ],
+  "rights_status": "財務省利用規約を確認。全文を複製せず要約と出典URLを記録。https://www.mof.go.jp/about_mof/notice/index.html",
+  "related_document_ids": [
+    "mof-20261130-jgb2-491-auction-notice"
+  ]
+}
