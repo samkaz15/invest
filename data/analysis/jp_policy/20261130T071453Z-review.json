@@ -1,0 +1,33 @@
+{
+  "id": "20261130T071453Z-review",
+  "as_of": "2026-11-30T07:14:53Z",
+  "status": "partial",
+  "coverage": "前回2026-11-30T06:20:41Z以降。全資料の網羅は未完。",
+  "sources_checked": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130a.htm",
+      "status": "第II非価格競争入札結果の本文と表を確認。通常入札結果とは別文書として新規記録。"
+    },
+    {
+      "url": "https://www.boj.or.jp/whatsnew/index.htm",
+      "status": "一覧取得。総裁挨拶は既存記録。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "国債新着一覧を取得。未取得Excel・CSVの中身は未確認。"
+    }
+  ],
+  "new_documents": [
+    "mof-20261130-jgb2-491-noncompetitive-2-result"
+  ],
+  "missing_parts": [
+    "日銀売買オペ個別実績",
+    "12月国債償還予定Excel・国債金利CSV",
+    "総裁挨拶PDFの図表全頁"
+  ],
+  "retry_queue": [
+    "日銀オペ個別結果と未取得Excel・CSVを取得",
+    "総裁挨拶PDF図表の検証"
+  ],
+  "notification_status": "Mac実機での通知は未確認。"
+}
