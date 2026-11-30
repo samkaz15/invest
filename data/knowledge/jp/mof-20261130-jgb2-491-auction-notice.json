@@ -1,0 +1,34 @@
+{
+  "id": "mof-20261130-jgb2-491-auction-notice",
+  "title_ja": "財務省、2年国債第491回の入札を通知",
+  "summary_ja": "財務省は2年国債第491回の入札を通知し、表面利率1.8％、発行予定額2兆8000億円程度としました。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261130.htm",
+  "published_at": null,
+  "published_date_jst": "2026-11-30",
+  "published_time_note": "実際の掲載時刻不明。週間予定の10時30分は予定時刻であり実時刻と区別する。",
+  "retrieved_at": "2026-11-30T02:47:42Z",
+  "notification_eligible": true,
+  "document_type": "国債入札発行通知",
+  "topics": [
+    "jgb",
+    "auction",
+    "interest_rates"
+  ],
+  "facts_ja": [
+    "財務省は2年利付国債第491回の入札を通知。表面利率は年1.8％、額面発行予定額は2兆8000億円程度。",
+    "発行日・払込期日は2026年12月1日、償還期限は2028年12月1日、利払いは毎年6月1日と12月1日。",
+    "申込締切は11月30日午前11時50分。午後2時から第II非価格競争入札を実施予定。",
+    "入札の通知であり、応札額・募入額・落札利回りの結果や日銀による実際の売買を示すものではない。"
+  ],
+  "inference_ja": [
+    "今後の落札結果や需給、市場の事前織り込みに応じて国債利回りへの影響が変わり得る。表面利率だけでは金やドル円の方向は判断できない。"
+  ],
+  "content_scope": "一次資料の本文と表を要約。全文は複製しない。",
+  "missing_parts": [
+    "実際の公表時刻は未確認。入札結果と市場の織り込みは未確認。"
+  ],
+  "rights_status": "財務省利用規約を確認し、全文複製せず要約と公式URLを保存。https://www.mof.go.jp/about_mof/notice/index.html",
+  "related_document_ids": [
+    "mof-20261120-jgb2-auction-plan"
+  ]
+}
