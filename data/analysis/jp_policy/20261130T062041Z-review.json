@@ -1,0 +1,31 @@
+{
+  "id": "20261130T062041Z-review",
+  "as_of": "2026-11-30T06:20:41Z",
+  "status": "partial",
+  "coverage": "前回2026-11-30T04:47:25Z以降を対象。全資料の網羅未完。",
+  "sources_checked": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2611.htm",
+      "status": "2年債第491回の第II非価格競争入札結果は一覧で未確認。表示更新遅延を排除できない。通常入札結果は既存mof-20261130-jgb2-491-auction-resultに保存済み。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "一覧取得。償還予定Excel・金利CSVの表は未取得。"
+    },
+    {
+      "url": "https://www.boj.or.jp/whatsnew/index.htm",
+      "status": "一覧取得。総裁挨拶は既存boj-20261130-ueda-nagoya-speechに保存済み。"
+    }
+  ],
+  "new_documents": [],
+  "missing_parts": [
+    "第II非価格競争入札結果",
+    "日銀オペ個別実績",
+    "国債償還予定Excel・金利CSV・総裁挨拶PDFの全図表"
+  ],
+  "retry_queue": [
+    "第II非価格競争入札結果を再取得",
+    "日銀オペ実績・Excel・PDFを再取得"
+  ],
+  "notification_status": "Mac実機未確認。"
+}
