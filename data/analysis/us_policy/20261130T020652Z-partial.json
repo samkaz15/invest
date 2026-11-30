@@ -1,0 +1,273 @@
+{
+  "id": "20261130T020652Z-partial",
+  "as_of": "2026-11-30T02:06:52Z",
+  "document_ids": [
+    "eia-wpsr-20261125-summary-20261120"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "requested_from": "2026-11-29T01:35:37Z",
+      "requested_to": "2026-11-30T02:06:52Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "requested_from": "2026-11-29T01:35:37Z",
+      "requested_to": "2026-11-30T02:06:52Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "requested_from": "2026-11-29T01:35:37Z",
+      "requested_to": "2026-11-30T02:06:52Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "requested_from": "2026-11-29T01:35:37Z",
+      "requested_to": "2026-11-30T02:06:52Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "requested_from": "2026-11-29T01:35:37Z",
+      "requested_to": "2026-11-30T02:06:52Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "requested_from": "2026-11-29T01:35:37Z",
+      "requested_to": "2026-11-30T02:06:52Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "requested_from": "2026-11-29T01:35:37Z",
+      "requested_to": "2026-11-30T02:06:52Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "requested_from": "2026-11-29T01:35:37Z",
+      "requested_to": "2026-11-30T02:06:52Z",
+      "status": "partial",
+      "note": "週報概要本文を既存記録と照合。別添PDF全頁未確認。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "requested_from": "2026-11-29T01:35:37Z",
+      "requested_to": "2026-11-30T02:06:52Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "requested_from": "2026-11-29T01:35:37Z",
+      "requested_to": "2026-11-30T02:06:52Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "requested_from": "2026-11-29T01:35:37Z",
+      "requested_to": "2026-11-30T02:06:52Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "requested_from": "2026-11-29T01:35:37Z",
+      "requested_to": "2026-11-30T02:06:52Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "requested_from": "2026-11-29T01:35:37Z",
+      "requested_to": "2026-11-30T02:06:52Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "requested_from": "2026-11-29T01:35:37Z",
+      "requested_to": "2026-11-30T02:06:52Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "requested_from": "2026-11-29T01:35:37Z",
+      "requested_to": "2026-11-30T02:06:52Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "requested_from": "2026-11-29T01:35:37Z",
+      "requested_to": "2026-11-30T02:06:52Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "requested_from": "2026-11-29T01:35:37Z",
+      "requested_to": "2026-11-30T02:06:52Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "requested_from": "2026-11-29T01:35:37Z",
+      "requested_to": "2026-11-30T02:06:52Z",
+      "status": "partial",
+      "note": "週報概要本文を既存記録と照合。別添PDF全頁未確認。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "requested_from": "2026-11-29T01:35:37Z",
+      "requested_to": "2026-11-30T02:06:52Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "requested_from": "2026-11-29T01:35:37Z",
+      "requested_to": "2026-11-30T02:06:52Z",
+      "status": "partial",
+      "note": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    }
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "document_id": "eia-wpsr-20261125-summary-20261120",
+      "text": "11月20日終了週の商業原油在庫は前週比110万バレル増。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "label": "INFERENCE",
+      "text": "在庫増が持続すれば需給逼迫は緩み得るが、単週から価格・物価・金利の方向は断定できない。"
+    }
+  ],
+  "historical_comparisons": [
+    {
+      "case_id": "oil-shock-1973-1974",
+      "status": "partial",
+      "text": "1973年の禁輸・減産と週間在庫増は同一ではない。両時点のインフレ、実質金利、流動性、エネルギー構造は未照合。"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "判断保留",
+      "conditions": "追加の需給・両国金利資料を確認"
+    }
+  ],
+  "currency_pairs": [
+    {
+      "pair": "USDJPY",
+      "status": "判断保留"
+    },
+    {
+      "pair": "EURUSD",
+      "status": "判断保留"
+    },
+    {
+      "pair": "USDCHF",
+      "status": "判断保留"
+    },
+    {
+      "pair": "USDCAD",
+      "status": "判断保留"
+    },
+    {
+      "pair": "AUDUSD",
+      "status": "判断保留"
+    }
+  ],
+  "invalidations": [
+    "在庫反転",
+    "供給途絶",
+    "需要変化"
+  ],
+  "review_after": null,
+  "review_status": "期限到来分析の全件確認未完",
+  "retry_queue": [
+    {
+      "url": "https://home.treasury.gov/news/press-releases",
+      "reason": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "reason": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "reason": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "reason": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "reason": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "reason": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "reason": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "reason": "週報概要本文を既存記録と照合。別添PDF全頁未確認。"
+    },
+    {
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "reason": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    },
+    {
+      "url": "https://www.cfius.gov/",
+      "reason": "入口取得。対象期間の個別資料・表、既存メール経路との網羅照合未完。"
+    }
+  ],
+  "postgres_status": "未確認",
+  "pc_status": "実機未確認",
+  "morning_summary_status": "提供未確認"
+}
