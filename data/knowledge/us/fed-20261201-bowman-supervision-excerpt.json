@@ -1,0 +1,33 @@
+{
+  "id": "fed-20261201-bowman-supervision-excerpt",
+  "source_url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm",
+  "title_en": "Supervision and Regulation",
+  "title_ja": "FRBボウマン監督担当副議長の銀行監督・規制に関する議会証言",
+  "published_at": null,
+  "published_date_et": "2026-12-01",
+  "publication_time_note": "ページに公表時刻の記載を確認できず。掲載日が米東部時間であることも未検証。",
+  "received_at": "2026-12-01T23:46:01+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "other_us"
+  ],
+  "original_text": "On September 30, the Board finalized reforms to the stress testing framework. Stress testing remains an essential component of the regulatory capital framework, helping ensure that our largest banks can continue lending even under severe stress. The final rule requires detailed information on the stress test models and scenario design to be published annually, providing opportunity for public comment.\n\nThe final rule reduces volatility in stress capital buffer requirements by averaging results from the two most recent annual tests and gives firms additional time to comply with stress capital buffer requirements. These changes preserve the resilience and risk sensitivity of the stress test while making it more transparent, granular, and predictable. They strengthen both the framework and the public's confidence in it.",
+  "translation_ja": "理事会は9月30日、ストレステストの枠組みの改革を最終決定しました。ストレステストは規制資本の枠組みの重要な要素であり、厳しいストレス下でも最大手銀行が融資を続けられるよう支えるものです。最終規則は、ストレステストのモデルとシナリオ設計に関する詳細情報を毎年公表し、一般から意見を受け付けることを求めています。\n\n最終規則は、直近2回の年次テスト結果を平均することでストレス資本バッファー要件の変動を抑え、金融機関が要件に対応するための期間を延長します。これらの変更はストレステストの強靱性とリスク感応度を維持しつつ、透明性、詳細さ、予測可能性を高めるものです。これらは枠組みとその枠組みへの社会の信頼の双方を強化します。",
+  "facts_ja": [
+    "副議長はストレステスト改革の最終規則について説明した。制度効果に関する記述は副議長の評価。",
+    "証言ページには2026年12月1日の日付がある。公表時刻は不明。"
+  ],
+  "inference_ja": [
+    "銀行の資本要件の設計は信用供給に影響し得るが、今回の抜粋だけで貸出量や市場価格の方向は判断できない。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "notification_eligible": false,
+  "missing_parts": [
+    "HTML冒頭、他の見出し及び脚注の全文翻訳は未実施。",
+    "リンク先PDF、脚注先の資料、ページ別視覚確認は未取得。",
+    "公表時刻と掲載日の時間帯は不明。",
+    "公開URL・日付でファイル名一覧は確認したが、既存全レコードの内容ハッシュ照合は未完了。"
+  ],
+  "supersedes": null
+}
