@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-12-01 11:26:32 UTC",
+  "scope": "前回からの差分確認、部分的",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "status": "検索結果で12月1日分XLSXの掲載を確認、今回はXLSX本文を取得していない。前回は形式非対応で取得失敗。",
+      "retry_url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261201.xlsx"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130.htm",
+      "status": "検索結果で11月30日の2年債入札結果を確認。既存ID mof-20261130-jgb2-491-auction-result。今回本文と既存レコードの再照合は未実施。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261201.htm",
+      "status": "検索結果で12月1日の30年債発行予定を確認。既存ID mof-20261201-jgb30-december-auction-plan。今回本文再照合未実施。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf",
+      "status": "検索結果で会見資料を確認。既存ID boj-20261201-ueda-20261130-press-conference。今回PDF未読。"
+    }
+  ],
+  "new_documents": [],
+  "status": "partial_retry",
+  "missing": [
+    "12月1日国債オペXLSX及び国債補完供給XLSX本文",
+    "日銀講演・決定会合・財務省買戻しの網羅的差分",
+    "会見PDF各ページの視覚確認",
+    "過去72時間の残存未確認部分と既存本文の完全照合"
+  ],
+  "conclusion": "一次資料の取得欠損があり新着なしとは判定できない。GitHub履歴の保存とMac通知は別で、実機通知は未確認。",
+  "retry": "XLSXを解読可能な経路で取得し各行確認、会合・講演・入札・買戻し・PDFの欠損を再確認"
+}
