@@ -1,0 +1,32 @@
+{
+  "as_of": "2026-12-01 09:50:15 UTC",
+  "scope": "前回確認以降の部分確認",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "result": "12月1日のオファー・落札結果及び国債補完供給売却銘柄のXLSXリンクを確認。両リンク取得を試みたが検索ツールはXLSXをサポートせず本文・表未取得。",
+      "retry_urls": [
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261201.xlsx",
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+      ]
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/index.htm",
+      "result": "12月1日の11月30日総裁会見の掲載を確認。前回既存JSONと一致。会見PDFの画像再確認未実施。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "12月の入札カレンダーを確認。個別発行・入札・買戻しの網羅調査未完了。"
+    }
+  ],
+  "new_documents": [],
+  "status": "partial_retry",
+  "missing": [
+    "XLSX 2件の内容・オファーと落札・銘柄",
+    "日銀政策会合・講演と財務省買戻しの個別差分",
+    "会見PDFの各ページ視覚確認",
+    "既存記録全件との内容・URL照合"
+  ],
+  "conclusion": "取得失敗があり新着なしとは判定できない。Mac通知は実機未確認。",
+  "retry": "XLSX2件を別経路で取得し各行を確認。欠損情報源の差分を再確認。"
+}
