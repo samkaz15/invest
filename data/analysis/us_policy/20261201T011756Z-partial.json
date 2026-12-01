@@ -1,0 +1,122 @@
+{
+  "as_of": "2026-12-01T01:17:56Z",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "attempted_start": "2026-11-29T21:17:05Z",
+      "attempted_end": "2026-12-01T01:17:56Z",
+      "status": "partial_retry",
+      "missing": "11月30日米英財務相会談本文は確認。その他個別発表・添付の網羅性とメール重複照合は未完了。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "attempted_start": "2026-11-29T21:17:05Z",
+      "attempted_end": "2026-12-01T01:17:56Z",
+      "status": "partial_retry",
+      "missing": "入札個別結果の本文・表、11月30日の13週・26週PDF"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "attempted_start": "2026-11-29T21:17:05Z",
+      "attempted_end": "2026-12-01T01:17:56Z",
+      "status": "partial_retry",
+      "missing": "買戻し入口の取得失敗、個別結果・表"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "attempted_start": "2026-11-29T21:17:05Z",
+      "attempted_end": "2026-12-01T01:17:56Z",
+      "status": "partial_retry",
+      "missing": "FOMC個別資料・PDF"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "attempted_start": "2026-11-29T21:17:05Z",
+      "attempted_end": "2026-12-01T01:17:56Z",
+      "status": "partial_retry",
+      "missing": "NY連銀の個別購入・売却結果表"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "attempted_start": "2026-11-29T21:17:05Z",
+      "attempted_end": "2026-12-01T01:17:56Z",
+      "status": "partial_retry",
+      "missing": "大統領令等の個別全文"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "attempted_start": "2026-11-29T21:17:05Z",
+      "attempted_end": "2026-12-01T01:17:56Z",
+      "status": "partial_retry",
+      "missing": "OFAC個別制裁・一般許可"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "attempted_start": "2026-11-29T21:17:05Z",
+      "attempted_end": "2026-12-01T01:17:56Z",
+      "status": "partial_retry",
+      "missing": "11月25日週報の一覧と対象週を取得、個別表・脚注・PDF未読。11月20日週までで直近公表ではない"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "attempted_start": "2026-11-29T21:17:05Z",
+      "attempted_end": "2026-12-01T01:17:56Z",
+      "status": "partial_retry",
+      "missing": "州選挙当局の認証文書"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "attempted_start": "2026-11-29T21:17:05Z",
+      "attempted_end": "2026-12-01T01:17:56Z",
+      "status": "partial_retry",
+      "missing": "個別投資政策本文・PDF"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "米財務省は11月30日、ベッセント財務長官と英国のヒーリー財務相が会談し、経済協力と英国の2027年G20議長国に関する計画を協議したと発表。公表時刻不明。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "具体的な政策・資金規模は公表本文に示されておらず、金利や為替の方向を特定できない。"
+  ],
+  "historical_comparisons": [
+    "1973–74石油危機のケースは後年の公的回顧であり当時の情報ではない。今回の会談は供給ショックの証拠ではなく、当初のインフレ、実質金利、流動性、エネルギー構造の比較資料不足。"
+  ],
+  "scenarios": {
+    "days": "保留",
+    "weeks": "保留",
+    "months": "保留"
+  },
+  "invalidations": [
+    "具体策の発表や関連国の金利・景気資料が出れば再評価"
+  ],
+  "review_after": null,
+  "review_status": "到来分の特定と市場データ確認未実施",
+  "db_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "提供未確認",
+  "retry": "米英会談の既存メール重複確認、未取得の入札・買戻し・オペ・個別PDFとレビュー"
+}
