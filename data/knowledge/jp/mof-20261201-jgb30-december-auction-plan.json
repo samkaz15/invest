@@ -1,0 +1,26 @@
+{
+  "id": "mof-20261201-jgb30-december-auction-plan",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261201.htm",
+  "title_ja": "財務省、30年国債12月債の発行予定額を公表",
+  "summary_ja": "財務省は30年国債12月債を約6000億円発行する予定と発表しました。入札は12月8日です。",
+  "notification_eligible": true,
+  "published_at": null,
+  "published_date_jst": "2026-12-01",
+  "publication_time_note": "公式本文に時刻記載なし",
+  "retrieved_at": "2026-12-01T11:21:25+09:00",
+  "facts_ja": [
+    "入札予定日12月8日、発行予定日12月9日、償還予定日2056年9月20日。",
+    "額面発行予定額は6000億円程度。10月債第92回のリオープン発行。",
+    "入札日午後2時から国債市場特別参加者向け第II非価格競争入札を予定。"
+  ],
+  "inference_ja": [
+    "予定額は将来の国債供給に関する情報であり、実際の落札額や売買結果ではない。金利や為替への影響は需要や既存の市場織り込み次第。"
+  ],
+  "missing_parts": [
+    "公表時刻は不明。"
+  ],
+  "content_scope": "summary",
+  "source_rights_note": "財務省の利用案内を確認。特記のないコンテンツにはPDL1.0が適用される旨。本文全体は複製せず要約し、出典を明記。",
+  "rights_url": "https://www.mof.go.jp/about_mof/notice/index.html",
+  "supersedes": null
+}
