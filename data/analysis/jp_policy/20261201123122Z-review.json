@@ -1,0 +1,28 @@
+{
+  "as_of": "2026-12-01 12:31:22 UTC",
+  "status": "partial_retry",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/paym/bond/bond_list/bond2611.pdf",
+      "status": "検索・テキスト抽出では2026年11月調査と表示されたが、PDF 1ページ画像では2017年11月15日・39先と判読。抽出内容と画像が矛盾、実際の発表日・数値は未確定。再取得・全ページ確認が必要。通知対象JSONは未保存。",
+      "missing": "PDF原本の実バイト・発表日と全ページ視覚確認、正しい2026年11月サーベイのURL・内容"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "status": "検索結果で12月1日XLSX掲載を確認。XLSX本文・各行は未取得、再試行。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261201.htm",
+      "status": "12月1日30年債予定は既存記録あり。今回検索結果のみ確認、本文再照合未実施。"
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "上記PDFの画像と抽出の食い違いの解消",
+    "日銀オペXLSXと国債補完供給XLSX",
+    "決定会合・講演・入札・買戻し資料の網羅的差分",
+    "既存URLおよび内容の完全照合"
+  ],
+  "conclusion": "取得欠損により新着なしとは判定しない。Mac通知は実機未確認。",
+  "retry": "債券市場サーベイの正しい原本とPDF視覚検証、オペXLSX、会合・入札・買戻し"
+}
