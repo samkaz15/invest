@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-12-01 09:04:33 UTC",
+  "scope": "2026-12-01 差分確認（部分）",
+  "sources_checked": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261201.htm",
+      "status": "本文と表を確認、既存資料と一致",
+      "existing_id": "mof-20261201-jgb30-december-auction-plan"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf",
+      "status": "抽出本文を部分確認、既存資料と一致。PDF視覚再確認未実施",
+      "existing_id": "boj-20261201-ueda-20261130-press-conference"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "status": "検索結果に12月1日オペXLSX掲載あり、ファイル本文・結果未取得、再試行"
+    }
+  ],
+  "new_documents": [],
+  "status": "partial_retry",
+  "missing": [
+    "日銀12月1日オペXLSXの個別結果・表",
+    "日銀講演・金融政策決定会合および財務省入札・買戻しの差分網羅",
+    "PDF全ページの視覚確認",
+    "既存データ全件と本文ハッシュの照合",
+    "公表時刻不明の確認"
+  ],
+  "conclusion": "新着なしとは判定できない。既存記録2件を再保存せず。実機Mac通知未確認。",
+  "retry": "日銀オペXLSX・会合・会見・講演、財務省発行・入札・買戻しの網羅的差分とPDFを再確認"
+}
