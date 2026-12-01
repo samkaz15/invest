@@ -1,0 +1,32 @@
+{
+  "id": "boj-20261130-jgb-purchase-schedule-q4-correction-20261202",
+  "supersedes": "boj-20261130-jgb-purchase-schedule-q4-update",
+  "title_ja": "訂正：日銀の12月国債買入れ予定日",
+  "summary_ja": "日銀の12月国債買入れ日程の保存記録を訂正しました。各年限の予定日は公式資料で確認できます。",
+  "source_url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
+  "published_at": null,
+  "published_date_jst": "2026-11-30",
+  "published_time_note": "公式資料の実際の公表時刻は不明。",
+  "retrieved_at": "2026-12-02T06:31:00+09:00",
+  "notification_eligible": true,
+  "document_type": "保存記録の訂正・国債買入れ予定",
+  "facts_ja": [
+    "旧記録の12月の日程を訂正。利付国債の残存1年超3年以下は9日・16日、3年超5年以下は16日・23日、5年超10年以下は9日・23日、10年超25年以下は2日・9日。",
+    "1年以下は2日、25年超は2日・16日、物価連動債は23日。月間オファー金額の目安は合計2兆3000億円。",
+    "上記は予定であり、落札・実際の買入れや売却の実績ではない。"
+  ],
+  "inference_ja": [
+    "実際の需給への影響は実施額、入札や民間需要、市場の織り込み次第であり、この日程だけでは金利や為替の方向は判断できない。"
+  ],
+  "content_scope": "公式PDFの要約。全文・図表の複製なし。",
+  "pdf": {
+    "page_count": 1,
+    "visual_review_complete": true,
+    "source_url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261130a.pdf"
+  },
+  "missing_parts": [
+    "公式公表時刻および個別オファー・落札実績は未確認。",
+    "PDF再配布条件は未確認のため原本を保存しない。"
+  ],
+  "rights_status": "日本銀行のPDF再配布権未確認。要約と公式URLのみを記録。"
+}
