@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-12-01 14:34:39 UTC",
+  "status": "partial_retry",
+  "new_documents": [],
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/about/calendar/",
+      "status": "公表予定表を確認。11月調査サーベイは12月1日16時公表予定。予定時刻であり実際の公表時刻は未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261201.xlsx",
+      "status": "再取得を試行したが取得不可。内容・落札額は未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "status": "再取得を試行したが取得不可。銘柄表は未確認。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261201.htm",
+      "status": "検索結果で12月債予定を確認。既存ID mof-20261201-jgb30-december-auction-plan があるが本文の今回再照合は未実施。"
+    }
+  ],
+  "missing": [
+    "オペXLSX2件",
+    "日銀会合・講演と財務省入札・買戻しの網羅的差分",
+    "サーベイの実際の公表時刻",
+    "既存データ全件との内容照合"
+  ],
+  "retry": "XLSXの別経路取得と個別公式資料の差分確認",
+  "conclusion": "取得欠損のため新着なしと判定しない。GitHub保存とMac通知は別、実機通知未確認。"
+}
