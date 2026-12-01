@@ -1,0 +1,31 @@
+{
+  "run_at": "2026-12-02T05:11:34+09:00",
+  "status": "partial",
+  "facts": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130.htm",
+      "published_at": "2026-11-30",
+      "published_time": "不明",
+      "summary": "2年利付国債第491回の価格競争入札は応募7兆3855億円、募入決定2兆1236億円、最高落札利回り1.831%。入札結果であり日銀による買入実績ではない。",
+      "retrieved_at": "2026-12-02T05:11:34+09:00"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
+      "published_at": "2026-11-30",
+      "published_time": "不明",
+      "summary": "日銀は2026年10～12月の長期国債買入れ四半期予定の日程を更新。予定額は目安で、実施結果ではない。",
+      "retrieved_at": "2026-12-02T05:11:34+09:00"
+    }
+  ],
+  "missing": [
+    "既存記録の全件取得と重複照合は未完了。両資料は通知対象候補であり新規と判定できない。",
+    "日銀12月1日オペのXLSX本文、総裁会見、個別資料とPDF全ページ、財務省の入札・買戻し全件は未確認。",
+    "対象期間の網羅性、公表時刻、一次資料の再配布条件未確認。全文は複製しない。",
+    "Mac実機通知は未確認。"
+  ],
+  "retry": [
+    "既存data/knowledge/jp/と候補URL・日時・内容を照合",
+    "XLSX、会見、決定会合、買戻し資料を再取得"
+  ],
+  "notification_eligible": false
+}
