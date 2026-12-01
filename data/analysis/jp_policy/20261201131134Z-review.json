@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-12-01T13:11:34Z",
+  "status": "partial_retry",
+  "new_documents": [
+    "boj-20261201-bond-market-survey-202611"
+  ],
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/paym/bond/bond_list/index.htm",
+      "status": "11月調査のPDFリンクと日付を確認。該当リンクから開いたPDFの1ページ画像を確認し、DI及び回答期間を検証。前回のPDF参照は画像と抽出の食い違いがあり、今回の直接リンクを使用した。",
+      "missing": "PDF2・3ページの視覚確認と図表の検証"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "status": "入口を開いた。オペ結果XLSX及び補完供給XLSXの本文は未取得。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "入口を開いた。個別の発行・入札・買戻しの網羅的差分は未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "status": "入口を開いた。個別政策文書の網羅的差分は未確認。"
+    }
+  ],
+  "missing": [
+    "2026年12月1日のオペ及び補完供給XLSX",
+    "債券サーベイ2・3ページの視覚確認",
+    "会合・講演・国債発行入札・買戻しの完全な差分照合"
+  ],
+  "conclusion": "新規文書1件をGitHubに保存。その他は未取得を含むため新着なしとは判定しない。Mac通知は実機未確認。",
+  "retry": "XLSX取得、PDF図表の視覚確認、情報源の完全な差分照合"
+}
