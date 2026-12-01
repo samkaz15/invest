@@ -1,0 +1,30 @@
+{
+  "as_of": "2026-12-01 16:42:15 UTC",
+  "status": "partial_retry",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261201.xlsx",
+      "status": "再取得失敗。オファー・落札行未読。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "status": "再取得失敗。補完供給銘柄表未読。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261201.htm",
+      "status": "直接取得失敗。過去に取得した既存記録と今回の本文再照合未実施。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/juq/",
+      "status": "検索結果に11月30日分の当座預金増減要因の掲載を確認したがXLSX内容未取得。"
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "オペXLSX2件・当座預金関連XLSX",
+    "財務省30年債の今回再取得",
+    "政策会合・講演・入札・買戻しの全個別資料と既存記録の完全照合"
+  ],
+  "retry": "XLSXの別経路取得と財務省本文・未確認資料の再取得",
+  "conclusion": "取得失敗は新着なしと扱わない。Mac通知の実機成功は未確認。"
+}
