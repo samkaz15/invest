@@ -1,0 +1,36 @@
+{
+  "id": "mof-20261201-retail-bond-buyback-notice-321",
+  "title_ja": "財務省、個人向け国債の中途換金に伴う買入消却を告示",
+  "summary_ja": "財務省は中途換金された個人向け国債の買入消却を告示しました。銘柄別の額面と買入価額を公表しています。",
+  "source_url": "https://www.mof.go.jp/jgbs/reference/buy-back/ko-20261201-321-14.pdf",
+  "published_at": null,
+  "published_date_jst": "2026-12-01",
+  "published_time_note": "公表時刻不明。官報掲載日を発表時刻と同一視しない。",
+  "retrieved_at": "2026-12-02T07:20:00+09:00",
+  "notification_eligible": true,
+  "document_type": "個人向け国債の中途換金に係る買入消却告示",
+  "topics": [
+    "jgb",
+    "buyback"
+  ],
+  "facts_ja": [
+    "財務省告示第321号は、中途換金に係る個人向け国債を買入消却したと発表し、別表に銘柄別の額面金額と買入価額を掲載した。",
+    "個人向け国債の中途換金に係る買入消却であり、市場向け国債の入札発行や日銀オペではない。"
+  ],
+  "inference_ja": [
+    "買入消却は対象国債残高に関わるが、この資料のみから市場金利、金またはドル円の方向は判断できない。"
+  ],
+  "content_scope": "取得できた本文の要約。PDFの表は部分確認。",
+  "pdf": {
+    "page_count": 7,
+    "visual_review_complete": false,
+    "source_url": "https://www.mof.go.jp/jgbs/reference/buy-back/ko-20261201-321-14.pdf"
+  },
+  "missing_parts": [
+    "PDFの全7ページの表の視覚確認・銘柄別集計は未完了。",
+    "実際の買入消却日および告示の時刻は未確認。",
+    "元PDFの再配布条件は未確認のため複製せず。"
+  ],
+  "rights_status": "財務省利用案内の適用状況を個別PDFについて確認できないため原本・全文は複製せず、要約と出典URLを記録。",
+  "supersedes": null
+}
