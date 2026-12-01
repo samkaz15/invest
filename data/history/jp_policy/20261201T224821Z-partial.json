@@ -1,0 +1,27 @@
+{
+  "run_at": "2026-12-02T07:48:21+09:00",
+  "status": "partial",
+  "new_ids": [],
+  "sources_checked": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/",
+    "https://www.boj.or.jp/about/press/koen_2026/index.htm",
+    "https://www.boj.or.jp/about/press/kaiken_2026/index.htm",
+    "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+    "https://www.mof.go.jp/jgbs/reference/buy-back/index.htm",
+    "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm"
+  ],
+  "checked_existing": [
+    "mof-20261201-retail-bond-buyback-notice-321"
+  ],
+  "missing": [
+    "日銀12月1日オペXLSX再取得時に非対応形式エラー。https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261201.xlsx",
+    "告示PDF全7ページの視覚確認・集計は引き続き未了。",
+    "各一覧の個別資料、対象期間の網羅的な既存データ照合は未了。新着なしと判断できない。",
+    "Mac実機での通知は未確認。"
+  ],
+  "retry": [
+    "別の対応手段でXLSXを再取得",
+    "告示PDFの未確認ページと各資料の差分を確認"
+  ],
+  "notification_status": "Mac実機未確認"
+}
