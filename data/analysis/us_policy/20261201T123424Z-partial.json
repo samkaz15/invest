@@ -1,0 +1,122 @@
+{
+  "as_of": "2026-12-01T12:34:24Z",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "attempted_start": "2026-11-30T10:49:32Z",
+      "attempted_end": "2026-12-01T12:34:24Z",
+      "status": "partial_retry",
+      "missing": "入口にアクセス。対象期間全体の個別本文・表・PDFは未確認、再試行。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "attempted_start": "2026-11-30T10:49:32Z",
+      "attempted_end": "2026-12-01T12:34:24Z",
+      "status": "partial_retry",
+      "missing": "入口を再確認。11月30日の13週・26週結果PDFとAPIの一次照合は未実施、再試行。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "attempted_start": "2026-11-30T10:49:32Z",
+      "attempted_end": "2026-12-01T12:34:24Z",
+      "status": "partial_retry",
+      "missing": "入口にアクセス。対象期間全体の個別本文・表・PDFは未確認、再試行。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "attempted_start": "2026-11-30T10:49:32Z",
+      "attempted_end": "2026-12-01T12:34:24Z",
+      "status": "partial_retry",
+      "missing": "入口にアクセス。対象期間全体の個別本文・表・PDFは未確認、再試行。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "attempted_start": "2026-11-30T10:49:32Z",
+      "attempted_end": "2026-12-01T12:34:24Z",
+      "status": "partial_retry",
+      "missing": "入口にアクセス。対象期間全体の個別本文・表・PDFは未確認、再試行。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "attempted_start": "2026-11-30T10:49:32Z",
+      "attempted_end": "2026-12-01T12:34:24Z",
+      "status": "partial_retry",
+      "missing": "入口にアクセス。対象期間全体の個別本文・表・PDFは未確認、再試行。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "attempted_start": "2026-11-30T10:49:32Z",
+      "attempted_end": "2026-12-01T12:34:24Z",
+      "status": "partial_retry",
+      "missing": "一覧を確認したが対象期間の個別資料・全体の網羅性は未確認。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "attempted_start": "2026-11-30T10:49:32Z",
+      "attempted_end": "2026-12-01T12:34:24Z",
+      "status": "partial_retry",
+      "missing": "入口にアクセス。対象期間全体の個別本文・表・PDFは未確認、再試行。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "attempted_start": "2026-11-30T10:49:32Z",
+      "attempted_end": "2026-12-01T12:34:24Z",
+      "status": "partial_retry",
+      "missing": "入口にアクセス。対象期間全体の個別本文・表・PDFは未確認、再試行。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "attempted_start": "2026-11-30T10:49:32Z",
+      "attempted_end": "2026-12-01T12:34:24Z",
+      "status": "partial_retry",
+      "missing": "入口にアクセス。対象期間全体の個別本文・表・PDFは未確認、再試行。"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "今回、対象期間の新規個別一次資料の本文・表を検証していない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "具体的な政策・資金規模は公表本文に示されておらず、金利や為替の方向を特定できない。"
+  ],
+  "historical_comparisons": [
+    "2007–09年金融危機の既存ケースは後年のFRB解説を引用し、住宅・信用市場の危機と需要・流動性の悪化を説明する。今回の新規資料は未確認で共通するショックは特定できない。当時及び現在のインフレ・実質金利・政策余地・流動性・エネルギー構造の比較資料は不足。"
+  ],
+  "scenarios": {
+    "days": "保留",
+    "weeks": "保留",
+    "months": "保留"
+  },
+  "invalidations": [
+    "具体策の発表や関連国の金利・景気資料が出れば再評価"
+  ],
+  "review_after": null,
+  "review_status": "review_after到来分の抽出・事後レビュー未実施、再試行",
+  "db_sync": "直近確認の同期 failure https://github.com/samkaz15/invest/actions/runs/46560772269",
+  "pc_notification": "未確認",
+  "morning_summary": "GitHub報告保存、朝6時まとめへの実際の取り込み未確認",
+  "retry": "10情報源の個別本文・表、米国債入札PDF、財務省買戻し・NY連銀オペ、未読PDF、メール経路との重複照合、到来済レビュー、DB"
+}
