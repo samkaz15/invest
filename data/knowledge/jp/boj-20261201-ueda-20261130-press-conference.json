@@ -1,0 +1,41 @@
+{
+  "id": "boj-20261201-ueda-20261130-press-conference",
+  "source_url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf",
+  "title_ja": "植田日銀総裁、金融環境と次回会合の判断について会見",
+  "summary_ja": "植田総裁は金融環境は緩和的と述べ、次回会合も含め各回のデータに基づき政策を判断する考えを示しました。",
+  "notification_eligible": true,
+  "published_at": null,
+  "published_date_jst": "2026-12-01",
+  "publication_time_note": "公表時刻は資料に記載なし",
+  "event_at": "2026-11-30T13:30:00+09:00",
+  "retrieved_at": "2026-12-01T15:13:09+09:00",
+  "facts_ja": [
+    "総裁は実質金利が短期を中心に低く、金融環境は全体として緩和的と評価した。",
+    "「次回を含め」の表現に特別な意味はなく、各回でデータ・情報を見て判断する趣旨と説明した。",
+    "ヘッドライン物価の上昇が基調物価や予想物価上昇率に波及するリスクを注視すると述べた。"
+  ],
+  "inference_ja": [
+    "総裁の評価は政策委員会による次回利上げの決定を意味しない。今後の金利や円の反応は市場の織り込みと内外の経済状況次第。"
+  ],
+  "content_scope": "summary",
+  "pdf": {
+    "page_count": 7,
+    "text_extracted_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "visual_review_complete": false
+  },
+  "missing_parts": [
+    "PDF本文の抽出テキストは7ページ分確認。ページ画像の視覚確認、表・図の有無の最終確認は未実施。",
+    "公表時刻は不明。"
+  ],
+  "rights_url": "https://www.boj.or.jp/about/copyright.htm",
+  "source_rights_note": "日銀の著作権案内を確認。原文全文は複製せず要約と公式URLを保存。",
+  "supersedes": null
+}
