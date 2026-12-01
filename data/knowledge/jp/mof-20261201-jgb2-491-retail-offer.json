@@ -1,0 +1,26 @@
+{
+  "id": "mof-20261201-jgb2-491-retail-offer",
+  "source_url": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/shinmado20261201.htm",
+  "title_ja": "財務省、2年国債第491回の新窓販条件を公表",
+  "summary_ja": "財務省は2年国債第491回の新窓販条件を公表し、表面利率は年1.8％、募集は12月3日からとしました。",
+  "notification_eligible": true,
+  "published_at": null,
+  "published_date_jst": "2026-12-01",
+  "publication_time_note": "公表時刻は本文に記載なし",
+  "retrieved_at": "2026-12-01T12:21:56+09:00",
+  "facts_ja": [
+    "第491回2年利付国債の新型窓口販売の募集期間は2026年12月3日から12月23日。",
+    "表面利率は年1.8％（税引後年1.434330％）、募集価格は額面100円につき100円03銭。",
+    "申込額は額面5万円単位、1回当たり上限は3億円。新窓販の発行日は2027年1月6日、償還期限は2028年12月1日。"
+  ],
+  "inference_ja": [
+    "募集条件は国債購入の選択肢に関する情報で、実際の購入額や既存の市場取引を示さない。国債利回り・金・為替の方向は需要と他国要因の資料不足により保留。"
+  ],
+  "missing_parts": [
+    "公表時刻は不明。"
+  ],
+  "content_scope": "summary",
+  "source_rights_note": "財務省の利用案内は、特記のないコンテンツに公共データ利用規約1.0が適用されると説明する。全文は複製せず要約と出典を記録。",
+  "rights_url": "https://www.mof.go.jp/about_mof/notice/index.html",
+  "supersedes": null
+}
