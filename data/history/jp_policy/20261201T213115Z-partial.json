@@ -1,0 +1,25 @@
+{
+  "run_at": "2026-12-02T06:31:15+09:00",
+  "status": "partial",
+  "new_ids": [
+    "boj-20261130-jgb-purchase-schedule-q4-correction-20261202"
+  ],
+  "duplicates": [
+    "mof-20261130-jgb2-491-auction-result",
+    "mof-20261201-jgb30-december-auction-plan"
+  ],
+  "result": "公式PDF 1ページを視覚確認し、既存予定日記録の4年限の誤りを新IDとsupersedesで訂正。公式資料自体の訂正と断定しない。",
+  "sources_checked": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/",
+    "https://www.boj.or.jp/about/press/koen_2026/index.htm",
+    "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+    "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+    "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261130a.pdf"
+  ],
+  "missing": [
+    "12月1日のオペXLSX本文、買戻し資料、総裁会見・講演の最新差分全件は未確認。",
+    "閲覧した一覧からの全資料のURL・公表時刻・内容照合は未完了。",
+    "公表時刻、Mac実機通知は未確認。"
+  ],
+  "retry": "オペXLSXと未確認資料を再取得し照合。"
+}
