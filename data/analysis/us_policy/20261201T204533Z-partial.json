@@ -1,0 +1,94 @@
+{
+  "as_of": "2026-12-01T20:45:33Z",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "coverage": "入口のみ。個別資料未確認",
+      "period": "既存記録照合未完了につき未確定"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口のみ。個別資料未確認",
+      "period": "既存記録照合未完了につき未確定"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/buy-backs/",
+      "coverage": "取得失敗",
+      "period": "既存記録照合未完了につき未確定"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "入口のみ。個別資料未確認",
+      "period": "既存記録照合未完了につき未確定"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "入口のみ。個別資料未確認",
+      "period": "既存記録照合未完了につき未確定"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "入口のみ。個別資料未確認",
+      "period": "既存記録照合未完了につき未確定"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "入口のみ。個別資料未確認",
+      "period": "既存記録照合未完了につき未確定"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "入口と11月25日アーカイブ、本文・表は未確認",
+      "period": "既存記録照合未完了につき未確定"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "coverage": "入口のみ。個別資料未確認",
+      "period": "既存記録照合未完了につき未確定"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "coverage": "入口のみ。個別資料未確認",
+      "period": "既存記録照合未完了につき未確定"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "missing_parts": [
+    "買い戻しページ取得失敗。再試行",
+    "既存知識とメール経路の全レコード・日時・ハッシュ照合",
+    "全10情報源の個別一次資料本文、表、PDF、期間の網羅確認",
+    "歴史ケースと期限到来レビュー",
+    "PostgreSQL同期、朝6時まとめへの反映とPC通知の確認"
+  ],
+  "retry": "欠損の各項目を次回以降再確認。新着なしと判定しない。"
+}
