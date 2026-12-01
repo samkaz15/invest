@@ -1,0 +1,30 @@
+{
+  "as_of": "2026-12-01 18:49:47 UTC",
+  "status": "partial_retry",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/about/press/koen_2026/ko261130a.htm",
+      "status": "掲載ページで11月30日の総裁挨拶とPDFリンクを確認。既存ID boj-20261130-ueda-nagoya-speech。今回PDF本文・図表を再確認せず。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "12月の入札・買入消却予定表を確認。買入消却欄に対象行なし。ただし一覧の記載は実際の買戻しが存在しないことの証明ではなく、個別結果の網羅確認は未了。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "status": "一覧ページにアクセス。個別決定資料の差分検証は未了。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261201.xlsx",
+      "status": "取得を試行したが検索取得ツールでアクセス不可。オファー・落札行未読。"
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "日銀12月1日オペおよび補完供給XLSX",
+    "総裁挨拶PDFの図表",
+    "財務省の個別入札・買戻し結果と既存レコードの網羅的差分"
+  ],
+  "retry": "未取得XLSX、PDF、会合・入札・買戻し結果を再取得",
+  "conclusion": "取得欠損により新着なしとは判定しない。Mac通知は実機未確認。"
+}
