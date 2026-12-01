@@ -1,0 +1,113 @@
+{
+  "as_of": "2026-12-01T21:50:36Z",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "retrieved_at": "2026-12-02T06:50:36+09:00",
+      "coverage": "入口ページのみ。個別本文・表・PDFの差分照合未完了",
+      "period": "最新記録の公表時刻未照合につき確定できず"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "retrieved_at": "2026-12-02T06:50:36+09:00",
+      "coverage": "入口ページのみ。個別本文・表・PDFの差分照合未完了",
+      "period": "最新記録の公表時刻未照合につき確定できず"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "retrieved_at": "2026-12-02T06:50:36+09:00",
+      "coverage": "入口ページのみ。個別本文・表・PDFの差分照合未完了",
+      "period": "最新記録の公表時刻未照合につき確定できず"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "retrieved_at": "2026-12-02T06:50:36+09:00",
+      "coverage": "入口ページのみ。個別本文・表・PDFの差分照合未完了",
+      "period": "最新記録の公表時刻未照合につき確定できず"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "retrieved_at": "2026-12-02T06:50:36+09:00",
+      "coverage": "入口ページのみ。個別本文・表・PDFの差分照合未完了",
+      "period": "最新記録の公表時刻未照合につき確定できず"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "retrieved_at": "2026-12-02T06:50:36+09:00",
+      "coverage": "入口ページのみ。個別本文・表・PDFの差分照合未完了",
+      "period": "最新記録の公表時刻未照合につき確定できず"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "retrieved_at": "2026-12-02T06:50:36+09:00",
+      "coverage": "入口ページのみ。個別本文・表・PDFの差分照合未完了",
+      "period": "最新記録の公表時刻未照合につき確定できず"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "retrieved_at": "2026-12-02T06:50:36+09:00",
+      "coverage": "入口ページのみ。個別本文・表・PDFの差分照合未完了",
+      "period": "最新記録の公表時刻未照合につき確定できず"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "retrieved_at": "2026-12-02T06:50:36+09:00",
+      "coverage": "入口ページのみ。個別本文・表・PDFの差分照合未完了",
+      "period": "最新記録の公表時刻未照合につき確定できず"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "retrieved_at": "2026-12-02T06:50:36+09:00",
+      "coverage": "入口ページのみ。個別本文・表・PDFの差分照合未完了",
+      "period": "最新記録の公表時刻未照合につき確定できず"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [
+    {
+      "cases": [
+        "fed-response-2020-03-15",
+        "great-recession-2007-2009",
+        "oil-shock-1973-1974"
+      ],
+      "status": "初期要約を確認。現在の対象事実・当時の初期データ不足により共通点と相違点の比較保留。2007-09と1973-74の資料は後年の回顧であり当時の情報として使わない。"
+    }
+  ],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "missing_parts": [
+    "個別一次文書、表、PDF及びメール経路の重複照合",
+    "情報源ごとの最新記録を基にした確認期間",
+    "review_after到来記録の特定と事後評価",
+    "為替ペア両側、金利・インフレ・流動性・エネルギー構造の現在と当時のデータ",
+    "PostgreSQL反映、朝6時まとめへの提供、PC通知"
+  ],
+  "retry": "全情報源の個別資料及び未確認項目を再試行。取得不足を新着なしとみなさない。"
+}
