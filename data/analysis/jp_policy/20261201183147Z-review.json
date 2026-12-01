@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-12-01 18:31:47 UTC",
+  "status": "partial_retry",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/about/press/koen_2026/ko261130a.htm",
+      "status": "公式検索結果と既存ID boj-20261130-ueda-nagoya-speech を確認。今回原文本文および図表を再取得・完全照合していない。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "status": "検索結果で12月1日オペXLSX掲載を確認。今回XLSX本体は未取得。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/juq/",
+      "status": "12月2日予想・12月1日速報の掲載を検索結果で確認。XLSX未取得、予想と速報の数値は未検証。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "検索結果確認。入札・発行・買戻し個別資料の網羅照合は未実施。"
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "日銀オペ・補完供給・当座預金XLSX",
+    "会合と講演の図表・PDFの残存ページ",
+    "財務省の個別発行・入札・買戻しの網羅的照合",
+    "既存記録との内容ハッシュ照合"
+  ],
+  "retry": "未取得XLSXと各個別一次文書を取得し、既存記録と照合する",
+  "conclusion": "新着なしとは判定できない。Mac通知は実機未確認。"
+}
