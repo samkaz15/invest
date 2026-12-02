@@ -1,0 +1,61 @@
+{
+  "id": "20261202T022808Z",
+  "as_of": "2026-12-02T11:28:08+09:00",
+  "status": "partial",
+  "document_ids": [
+    "treasury-20261130-bessent-healey-public-source"
+  ],
+  "sources_checked": {
+    "treasury_news": "入口と既存会談資料のURL・本文照合。ほか個別発表未確認",
+    "treasury_auctions": "入口取得。個別入札・表未確認",
+    "treasury_buybacks": "入口取得。個別表・結果未確認",
+    "fed_fomc": "入口取得。個別声明等未確認",
+    "nyfed_operations": "入口取得。個別取引表未確認",
+    "white_house": "入口取得。個別行政文書未確認",
+    "ofac": "入口取得。個別制裁・許可未確認",
+    "eia_petroleum": "入口取得。対象週、表・脚注未確認",
+    "fec_results": "入口取得。州の集計・認証未確認",
+    "cfius": "入口取得。個別文書未確認"
+  },
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "米英会談資料の公開URL、本文と公表日が既存メール・公開資料レコードと一致。時刻不明。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "具体的政策があれば供給需要→物価成長→金利資金需給の経路があり得るが今回施策は未確認"
+  ],
+  "historical_comparisons": "3件の初期資料を読み、当時のvintage・現在の構造不足により比較保留。後年解説は当時の情報としない。",
+  "scenarios": {
+    "days": "全通貨ペア判断保留",
+    "weeks": "全通貨ペア判断保留",
+    "months": "全通貨ペア判断保留"
+  },
+  "invalidations": [
+    "具体的施策と両国の金利物価及び資金需給を確認"
+  ],
+  "review_after": null,
+  "due_reviews": "未実施、再試行",
+  "database_sync": "2026-12-01T21:15:50Z開始の直近確認実行がfailure。個別レコードのDB反映は不明",
+  "pc_notification": "未確認",
+  "morning_summary": "未確認",
+  "knowledge_saved": "既存2件の一致を確認し再保存なし",
+  "retry": [
+    "各情報源の個別文書・表",
+    "PDF有無",
+    "DB同期",
+    "期限到来レビュー"
+  ],
+  "report": "docs/reports/us_policy/20261202T022808Z-partial.md"
+}
