@@ -1,0 +1,25 @@
+{
+  "notification_eligible": true,
+  "published_at": null,
+  "published_date": "2026-12-02",
+  "published_time_note": "JST公表時刻不明",
+  "retrieved_at": "2026-12-02T16:08:29+09:00",
+  "retrieved_at_note": "資料取得後の確認時刻。厳密な取得時刻は記録できず。",
+  "content_scope": "要約と公式URL",
+  "rights": "再配布条件の個別確認が未了のため原文全文・PDFの複製を行わない",
+  "supersedes": null,
+  "id": "mof-20261202-fiscal-funds-november-actual",
+  "title_ja": "財務省、11月の財政資金対民間収支の実績を公表",
+  "summary_ja": "11月の財政資金対民間収支は8.9兆円の受入超過となり、前年同月より超過幅が縮小しました。",
+  "source_url": "https://www.mof.go.jp/policy/exchequer/reference/receipts_payments/202611gaiyo.htm",
+  "facts_ja": [
+    "11月の総収支尻は8.9兆円の受入超過で、前年同月より超過幅が1.9兆円減少。",
+    "国債等の受入超過は11兆7397億円で、国債発行13.7兆円、償還2.0兆円を含む。",
+    "国庫短期証券等は4兆3136億円の支払超過。"
+  ],
+  "inference_ja": "対民間の受払は金融市場の資金需給を考える材料だが、国債の発行額や収支額だけで個々の取引主体や金利・為替の方向は確定できない。",
+  "missing_parts": [
+    "公表時刻不明。別添の計表PDFは取得できたが表全項目の照合は未完了。",
+    "PDF https://www.mof.go.jp/policy/exchequer/reference/receipts_payments/202611.pdf は1ページ。画像表示は試行したが全セルの視覚照合は未完了。"
+  ]
+}
