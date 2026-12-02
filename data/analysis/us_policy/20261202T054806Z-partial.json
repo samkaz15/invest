@@ -1,0 +1,58 @@
+{
+  "id": "20261202T054806Z",
+  "as_of": "2026-12-02T14:48:06+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": {
+    "treasury_news": "入口確認。米英会談の既存資料以外の個別発表照合未完了",
+    "treasury_auctions": "入口確認、個別入札表未取得",
+    "treasury_buybacks": "入口確認、個別買戻し表未取得",
+    "fed_fomc": "入口確認、個別声明等未確認",
+    "nyfed_operations": "入口確認、個別売買結果未確認",
+    "white_house": "入口確認、個別発表未確認",
+    "ofac": "入口確認、個別制裁・許可未確認",
+    "eia_petroleum": "入口確認、最新週の本文・表未確認",
+    "fec_results": "入口確認、州の速報・認証未確認",
+    "cfius": "入口確認、個別資料未確認"
+  },
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "11月6日の分析について11月29日に部分的な事後レビューが保存済み。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "国債供給・需要・償還・買戻し・中央銀行購入を区別して金利と資金需給への条件付き経路を検討"
+  ],
+  "historical_comparisons": "初期3事例のvintageと現在値が不足、定量比較保留。",
+  "scenarios": {
+    "days": "双方の資料不足により判断保留",
+    "weeks": "判断保留",
+    "months": "判断保留"
+  },
+  "invalidations": [
+    "入札需要、両国の物価・金利・資金需給の確認"
+  ],
+  "review_after": null,
+  "due_reviews": "20261106T060838Z-e5cb5c48は既存部分レビューを確認、未検証の需要・入札・停戦・制裁・価格金利経路及び他の期限到来案件は再試行",
+  "database_sync": "直近確認分failure、実DB状態不明",
+  "pc_notification": "未確認",
+  "morning_summary": "未確認",
+  "retry": [
+    "10情報源の個別本文表PDF",
+    "重複照合",
+    "未評価のレビュー",
+    "DB同期"
+  ],
+  "report": "docs/reports/us_policy/20261202T054806Z-partial.md"
+}
