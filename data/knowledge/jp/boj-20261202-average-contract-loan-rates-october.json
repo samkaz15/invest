@@ -1,0 +1,28 @@
+{
+  "id": "boj-20261202-average-contract-loan-rates-october",
+  "title_ja": "日銀、2026年10月の貸出約定平均金利を公表",
+  "summary_ja": "日銀は10月の貸出約定平均金利を公表し、新規貸出と残高別に金融機関の金利を示した。",
+  "notification_eligible": true,
+  "source": "日本銀行",
+  "source_url": "https://www.boj.or.jp/statistics/dl/loan/yaku/yaku2610.pdf",
+  "published_at": "2026-12-02T08:50:00+09:00",
+  "retrieved_at": "2026-12-02T09:39:13+09:00",
+  "observation_period": "2026-10",
+  "facts_ja": [
+    "10月の貸出約定平均金利について、新規貸出と月末残高の金利を金融機関や期間別に公表した。",
+    "短期は1年未満、長期は1年以上。新規貸出には書替継続を含む。"
+  ],
+  "inference_ja": "貸出金利は資金調達コストや金融政策の波及を調べる材料となるが、この資料だけから国債やドル円の方向は断定できない。名目金利であり実質金利ではない。",
+  "content_scope": "summary_and_official_link",
+  "rights": "公式PDFの全文複製は行わず、要約と原文URLのみ保存。再配布条件の個別確認は未了。",
+  "missing_parts": [
+    "PDF両ページの表は画像で確認したが、今回数値と各系列の対応を独立に照合していない。系列別の数値比較は未実施。"
+  ],
+  "pdf": {
+    "url": "https://www.boj.or.jp/statistics/dl/loan/yaku/yaku2610.pdf",
+    "pages": 2,
+    "visual_review": "両ページの表示を試行",
+    "stored": false
+  },
+  "supersedes": null
+}
