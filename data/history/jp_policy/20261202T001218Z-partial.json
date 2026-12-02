@@ -1,0 +1,23 @@
+{
+  "run_at": "2026-12-02T09:12:18+09:00",
+  "status": "partial",
+  "new_ids": [
+    "boj-20261202-monetary-base-november"
+  ],
+  "sources_checked": [
+    "https://www.boj.or.jp/statistics/boj/other/mb/index.htm",
+    "https://www.boj.or.jp/statistics/boj/other/mb/base2611.pdf",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/",
+    "https://www.boj.or.jp/about/press/koen_2026/index.htm"
+  ],
+  "missing": [
+    "実際の公表時刻、PDF表の視覚確認は未完了。",
+    "日銀オペXLSX及び財務省12月入札カレンダーは取得失敗。",
+    "買戻しPDF全ページ・その他個別資料の照合未了。",
+    "Mac実機通知未確認。"
+  ],
+  "retry": [
+    "未取得資料を再取得",
+    "PDF表を視覚確認"
+  ]
+}
