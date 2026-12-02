@@ -1,0 +1,109 @@
+{
+  "id": "20261202T124137Z-auction-analysis",
+  "as_of": "2026-12-02T21:41:37+09:00",
+  "status": "partial",
+  "window": {
+    "from": "2026-11-29T21:41:37+09:00",
+    "to": "2026-12-02T21:41:37+09:00",
+    "note": "最新保存公表時刻を各源で確定できず暫定72時間。入口のみの情報源は期間全体未確認。"
+  },
+  "document_ids": [
+    "treasury-auction-20261130-13week-912797wd5",
+    "treasury-20261202-economic-outcast-100-days-email"
+  ],
+  "sources_checked": {
+    "treasury_news": {
+      "url": "https://home.treasury.gov/news/press-releases",
+      "status": "入口確認。12月2日イラン関係メールは既存日本語訳を参照、独立検証未完了"
+    },
+    "treasury_auctions": {
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "status": "11月30日13週物入札の公式PDFを取得し本文・1ページの表・脚注を視覚確認。全入札の網羅確認未了"
+    },
+    "treasury_buybacks": {
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "status": "入口確認。個別買戻し結果未取得"
+    },
+    "fed_fomc": {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "status": "入口確認。期間内個別文書未照合"
+    },
+    "nyfed_operations": {
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "status": "入口確認。SOMAの個別売買実績は未取得"
+    },
+    "white_house": {
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "status": "入口確認。個別文書・戦況未精査"
+    },
+    "ofac": {
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "status": "入口確認。個別措置未確認"
+    },
+    "eia_petroleum": {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "status": "入口と11月20日終了週の旧要約本文を取得。最新表・脚注は未取得"
+    },
+    "fec_results": {
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "status": "入口確認。州別認証未確認"
+    },
+    "cfius": {
+      "url": "https://www.cfius.gov/",
+      "status": "入口確認。個別資料未照合"
+    }
+  },
+  "missing_sources": [
+    "treasury_news",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "2026年11月30日の13週物入札の募集額内応募倍率は2.70倍、最高割引率4.220％、募集額950億ドル。SOMA募集額外落札額60億9220万8600ドル。12月3日発行予定であり、決済完了は未確認。",
+    "米財務省の対イラン石油取引に関する主張は既存メールから参照し独立確認なし。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：国債の発行・償還・財務省買戻し・FRB売買・民間需要の変化が需給と資金条件に作用し得る。単一の入札結果だけでは想定との差や金利方向を判定できない。",
+    "推論：イラン産石油の供給減が実測され代替供給等で相殺されなければ、物価・景気から実質金利に波及し得る。実量は未確認。"
+  ],
+  "historical_comparisons": [
+    "1973–74年の石油ショックは供給制約と物価・景気の緊張を示す後年のFRB史。現在の供給減実量は未確認。当初のインフレ、実質金利、流動性、エネルギー構造の数値比較は未取得。",
+    "2020年3月15日の同時代FRB資料では政策金利0〜0.25％と国債・MBS保有拡大方針を公表。現在の政策・流動性水準とは未比較。"
+  ],
+  "scenarios": {
+    "days": "入札需要と償還・市場予想、各国金利が不足しUSD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDの方向は保留。",
+    "weeks": "買戻し・FRB売買の実績と各国金融政策を確認。",
+    "months": "原油供給・在庫・物価と政策反応を確認。"
+  },
+  "invalidations": [
+    "実際の発行・償還・買戻し・FRB売買や各国金利が前提と食い違う",
+    "石油供給実績や代替供給・需要減が供給制約の仮説に反する"
+  ],
+  "review_after": null,
+  "due_reviews": "review_afterが12月2日以前の日付文字列となるファイルを334件検出（レビュー自身も含む候補数）。重複・完了判定と新規事後評価は未実施。",
+  "pdf": {
+    "source_url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261130_1.pdf",
+    "sha256": "a6efd3cd27f78beccea2823b56d2c016d876834cd9f929bc808d714eff3d9238",
+    "page_count": 1,
+    "visual_review_complete": true,
+    "source_saved": false,
+    "reason": "連絡先メールアドレスを含むため原本をGitHubに保存しない"
+  },
+  "retry": [
+    "その他の入札・買戻し・FRB売買の結果、EIA最新表",
+    "メール重複の全期間照合とイラン輸出の独立検証",
+    "歴史比較のvintageと未評価レビュー",
+    "US knowledge database sync最新状態とDBの確認"
+  ],
+  "database_sync": "過去の失敗を確認済み。今回の最新結果・PostgreSQL実データは未確認",
+  "pc_notification": "実機未確認",
+  "morning_summary": "取込は未確認",
+  "report": "docs/reports/us_policy/20261202T124137Z-auction-analysis.md"
+}
