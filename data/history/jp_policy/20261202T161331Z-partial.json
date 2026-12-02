@@ -1,0 +1,21 @@
+{
+  "run_at": "2026-12-03T01:13:31+09:00",
+  "status": "partial",
+  "window": "前回2026-12-02 23:57:49 JST以降及び未解決分",
+  "checked": [
+    "指定文書、既存の前回履歴とmainを確認。日銀ニュース一覧、財務省国債新着および12月入札カレンダーを閲覧。",
+    "日銀の国債銘柄別保有残高と国庫短期証券買入額の2026年11月30日現在原表の再取得を試行。"
+  ],
+  "new_records": [],
+  "missing": [
+    "両XLSXは取得できず表の数値・内訳は全て未確認。",
+    "日銀オペ表・財政資金PDFの視覚確認、講演・会見・決定・財務省買戻しの個別資料の網羅的差分確認は未完了。",
+    "取得欠損により新規対象なしとは判定できない。"
+  ],
+  "retry": [
+    "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+    "https://www.boj.or.jp/statistics/boj/other/tmei/release/2026/tmei261130.xlsx",
+    "前回の未確認表および個別資料を取得"
+  ],
+  "mac_notification": "Mac実機未確認"
+}
