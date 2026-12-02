@@ -1,0 +1,61 @@
+{
+  "id": "20261202T162622Z-partial",
+  "as_of": "2026-12-03T01:26:22+09:00",
+  "status": "partial",
+  "window": {
+    "from": "2026-12-01T23:45:00+09:00",
+    "to": "2026-12-03T01:26:22+09:00",
+    "note": "前回基準から24時間重複の暫定範囲。入口と個別文書の未確認期間あり。"
+  },
+  "document_ids": [
+    "treasury-mail-20261202-ubl-uae-iran-sanctions",
+    "treasury-mail-20261202-ofac-iran-sdn-url-correction"
+  ],
+  "sources_checked": {
+    "treasury_news": "今回は最新個別記事の確認未完了。メール経路の既存記録を参照",
+    "treasury_auctions": "今回は未確認",
+    "treasury_buybacks": "入口取得、個別結果未確認",
+    "fed_fomc": "今回は未確認",
+    "nyfed_operations": "今回は未確認",
+    "white_house": "今回は未確認",
+    "ofac": "12月2日指定個別ページ取得失敗",
+    "eia_petroleum": "入口取得、最新表未確認",
+    "fec_results": "今回は未確認",
+    "cfius": "今回は未確認"
+  },
+  "missing_sources": [
+    "各情報源の指定期間の網羅的な個別原文・表",
+    "OFAC指定ページとFinCEN提案規則PDF",
+    "石油実績、各国政策、期限到来レビュー",
+    "同期結果と朝まとめの取込"
+  ],
+  "facts": [
+    "既存メール記録によるとFinCENは特定銀行UAE支店に関する規則を提案し、OFACは個人を指定。独立した指定資料と提案規則PDFは取得失敗。",
+    "財務省メールは対象支店の顧客とイラン原油収益の関連を主張する。独立検証は未実施。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：制裁が石油供給を実際に制約し代替供給が不足すれば、物価・景気と金利に波及し得る。取引額と供給実績の変化は未確認。"
+  ],
+  "historical_comparisons": [
+    "1973年の石油ショックは後年の公式史であり当時の予測情報には使わない。現在と当時のインフレ・実質金利・流動性・エネルギー構造の比較は未完了。"
+  ],
+  "scenarios": {
+    "days": "通貨ペアは双方の金利・景気資料不足で判断保留",
+    "weeks": "買戻し・FRB売買・原油供給の実績を確認",
+    "months": "供給制約・需要と政策反応を確認"
+  },
+  "invalidations": [
+    "原油供給が維持される、又は代替供給と需要減が制約を相殺する"
+  ],
+  "review_after": null,
+  "retry": [
+    "OFAC指定とFinCEN PDF再取得",
+    "各情報源とメール既存記録を照合",
+    "期限到来分析の事後レビュー",
+    "DB同期および朝まとめ取込の確認"
+  ],
+  "database_sync": "未確認",
+  "pc_notification": "実機未確認",
+  "morning_summary": "取込未確認"
+}
