@@ -1,0 +1,36 @@
+{
+  "run_at": "2026-12-02T12:50:35+09:00",
+  "status": "partial",
+  "window": "前回12:09:37 JST以降の差分。以前の未確認も継続対象。",
+  "checked": [
+    {
+      "url": "https://www.boj.or.jp/whatsnew/index.htm",
+      "result": "12月2日の営業毎旬報告・貸出金利・マネタリーベースは既存ファイル名に対応。本文の改定確認は未実施。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "12月の入札カレンダーを確認。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261202.htm",
+      "result": "第1424回国庫短期証券の発行予定を開いた。既存ファイル mof-20261202-tbill1424-auction-plan.json に同URLが記録済み。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "result": "12月2日のオファー／落札結果XLSXを再取得したが取得手段が形式非対応で失敗。"
+    }
+  ],
+  "new_records": [],
+  "missing": [
+    "オペ表の買入れ・売却・オファー・落札は未読。",
+    "その他の入札・発行・買戻し・会見等は網羅確認できていない。",
+    "貸出金利PDFの数値と系列の個別照合、公表時刻と再配布条件の確認は未完了。"
+  ],
+  "retry": [
+    "オペXLSXを対応手段で取得",
+    "既存文書の本文・時刻と新規資料の照合",
+    "過去未取得PDF・表の確認"
+  ],
+  "mac_notification": "実機未確認",
+  "other_automations": "変更なし"
+}
