@@ -1,0 +1,104 @@
+{
+  "id": "20261202T114129Z-iran-analysis",
+  "as_of": "2026-12-02T20:41:29+09:00",
+  "status": "partial",
+  "window": {
+    "from": "2026-11-29T20:41:29+09:00",
+    "to": "2026-12-02T20:41:29+09:00",
+    "note": "最新公表時刻を各源で確定できず暫定72時間。期間内の個別文書を全件取得していない。"
+  },
+  "document_ids": [
+    "treasury-20261202-economic-outcast-100-days-email"
+  ],
+  "sources_checked": {
+    "treasury_news": {
+      "url": "https://home.treasury.gov/news/press-releases",
+      "status": "一覧確認。メール経路の12月2日発表本文は保存済み、独立検証と公開ページ取得は未完了。"
+    },
+    "treasury_auctions": {
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "status": "入口確認。財務省Fiscal Data APIに11月30日以降を照会したが0件、個別入札結果取得できず、実施なしとは判断しない。"
+    },
+    "treasury_buybacks": {
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "status": "入口確認。個別発表・実績表は未取得。"
+    },
+    "fed_fomc": {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "status": "入口確認。期間内の個別文書照合未完了。"
+    },
+    "nyfed_operations": {
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "status": "入口確認。FRB実売買の個別結果未取得。"
+    },
+    "white_house": {
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "status": "入口確認。個別政策・戦況未精査。"
+    },
+    "ofac": {
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "status": "入口確認。個別制裁・許可の網羅確認未了。"
+    },
+    "eia_petroleum": {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "status": "入口確認。最新の石油供給表未取得。"
+    },
+    "fec_results": {
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "status": "入口確認。州別認証未確認。"
+    },
+    "cfius": {
+      "url": "https://www.cfius.gov/",
+      "status": "入口確認。個別資料未確認。"
+    }
+  },
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "米財務省の12月2日付メール（発表時刻不明、20:03:46 JST受信）はイラン石油の船積み停止など作戦の効果を主張。これは政府の発表内容であり、独立した船舶・輸出データでの確認は未実施。既存メールJSON・日本語訳を使用し重複保存しない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：実際に世界市場への原油供給が減り、代替供給や需要減で相殺されなければ原油価格への上昇圧力を通じ物価や実質所得・景気に影響し得る。その後の政策金利・実質金利・ドル調達需要の反応は状況次第で、金・為替の方向は特定できない。",
+    "財務省買戻し・FRB売買・国債発行の実績未取得のため、国債需給と金利への具体的影響は判断保留。"
+  ],
+  "historical_comparisons": [
+    "1973–74年石油ショックの初期ケースは禁輸・減産による供給制約とインフレ・景気の両立困難を後年のFRB史として記録。現在の輸出減の実量は未確認で、輸入依存、金融政策、為替制度が異なり得る。開始時点のインフレ・実質金利・流動性・エネルギー輸出入を比較する数値は未取得。後年の解説を当時の予測情報として扱わない。",
+    "2020年3月15日の同時代FRB資料はゼロ近辺の政策金利と国債・MBS購入を記録。現在の政策・流動性水準との比較は未取得。"
+  ],
+  "scenarios": {
+    "days": "供給途絶が実測で確認され代替供給が不足する場合は原油上昇圧力が考えられる。輸出継続や代替供給増なら前提を撤回。為替は双方の情報不足で保留。",
+    "weeks": "輸出・在庫・産油国の生産及び米日金利の実測を確認。USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは判断保留。",
+    "months": "物価転嫁・需要の減速・金融政策反応が確認されるまで方向保留。"
+  },
+  "invalidations": [
+    "船積みや輸出実績が停止という米財務省主張に反する",
+    "代替供給・需要減が供給減を相殺する",
+    "各国の政策・実質金利の反応が仮説と異なる"
+  ],
+  "review_after": null,
+  "due_reviews": "期限到来分の網羅的確認と事後評価は未完了",
+  "retry": [
+    "財務省メールの一般公開ページと関連公表3件の取得・照合",
+    "独立した輸出・船舶統計",
+    "入札・買戻し・FRB売買結果表",
+    "EIA最新週次表",
+    "各歴史ケースの当初物価・実質金利・流動性・エネルギー構造",
+    "期限到来レビュー",
+    "DB同期最新結果"
+  ],
+  "database_sync": "2026-12-01T21:15:50Zに確認した失敗以後は最新状態・DB実データ未確認",
+  "pc_notification": "実機未確認",
+  "morning_summary": "取込状況未確認",
+  "report": "docs/reports/us_policy/20261202T114129Z-iran-analysis.md"
+}
