@@ -1,0 +1,59 @@
+{
+  "id": "20261202T065846Z",
+  "as_of": "2026-12-02T15:58:46+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": {
+    "treasury_news": "入口取得。新規本文と既存記録の網羅照合未実施",
+    "treasury_auctions": "入口取得。個別入札結果・表未取得",
+    "treasury_buybacks": "入口取得。個別結果表未取得",
+    "fed_fomc": "入口取得。個別声明等未取得",
+    "nyfed_operations": "入口取得。個別売買結果未取得",
+    "white_house": "入口取得。個別文書・戦況未検証",
+    "ofac": "入口取得。個別制裁・許可未確認",
+    "eia_petroleum": "入口取得。週間在庫・生産・輸出入表未取得",
+    "fec_results": "入口取得。州の速報・認証未確認",
+    "cfius": "入口取得。個別政策文書未確認"
+  },
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "個別取引数値を今回取得していない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "発行・償還・財務省買戻し・FRB購入・民間需要を区別して国債需給と金利を検討。"
+  ],
+  "historical_comparisons": "初期3件と現在の物価、金利、流動性、エネルギー構造の数値が不足。",
+  "scenarios": {
+    "days": "双方の資料不足で判断保留",
+    "weeks": "判断保留",
+    "months": "判断保留"
+  },
+  "invalidations": [
+    "実際の入札需要、両国の政策、物価、金利及び資金需給の確認"
+  ],
+  "review_after": null,
+  "due_reviews": "11月6日分析の既存レビューを前回確認。未評価項目と他の期限到来案件は未完了",
+  "knowledge_saved": false,
+  "database_sync": "直近確認のワークフローはfailure。DB実データ未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "未確認",
+  "retry": [
+    "各情報源の個別本文・表・PDF",
+    "メールとの重複照合",
+    "レビュー未評価項目",
+    "DB同期"
+  ],
+  "report": "docs/reports/us_policy/20261202T065846Z-partial.md"
+}
