@@ -1,0 +1,93 @@
+{
+  "id": "20261202T104141Z-partial",
+  "as_of": "2026-12-02T19:41:41+09:00",
+  "status": "partial",
+  "window": {
+    "from": "2026-11-29T19:41:41+09:00",
+    "to": "2026-12-02T19:41:41+09:00",
+    "note": "各情報源の最新保存時刻が未確定のため暫定72時間。入口の確認は期間の網羅を示さない。"
+  },
+  "document_ids": [],
+  "sources_checked": {
+    "treasury_news": {
+      "url": "https://home.treasury.gov/news/press-releases",
+      "result": "入口確認、個別資料の差分照合未完了"
+    },
+    "treasury_auctions": {
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "result": "入口確認、想定した11月30日結果PDF2件の取得失敗。存在しないと断定できない"
+    },
+    "treasury_buybacks": {
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "result": "入口確認、個別結果・表未取得"
+    },
+    "fed_fomc": {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "result": "会合一覧確認、個別文書の期間内照合未了"
+    },
+    "nyfed_operations": {
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "result": "入口確認、個別売買結果未取得"
+    },
+    "white_house": {
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "result": "一覧確認、個別文書及び戦況の独立検証未実施"
+    },
+    "ofac": {
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "result": "一覧確認、個別措置・許可未照合"
+    },
+    "eia_petroleum": {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "result": "入口確認、最新の表・脚注未確認"
+    },
+    "fec_results": {
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "result": "入口確認、州認証未確認"
+    },
+    "cfius": {
+      "url": "https://www.cfius.gov/",
+      "result": "入口確認、個別政策資料未確認"
+    }
+  },
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "指定10入口にアクセス。前回の買戻し及び入札予定は実績ではなく、今回実績表の取得に至っていない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：国債発行・償還・財務省買戻し・FRB売買と民間需要は需給を通じ金利や流動性に作用し得るが、実績未取得で方向は判断できない。"
+  ],
+  "historical_comparisons": "ケース3件の内容、当初インフレ・実質金利・流動性・エネルギー構造の比較は今回未確認。初期要約は検証済み予測モデルではない。",
+  "scenarios": {
+    "days": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDの相手国双方の金利・成長資料が不足し判断保留",
+    "weeks": "入札・買戻しと各国金利の実績待ち",
+    "months": "物価・成長・政策・原油需給の確認待ち"
+  },
+  "invalidations": [
+    "実際の入札、買戻し、FRB売買、原油需給及び両国金利が仮説の前提に反した場合に再検討"
+  ],
+  "review_after": null,
+  "due_reviews": "期限到来分の網羅的確認及び事後評価は未実施",
+  "retry": [
+    "個別の入札・買戻し・FRB売買・原油の結果表及びPDF",
+    "既存メール経路とのURL・日時・内容ハッシュ照合",
+    "歴史3件と期限到来分の確認",
+    "US knowledge database sync最新結果とDBの反映確認"
+  ],
+  "database_sync": "2026-12-01T21:15:50Zに確認済みの失敗以後、最新状態とDB実データ未確認",
+  "pc_notification": "実機未確認",
+  "morning_summary": "取込状況未確認",
+  "report": "docs/reports/us_policy/20261202T104141Z-partial.md"
+}
