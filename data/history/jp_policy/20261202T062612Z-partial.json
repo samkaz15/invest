@@ -1,0 +1,38 @@
+{
+  "run_at": "2026-12-02T15:26:12+09:00",
+  "status": "partial",
+  "window": "前回14:06:55 JST以降の差分、過去の未完了も継続対象。",
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/whatsnew/index.htm",
+      "status": "一覧で12月2日の新しいワークショップ記事を確認。企業の事業承継等を扱い、タイトルを確認した範囲では指定の金融政策・国債売買の発表ではない。記事全文の詳細評価は未完了。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "status": "一覧取得、12月2日オペXLSXの表本文を取得できていない。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "12月の入札一覧を確認。個別文書の内容照合は未完了。"
+    },
+    {
+      "url": "https://www.mof.go.jp/policy/exchequer/reference/receipts_payments/data.htm",
+      "status": "統計一覧を取得。11月実績・12月見込の本文・数値は抽出できず、掲載の有無も確定できない。"
+    }
+  ],
+  "new_records": [],
+  "missing": [
+    "日銀オペXLSXの売買・オファー・落札表",
+    "財政資金対民間収支11月実績・12月見込",
+    "個別発表の網羅・URL日時内容による照合",
+    "貸出金利PDFの系列別数値照合、再配布条件"
+  ],
+  "retry": [
+    "日銀オペ表の取得",
+    "対民収支新規資料と表の取得",
+    "個別資料と既存記録の照合",
+    "貸出金利PDFの数値確認"
+  ],
+  "dedup": "今回新規資料の本文照合が不完全なためJSON追加なし。取得失敗を新着なしと扱わない。",
+  "mac_notification": "実機未確認"
+}
