@@ -1,0 +1,60 @@
+{
+  "id": "20261202T173047Z-eia-partial",
+  "as_of": "2026-12-03T02:30:47+09:00",
+  "status": "partial",
+  "window": {
+    "from": "2026-12-02T01:26:22+09:00",
+    "to": "2026-12-03T02:30:47+09:00",
+    "note": "前回起点から24時間重複、各源の個別資料に欠損"
+  },
+  "document_ids": [
+    "eia-20261202-weekly-petroleum-summary-nov27"
+  ],
+  "sources_checked": {
+    "treasury_news": "個別差分未確認",
+    "treasury_auctions": "入口確認、個別入札未確認",
+    "treasury_buybacks": "未確認",
+    "fed_fomc": "未確認",
+    "nyfed_operations": "入口確認、個別実績未確認",
+    "white_house": "未確認",
+    "ofac": "12月2日個別措置取得失敗",
+    "eia_petroleum": "11月27日終了週の要約本文及び別添概観PDFの一部表を取得",
+    "fec_results": "未確認",
+    "cfius": "未確認"
+  },
+  "missing_sources": [
+    "10情報源の期間内個別文書の網羅的照合",
+    "EIA概観PDFの全8ページ視覚確認と翻訳・原本の安全確認",
+    "FinCEN規則PDF、OFAC指定文書",
+    "期限到来レビューおよびDB同期"
+  ],
+  "facts": [
+    "11月27日終了週の商業原油在庫は前週比330万バレル増の4億2220万バレル。EIA要約の公表時刻は未確認。",
+    "製油所稼働率は97.8％。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：在庫の増加は供給・需要の差を示すが、単週だけでは原油価格や金利の方向を確定できない。"
+  ],
+  "historical_comparisons": [
+    "1973年の供給制約事例は後年のFRB史による。現在と当時の実質金利・流動性・輸出入構造は未比較。"
+  ],
+  "scenarios": {
+    "days": "在庫要因と価格反応、各国金利が不足し通貨ペアの方向を保留",
+    "weeks": "供給・精製・輸出入・需要の継続データを確認",
+    "months": "在庫と物価・政策反応を検証"
+  },
+  "invalidations": [
+    "在庫増が一時的で、その後の供給減又は需要増で反転する"
+  ],
+  "review_after": null,
+  "retry": [
+    "EIA PDF8ページの全表・脚注・画像と原本安全確認",
+    "入札・買戻し・FRB売買の個別結果",
+    "期限到来レビュー",
+    "DB同期と朝まとめ取込"
+  ],
+  "database_sync": "未確認",
+  "pc_notification": "実機未確認",
+  "morning_summary": "取込未確認"
+}
