@@ -1,0 +1,63 @@
+{
+  "id": "20261202T191828Z-partial",
+  "as_of": "2026-12-03T04:18:28+09:00",
+  "status": "partial",
+  "window": {
+    "from": "2026-12-02T03:31:38+09:00",
+    "to": "2026-12-03T04:18:28+09:00",
+    "note": "前回から24時間重複。入口のみの情報源は個別文書の期間全体の確認ではない。"
+  },
+  "document_ids": [
+    "treasury-mail-20261202-ubl-uae-iran-sanctions",
+    "eia-20261202-weekly-petroleum-summary-nov27"
+  ],
+  "sources_checked": {
+    "treasury_news": "12月2日公表のUAE銀行支店に関する個別一次資料を取得。メール既存記録との重複を確認。公表時刻は不明。",
+    "treasury_auctions": "入口取得、個別入札未確認",
+    "treasury_buybacks": "今回未確認",
+    "fed_fomc": "入口取得、個別文書未確認",
+    "nyfed_operations": "入口取得、個別売買未確認",
+    "white_house": "入口取得、個別文書未確認",
+    "ofac": "個別指定ページ取得失敗",
+    "eia_petroleum": "入口取得、前回保存の週報要約を参照",
+    "fec_results": "入口取得を試行、州別認証未確認",
+    "cfius": "入口取得を試行、個別文書未確認"
+  },
+  "missing_sources": [
+    "FinCEN規則PDFとOFAC指定文書は取得失敗",
+    "財務省個別記事は既存メールと同内容であるが全文訳は未完了",
+    "EIA別添8ページPDFの全表・脚注の視覚確認と全文訳",
+    "他の情報源の期間内個別資料の網羅確認、レビュー到来分の評価",
+    "DB同期と朝まとめ取込"
+  ],
+  "facts": [
+    "米財務省が12月2日に銀行UAE支店への米国コルレス口座に関する規則を提案し、関連する個人を制裁対象としたと公表。規則は提案段階。",
+    "財務省は当該ネットワークとイラン原油収益の関係を主張。独立検証はしていない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：制裁により原油供給が実際に減り代替供給・需要減で相殺されなければ、物価や景気を介し金利に影響し得る。供給実量は未確認。"
+  ],
+  "historical_comparisons": [
+    "1973年の石油供給ショックについては後年の公式史を参照し、当時の情報とは区別。インフレ・実質金利・流動性・輸出入構造の比較資料は不足。"
+  ],
+  "scenarios": {
+    "days": "USD/JPY等は各通貨側の資料不足で方向判断保留",
+    "weeks": "原油供給・在庫と国債発行・買戻し・FRB売買を確認",
+    "months": "物価・景気および各国政策反応を確認"
+  },
+  "invalidations": [
+    "石油供給が維持されるか、代替供給・需要減が不足分を相殺する"
+  ],
+  "review_after": null,
+  "retry": [
+    "FinCEN PDF及びOFAC個別資料",
+    "財務省記事・EIA別添PDFの全文訳とページ確認",
+    "他の情報源と期限到来レビュー",
+    "DB同期と朝まとめ取込"
+  ],
+  "primary_url": "https://home.treasury.gov/news/press-releases/sb0702/",
+  "database_sync": "未確認",
+  "pc_notification": "実機未確認",
+  "morning_summary": "取込未確認"
+}
