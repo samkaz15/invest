@@ -1,0 +1,21 @@
+{
+  "notification_eligible": true,
+  "published_at": null,
+  "published_date": "2026-12-02",
+  "retrieved_at": "2026-12-02T10:32:33+09:00",
+  "content_scope": "要約と公開URL。全文複製せず",
+  "rights": "再配布条件未確認のため原文全文を複製しない",
+  "supersedes": null,
+  "id": "boj-20261202-balance-sheet-20261130",
+  "title_ja": "日銀、11月30日時点の営業毎旬報告を公表",
+  "summary_ja": "日銀の営業毎旬報告では、11月30日時点の国債保有残高は約506.6兆円でした。",
+  "source_url": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261130.htm",
+  "facts_ja": [
+    "国債は506,602,033,097千円、内訳は長期国債が同額で国庫短期証券はゼロ。",
+    "当座預金は408,134,840,388千円。いずれも11月30日時点の残高。"
+  ],
+  "inference_ja": "国債保有残高は需給分析に資するが、残高だけで日々の買入額や売買の理由は確定できない。",
+  "missing_parts": [
+    "公表時刻は不明。前年・前旬との差と評価・償還等の寄与は未検証。"
+  ]
+}
