@@ -1,0 +1,60 @@
+{
+  "id": "20261202T215257Z-partial",
+  "as_of": "2026-12-03T06:52:57+09:00",
+  "status": "partial",
+  "window": {
+    "from": "2026-12-02T05:50:58+09:00",
+    "to": "2026-12-03T06:52:57+09:00",
+    "note": "前回から24時間重複の暫定期間。網羅的な個別資料照合は未実施。"
+  },
+  "document_ids": [
+    "eia-20261202-weekly-petroleum-summary-nov27",
+    "treasury-mail-20261202-ubl-uae-iran-sanctions"
+  ],
+  "sources_checked": {
+    "treasury_news": "前回の個別記事は再取得失敗",
+    "treasury_auctions": "入口取得、個別表未照合",
+    "treasury_buybacks": "今回未確認",
+    "fed_fomc": "今回未確認",
+    "nyfed_operations": "今回未確認",
+    "white_house": "今回未確認",
+    "ofac": "12月2日個別指定取得失敗",
+    "eia_petroleum": "入口取得、前回の要約を参照",
+    "fec_results": "今回未確認",
+    "cfius": "今回未確認"
+  },
+  "missing_sources": [
+    "指定10情報源の期間内個別文書・表の網羅的照合",
+    "OFAC指定とFinCEN提案PDF",
+    "EIA概観PDFの全ページ確認・全文訳",
+    "期限到来レビュー、DB同期結果および朝まとめへの取込"
+  ],
+  "facts": [
+    "既存EIA要約によれば11月27日終了週の商業原油在庫は前週比330万バレル増。",
+    "既存財務省メールは銀行UAE支店の規則提案と個人制裁を記録。イラン原油取引との関連は政府の主張で独立検証未実施。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：原油供給が実際に減り代替供給と需要減で相殺されなければ、物価・景気・金利へ波及し得る。供給実量は未確認。"
+  ],
+  "historical_comparisons": [
+    "1973年の供給制約は後年の公式史による事例。当時と現在の物価・実質金利・流動性・エネルギー構造の比較は未完了。"
+  ],
+  "scenarios": {
+    "days": "通貨ペアは双方の情報不足で判断保留",
+    "weeks": "原油供給及び国債発行・買戻し・FRB売買の実績を確認",
+    "months": "供給・需要、物価、政策反応を確認"
+  },
+  "invalidations": [
+    "供給維持や代替供給・需要減による相殺"
+  ],
+  "review_after": null,
+  "retry": [
+    "個別指定、提案PDF及びEIA概観PDFを再取得",
+    "各情報源と期限到来レビューの確認",
+    "DB同期及び朝まとめ取込の確認"
+  ],
+  "database_sync": "未確認",
+  "pc_notification": "実機未確認",
+  "morning_summary": "取込未確認"
+}
