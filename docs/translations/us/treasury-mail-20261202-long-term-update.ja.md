@@ -1,0 +1,11 @@
+# 米財務省、日次長期金利表の更新を通知
+
+出典: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_long_term_rate&field_tdr_date_value=2026
+
+発表時刻: 不明。受信: 2026-12-03T06:55:54+09:00
+
+米財務省の長期金利情報をご購読いただいています。この情報は最近更新され、閲覧できるようになりました。
+
+## 未取得
+
+公開先の金利表は表示されず、対象数値は未取得。
