@@ -1,0 +1,30 @@
+{
+  "id": "treasury-mail-20261202-ofac-iran-sdn-update",
+  "source_url": "https://ofac.treasury.gov/recent-actions/2026-12-02",
+  "title_en": "OFAC SDN List Update: Iran-related Designation",
+  "title_ja": "OFACのイラン関連制裁リスト更新通知",
+  "published_at": null,
+  "received_at": "2026-12-03T00:04:57+09:00",
+  "topics": [
+    "sanctions",
+    "other_us"
+  ],
+  "original_text": "Update to OFAC's list of Specially Designated Nationals (SDN) and Blocked Persons\n\nThe SDN list has recently been updated. Please visit this page to access the latest version of the SDN list. Check this page periodically as it may also be updated if a new list-related format or product is offered.\n\nPlease visit this link for more information on today's update.",
+  "translation_ja": "OFACの特別指定国民（SDN）・資産凍結対象者リストの更新\n\nSDNリストが最近更新されました。最新のSDNリストは指定のページで確認できます。リストに関連する新しい形式や提供物が加わる場合にも更新されるため、定期的に同ページを確認してください。\n\n本日の更新についての詳細は指定のリンクをご覧ください。",
+  "facts_ja": [
+    "財務省配信のメールはOFACのSDNリストの更新とイラン関連指定を知らせた。",
+    "公表時刻は不明。リンク先の個別措置は取得できず、指定対象や対象分野は未確認。"
+  ],
+  "inference_ja": [],
+  "content_scope": "full_translation",
+  "translation_status": "partial",
+  "missing_parts": [
+    "リンク先の個別制裁文書を取得できず、指定対象・制裁内容と金、原油、国債、関税への関連性は未確認。再取得が必要。"
+  ],
+  "notification_eligible": false,
+  "notification_eligibility_status": "pending_source_review",
+  "source_kind": "email",
+  "github_status": "記録保存の成否はコミットで確認",
+  "database_sync": "未確認",
+  "morning_summary": "取込未確認"
+}
