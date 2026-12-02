@@ -1,0 +1,45 @@
+{
+  "id": "20261202T001555Z",
+  "created_at": "2026-12-02T00:15:55Z",
+  "status": "partial",
+  "candidate_window": {
+    "start": "2026-11-29T09:15:55+09:00",
+    "end": "2026-12-02T09:15:55+09:00",
+    "basis": "72-hour provisional; prior per-source watermark not verified"
+  },
+  "sources": {
+    "treasury_news": "index and one text reviewed; remainder missing",
+    "treasury_auctions": "index only; individual results and tables missing",
+    "treasury_buybacks": "index only; individual results and tables missing",
+    "fed_fomc": "index only; individual documents missing",
+    "nyfed_operations": "index only; individual tables missing",
+    "white_house": "index only; individual documents missing",
+    "ofac": "index only; actions and licenses missing",
+    "eia_petroleum": "index only; individual reports and tables missing",
+    "fec_results": "HTTP 400; state results and certification missing",
+    "cfius": "index only; individual documents missing"
+  },
+  "candidate": {
+    "url": "https://home.treasury.gov/news/press-releases/sb0700/",
+    "publication_date": "2026-11-30",
+    "publication_time": "unknown",
+    "retrieved_at": "exact time unknown during this run",
+    "dedup": "incomplete: code search returned incomplete_results=true; full record cross-check required",
+    "stored": false
+  },
+  "analysis": "Concrete measures and bilateral currency evidence insufficient; judgment withheld for all configured pairs and horizons.",
+  "historical_comparison": "not completed",
+  "reviews": "not completed",
+  "knowledge_saved": false,
+  "database_sync": "not checked",
+  "desktop_notification": "not checked",
+  "morning_summary_delivery": "not verified",
+  "retry": [
+    "all source-level gaps",
+    "dedup with mail records by URL, date, content hash",
+    "linked PDFs and ADR-016/017 storage",
+    "historical comparison and due reviews",
+    "database sync status"
+  ],
+  "report": "docs/reports/us_policy/20261202T001555Z-partial.md"
+}
