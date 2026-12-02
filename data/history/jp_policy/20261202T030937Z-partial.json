@@ -1,0 +1,35 @@
+{
+  "run_at": "2026-12-02T12:09:37+09:00",
+  "status": "partial",
+  "window": "2026-12-02 10:32:33〜12:09:37 JSTの差分を優先。過去の未確認分は引き続き対象。",
+  "checked": [
+    {
+      "url": "https://www.boj.or.jp/whatsnew/index.htm",
+      "result": "一覧の12月2日掲載の営業毎旬報告、マネタリーベース、貸出金利はいずれも既存保存。新規本文の照合は未実施。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "result": "12月2日のオファー／落札XLSX掲載を確認。検索取得手段はXLSX非対応で本文・数値は未取得。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "12月の国債・国庫短期証券の入札予定を確認。既存資料との個別URL・内容照合は未完了。"
+    }
+  ],
+  "new_records": [],
+  "missing": [
+    "日銀12月2日オペ表 https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261202.xlsx は未取得。落札・買入れ・売却額は未確認。",
+    "日銀と財務省の講演・会見・政策・入札・買戻し個別資料について網羅性未確認。",
+    "一次資料の再配布条件の提示を取得できなかった。全文は複製しない。",
+    "前回未完了の貸出金利のPDF各系列と数値の照合は未実施。"
+  ],
+  "retry": [
+    "12月2日オペXLSXを対応手段で取得し表のオファーと落札を区別する",
+    "個別資料と既存URL・内容の照合",
+    "公表時刻と再配布条件の確認",
+    "貸出金利PDFの数値照合"
+  ],
+  "dedup": "今回新規JSON保存なし。日銀一覧の3件は既存レコード名との照合のみで、訂正や内容改定は未検証。",
+  "mac_notification": "実機未確認",
+  "other_automations": "変更していない"
+}
