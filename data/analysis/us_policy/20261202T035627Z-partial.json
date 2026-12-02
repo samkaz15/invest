@@ -1,0 +1,60 @@
+{
+  "id": "20261202T035627Z",
+  "as_of": "2026-12-02T12:56:27+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": {
+    "treasury_news": "入口確認。発表本文・既存文書との差分未完了",
+    "treasury_auctions": "入口を確認、個別入札・表未取得",
+    "treasury_buybacks": "入口取得、表示表の個別結果未確認",
+    "fed_fomc": "入口確認、個別声明等未確認",
+    "nyfed_operations": "入口確認、個別取引・売買結果未確認",
+    "white_house": "入口確認、個別文書未確認",
+    "ofac": "入口確認、個別措置・許可未確認",
+    "eia_petroleum": "入口確認、週間報告の表・脚注未確認",
+    "fec_results": "入口確認、州当局の認証未確認",
+    "cfius": "入口確認、個別投資政策文書未確認"
+  },
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "財務省の実質利回りページは抽出結果0行。値は未確認。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "実質金利上昇は金の機会費用を増やしうるが、為替とリスク需要も作用する。"
+  ],
+  "historical_comparisons": "初期3件の比較に必要な当時のvintageと現在の構造は不足。後年解説は当時の情報としない。",
+  "scenarios": {
+    "days": "全通貨ペア保留",
+    "weeks": "全通貨ペア保留",
+    "months": "全通貨ペア保留"
+  },
+  "invalidations": [
+    "実際の実質金利、物価期待、双方の金利と景気、ドル資金需給を確認"
+  ],
+  "review_after": null,
+  "due_reviews": "未実施",
+  "knowledge_saved": false,
+  "database_sync": "直近確認分はfailure、実DB状態は不明",
+  "pc_notification": "未確認",
+  "morning_summary": "未確認",
+  "retry": [
+    "実質利回り表",
+    "各情報源の個別本文・表・PDF",
+    "重複照合",
+    "事後レビュー",
+    "DB同期"
+  ],
+  "report": "docs/reports/us_policy/20261202T035627Z-partial.md"
+}
