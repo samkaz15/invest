@@ -1,0 +1,55 @@
+{
+  "id": "20261202T012920Z",
+  "as_of": "2026-12-02T10:29:20+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": {
+    "treasury_news": "一覧と11月30日の米英会談本文にアクセス。既存記録との重複照合未完了、他個別発表未確認",
+    "treasury_auctions": "入口のみ。個別入札結果・表未確認",
+    "treasury_buybacks": "入口の表はデータ行未表示。個別結果取得失敗",
+    "fed_fomc": "入口のみ。個別声明等未確認",
+    "nyfed_operations": "入口のみ。購入・売却の個別表未確認",
+    "white_house": "入口のみ。個別大統領文書未確認",
+    "ofac": "一覧表示。最新表示は11月23日、一覧の鮮度・網羅性未検証",
+    "eia_petroleum": "入口および要約リンクを開いたが集計表・対象週の確認未完了",
+    "fec_results": "入口を取得、州当局の認証結果未確認",
+    "cfius": "入口のみ。個別規制文書未確認"
+  },
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "米財務省による2026年11月30日付の米英会談発表を確認。公表時刻不明。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "具体的施策の実施を条件に供給需要、物価景気、金利資金需給に伝播しうるが、当該施策を確認していない"
+  ],
+  "historical_comparisons": "3件の初期史料を読了。当時のvintageと現在値不足につき比較保留。",
+  "scenarios": {
+    "days": "両通貨側資料不足のため保留",
+    "weeks": "同左",
+    "months": "同左"
+  },
+  "invalidations": [
+    "具体的施策、適用範囲、両通貨国の物価、金利、資金需給を確認して判断を更新"
+  ],
+  "review_after": null,
+  "review_reason": "実行未完了・方向判断なし",
+  "due_reviews": "未実施",
+  "knowledge_saved": false,
+  "db_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "未確認",
+  "retry": "個別資料、PDF、メール経路との重複、過去レビューを再試行",
+  "report": "docs/reports/us_policy/20261202T012920Z-partial.md"
+}
