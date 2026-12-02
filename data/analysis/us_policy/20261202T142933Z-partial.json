@@ -1,0 +1,59 @@
+{
+  "id": "20261202T142933Z-partial",
+  "as_of": "2026-12-02T23:29:33+09:00",
+  "status": "partial",
+  "window": {
+    "from": "2026-12-01T21:41:37+09:00",
+    "to": "2026-12-02T23:29:33+09:00",
+    "note": "前回公表時刻の源別確定が不足するため重複24時間を暫定適用、入口だけでは期間の網羅は確認不能"
+  },
+  "document_ids": [
+    "treasury-auction-20261130-13week-912797wd5",
+    "treasury-20261202-economic-outcast-100-days-email"
+  ],
+  "sources_checked": {
+    "treasury_news": "入口取得を試行",
+    "treasury_auctions": "入口取得を試行",
+    "treasury_buybacks": "入口取得を試行",
+    "fed_fomc": "入口取得を試行",
+    "nyfed_operations": "入口取得を試行",
+    "white_house": "入口取得を試行",
+    "ofac": "入口取得を試行",
+    "eia_petroleum": "入口取得を試行",
+    "fec_results": "入口取得を試行",
+    "cfius": "入口取得を試行"
+  },
+  "missing_sources": [
+    "10情報源の期間内の個別文書・表の網羅取得及び差分照合",
+    "EIA最新週報、国債入札・買戻し、NY連銀オペの最新実績",
+    "州別選挙認証、戦況の独立検証、各国通貨の両側の資料",
+    "review_after到来分の事後検証とデータ",
+    "US knowledge database syncの今回の結果およびPostgreSQL実データ"
+  ],
+  "facts": [
+    "前回保存済みの11月30日13週物入札と米財務省のイランに関するメールを再確認。新たな個別一次資料の本文・表を確認できず新規登録は行っていない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：原油供給が減少し代替供給と需要減で相殺されなければ物価・景気・金利に影響し得るが、現時点の実量は未確認。"
+  ],
+  "historical_comparisons": [
+    "1973年の供給制約は後年のFRB史による事例。現時点と当時のインフレ・実質金利・流動性・輸出入構造の比較に必要な同時点データは不足。2020年3月のFRB緩和事例も現時点との比較は未評価。"
+  ],
+  "scenarios": {
+    "days": "通貨ペア別判断保留",
+    "weeks": "需給と各国政策の資料取得待ち",
+    "months": "原油供給・物価と政策反応の確認待ち"
+  },
+  "invalidations": [
+    "実測供給量や代替供給が供給制約の仮説と一致しない場合"
+  ],
+  "review_after": null,
+  "retry": [
+    "10情報源の個別本文と表の取得・既存メールとの照合",
+    "期限到来レビュー、同期結果、朝まとめへの取込確認"
+  ],
+  "database_sync": "未確認",
+  "pc_notification": "実機未確認",
+  "morning_summary": "取込未確認"
+}
