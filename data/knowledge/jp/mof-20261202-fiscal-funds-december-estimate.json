@@ -1,0 +1,23 @@
+{
+  "notification_eligible": true,
+  "published_at": null,
+  "published_date": "2026-12-02",
+  "published_time_note": "JST公表時刻不明",
+  "retrieved_at": "2026-12-02T16:08:29+09:00",
+  "retrieved_at_note": "資料取得後の確認時刻。厳密な取得時刻は記録できず。",
+  "content_scope": "要約と公式URL",
+  "rights": "再配布条件の個別確認が未了のため原文全文・PDFの複製を行わない",
+  "supersedes": null,
+  "id": "mof-20261202-fiscal-funds-december-estimate",
+  "title_ja": "財務省、12月の財政資金対民間収支見込を公表",
+  "summary_ja": "財務省は12月の財政資金対民間収支を3.8兆円の受入超過と見込んでいます。",
+  "source_url": "https://www.mof.go.jp/policy/exchequer/reference/receipts_payments/202612a.pdf",
+  "facts_ja": [
+    "12月の総収支尻は3.8兆円の受入超過見込み。",
+    "国庫短期証券の公募発行見込は約14.2兆円であり、国庫資金繰り等により変更され得る。"
+  ],
+  "inference_ja": "見込額は実績ではなく、税収や国債発行・償還等の実際の資金移動により変わり得る。",
+  "missing_parts": [
+    "公表時刻不明。PDFは1ページ、本文抽出と画像表示を試行したが表全セルの視覚照合は未完了。"
+  ]
+}
