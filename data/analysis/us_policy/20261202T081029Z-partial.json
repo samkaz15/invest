@@ -1,0 +1,98 @@
+{
+  "id": "20261202T081029Z-partial",
+  "as_of": "2026-12-02T17:10:29+09:00",
+  "requested_check_window": {
+    "from": "2026-11-29T17:10:29+09:00",
+    "to": "2026-12-02T17:10:29+09:00",
+    "note": "最新の保存済み公表時刻を全情報源で確定できず、72時間を暫定的な再確認範囲とした。各入口のみで全期間の網羅性は確認できない。"
+  },
+  "status": "partial",
+  "document_ids": [
+    "treasury-20261130-bessent-healey-public-source"
+  ],
+  "sources_checked": {
+    "treasury_news": {
+      "url": "https://home.treasury.gov/news/press-releases",
+      "result": "一覧確認。11月30日の米英財務相会談の本文を確認し既存JSONと一致。全ページや改定の網羅照合未了。"
+    },
+    "treasury_auctions": {
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "result": "入口確認。動的な個別入札結果・表を取得できず、対象期間の入札を未確認。"
+    },
+    "treasury_buybacks": {
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "result": "入口と表の列見出しを確認。動的な結果行・各結果文書を取得できず。"
+    },
+    "fed_fomc": {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "result": "会合一覧を確認。対象期間の個別声明・議事要旨の有無の網羅照合未了。"
+    },
+    "nyfed_operations": {
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "result": "入口と過去の取引データのページを確認。後者は約2年遅れで、直近の個別売買結果表は未取得。"
+    },
+    "white_house": {
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "result": "一覧に11月30日付の指名2件を確認。個別内容、他の広報・外交・戦況を未検証。"
+    },
+    "ofac": {
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "result": "一覧で最新表示が11月23日であることを確認。期間内の裏付け、適用日、文書の網羅性は未確認。"
+    },
+    "eia_petroleum": {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "result": "入口と11月20日終了週の要約本文を確認。11月25日以前公表の旧データ。表1のCSV取得失敗、他の表・脚注未確認。"
+    },
+    "fec_results": {
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "result": "入口を確認。州ごとの集計・認証は未確認。"
+    },
+    "cfius": {
+      "url": "https://www.cfius.gov/",
+      "result": "入口と広報一覧を確認。表示された最新発表は8月7日。個別文書・その他の更新は未確認。"
+    }
+  },
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "米英財務相会談の11月30日発表本文を取得。既存の公開資料JSONと一致し、既存レコードは発表日を記録、公表時刻は不明としている。",
+    "EIAの11月20日終了週の要約は旧データ。商業原油在庫は前週比110万バレル増の4億1890万バレルと記載。対象週と公表日を混同しない。表1は取得失敗。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：国債の発行・償還・財務省買戻し・FRBの実売買と民間需要は需給を通じ名目金利や資金条件に影響し得るが、取引表未取得のため今回の方向は判定不可。",
+    "推論：原油の供給・需要が変化すればエネルギー価格、物価と景気、金融政策・実質金利を通じて金や為替に影響し得る。ただし旧週の在庫値のみでは新たな変化や価格方向を断定できない。"
+  ],
+  "historical_comparisons": "ケース本文を今回未読。初期3件は全経済史でも検証済み予測モデルでもない。当初の物価、実質金利、流動性、財政余地、エネルギー構造と現在値の比較は資料不足で保留。",
+  "scenarios": {
+    "days": "米国と相手国の金利や政策の確認不足のためUSD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDはいずれも方向判断保留。",
+    "weeks": "入札とオペの実績、エネルギー需給、各国金利を確認するまで保留。",
+    "months": "物価・成長・政策と双方の国の資料を確認するまで保留。"
+  },
+  "invalidations": [
+    "実際の入札需要と財務省買戻し・FRB売買、各国金利、物価、エネルギー統計を確認し、仮説の前提が成立しなければ棄却。"
+  ],
+  "review_after": null,
+  "due_reviews": "前回記録によれば11月6日分析の既存レビューは確認済み。今回、他の期限到来分と価格・反証データは未取得で事後評価未実施。",
+  "database_sync": "前回までに確認した2026-12-01T21:15:50ZのUS knowledge database syncはfailure。今回最新状態とPostgreSQL実データは未確認。",
+  "pc_notification": "実機未確認",
+  "morning_summary": "別途設定された朝のまとめによる本記録の読込は未確認。",
+  "retry": [
+    "全情報源の当該期間の個別本文・表・脚注・PDF",
+    "入札・買戻し・FRBオペの結果とEIA表1",
+    "既存メール経路とのURL・時刻・ハッシュの網羅照合",
+    "史料3件とreview_after到来分の確認",
+    "DB同期状態確認"
+  ],
+  "report": "docs/reports/us_policy/20261202T081029Z-partial.md"
+}
