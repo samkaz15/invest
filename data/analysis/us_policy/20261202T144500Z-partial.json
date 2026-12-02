@@ -1,0 +1,64 @@
+{
+  "id": "20261202T144500Z-partial",
+  "as_of": "2026-12-02T23:45:00+09:00",
+  "status": "partial",
+  "window": {
+    "from": "2026-12-01T23:29:33+09:00",
+    "to": "2026-12-02T23:45:00+09:00",
+    "note": "24時間重複の暫定確認範囲、各情報源を期間全体にわたり網羅したものではない"
+  },
+  "document_ids": [],
+  "sources_checked": {
+    "treasury_news": "今回は個別本文未確認",
+    "treasury_auctions": "今回は個別表未確認",
+    "treasury_buybacks": "一覧入口取得、個別結果未取得",
+    "fed_fomc": "今回は個別声明未確認",
+    "nyfed_operations": "入口取得、個別実績未取得",
+    "white_house": "今回は個別措置未確認",
+    "ofac": "一覧と11月23日個別指定を取得。掲載の最新日付は11月23日だが鮮度不明",
+    "eia_petroleum": "現行ページの対象日付欄が空白、アーカイブ11月25日版は対象11月20日終了週。最新表未取得",
+    "fec_results": "州の個別認証未確認",
+    "cfius": "今回は個別資料未確認"
+  },
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "OFAC一覧の最新掲載は2026年11月23日のイラン関連指定。個別ページの内容を確認したが本調査期間外。",
+    "EIAアーカイブの11月25日公表版は11月20日終了週を対象とする。現行一覧の対象日付は取得画面で空白。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：原油供給が減少し代替供給や需要減が相殺しなければ物価・景気と金利に波及し得る。足元の供給実量は未確認。"
+  ],
+  "historical_comparisons": [
+    "1973年の原油供給制約に関する後年のFRB史を参照。現状とのインフレ・金利・流動性・供給構造の同時点比較は未取得。"
+  ],
+  "scenarios": {
+    "days": "USD/JPY・EUR/USD・USD/CHF・USD/CAD・AUD/USDは両側の資料不足で判断保留。",
+    "weeks": "買戻し、FRB売買および各国金利の確認待ち。",
+    "months": "供給・在庫・物価と政策反応の確認待ち。"
+  },
+  "invalidations": [
+    "原油の実際の供給量や代替供給が仮定に一致しない"
+  ],
+  "review_after": null,
+  "retry": [
+    "EIA最新表の取得",
+    "財務省入札・買戻しとNY連銀実績の個別原文照合",
+    "期限到来レビュー",
+    "GitHub DB同期と朝のまとめ取込確認"
+  ],
+  "database_sync": "未確認",
+  "mac": "実機未確認",
+  "morning_summary": "取込未確認"
+}
