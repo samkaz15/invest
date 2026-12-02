@@ -1,0 +1,21 @@
+{
+  "notification_eligible": true,
+  "published_at": null,
+  "published_date": "2026-12-02",
+  "retrieved_at": "2026-12-02T10:32:33+09:00",
+  "content_scope": "要約と公開URL。全文複製せず",
+  "rights": "再配布条件未確認のため原文全文を複製しない",
+  "supersedes": null,
+  "id": "mof-20261202-tbill1424-auction-plan",
+  "title_ja": "財務省、6か月物国庫短期証券の発行予定を公表",
+  "summary_ja": "財務省は第1424回国庫短期証券を約3兆円発行し、12月9日に入札する予定です。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261202.htm",
+  "facts_ja": [
+    "発行予定額は額面3兆円程度。入札予定日は12月9日、発行予定日は12月10日、償還予定日は2027年6月10日。",
+    "予定額を変更する場合は入札前日に再公表予定。"
+  ],
+  "inference_ja": "発行予定は短期国債の供給見通しであり、入札結果や実際の発行額ではない。金利やドル円への影響は資金需要などの確認が必要。",
+  "missing_parts": [
+    "公表時刻は不明。入札結果は未公表。"
+  ]
+}
