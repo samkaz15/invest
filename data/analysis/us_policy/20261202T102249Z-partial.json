@@ -1,0 +1,99 @@
+{
+  "id": "20261202T102249Z-partial",
+  "as_of": "2026-12-02T19:22:49+09:00",
+  "status": "partial",
+  "window": {
+    "from": "2026-11-29T19:22:49+09:00",
+    "to": "2026-12-02T19:22:49+09:00",
+    "note": "保存済み公表時刻を全源で確定できず暫定72時間。入口の確認は期間全体の網羅を意味しない。"
+  },
+  "document_ids": [],
+  "sources_checked": {
+    "treasury_news": {
+      "url": "https://home.treasury.gov/news/press-releases",
+      "status": "一覧のみ。個別の差分照合未了"
+    },
+    "treasury_auctions": {
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "status": "入口と従来公表の暫定入札予定表を確認。期間内の個別入札結果は未取得"
+    },
+    "treasury_buybacks": {
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "status": "入口と従来公表の暫定買戻し予定表を確認。最終発表・実績表未取得"
+    },
+    "fed_fomc": {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "status": "一覧のみ、個別声明の差分照合未了"
+    },
+    "nyfed_operations": {
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "status": "入口のみ、個別売買実績未取得"
+    },
+    "white_house": {
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "status": "一覧のみ、個別発表と戦況の独立検証未了"
+    },
+    "ofac": {
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "status": "一覧のみ、個別措置・許可未照合"
+    },
+    "eia_petroleum": {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "status": "入口のみ、週間表未取得"
+    },
+    "fec_results": {
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "status": "入口のみ、州の集計・認証未確認"
+    },
+    "cfius": {
+      "url": "https://www.cfius.gov/",
+      "status": "入口のみ、個別決定未確認"
+    }
+  },
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "既存の財務省暫定買戻し予定表に、2026年12月2日の流動性支援オペ（10年超20年以下の名目利付債、最大60億ドル）が記載されている。予定であり、正式発表・落札・買戻し実績を意味しない。掲載開始日時は未確認。取得時刻は調査時点。",
+    "既存の財務省暫定入札予定表に、12月2日の17週物国庫短期証券入札予定がある。予定であり落札結果は未取得。掲載開始日時は未確認。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：国債の発行、財務省買戻し、FRBの売買、民間需要はそれぞれ需給及び金利や資金条件を通じ資産に影響し得るが、実績・償還・需要が不明のため方向は判断できない。"
+  ],
+  "historical_comparisons": "史料付き初期3件は未読。物価・実質金利・流動性・エネルギー構造の比較保留。",
+  "scenarios": {
+    "days": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDの両側の資料不足により保留",
+    "weeks": "入札・買戻し実績と両国金利の確認待ち",
+    "months": "物価・成長・政策・原油需給の確認待ち"
+  },
+  "invalidations": [
+    "予定の変更、落札・実際の取引、両国金利やインフレの実績が前提と食い違えば再検討"
+  ],
+  "review_after": null,
+  "due_reviews": "今回未確認",
+  "missing_parts": [
+    "暫定予定表PDFは該当行の抽出のみで全ページ・脚注・図表の視覚確認未実施。翻訳・PDF保存未実施。",
+    "一次資料の新規性、既存メールとのURL・時刻・内容ハッシュ照合未完了。"
+  ],
+  "retry": [
+    "入札・買戻しの個別文書と結果表",
+    "FRB売買とEIA週次の実績",
+    "PDF全ページ・既存メール重複照合",
+    "歴史ケースと期限到来レビュー",
+    "同期状態"
+  ],
+  "database_sync": "直近確認済み2026-12-01T21:15:50Zのワークフローは失敗。今回の最新結果とDB実データは未確認。",
+  "pc_notification": "未確認",
+  "morning_summary": "取り込み未確認",
+  "report": "docs/reports/us_policy/20261202T102249Z-partial.md"
+}
