@@ -1,0 +1,60 @@
+{
+  "id": "20261202T033304Z",
+  "as_of": "2026-12-02T12:33:04+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": {
+    "treasury_news": "一覧を取得、個別文書の更新照合未完了",
+    "treasury_auctions": "入口取得、個別入札・表未取得",
+    "treasury_buybacks": "入口の取得がエラー、個別結果未取得",
+    "fed_fomc": "入口取得、声明等の個別資料未確認",
+    "nyfed_operations": "入口と月間運営詳細ページの表を確認。個別の落札・取引結果未確認",
+    "white_house": "入口取得、個別大統領行動未確認",
+    "ofac": "入口取得、個別措置・一般許可未確認",
+    "eia_petroleum": "入口取得、週間在庫・生産・輸出入の表は未取得",
+    "fec_results": "入口取得、州当局の認証状況未確認",
+    "cfius": "入口取得、個別投資規制資料未確認"
+  },
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "NY連銀の11月16日〜12月11日計画は再投資購入約140億ドル、準備管理購入なし。個別実績と混同しない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "再投資購入→民間の国債需給・準備預金→金利・資金需給。発行、償還、財政、民間需要で相殺・変化し得る。"
+  ],
+  "historical_comparisons": "初期3件は前回までに確認。vintageと現状の値不足で比較保留。",
+  "scenarios": {
+    "days": "両国のデータ不足、通貨ペア全て保留",
+    "weeks": "同左",
+    "months": "同左"
+  },
+  "invalidations": [
+    "予定変更・実行額差・発行と需要の相殺",
+    "両通貨の金利、成長、資金需給の確認"
+  ],
+  "review_after": null,
+  "due_reviews": "未実施",
+  "knowledge_saved": false,
+  "db_sync": "直近確認分failure、DB実データ反映未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "未確認",
+  "retry": [
+    "個別資料、表、PDF",
+    "重複照合",
+    "過去レビュー",
+    "DB同期"
+  ],
+  "report": "docs/reports/us_policy/20261202T033304Z-partial.md"
+}
