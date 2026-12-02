@@ -1,0 +1,59 @@
+{
+  "id": "20261202T044308Z",
+  "as_of": "2026-12-02T13:43:08+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": {
+    "treasury_news": "入口取得、個別資料差分未完了",
+    "treasury_auctions": "入口取得、個別入札結果未取得。財務省Fiscal Dataの対象API取得はエラー",
+    "treasury_buybacks": "入口取得、個別買戻し結果未取得",
+    "fed_fomc": "入口取得、個別声明等未確認",
+    "nyfed_operations": "入口取得、個別売買結果未確認",
+    "white_house": "入口取得、個別文書未確認",
+    "ofac": "入口取得、個別制裁・許可未確認",
+    "eia_petroleum": "入口取得、週間報告表・脚注未確認",
+    "fec_results": "入口取得、州当局の速報・認証未確認",
+    "cfius": "入口取得、個別資料未確認"
+  },
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "12月1日入札APIの取得はエラー。個別結果は未確認。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "発行・償還・需要・買戻し・FRB買入れを別に確認した上で需給から金利・資金需給への条件付き経路を検討。"
+  ],
+  "historical_comparisons": "初期3件のvintageと現在値が不足し比較保留。",
+  "scenarios": {
+    "days": "判断保留",
+    "weeks": "判断保留",
+    "months": "判断保留"
+  },
+  "invalidations": [
+    "実績入札需要、各国金利・景気・資金需給の確認"
+  ],
+  "review_after": null,
+  "due_reviews": "20261106T060838Z-e5cb5c48 は期限到来と確認、保存済みレビューおよび実績との照合未完了",
+  "database_sync": "直近確認分failure、実DB状態不明",
+  "pc_notification": "未確認",
+  "morning_summary": "未確認",
+  "retry": [
+    "入札API",
+    "10情報源個別資料とPDF",
+    "重複照合",
+    "期限到来レビュー",
+    "DB同期"
+  ],
+  "report": "docs/reports/us_policy/20261202T044308Z-partial.md"
+}
