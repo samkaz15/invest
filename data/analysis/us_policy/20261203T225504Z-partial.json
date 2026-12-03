@@ -1,0 +1,182 @@
+{
+  "as_of": "2026-12-04T07:55:04+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "period": "前回対象 2026-12-03T03:29:16+09:00/2026-12-04T07:36:43+09:00；今回差分 2026-12-04T07:36:43+09:00/2026-12-04T07:55:04+09:00",
+      "status": "partial",
+      "missing": "個別会談ページを再取得。既存文書と同一資料、その他の個別資料・メール全件未照合。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "period": "前回対象 2026-12-03T03:29:16+09:00/2026-12-04T07:36:43+09:00；今回差分 2026-12-04T07:36:43+09:00/2026-12-04T07:55:04+09:00",
+      "status": "partial",
+      "missing": "今回は入口・個別本文の再確認なし。前回欠損：入口を確認。期間内個別入札結果と表は未取得。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "period": "前回対象 2026-12-03T03:29:16+09:00/2026-12-04T07:36:43+09:00；今回差分 2026-12-04T07:36:43+09:00/2026-12-04T07:55:04+09:00",
+      "status": "partial",
+      "missing": "入口を再取得。個別買い戻し結果の表・PDF未取得。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "period": "前回対象 2026-12-03T03:29:16+09:00/2026-12-04T07:36:43+09:00；今回差分 2026-12-04T07:36:43+09:00/2026-12-04T07:55:04+09:00",
+      "status": "partial",
+      "missing": "今回は入口・個別本文の再確認なし。前回欠損：カレンダーを確認。個別声明・議事要旨の対象期間内全件照合未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "period": "前回対象 2026-12-03T03:29:16+09:00/2026-12-04T07:36:43+09:00；今回差分 2026-12-04T07:36:43+09:00/2026-12-04T07:55:04+09:00",
+      "status": "partial",
+      "missing": "入口を再取得。個別売買表未取得。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "period": "前回対象 2026-12-03T03:29:16+09:00/2026-12-04T07:36:43+09:00；今回差分 2026-12-04T07:36:43+09:00/2026-12-04T07:55:04+09:00",
+      "status": "partial",
+      "missing": "今回は入口・個別本文の再確認なし。前回欠損：一覧と12月3日の上院向け人事指名本文を確認。指名段階であり就任決定ではない。その他の個別本文は全件未照合。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period": "前回対象 2026-12-03T03:29:16+09:00/2026-12-04T07:36:43+09:00；今回差分 2026-12-04T07:36:43+09:00/2026-12-04T07:55:04+09:00",
+      "status": "partial",
+      "missing": "今回は入口・個別本文の再確認なし。前回欠損：一覧を確認、期間内指定・関連資料の全件照合未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "period": "前回対象 2026-12-03T03:29:16+09:00/2026-12-04T07:36:43+09:00；今回差分 2026-12-04T07:36:43+09:00/2026-12-04T07:55:04+09:00",
+      "status": "partial",
+      "missing": "12月2日アーカイブの取得を再試行したがアクセス不可。各表・PDF未取得。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "period": "前回対象 2026-12-03T03:29:16+09:00/2026-12-04T07:36:43+09:00；今回差分 2026-12-04T07:36:43+09:00/2026-12-04T07:55:04+09:00",
+      "status": "partial",
+      "missing": "今回は入口・個別本文の再確認なし。前回欠損：入口を確認。州の速報・認証資料は未取得。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "period": "前回対象 2026-12-03T03:29:16+09:00/2026-12-04T07:36:43+09:00；今回差分 2026-12-04T07:36:43+09:00/2026-12-04T07:55:04+09:00",
+      "status": "partial",
+      "missing": "今回は入口・個別本文の再確認なし。前回欠損：入口を確認。期間内の個別政策資料は未照合。"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "period": "前回対象 2026-12-03T03:29:16+09:00/2026-12-04T07:36:43+09:00；今回差分 2026-12-04T07:36:43+09:00/2026-12-04T07:55:04+09:00",
+      "status": "partial",
+      "missing": "個別会談ページを再取得。既存文書と同一資料、その他の個別資料・メール全件未照合。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "period": "前回対象 2026-12-03T03:29:16+09:00/2026-12-04T07:36:43+09:00；今回差分 2026-12-04T07:36:43+09:00/2026-12-04T07:55:04+09:00",
+      "status": "partial",
+      "missing": "今回は入口・個別本文の再確認なし。前回欠損：入口を確認。期間内個別入札結果と表は未取得。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "period": "前回対象 2026-12-03T03:29:16+09:00/2026-12-04T07:36:43+09:00；今回差分 2026-12-04T07:36:43+09:00/2026-12-04T07:55:04+09:00",
+      "status": "partial",
+      "missing": "入口を再取得。個別買い戻し結果の表・PDF未取得。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "period": "前回対象 2026-12-03T03:29:16+09:00/2026-12-04T07:36:43+09:00；今回差分 2026-12-04T07:36:43+09:00/2026-12-04T07:55:04+09:00",
+      "status": "partial",
+      "missing": "今回は入口・個別本文の再確認なし。前回欠損：カレンダーを確認。個別声明・議事要旨の対象期間内全件照合未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "period": "前回対象 2026-12-03T03:29:16+09:00/2026-12-04T07:36:43+09:00；今回差分 2026-12-04T07:36:43+09:00/2026-12-04T07:55:04+09:00",
+      "status": "partial",
+      "missing": "入口を再取得。個別売買表未取得。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "period": "前回対象 2026-12-03T03:29:16+09:00/2026-12-04T07:36:43+09:00；今回差分 2026-12-04T07:36:43+09:00/2026-12-04T07:55:04+09:00",
+      "status": "partial",
+      "missing": "今回は入口・個別本文の再確認なし。前回欠損：一覧と12月3日の上院向け人事指名本文を確認。指名段階であり就任決定ではない。その他の個別本文は全件未照合。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period": "前回対象 2026-12-03T03:29:16+09:00/2026-12-04T07:36:43+09:00；今回差分 2026-12-04T07:36:43+09:00/2026-12-04T07:55:04+09:00",
+      "status": "partial",
+      "missing": "今回は入口・個別本文の再確認なし。前回欠損：一覧を確認、期間内指定・関連資料の全件照合未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "period": "前回対象 2026-12-03T03:29:16+09:00/2026-12-04T07:36:43+09:00；今回差分 2026-12-04T07:36:43+09:00/2026-12-04T07:55:04+09:00",
+      "status": "partial",
+      "missing": "12月2日アーカイブの取得を再試行したがアクセス不可。各表・PDF未取得。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "period": "前回対象 2026-12-03T03:29:16+09:00/2026-12-04T07:36:43+09:00；今回差分 2026-12-04T07:36:43+09:00/2026-12-04T07:55:04+09:00",
+      "status": "partial",
+      "missing": "今回は入口・個別本文の再確認なし。前回欠損：入口を確認。州の速報・認証資料は未取得。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "period": "前回対象 2026-12-03T03:29:16+09:00/2026-12-04T07:36:43+09:00；今回差分 2026-12-04T07:36:43+09:00/2026-12-04T07:55:04+09:00",
+      "status": "partial",
+      "missing": "今回は入口・個別本文の再確認なし。前回欠損：入口を確認。期間内の個別政策資料は未照合。"
+    }
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [
+    "推論：経済の基礎条件や日米の政策金利見通しは両国金利差を通じてドル円に影響し得るが、本会談概要は具体的な市場介入を示していない。"
+  ],
+  "historical_comparisons": [
+    {
+      "case": "fed-response-2020-03-15",
+      "comparison": "2020年はFRBが危機対応の低金利と資産購入を公表。今回の会談概要は金融政策決定でなく、同一視できない。",
+      "missing": "当時と現在のインフレ、実質金利、エネルギー構造と市場織り込みを照合できていない。"
+    }
+  ],
+  "scenarios": {
+    "days": "米金利上昇が日本側金利を上回り他条件が同じ場合、ドル円を支え得る。両国の金利・市場織り込みの同時確認は未完。",
+    "weeks": "両国資料不足により方向は保留。",
+    "months": "両国資料不足により方向は保留。"
+  },
+  "invalidations": [
+    "米金利が上昇しても日本側金利や円需要がより強く上昇する場合、金利差の仮説は十分に説明できない。"
+  ],
+  "review_after": null,
+  "review_status": "到来分の全件照合および事後レビュー未完",
+  "database_status": "先行同期#401はPostgreSQL poolerのtenant/user not foundで接続失敗。修復・回復未確認。",
+  "digest_status": "朝のまとめへの取り込み未確認",
+  "pc_status": "実機未確認。",
+  "retry": [
+    "財務省・NY連銀オペ個別表とEIA表・PDF",
+    "全件の公開URL・公表時刻・ハッシュ照合",
+    "DB pooler接続設定確認および同期再試行",
+    "日本語成果物の不変衝突の差異調査",
+    "期限到来済み事後レビューと朝のまとめへの提供確認"
+  ],
+  "artifact_workflow_status": "先行生成#274は既存日本語訳ファイルのimmutable conflictで失敗。原因となる差異の内容は未確認、旧ファイルは変更していない。"
+}
