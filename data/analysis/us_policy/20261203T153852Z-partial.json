@@ -1,0 +1,160 @@
+{
+  "as_of": "2026-12-04T00:38:52+09:00",
+  "status": "partial",
+  "document_ids": [
+    "treasury-mail-20261203-bessent-katayama-call"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period": "2026-12-02T23:40:55+09:00/2026-12-04T00:38:52+09:00",
+      "status": "partial",
+      "missing": "財務省公表一覧を確認、個別公開版未取得。"
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "2026-12-02T23:40:55+09:00/2026-12-04T00:38:52+09:00",
+      "status": "partial",
+      "missing": "個別資料・表・PDFと既存メール経路の網羅照合が未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "2026-12-02T23:40:55+09:00/2026-12-04T00:38:52+09:00",
+      "status": "partial",
+      "missing": "個別資料・表・PDFと既存メール経路の網羅照合が未完。"
+    },
+    {
+      "id": "fed_fomc",
+      "period": "2026-12-02T23:40:55+09:00/2026-12-04T00:38:52+09:00",
+      "status": "partial",
+      "missing": "個別資料・表・PDFと既存メール経路の網羅照合が未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "2026-12-02T23:40:55+09:00/2026-12-04T00:38:52+09:00",
+      "status": "partial",
+      "missing": "個別資料・表・PDFと既存メール経路の網羅照合が未完。"
+    },
+    {
+      "id": "white_house",
+      "period": "2026-12-02T23:40:55+09:00/2026-12-04T00:38:52+09:00",
+      "status": "partial",
+      "missing": "個別資料・表・PDFと既存メール経路の網羅照合が未完。"
+    },
+    {
+      "id": "ofac",
+      "period": "2026-12-02T23:40:55+09:00/2026-12-04T00:38:52+09:00",
+      "status": "partial",
+      "missing": "個別資料・表・PDFと既存メール経路の網羅照合が未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "2026-12-02T23:40:55+09:00/2026-12-04T00:38:52+09:00",
+      "status": "partial",
+      "missing": "個別資料・表・PDFと既存メール経路の網羅照合が未完。"
+    },
+    {
+      "id": "fec_results",
+      "period": "2026-12-02T23:40:55+09:00/2026-12-04T00:38:52+09:00",
+      "status": "partial",
+      "missing": "個別資料・表・PDFと既存メール経路の網羅照合が未完。"
+    },
+    {
+      "id": "cfius",
+      "period": "2026-12-02T23:40:55+09:00/2026-12-04T00:38:52+09:00",
+      "status": "partial",
+      "missing": "個別資料・表・PDFと既存メール経路の網羅照合が未完。"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "period": "2026-12-02T23:40:55+09:00/2026-12-04T00:38:52+09:00",
+      "status": "partial",
+      "missing": "財務省公表一覧を確認、個別公開版未取得。"
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "2026-12-02T23:40:55+09:00/2026-12-04T00:38:52+09:00",
+      "status": "partial",
+      "missing": "個別資料・表・PDFと既存メール経路の網羅照合が未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "2026-12-02T23:40:55+09:00/2026-12-04T00:38:52+09:00",
+      "status": "partial",
+      "missing": "個別資料・表・PDFと既存メール経路の網羅照合が未完。"
+    },
+    {
+      "id": "fed_fomc",
+      "period": "2026-12-02T23:40:55+09:00/2026-12-04T00:38:52+09:00",
+      "status": "partial",
+      "missing": "個別資料・表・PDFと既存メール経路の網羅照合が未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "2026-12-02T23:40:55+09:00/2026-12-04T00:38:52+09:00",
+      "status": "partial",
+      "missing": "個別資料・表・PDFと既存メール経路の網羅照合が未完。"
+    },
+    {
+      "id": "white_house",
+      "period": "2026-12-02T23:40:55+09:00/2026-12-04T00:38:52+09:00",
+      "status": "partial",
+      "missing": "個別資料・表・PDFと既存メール経路の網羅照合が未完。"
+    },
+    {
+      "id": "ofac",
+      "period": "2026-12-02T23:40:55+09:00/2026-12-04T00:38:52+09:00",
+      "status": "partial",
+      "missing": "個別資料・表・PDFと既存メール経路の網羅照合が未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "2026-12-02T23:40:55+09:00/2026-12-04T00:38:52+09:00",
+      "status": "partial",
+      "missing": "個別資料・表・PDFと既存メール経路の網羅照合が未完。"
+    },
+    {
+      "id": "fec_results",
+      "period": "2026-12-02T23:40:55+09:00/2026-12-04T00:38:52+09:00",
+      "status": "partial",
+      "missing": "個別資料・表・PDFと既存メール経路の網羅照合が未完。"
+    },
+    {
+      "id": "cfius",
+      "period": "2026-12-02T23:40:55+09:00/2026-12-04T00:38:52+09:00",
+      "status": "partial",
+      "missing": "個別資料・表・PDFと既存メール経路の網羅照合が未完。"
+    }
+  ],
+  "facts": [
+    {
+      "source_id": "treasury-mail-20261203-bessent-katayama-call",
+      "note": "米財務省メールは両財務相が円見通しと為替市場の動向を協議したと説明。発表時刻不明、メール受信12月3日23:56:26 JST。協調介入の合意を同メールは記載していない。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：為替についての追加発表や政策実施があれば予想・資金需給が変わり得るが、現在の協議概要のみで通貨方向は特定できない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "資料不足により判断保留",
+    "weeks": "判断保留",
+    "months": "判断保留"
+  },
+  "invalidations": [
+    "日米の正式文書が協議内容や方針を補足・修正した場合は見直す"
+  ],
+  "review_after": null,
+  "review_status": "期限到来分は未検証",
+  "database_status": "先行の同期失敗後の状態は未確認",
+  "desktop_notification": "未確認",
+  "digest": "取り込み未確認",
+  "retry": [
+    "公開一次URL・日米両政府の見解を取得しメール記録と重複照合",
+    "10情報源の個別文書と表・PDFの期間内照合",
+    "期限到来後レビューとDB同期"
+  ]
+}
