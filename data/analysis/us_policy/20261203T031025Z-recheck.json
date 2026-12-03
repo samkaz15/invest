@@ -1,0 +1,116 @@
+{
+  "id": "20261203T031025Z-recheck",
+  "as_of": "2026-12-03T12:10:25+09:00",
+  "status": "partial",
+  "document_ids": [
+    "ofac-20261202-iran-designation-redacted",
+    "eia-20261202-weekly-petroleum-summary-nov27"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period": "前回取得から24時間を重ねた差分候補。全期間の網羅未確認",
+      "status": "一覧アクセス試行、個別資料未網羅"
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "前回取得から24時間を重ねた差分候補。全期間の網羅未確認",
+      "status": "一覧アクセス試行、個別資料未網羅"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "前回取得から24時間を重ねた差分候補。全期間の網羅未確認",
+      "status": "個別入口取得失敗"
+    },
+    {
+      "id": "fed_fomc",
+      "period": "前回取得から24時間を重ねた差分候補。全期間の網羅未確認",
+      "status": "一覧アクセス試行、個別資料未網羅"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "前回取得から24時間を重ねた差分候補。全期間の網羅未確認",
+      "status": "一覧アクセス試行、個別資料未網羅"
+    },
+    {
+      "id": "white_house",
+      "period": "前回取得から24時間を重ねた差分候補。全期間の網羅未確認",
+      "status": "一覧アクセス試行、個別資料未網羅"
+    },
+    {
+      "id": "ofac",
+      "period": "前回取得から24時間を重ねた差分候補。全期間の網羅未確認",
+      "status": "個別資料再確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "前回取得から24時間を重ねた差分候補。全期間の網羅未確認",
+      "status": "週報要約再確認"
+    },
+    {
+      "id": "fec_results",
+      "period": "前回取得から24時間を重ねた差分候補。全期間の網羅未確認",
+      "status": "一覧アクセス試行、個別資料未網羅"
+    },
+    {
+      "id": "cfius",
+      "period": "前回取得から24時間を重ねた差分候補。全期間の網羅未確認",
+      "status": "一覧アクセス試行、個別資料未網羅"
+    }
+  ],
+  "missing_sources": [
+    "Treasury buybacks 入口が取得不能",
+    "入札・買戻し・SOMA個別結果表",
+    "FinCEN PDF",
+    "EIA表・PDF全ページ",
+    "FEC州別認証",
+    "履歴ケースの個別史料・期限到来レビュー",
+    "既存記録の全件取得と完全な重複判定"
+  ],
+  "facts": [
+    {
+      "id": "eia-20261202-weekly-petroleum-summary-nov27",
+      "text": "11月27日終了週、原油商業在庫4億2220万バレル、前週比330万バレル増。",
+      "url": "https://ir.eia.gov/wpsr/summary.txt"
+    },
+    {
+      "id": "ofac-20261202-iran-designation-redacted",
+      "text": "OFACが12月2日にイラン関連指定を公表、個別情報は個人情報保護のため省略。",
+      "url": "https://ofac.treasury.gov/recent-actions/20261202"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "実際に石油供給・決済が制限され代替供給が不十分なら価格や物価を通じ景気と金利・資金需給に波及し得る。単一の在庫増や制裁発表のみでは方向は定まらない。"
+  ],
+  "historical_comparisons": [
+    {
+      "case": "1973年石油ショック",
+      "status": "比較仮説に限る。当時と現在のインフレ・実質金利・流動性・輸出入構造の史料対照は未完了。"
+    }
+  ],
+  "scenarios": {
+    "day": "執行範囲と供給の実際の障害を確認",
+    "week": "在庫・輸出入・代替供給を確認",
+    "month": "物価・成長・金融政策と資金需給を確認",
+    "currencies": "USD/JPY EUR/USD USD/CHF USD/CAD AUD/USD は両通貨側の一次資料不足で判断保留"
+  },
+  "invalidations": [
+    "供給と決済が維持される",
+    "代替供給が損失を相殺する",
+    "物価・実質金利の動きが想定経路に整合しない"
+  ],
+  "review_after": null,
+  "review_status": "過去の期限到来レビューは一覧・時系列を得られず未評価",
+  "github": "分析・報告保存は各コミットを参照",
+  "database_sync": "未確認",
+  "morning_digest": "取り込み未確認",
+  "pc_notification": "未確認",
+  "retry": [
+    "Treasury買戻し",
+    "FinCEN PDF",
+    "EIA PDF・表",
+    "期限到来レビュー",
+    "10情報源の個別資料と重複照合"
+  ]
+}
