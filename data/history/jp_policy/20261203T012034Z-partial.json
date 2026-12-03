@@ -1,0 +1,23 @@
+{
+  "run_at": "2026-12-03T10:20:34+09:00",
+  "status": "partial",
+  "window": "前回2026-12-03 09:14:58 JST以降と未解決分",
+  "checked": [
+    "指定文書と前回履歴を確認。日銀ニュース一覧と財務省国債新着一覧を確認。",
+    "日銀一覧に12月3日掲載の日銀当座預金増減要因（12月見込み）を発見。掲載時刻不明。リンク先原表は取得できず、内容や金額は未確認。",
+    "財務省の10年利付国債12月債について11月26日公表の入札予定を確認。予定と入札結果を混同せず、既存記録と重複する予定を新規登録しない。"
+  ],
+  "new_records": [],
+  "missing": [
+    "新規掲載の日銀当座預金見込みXLSXの全表が未取得。",
+    "前回の国債保有残高・短期証券買入額原表、財政資金PDFの再取得・全表確認は未完了。",
+    "講演・会見・決定・買戻しの網羅的な差分は未確認。新着なしとは判断しない。"
+  ],
+  "retry": [
+    "https://www.boj.or.jp/statistics/boj/fm/juqp/juqp2612.xlsx",
+    "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+    "https://www.boj.or.jp/statistics/boj/other/tmei/release/2026/tmei261130.xlsx",
+    "財政資金PDFと個別資料の差分確認"
+  ],
+  "mac_notification": "実機未確認"
+}
