@@ -1,0 +1,185 @@
+{
+  "as_of": "2026-12-03T21:28:44+09:00",
+  "status": "partial",
+  "document_ids": [
+    "ofac-20261202-iran-designation-redacted",
+    "treasury-mail-20261202-ubl-uae-iran-sanctions"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "requested_window": "2026-12-02T19:38:06+09:00/2026-12-03T21:28:44+09:00",
+      "status": "partial",
+      "missing": "入口確認。個別文書、本文・表・PDFの対象期間全件確認と既存記録との照合が未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "requested_window": "2026-12-02T19:38:06+09:00/2026-12-03T21:28:44+09:00",
+      "status": "partial",
+      "missing": "入口確認。個別文書、本文・表・PDFの対象期間全件確認と既存記録との照合が未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/buy-backs/",
+      "requested_window": "2026-12-02T19:38:06+09:00/2026-12-03T21:28:44+09:00",
+      "status": "partial",
+      "missing": "入口の結果表が空表示で個別結果未取得"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "requested_window": "2026-12-02T19:38:06+09:00/2026-12-03T21:28:44+09:00",
+      "status": "partial",
+      "missing": "入口確認。個別文書、本文・表・PDFの対象期間全件確認と既存記録との照合が未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "requested_window": "2026-12-02T19:38:06+09:00/2026-12-03T21:28:44+09:00",
+      "status": "partial",
+      "missing": "入口確認。個別文書、本文・表・PDFの対象期間全件確認と既存記録との照合が未完。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "requested_window": "2026-12-02T19:38:06+09:00/2026-12-03T21:28:44+09:00",
+      "status": "partial",
+      "missing": "入口確認。個別文書、本文・表・PDFの対象期間全件確認と既存記録との照合が未完。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "requested_window": "2026-12-02T19:38:06+09:00/2026-12-03T21:28:44+09:00",
+      "status": "partial",
+      "missing": "12月2日の個別公表を確認。個別内容に個人情報があり全文複製不可。期間全体の照合未完"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "requested_window": "2026-12-02T19:38:06+09:00/2026-12-03T21:28:44+09:00",
+      "status": "partial",
+      "missing": "入口確認。個別文書、本文・表・PDFの対象期間全件確認と既存記録との照合が未完。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "requested_window": "2026-12-02T19:38:06+09:00/2026-12-03T21:28:44+09:00",
+      "status": "partial",
+      "missing": "入口確認。個別文書、本文・表・PDFの対象期間全件確認と既存記録との照合が未完。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "requested_window": "2026-12-02T19:38:06+09:00/2026-12-03T21:28:44+09:00",
+      "status": "partial",
+      "missing": "入口確認。個別文書、本文・表・PDFの対象期間全件確認と既存記録との照合が未完。"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "requested_window": "2026-12-02T19:38:06+09:00/2026-12-03T21:28:44+09:00",
+      "status": "partial",
+      "missing": "入口確認。個別文書、本文・表・PDFの対象期間全件確認と既存記録との照合が未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "requested_window": "2026-12-02T19:38:06+09:00/2026-12-03T21:28:44+09:00",
+      "status": "partial",
+      "missing": "入口確認。個別文書、本文・表・PDFの対象期間全件確認と既存記録との照合が未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/buy-backs/",
+      "requested_window": "2026-12-02T19:38:06+09:00/2026-12-03T21:28:44+09:00",
+      "status": "partial",
+      "missing": "入口の結果表が空表示で個別結果未取得"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "requested_window": "2026-12-02T19:38:06+09:00/2026-12-03T21:28:44+09:00",
+      "status": "partial",
+      "missing": "入口確認。個別文書、本文・表・PDFの対象期間全件確認と既存記録との照合が未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "requested_window": "2026-12-02T19:38:06+09:00/2026-12-03T21:28:44+09:00",
+      "status": "partial",
+      "missing": "入口確認。個別文書、本文・表・PDFの対象期間全件確認と既存記録との照合が未完。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "requested_window": "2026-12-02T19:38:06+09:00/2026-12-03T21:28:44+09:00",
+      "status": "partial",
+      "missing": "入口確認。個別文書、本文・表・PDFの対象期間全件確認と既存記録との照合が未完。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "requested_window": "2026-12-02T19:38:06+09:00/2026-12-03T21:28:44+09:00",
+      "status": "partial",
+      "missing": "12月2日の個別公表を確認。個別内容に個人情報があり全文複製不可。期間全体の照合未完"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "requested_window": "2026-12-02T19:38:06+09:00/2026-12-03T21:28:44+09:00",
+      "status": "partial",
+      "missing": "入口確認。個別文書、本文・表・PDFの対象期間全件確認と既存記録との照合が未完。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "requested_window": "2026-12-02T19:38:06+09:00/2026-12-03T21:28:44+09:00",
+      "status": "partial",
+      "missing": "入口確認。個別文書、本文・表・PDFの対象期間全件確認と既存記録との照合が未完。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "requested_window": "2026-12-02T19:38:06+09:00/2026-12-03T21:28:44+09:00",
+      "status": "partial",
+      "missing": "入口確認。個別文書、本文・表・PDFの対象期間全件確認と既存記録との照合が未完。"
+    }
+  ],
+  "facts": [
+    {
+      "source": "https://home.treasury.gov/news/press-releases/sb0702/",
+      "published_date": "2026-12-02",
+      "published_at": null,
+      "retrieved_at": "2026-12-03T21:28:44+09:00",
+      "text_ja": "米財務省はUAEの銀行支店を対象とする米コルレス口座規制案と、別途OFACによる個人制裁を発表。規制は提案段階。イラン原油売上への関与等は財務省の主張。既存メール・OFAC記録があり重複照合を優先。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：制裁対象の決済経路が制約されれば原油取引費用や供給に影響し得るが、供給量や市場価格の変化は未確認。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "通貨双方の資料不足で判断保留",
+    "weeks": "判断保留",
+    "months": "判断保留"
+  },
+  "invalidations": [
+    "規則案の変更・不成立、決済経路の代替、輸出量への影響が確認できない場合"
+  ],
+  "review_after": null,
+  "review_status": "期限到来分と歴史ケースの比較未完、再試行",
+  "database_status": "前回診断のDB失敗以降の状態は未確認",
+  "desktop_notification": "未確認",
+  "digest": "取り込み未確認",
+  "retry": [
+    "個別資料・表・PDFの完全取得と既存メール経路との照合",
+    "規則案と制裁の範囲・原文・翻訳の差分照合",
+    "全情報源の未確認期間",
+    "事後レビューとDB同期確認"
+  ]
+}
