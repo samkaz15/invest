@@ -1,0 +1,29 @@
+{
+  "id": "nyfed-20261202-securities-lending-exercise-postponement",
+  "source_url": "https://www.newyorkfed.org/markets/opolicy/operating_policy_261202",
+  "title_en": "Statement Regarding Securities Lending Small Value Exercise",
+  "title_ja": "NY連銀、少額の証券貸付訓練を延期",
+  "published_at": null,
+  "published_date": "2026-12-02",
+  "published_time_note": "公表時刻不明、米東部の日付",
+  "received_at": "2026-12-03T16:38:59+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "treasuries",
+    "monetary_policy"
+  ],
+  "original_text": "The small value contingency securities lending operation previously scheduled for Thursday, December 3, 2026, has been postponed to Thursday, December 17, 2026.\n\nThe New York Fed undertakes certain small value open market transactions from time to time for the purpose of testing operational readiness to implement existing and potential policy directives from the Federal Open Market Committee (FOMC). The FOMC directs the New York Fed's Open Market Trading Desk (the Desk) to conduct these exercises to test its operational readiness in the FOMC Authorizations and Continuing Directives for Open Market Operations.\n\nIn connection with these directives, the New York Fed's Open Market Trading Desk intends to conduct a small value contingency securities lending operation for the purpose of testing its contingency operation infrastructure. The small value contingency operation will be conducted in addition to the regularly scheduled securities lending operation, and will now occur on Thursday, December 17, 2026, beginning at 12:30 PM ET and ending at 12:45 PM ET. The exercise will have a maximum size of $125 million.\n\nResults will be posted on the New York Fed's website following the completion of the operation. The results will include the securities and total amounts accepted and submitted.",
+  "translation_ja": "2026年12月3日木曜日に予定されていた少額の緊急時対応用証券貸付オペは、2026年12月17日木曜日に延期された。\n\nニューヨーク連銀は、連邦公開市場委員会（FOMC）の既存および将来あり得る政策指示を実施する態勢を試すため、ときどき少額の公開市場取引を行っている。FOMCは公開市場操作の権限および継続指示において、ニューヨーク連銀の公開市場デスクに対し、実施態勢を確認するためこれらの訓練を行うよう指示している。\n\nこれらの指示に関連し、デスクは緊急時対応の運用基盤を試すため、少額の緊急時対応用証券貸付オペを行う予定である。このオペは通常予定される証券貸付オペに追加して実施し、変更後は2026年12月17日木曜日の米東部時間午後12時30分から午後12時45分まで行う。訓練の最大規模は1億2500万ドルである。\n\n結果はオペ終了後、ニューヨーク連銀のウェブサイトに掲載される。対象証券と、応募額および受入額の合計が含まれる。",
+  "facts_ja": [
+    "2026年12月3日予定の少額の緊急時証券貸付訓練を12月17日に延期。",
+    "訓練は通常の証券貸付とは別で、上限1億2500万ドル。結果は実施後に公表。"
+  ],
+  "inference_ja": "証券貸付の訓練日程に関する発表であり、財務省の国債買戻しやFRBの国債売買とは区別する。",
+  "translation_status": "complete",
+  "content_scope": "公式発表本文4段落、サイトのナビゲーション除外。",
+  "missing_parts": [
+    "既存US知識の全件一覧を取得できず完全な重複照合は未完了。URLのコード検索には一致なし。",
+    "公表時刻は不明。"
+  ],
+  "notification_eligible": false
+}
