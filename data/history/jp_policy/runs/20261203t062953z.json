@@ -1,0 +1,37 @@
+{
+  "id": "20261203t062953z",
+  "run_at_jst": "2026-12-03T15:29:53+09:00",
+  "status": "partial",
+  "coverage": "前回14:04:57 JST以降の差分と未了資料。全個別文書と既存記録の全件確認は未完了。",
+  "checks": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "10年債第385回の価格競争入札結果は保存済み。第II非価格競争入札結果へのリンクは今回の取得表示に現れず、未取得。取得画面の更新遅延の可能性もある。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "日銀オペ一覧を再確認。12月3日のXLSX結果表は今回の実行で再取得・読解しておらず未完了。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf",
+      "result": "前回からの未了分。7ページ全体の視覚確認・内容照合は未実施。"
+    }
+  ],
+  "missing": [
+    "第II非価格競争入札の個別結果",
+    "日銀オペ12月3日のXLSX",
+    "総裁会見PDF全ページの視覚確認",
+    "5年債発行予定の重複照合と通知記録",
+    "既存記録の全件照合",
+    "全資料の差分網羅"
+  ],
+  "retry": [
+    "第II非価格競争入札結果を公式個別ページで再取得",
+    "日銀オペXLSX",
+    "総裁会見PDF",
+    "既存記録照合・5年債予定"
+  ],
+  "new_records": [],
+  "mac_notification": "実機未確認",
+  "notification_eligible": false
+}
