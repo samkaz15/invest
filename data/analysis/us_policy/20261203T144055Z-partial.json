@@ -1,0 +1,150 @@
+{
+  "as_of": "2026-12-03T23:40:55+09:00",
+  "document_ids": [],
+  "status": "partial",
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period": "2026-12-02T22:50:20+09:00/2026-12-03T23:40:55+09:00",
+      "status": "partial",
+      "detail": "今回の個別資料を未確認、前回の欠損を引き継ぐ。"
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "2026-12-02T22:50:20+09:00/2026-12-03T23:40:55+09:00",
+      "status": "partial",
+      "detail": "今回の個別資料を未確認、前回の欠損を引き継ぐ。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "2026-12-02T22:50:20+09:00/2026-12-03T23:40:55+09:00",
+      "status": "partial",
+      "detail": "データ一覧確認、結果PDF取得失敗、結果表未読。"
+    },
+    {
+      "id": "fed_fomc",
+      "period": "2026-12-02T22:50:20+09:00/2026-12-03T23:40:55+09:00",
+      "status": "partial",
+      "detail": "今回の個別資料を未確認、前回の欠損を引き継ぐ。"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "2026-12-02T22:50:20+09:00/2026-12-03T23:40:55+09:00",
+      "status": "partial",
+      "detail": "入口を確認、対象期間内の個別資料の網羅照合は未完。"
+    },
+    {
+      "id": "white_house",
+      "period": "2026-12-02T22:50:20+09:00/2026-12-03T23:40:55+09:00",
+      "status": "partial",
+      "detail": "今回の個別資料を未確認、前回の欠損を引き継ぐ。"
+    },
+    {
+      "id": "ofac",
+      "period": "2026-12-02T22:50:20+09:00/2026-12-03T23:40:55+09:00",
+      "status": "partial",
+      "detail": "入口を確認、対象期間内の個別資料の網羅照合は未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "2026-12-02T22:50:20+09:00/2026-12-03T23:40:55+09:00",
+      "status": "partial",
+      "detail": "今回の個別資料を未確認、前回の欠損を引き継ぐ。"
+    },
+    {
+      "id": "fec_results",
+      "period": "2026-12-02T22:50:20+09:00/2026-12-03T23:40:55+09:00",
+      "status": "partial",
+      "detail": "今回の個別資料を未確認、前回の欠損を引き継ぐ。"
+    },
+    {
+      "id": "cfius",
+      "period": "2026-12-02T22:50:20+09:00/2026-12-03T23:40:55+09:00",
+      "status": "partial",
+      "detail": "今回の個別資料を未確認、前回の欠損を引き継ぐ。"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "period": "2026-12-02T22:50:20+09:00/2026-12-03T23:40:55+09:00",
+      "status": "partial",
+      "detail": "今回の個別資料を未確認、前回の欠損を引き継ぐ。"
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "2026-12-02T22:50:20+09:00/2026-12-03T23:40:55+09:00",
+      "status": "partial",
+      "detail": "今回の個別資料を未確認、前回の欠損を引き継ぐ。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "2026-12-02T22:50:20+09:00/2026-12-03T23:40:55+09:00",
+      "status": "partial",
+      "detail": "データ一覧確認、結果PDF取得失敗、結果表未読。"
+    },
+    {
+      "id": "fed_fomc",
+      "period": "2026-12-02T22:50:20+09:00/2026-12-03T23:40:55+09:00",
+      "status": "partial",
+      "detail": "今回の個別資料を未確認、前回の欠損を引き継ぐ。"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "2026-12-02T22:50:20+09:00/2026-12-03T23:40:55+09:00",
+      "status": "partial",
+      "detail": "入口を確認、対象期間内の個別資料の網羅照合は未完。"
+    },
+    {
+      "id": "white_house",
+      "period": "2026-12-02T22:50:20+09:00/2026-12-03T23:40:55+09:00",
+      "status": "partial",
+      "detail": "今回の個別資料を未確認、前回の欠損を引き継ぐ。"
+    },
+    {
+      "id": "ofac",
+      "period": "2026-12-02T22:50:20+09:00/2026-12-03T23:40:55+09:00",
+      "status": "partial",
+      "detail": "入口を確認、対象期間内の個別資料の網羅照合は未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "2026-12-02T22:50:20+09:00/2026-12-03T23:40:55+09:00",
+      "status": "partial",
+      "detail": "今回の個別資料を未確認、前回の欠損を引き継ぐ。"
+    },
+    {
+      "id": "fec_results",
+      "period": "2026-12-02T22:50:20+09:00/2026-12-03T23:40:55+09:00",
+      "status": "partial",
+      "detail": "今回の個別資料を未確認、前回の欠損を引き継ぐ。"
+    },
+    {
+      "id": "cfius",
+      "period": "2026-12-02T22:50:20+09:00/2026-12-03T23:40:55+09:00",
+      "status": "partial",
+      "detail": "今回の個別資料を未確認、前回の欠損を引き継ぐ。"
+    }
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "両通貨側の資料不足で保留",
+    "weeks": "保留",
+    "months": "保留"
+  },
+  "invalidations": [],
+  "review_after": null,
+  "review_status": "到来分未検証",
+  "database_status": "先行DB失敗後の状態は未確認",
+  "desktop_notification": "未確認",
+  "digest_status": "未確認",
+  "retry": [
+    "12月2日Treasury買戻し結果PDFの取得",
+    "各情報源の個別資料と表・既存記録の照合",
+    "期限到来後レビュー",
+    "PostgreSQL同期"
+  ]
+}
