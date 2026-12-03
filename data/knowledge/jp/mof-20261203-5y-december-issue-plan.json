@@ -1,0 +1,22 @@
+{
+  "id": "mof-20261203-5y-december-issue-plan",
+  "title_ja": "5年利付国債12月債の発行予定",
+  "summary_ja": "財務省は5年国債を12月10日に入札し、額面2兆5000億円程度を発行する予定です。",
+  "notification_eligible": true,
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261203.htm",
+  "published_at": null,
+  "published_date": "2026-12-03",
+  "published_time_note": "公表時刻不明、日本時間",
+  "retrieved_at": "2026-12-03T17:48:59+09:00",
+  "facts_ja": [
+    "入札予定日は12月10日、発行予定日は12月11日、償還予定日は2031年9月20日。",
+    "発行予定額は額面2兆5000億円程度。第Ⅱ非価格競争入札も予定されている。"
+  ],
+  "inference_ja": "実際の発行額と投資家の需要次第で中期国債の需給に影響し得る。予定であり入札結果や市場での売買ではない。",
+  "content_scope": "公式HTMLの本文と表を要約。全文は複製しない。",
+  "missing_parts": [
+    "公表時刻は不明。",
+    "既存レコード一覧が取得できず、完全な重複照合は未完了。公開URLのコード検索では一致なし。"
+  ],
+  "rights": "全文再配布の権利は確認できていないため、要約と公式URLのみ保存。"
+}
