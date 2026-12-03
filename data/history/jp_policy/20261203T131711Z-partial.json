@@ -1,0 +1,36 @@
+{
+  "as_of": "2026-12-03T22:17:11+09:00",
+  "period_jst": "2026-12-03T20:54:24+09:00/2026-12-03T22:17:11+09:00",
+  "status": "partial",
+  "source_checks": [
+    {
+      "url": "https://www.boj.or.jp/about/press/index.htm",
+      "status": "一覧および検索結果を確認。期間内の個別資料の完全な照合は未了"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "入札一覧及び検索を確認。10年債入札結果等は既存記録あり"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261203.xlsx",
+      "status": "再取得失敗、内容・表は未確認"
+    }
+  ],
+  "existing_records": [
+    "mof-20261203-10y-385-auction-result",
+    "mof-20261203-10y-385-noncompetitive-ii",
+    "mof-20261203-5y-december-issue-plan"
+  ],
+  "new_records": [],
+  "missing_parts": [
+    "日銀12月3日オペXLSX取得不能、表未確認",
+    "日銀金融政策決定・総裁会見・講演・財務省買戻し等の個別資料全件・更新有無を網羅確認できていない",
+    "既存データ全件についてURLと内容・公表日時の完全照合は未完了",
+    "Mac通知の実機到達は未確認"
+  ],
+  "retry": [
+    "日銀オペXLSXの取得と表読解",
+    "各情報源の対象期間と未確認資料を照合"
+  ],
+  "note": "取得失敗は新着なしではない。"
+}
