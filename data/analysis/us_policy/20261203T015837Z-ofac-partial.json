@@ -1,0 +1,104 @@
+{
+  "id": "20261203T015837Z-ofac-partial",
+  "created_at": "2026-12-03T10:58:37+09:00",
+  "status": "partial",
+  "coverage_window": {
+    "start": "2026-11-30T10:58:37+09:00",
+    "end": "2026-12-03T10:58:37+09:00",
+    "qualification": "72時間の目安。既存差分及び全10情報源の全個別文書の網羅は未確認"
+  },
+  "source_checks": [
+    {
+      "id": "treasury_news",
+      "status": "listing_only_or_incomplete",
+      "missing": "対象期間の全個別資料・表の網羅は未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "listing_only_or_incomplete",
+      "missing": "対象期間の全個別資料・表の網羅は未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "listing_only_or_incomplete",
+      "missing": "対象期間の全個別資料・表の網羅は未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "listing_only_or_incomplete",
+      "missing": "対象期間の全個別資料・表の網羅は未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "listing_only_or_incomplete",
+      "missing": "対象期間の全個別資料・表の網羅は未確認"
+    },
+    {
+      "id": "white_house",
+      "status": "listing_only_or_incomplete",
+      "missing": "対象期間の全個別資料・表の網羅は未確認"
+    },
+    {
+      "id": "ofac",
+      "status": "individual_document_partial",
+      "missing": "対象期間の全個別資料・表の網羅は未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "existing_record_and_listing_partial",
+      "missing": "対象期間の全個別資料・表の網羅は未確認"
+    },
+    {
+      "id": "fec_results",
+      "status": "listing_only_or_incomplete",
+      "missing": "対象期間の全個別資料・表の網羅は未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "listing_only_or_incomplete",
+      "missing": "対象期間の全個別資料・表の網羅は未確認"
+    }
+  ],
+  "documents": [
+    "data/knowledge/us/ofac-20261202-iran-designation-redacted.json",
+    "eia-20261202-weekly-petroleum-summary-nov27"
+  ],
+  "facts": [
+    "OFAC 2026-12-02 individual designation; publication time unknown; personal details omitted",
+    "EIA week ending 2026-11-27 crude stocks 422.2 million barrels, up 3.3 million"
+  ],
+  "inference": "Supply interruption could raise energy costs and influence inflation, activity and funding, conditional on actual disruption and substitutes.",
+  "horizons": {
+    "days": "対象と執行の確認",
+    "weeks": "実際の供給、輸出入、在庫と代替供給を確認",
+    "months": "物価、実体経済、実質金利と資金需給を確認"
+  },
+  "currency_pairs": {
+    "status": "insufficient bilateral evidence; judgement deferred",
+    "pairs": [
+      "USD/JPY",
+      "EUR/USD",
+      "USD/CHF",
+      "USD/CAD",
+      "AUD/USD"
+    ]
+  },
+  "falsification": [
+    "輸送と対象取引の維持",
+    "代替供給・在庫が不足分を相殺",
+    "物価・金利の反応が想定経路と整合しない"
+  ],
+  "history": "1973年の供給制約との共通経路は仮説。両時点のインフレ、金利、流動性、エネルギー構造の一次資料確認不足。",
+  "retry": [
+    "FinCEN PDF",
+    "EIA detailed PDF",
+    "Treasury auction/buyback and NY Fed individual tables",
+    "State certified results",
+    "overdue reviews",
+    "full source coverage"
+  ],
+  "database_sync": "unverified",
+  "morning_digest": "inclusion unverified",
+  "pc_notification": "unverified",
+  "report": "docs/reports/us_policy/20261203T015837Z-ofac-partial.md"
+}
