@@ -1,0 +1,35 @@
+{
+  "id": "20261203t094011z",
+  "run_at_jst": "2026-12-03T18:40:11+09:00",
+  "status": "partial",
+  "coverage": "前回17:48:59 JST以降の差分と未処理分を確認。対象期間の全個別資料および既存記録全件の網羅は未完了。",
+  "checks": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261203.htm",
+      "result": "10年国債第385回の入札発行は検索で発見。今回本文・表全体は未確認。価格競争と第Ⅱ非価格の結果は前回以前の個別JSONを参照する。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261203.xlsx",
+      "result": "一覧を取得したがXLSXの再取得に失敗し、個別表は未読。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf",
+      "result": "過去からの未了項目。総裁会見PDF全7ページの視覚確認は今回未実施。"
+    }
+  ],
+  "new_records": [],
+  "missing": [
+    "日銀オペXLSXの内容",
+    "総裁会見PDF全ページの視覚確認",
+    "既存記録全件のURL・時刻・内容の重複照合",
+    "対象期間の発行・入札・買戻し等の全個別資料の網羅"
+  ],
+  "retry": [
+    "日銀オペXLSX再取得",
+    "総裁会見PDF全ページ",
+    "既存レコード全件照合",
+    "対象期間の未取得資料"
+  ],
+  "notification_eligible": false,
+  "mac_notification": "実機未確認"
+}
