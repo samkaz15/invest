@@ -1,0 +1,31 @@
+{
+  "id": "treasury-20261203-sb0703-official-confirmation",
+  "source_url": "https://home.treasury.gov/news/press-releases/sb0703/",
+  "title_en": "READOUT: Secretary of the Treasury Scott Bessent’s Call with Japanese Minister of Finance Satsuki Katayama",
+  "title_ja": "米財務長官と日本の財務大臣の会談概要",
+  "published_at": null,
+  "published_date": "2026-12-03",
+  "received_at": "2026-12-04T04:55:00+09:00",
+  "topics": [
+    "other_us",
+    "investment_policy",
+    "foreign_exchange"
+  ],
+  "original_text": "WASHINGTON — Today, Secretary of the Treasury Scott Bessent met virtually with the Japanese Minister of Finance Satsuki Katayama. The Secretary reaffirmed his strong confidence in the U.S.-Japan alliance and emphasized the importance of advancing shared economic and national security interests in the region.\n\nHe welcomed Japan’s continued engagement on supply chain resilience and critical minerals, and discussed the opportunities presented by Super Intelligence. Noting the importance of sound economic fundamentals, Secretary Bessent and Minister Katayama also discussed Japan’s yen outlook and developments in currency markets.",
+  "translation_ja": "米国財務省によると、ベッセント財務長官は片山日本財務大臣とオンラインで会談し、日米同盟への強い信頼を再確認するとともに、地域における共通の経済・安全保障上の利益を推進する重要性を強調した。\n\n長官は、サプライチェーンの強靭化と重要鉱物について日本が継続的に取り組んでいることを歓迎し、超知能がもたらす機会について協議した。また、健全な経済の基礎条件の重要性に言及しつつ、両者は円の見通しと為替市場の動向についても協議した。",
+  "facts_ja": [
+    "米財務省公式発表によると、両財務相はオンラインで会談し、円の見通しと為替市場の動向を協議した。為替介入の合意は記載されていない。",
+    "本文は既存メールの公表文と一致。公表日は米国時間2026年12月3日、時刻は不明。"
+  ],
+  "inference_ja": "為替市場への影響は市場の事前予想や追加発表によるため、方向を断定できない。",
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "公表時刻不明。既存全件のURL・時刻・内容ハッシュによる網羅照合は未完。"
+  ],
+  "notification_eligible": false,
+  "document_kind": "official_web_release",
+  "retrieved_at": "2026-12-04T04:55:00+09:00",
+  "supersedes": "treasury-mail-20261203-bessent-katayama-call",
+  "received_at_kind": "web_retrieved"
+}
