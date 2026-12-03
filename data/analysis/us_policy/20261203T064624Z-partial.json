@@ -1,0 +1,108 @@
+{
+  "id": "20261203T064624Z-partial",
+  "as_of": "2026-12-03T15:46:24+09:00",
+  "status": "partial",
+  "period": "前回14:49 JSTからの差分と未了分、既存公表時刻を基準とする厳密な24時間の開始点は未確定。",
+  "document_ids": [
+    "eia-20261202-weekly-petroleum-summary-nov27",
+    "ofac-20261202-iran-designation-redacted"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "一覧を取得。対象期間中の全個別資料と表は未確認。",
+      "coverage": "前回以降の差分候補。全期間の網羅性は未確認。"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "一覧を取得。対象期間中の全個別資料と表は未確認。",
+      "coverage": "前回以降の差分候補。全期間の網羅性は未確認。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "一覧を取得。対象期間中の全個別資料と表は未確認。",
+      "coverage": "前回以降の差分候補。全期間の網羅性は未確認。"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "一覧を取得。対象期間中の全個別資料と表は未確認。",
+      "coverage": "前回以降の差分候補。全期間の網羅性は未確認。"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "一覧を取得。対象期間中の全個別資料と表は未確認。",
+      "coverage": "前回以降の差分候補。全期間の網羅性は未確認。"
+    },
+    {
+      "id": "white_house",
+      "status": "一覧を取得。対象期間中の全個別資料と表は未確認。",
+      "coverage": "前回以降の差分候補。全期間の網羅性は未確認。"
+    },
+    {
+      "id": "ofac",
+      "status": "一覧を取得。対象期間中の全個別資料と表は未確認。",
+      "coverage": "前回以降の差分候補。全期間の網羅性は未確認。"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "一覧と既存の8ページPDFに再アクセス。全ページの読解・画像確認・訳は未完了",
+      "coverage": "前回以降の差分候補。全期間の網羅性は未確認。"
+    },
+    {
+      "id": "fec_results",
+      "status": "一覧を取得。対象期間中の全個別資料と表は未確認。",
+      "coverage": "前回以降の差分候補。全期間の網羅性は未確認。"
+    },
+    {
+      "id": "cfius",
+      "status": "一覧を取得。対象期間中の全個別資料と表は未確認。",
+      "coverage": "前回以降の差分候補。全期間の網羅性は未確認。"
+    }
+  ],
+  "facts": [
+    {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "text": "11月27日終了週の商業原油在庫は4億2220万バレルで前週比330万バレル増。既存記録を参照。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "制裁等が実際に供給を制約し代替が不十分ならエネルギー物価、景気を通じて金利・資金需給に影響し得る。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "史料に基づく当時と現在のインフレ・実質金利・流動性・エネルギー構造の比較は未完了。"
+    }
+  ],
+  "scenarios": {
+    "day": "適用と輸送への実際の影響を確認",
+    "week": "在庫・輸出入・代替供給を確認",
+    "month": "インフレ・景気・金利と資金需給を確認",
+    "pairs": "USD/JPY EUR/USD USD/CHF USD/CAD AUD/USDは双方の資料不足で判断保留"
+  },
+  "invalidations": [
+    "供給・決済が維持",
+    "代替供給が制約を相殺",
+    "物価や実質金利が経路と不整合"
+  ],
+  "missing_sources": [
+    "EIA PDF全8ページの表・脚注・訳・視覚確認",
+    "米国債の入札・買戻し、FRBオペの個別結果表",
+    "FinCEN PDF",
+    "州選挙認証",
+    "既存記録の全件照合",
+    "履歴比較・期限到来レビュー"
+  ],
+  "review_after": null,
+  "review_status": "元分析と実績の全一覧がなく未評価",
+  "database_sync": "未確認",
+  "morning_digest": "取り込み未確認",
+  "pc_notification": "未確認",
+  "retry": [
+    "EIA PDF各ページの未取得内容",
+    "入札・買戻し・FRBオペ表",
+    "FinCEN PDF",
+    "州認証",
+    "既存文書と過去レビュー"
+  ]
+}
