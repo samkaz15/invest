@@ -1,0 +1,106 @@
+{
+  "as_of": "2026-12-03T22:26:20+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_buybacks",
+      "url": "https://fiscaldata.treasury.gov/datasets/treasury-securities-buybacks/",
+      "status": "表のプレビューを確認。12月3日分は事前発表あり、最終発表・結果欄は空。12月2日分は結果への欄あり、結果内容未取得。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/opolicy/operating_policy_261124",
+      "status": "11月24日の予定文書を検索上確認。後日延期された既存記録と区別。"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "period": "2026-12-02T21:28:44+09:00/2026-12-03T22:26:20+09:00",
+      "status": "partial",
+      "detail": "対象期間の個別一次資料・表と既存記録の全件照合は未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "2026-12-02T21:28:44+09:00/2026-12-03T22:26:20+09:00",
+      "status": "partial",
+      "detail": "対象期間の個別一次資料・表と既存記録の全件照合は未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "2026-12-02T21:28:44+09:00/2026-12-03T22:26:20+09:00",
+      "status": "partial",
+      "detail": "12月2日結果本文と12月3日個別事前発表PDFは未取得。APIは取得失敗。"
+    },
+    {
+      "id": "fed_fomc",
+      "period": "2026-12-02T21:28:44+09:00/2026-12-03T22:26:20+09:00",
+      "status": "partial",
+      "detail": "対象期間の個別一次資料・表と既存記録の全件照合は未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "2026-12-02T21:28:44+09:00/2026-12-03T22:26:20+09:00",
+      "status": "partial",
+      "detail": "対象期間の個別一次資料・表と既存記録の全件照合は未完。"
+    },
+    {
+      "id": "white_house",
+      "period": "2026-12-02T21:28:44+09:00/2026-12-03T22:26:20+09:00",
+      "status": "partial",
+      "detail": "対象期間の個別一次資料・表と既存記録の全件照合は未完。"
+    },
+    {
+      "id": "ofac",
+      "period": "2026-12-02T21:28:44+09:00/2026-12-03T22:26:20+09:00",
+      "status": "partial",
+      "detail": "対象期間の個別一次資料・表と既存記録の全件照合は未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "2026-12-02T21:28:44+09:00/2026-12-03T22:26:20+09:00",
+      "status": "partial",
+      "detail": "対象期間の個別一次資料・表と既存記録の全件照合は未完。"
+    },
+    {
+      "id": "fec_results",
+      "period": "2026-12-02T21:28:44+09:00/2026-12-03T22:26:20+09:00",
+      "status": "partial",
+      "detail": "対象期間の個別一次資料・表と既存記録の全件照合は未完。"
+    },
+    {
+      "id": "cfius",
+      "period": "2026-12-02T21:28:44+09:00/2026-12-03T22:26:20+09:00",
+      "status": "partial",
+      "detail": "対象期間の個別一次資料・表と既存記録の全件照合は未完。"
+    }
+  ],
+  "facts": [
+    {
+      "source": "https://fiscaldata.treasury.gov/datasets/treasury-securities-buybacks/",
+      "statement": "12月3日操作の事前発表は一覧上存在。22:26 JST時点のプレビューでは最終発表・結果欄は空。予定は実施ではない。",
+      "retrieved_at": "2026-12-03T22:26:20+09:00"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "両通貨側の資料不足により保留",
+    "weeks": "保留",
+    "months": "保留"
+  },
+  "invalidations": [],
+  "review_after": null,
+  "review_status": "到来分の評価は未完",
+  "database_status": "過去の同期失敗以降の状態は未確認",
+  "desktop_notification": "未確認",
+  "digest": "提供状況未確認",
+  "retry": [
+    "Treasury買戻し12月2日結果・12月3日個別資料を取得",
+    "残りの10情報源の個別一次資料と表",
+    "史料比較及びreview_after到来分",
+    "DB同期"
+  ]
+}
