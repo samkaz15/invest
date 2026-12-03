@@ -1,0 +1,133 @@
+{
+  "id": "20261203T101810Z-coverage",
+  "created_at": "2026-12-03T19:18:10+09:00",
+  "status": "partial",
+  "coverage_window_start": "2026-12-03T18:13:21+09:00",
+  "coverage_window_end": "2026-12-03T19:18:10+09:00",
+  "coverage_caveat": "前回分析の作成時刻以降の差分を対象に情報源入口と一部資料を確認。入口確認は期間内の個別資料・表の網羅確認を意味しない。情報源ごとの欠損は再試行。",
+  "sources": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "requested_interval_jst": [
+        "2026-12-03T18:13:21+09:00",
+        "2026-12-03T19:18:10+09:00"
+      ],
+      "status": "partial",
+      "missing": "個別資料の網羅的な本文・表・添付、正確な更新時刻及び既存記録との完全照合は未完了。新着なしと判断できない。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "requested_interval_jst": [
+        "2026-12-03T18:13:21+09:00",
+        "2026-12-03T19:18:10+09:00"
+      ],
+      "status": "partial",
+      "missing": "個別資料の網羅的な本文・表・添付、正確な更新時刻及び既存記録との完全照合は未完了。新着なしと判断できない。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/buy-backs/",
+      "requested_interval_jst": [
+        "2026-12-03T18:13:21+09:00",
+        "2026-12-03T19:18:10+09:00"
+      ],
+      "status": "partial",
+      "missing": "個別資料の網羅的な本文・表・添付、正確な更新時刻及び既存記録との完全照合は未完了。新着なしと判断できない。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "requested_interval_jst": [
+        "2026-12-03T18:13:21+09:00",
+        "2026-12-03T19:18:10+09:00"
+      ],
+      "status": "partial",
+      "missing": "個別資料の網羅的な本文・表・添付、正確な更新時刻及び既存記録との完全照合は未完了。新着なしと判断できない。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "requested_interval_jst": [
+        "2026-12-03T18:13:21+09:00",
+        "2026-12-03T19:18:10+09:00"
+      ],
+      "status": "partial",
+      "missing": "個別資料の網羅的な本文・表・添付、正確な更新時刻及び既存記録との完全照合は未完了。新着なしと判断できない。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "requested_interval_jst": [
+        "2026-12-03T18:13:21+09:00",
+        "2026-12-03T19:18:10+09:00"
+      ],
+      "status": "partial",
+      "missing": "個別資料の網羅的な本文・表・添付、正確な更新時刻及び既存記録との完全照合は未完了。新着なしと判断できない。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "requested_interval_jst": [
+        "2026-12-03T18:13:21+09:00",
+        "2026-12-03T19:18:10+09:00"
+      ],
+      "status": "partial",
+      "missing": "個別資料の網羅的な本文・表・添付、正確な更新時刻及び既存記録との完全照合は未完了。新着なしと判断できない。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "requested_interval_jst": [
+        "2026-12-03T18:13:21+09:00",
+        "2026-12-03T19:18:10+09:00"
+      ],
+      "status": "partial",
+      "missing": "個別資料の網羅的な本文・表・添付、正確な更新時刻及び既存記録との完全照合は未完了。新着なしと判断できない。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "requested_interval_jst": [
+        "2026-12-03T18:13:21+09:00",
+        "2026-12-03T19:18:10+09:00"
+      ],
+      "status": "partial",
+      "missing": "個別資料の網羅的な本文・表・添付、正確な更新時刻及び既存記録との完全照合は未完了。新着なしと判断できない。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "requested_interval_jst": [
+        "2026-12-03T18:13:21+09:00",
+        "2026-12-03T19:18:10+09:00"
+      ],
+      "status": "partial",
+      "missing": "個別資料の網羅的な本文・表・添付、正確な更新時刻及び既存記録との完全照合は未完了。新着なしと判断できない。"
+    }
+  ],
+  "observations": [
+    {
+      "url": "https://www.newyorkfed.org/markets/opolicy/operating_policy_261202",
+      "status": "previously_recorded",
+      "note": "12月3日の小規模証券貸付訓練を12月17日へ延期。既存nyfed-20261202-securities-lending-exercise-postponementに記録済み。国債買入れ・売却そのものではない。"
+    },
+    {
+      "url": "https://home.treasury.gov/system/files/221/Tentative-Buyback-Schedule.pdf",
+      "status": "retry",
+      "note": "検索上12月3日予定が表示されるが、元PDF全ページと結果を今回確認できず、予定と実施を同一視しない。"
+    }
+  ],
+  "analysis": "通貨両側の必要な情報と過去事例の照合が今回不足し、日・週・月の方向判断は保留。",
+  "history_review": "review_after到来分の網羅確認・史料照合は今回未完了、再試行。",
+  "database": "先行診断 20261203T091321Z-sync-diagnostics によると PostgreSQL sync は pooler tenant/user not found で失敗。今回新規実行結果は未確認。",
+  "other_failure": "先行診断では日本語成果物生成に既存不変ファイルとの競合があった。現在の状態は未確認。",
+  "retry": [
+    "10情報源の対象期間の個別一次資料・表・PDFを確認",
+    "買戻し実施結果と予定PDFの全ページ確認",
+    "review_after到来分の事後検証",
+    "US knowledge database sync と日本語成果物生成の再確認"
+  ],
+  "notifications": "個別通知なし。朝のまとめへの取り込み結果は未確認。"
+}
