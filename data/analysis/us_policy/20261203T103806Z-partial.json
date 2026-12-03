@@ -1,0 +1,114 @@
+{
+  "as_of": "2026-12-03T19:38:06+09:00",
+  "document_ids": [
+    "nyfed-20261202-securities-lending-exercise-postponement"
+  ],
+  "sources_checked": [
+    {
+      "url": "https://home.treasury.gov/system/files/221/Tentative-Buyback-Schedule.pdf",
+      "published_at": "2026-11-04",
+      "retrieved_at": "2026-12-03T19:38:06+09:00",
+      "status": "PDF 1ページのテキストと表を部分確認、画像視認・全訳未実施"
+    },
+    {
+      "url": "https://www.newyorkfed.org/markets/opolicy/operating_policy_261202",
+      "status": "既存記録参照"
+    },
+    {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "status": "入口と表の一覧のみ"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "period_jst": "2026-12-02 19:18:10～2026-12-03 19:38:06",
+      "status": "partial",
+      "detail": "今回個別資料未確認。前回も入口のみで期間内の全件確認未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "period_jst": "2026-12-02 19:18:10～2026-12-03 19:38:06",
+      "status": "partial",
+      "detail": "今回個別資料未確認。前回も入口のみで期間内の全件確認未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period_jst": "2026-12-02 19:18:10～2026-12-03 19:38:06",
+      "status": "partial",
+      "detail": "個別資料又は一覧を一部確認。期間全体・全資料・表との照合は未完。"
+    },
+    {
+      "id": "fed_fomc",
+      "period_jst": "2026-12-02 19:18:10～2026-12-03 19:38:06",
+      "status": "partial",
+      "detail": "今回個別資料未確認。前回も入口のみで期間内の全件確認未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "period_jst": "2026-12-02 19:18:10～2026-12-03 19:38:06",
+      "status": "partial",
+      "detail": "個別資料又は一覧を一部確認。期間全体・全資料・表との照合は未完。"
+    },
+    {
+      "id": "white_house",
+      "period_jst": "2026-12-02 19:18:10～2026-12-03 19:38:06",
+      "status": "partial",
+      "detail": "今回個別資料未確認。前回も入口のみで期間内の全件確認未完。"
+    },
+    {
+      "id": "ofac",
+      "period_jst": "2026-12-02 19:18:10～2026-12-03 19:38:06",
+      "status": "partial",
+      "detail": "今回個別資料未確認。前回も入口のみで期間内の全件確認未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "period_jst": "2026-12-02 19:18:10～2026-12-03 19:38:06",
+      "status": "partial",
+      "detail": "個別資料又は一覧を一部確認。期間全体・全資料・表との照合は未完。"
+    },
+    {
+      "id": "fec_results",
+      "period_jst": "2026-12-02 19:18:10～2026-12-03 19:38:06",
+      "status": "partial",
+      "detail": "今回個別資料未確認。前回も入口のみで期間内の全件確認未完。"
+    },
+    {
+      "id": "cfius",
+      "period_jst": "2026-12-02 19:18:10～2026-12-03 19:38:06",
+      "status": "partial",
+      "detail": "今回個別資料未確認。前回も入口のみで期間内の全件確認未完。"
+    }
+  ],
+  "facts": [
+    {
+      "source": "https://home.treasury.gov/system/files/221/Tentative-Buyback-Schedule.pdf",
+      "description": "11月4日公表の暫定予定では12月3日米東部13:40〜14:00に残存1か月〜2年の名目利付債を最大125億ドル、資金管理目的で買戻す予定。結果は未確認。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論: 財務省の買戻しが実施されれば対象債の民間保有残高を減らし得るが、同時の発行や投資家需要に左右され、金利方向は特定できない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "通貨両側の情報不足で保留",
+    "weeks": "保留",
+    "months": "保留"
+  },
+  "invalidations": [
+    "予定変更、買戻し中止又は実績額が異なる場合は予定に基づく前提を修正"
+  ],
+  "review_after": null,
+  "review_status": "期限到来分を網羅確認できず再試行",
+  "database_status": "先行記録でPostgreSQL同期失敗。今回未確認",
+  "pc_notification": "未確認",
+  "digest": "取り込み未確認",
+  "retry": [
+    "10情報源の期間内資料と表・PDF、既存記録の完全照合",
+    "買戻しの個別発表・実績とPDF目視",
+    "歴史ケースと期限到来レビュー",
+    "DB同期と朝まとめへの提供を確認"
+  ]
+}
