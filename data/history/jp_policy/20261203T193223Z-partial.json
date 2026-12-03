@@ -1,0 +1,41 @@
+{
+  "as_of": "2026-12-04T04:32:23+09:00",
+  "period_jst": "2026-12-04T03:42:57+09:00/2026-12-04T04:32:23+09:00",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "url": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/index.htm",
+      "status": "会談一覧確認、12月3日の日米会談の日本側個別資料は未確認"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "入札一覧を確認、個別文書全件の照合未完"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/index.htm",
+      "status": "一覧確認、個別資料全件の照合未完"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261203.xlsx",
+      "status": "再取得失敗、表未読"
+    }
+  ],
+  "new_records": [],
+  "existing_records": [
+    "mof-20261203-10y-385-auction-result",
+    "mof-20261203-10y-385-noncompetitive-ii",
+    "mof-20261203-5y-december-issue-plan"
+  ],
+  "missing_parts": [
+    "12月3日日銀オペXLSXの表",
+    "日本側の日米会談資料",
+    "対象期間と過去未確認分の個別資料、既存記録の完全照合",
+    "Mac実機通知"
+  ],
+  "retry": [
+    "オペXLSX",
+    "会談一次資料",
+    "各情報源の未確認部分"
+  ],
+  "note": "新着なしとは判定できない。"
+}
