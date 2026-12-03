@@ -1,0 +1,40 @@
+{
+  "id": "treasury-mail-20261203-fsoc-meetings-update",
+  "source_url": "https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/fsoc/council-meetings",
+  "title_en": "Financial Stability Oversight Council Update",
+  "title_ja": "米金融安定監督評議会の会合ページ更新通知",
+  "published_at": null,
+  "published_time_note": "更新の公表時刻・更新箇所は不明",
+  "received_at": "2026-12-04T08:49:07+09:00",
+  "retrieved_at": "2026-12-04T08:50:15+09:00",
+  "topics": [
+    "other_us",
+    "financial_stability"
+  ],
+  "original_text": "You are subscribed to the Financial Stability Oversight Council for the U.S. Department of the Treasury. The webpage listed below has recently been updated.\n\nCouncil Meetings | U.S. Department of the Treasury",
+  "translation_ja": "米国財務省の金融安定監督評議会に関する配信をご購読いただいています。下記のウェブページが最近更新されました。\n\n評議会会合｜米国財務省",
+  "facts_ja": [
+    "メールは会合ページの更新を通知しているが、何が変更されたかは特定していない。",
+    "公式ページには2026年9月29日会合の概要へのリンクが表示されていたが、今回の更新対象とは確認できない。"
+  ],
+  "inference_ja": "更新内容が不明のため、国債・原油・金への影響は判断保留。",
+  "content_scope": "email_substantive_text",
+  "translation_status": "partial",
+  "missing_parts": [
+    "メール本文の実質部分は翻訳済みだが、リンク先ページの更新箇所と更新日時は不明。差分特定後に個別資料を取得し別文書として保存する。",
+    "9月29日会合概要PDFは2ページのテキストを取得したが、更新対象か不明で、ページ画像の視覚確認・全訳・PDF安全確認は未実施。",
+    "既存レコードの本文ハッシュによる全件照合は未完。"
+  ],
+  "notification_eligible": false,
+  "document_kind": "email_update_notice",
+  "pdf_related": {
+    "url": "https://home.treasury.gov/system/files/261/FSOC_20260929_Readout.pdf",
+    "page_count": 2,
+    "source_saved": false,
+    "missing": "更新対象か不明、2ページの視覚確認・全訳・プライバシー確認未実施"
+  },
+  "retry": [
+    "公式会合ページの差分・更新内容を特定する",
+    "更新された個別文書の原文・表・PDFを取得し翻訳する"
+  ]
+}
