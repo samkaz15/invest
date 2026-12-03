@@ -1,0 +1,34 @@
+{
+  "as_of": "2026-12-03T19:40:11+09:00",
+  "status": "partial",
+  "coverage": "2026年12月3日の財務省入札3資料と日銀オペ一覧を部分確認。既存記録との差分全体は未検証。",
+  "checked": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261203.htm",
+      "existing_id": "mof-20261203-10y-385-auction-result",
+      "status": "既存と公開URL一致"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261203a.htm",
+      "existing_id": "mof-20261203-10y-385-noncompetitive-ii",
+      "status": "既存ファイルあり、本文照合未完"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261203.htm",
+      "existing_id": "mof-20261203-5y-december-issue-plan",
+      "status": "既存と公開URL一致"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "status": "12月3日分XLSXへのリンクは確認、ファイル取得失敗"
+    }
+  ],
+  "new_records": [],
+  "missing": [
+    "日銀オペXLSXを取得できず内容・表未確認。再試行URL https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261203.xlsx",
+    "全対象期間の資料・更新分と既存文書全内容の網羅照合は未完",
+    "Mac実機の通知結果は未確認"
+  ],
+  "rights": "一次資料の全文は複製せず公式URLと要約を利用",
+  "interpretation": "方向判断保留。取得失敗は新着なしを意味しない。"
+}
