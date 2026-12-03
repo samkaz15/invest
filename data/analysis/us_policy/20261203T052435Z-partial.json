@@ -1,0 +1,112 @@
+{
+  "id": "20261203T052435Z-partial",
+  "as_of": "2026-12-03T14:24:35+09:00",
+  "status": "partial",
+  "period": "前回13:20 JST以降と、未処理分の再確認。保存済み最新公表時刻と24時間重複の正確な境界は未確定。",
+  "document_ids": [
+    "ofac-20261202-iran-designation-redacted",
+    "eia-20261202-weekly-petroleum-summary-nov27"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "coverage": "対象期間の個別資料全件未確認",
+      "status": "入口取得、個別資料の網羅は未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "coverage": "対象期間の個別資料全件未確認",
+      "status": "入口取得、個別資料の網羅は未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "coverage": "対象期間の個別資料全件未確認",
+      "status": "入口取得、個別取引表は未取得"
+    },
+    {
+      "id": "fed_fomc",
+      "coverage": "対象期間の個別資料全件未確認",
+      "status": "入口取得、個別資料の網羅は未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "coverage": "対象期間の個別資料全件未確認",
+      "status": "公式入口とダッシュボード取得。個別結果の動的表は未取得"
+    },
+    {
+      "id": "white_house",
+      "coverage": "対象期間の個別資料全件未確認",
+      "status": "入口取得、個別資料の網羅は未確認"
+    },
+    {
+      "id": "ofac",
+      "coverage": "対象期間の個別資料全件未確認",
+      "status": "入口取得、個別資料の網羅は未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "coverage": "対象期間の個別資料全件未確認",
+      "status": "入口取得、個別資料の網羅は未確認"
+    },
+    {
+      "id": "fec_results",
+      "coverage": "対象期間の個別資料全件未確認",
+      "status": "入口取得、個別資料の網羅は未確認"
+    },
+    {
+      "id": "cfius",
+      "coverage": "対象期間の個別資料全件未確認",
+      "status": "入口取得、個別資料の網羅は未確認"
+    }
+  ],
+  "facts": [
+    {
+      "document_id": "eia-20261202-weekly-petroleum-summary-nov27",
+      "description": "11月27日終了週、原油在庫は前週比330万バレル増の4億2220万バレル。既存記録。",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/"
+    },
+    {
+      "document_id": "ofac-20261202-iran-designation-redacted",
+      "description": "12月2日付イラン関連指定は既存記録。公表時刻不明。",
+      "url": "https://ofac.treasury.gov/recent-actions/20261202"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "制裁により実際に原油供給や決済が制約され代替供給が不足すれば、価格・物価・景気から金利や資金需給に波及し得る。政府の主張と独立検証を区別する。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "1973年のエネルギー供給制約との比較は双方の当初インフレ・金利・流動性・エネルギー構造の一次資料不足により未完了。"
+    }
+  ],
+  "scenarios": {
+    "day": "執行と輸送の実際を確認",
+    "week": "在庫・輸出入・代替供給を確認",
+    "month": "物価・景気・金融政策・資金需給を確認",
+    "currency": "USD/JPY EUR/USD USD/CHF USD/CAD AUD/USD は双方の資料不足により判断保留"
+  },
+  "invalidations": [
+    "供給や決済に実害が生じない",
+    "代替供給が不足を相殺する",
+    "物価・金利が仮説と整合しない"
+  ],
+  "missing_sources": [
+    "個別の米国債入札・買戻し・NY連銀取引表",
+    "FinCEN・EIA PDFのページと表",
+    "FECから州認証への個別資料",
+    "既存知識全件のURL・時刻・内容ハッシュの照合",
+    "歴史比較と期限到来レビュー"
+  ],
+  "review_after": null,
+  "review_status": "過去分析の一覧及び実績取得が未完了で評価保留",
+  "database_sync": "未確認",
+  "morning_summary": "取り込み未確認",
+  "pc_notification": "未確認",
+  "retry": [
+    "個別取引表",
+    "PDF",
+    "州認証",
+    "既存記録とレビュー"
+  ]
+}
