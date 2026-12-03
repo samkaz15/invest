@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-12-04T00:22:30+09:00",
+  "period_jst": "2026-12-03T23:16:08+09:00/2026-12-04T00:22:30+09:00",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "url": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/index.htm",
+      "status": "日米財務相会談に関する12月3日の日本側個別一次資料はこの一覧検索では確認できず、再試行。"
+    },
+    {
+      "url": "https://www.mof.go.jp/",
+      "status": "財務省新着一覧を検索で確認、対象期間全資料の網羅照合未完"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261203.xlsx",
+      "status": "再取得失敗、表未読"
+    }
+  ],
+  "new_records": [],
+  "missing_parts": [
+    "日銀12月3日のオペXLSXを取得できず、表の内容は未確認。",
+    "日銀の講演、会見、政策決定、財務省の国債・買戻しの全個別資料および既存レコードの更新差分は未網羅。",
+    "米財務省メールによる日米財務相会談は別の米国記録で確認済みだが、日本の公式一次資料は未確認。",
+    "Mac通知の実機到達は未確認。"
+  ],
+  "retry": [
+    "日本側の12月3日財務相会談一次資料",
+    "日銀オペ表と各情報源の差分"
+  ],
+  "note": "取得不足を新着なしとして扱わない。"
+}
