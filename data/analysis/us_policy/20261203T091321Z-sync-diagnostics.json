@@ -1,0 +1,113 @@
+{
+  "id": "20261203T091321Z-sync-diagnostics",
+  "as_of": "2026-12-03T18:13:21+09:00",
+  "status": "partial",
+  "period": "前回16:40 JST以降と未解消分。情報源別の24時間重複起点は既存全件を取得できず未確定。",
+  "document_ids": [
+    "nyfed-20261202-securities-lending-exercise-postponement"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period": "前回以降の差分候補、全期間の網羅は未確認",
+      "status": "入口を取得。個別資料・表の全件確認は未完了。"
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "前回以降の差分候補、全期間の網羅は未確認",
+      "status": "入口を取得。個別資料・表の全件確認は未完了。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "前回以降の差分候補、全期間の網羅は未確認",
+      "status": "入口を取得。個別資料・表の全件確認は未完了。"
+    },
+    {
+      "id": "fed_fomc",
+      "period": "前回以降の差分候補、全期間の網羅は未確認",
+      "status": "入口を取得。個別資料・表の全件確認は未完了。"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "前回以降の差分候補、全期間の網羅は未確認",
+      "status": "入口を取得。個別資料・表の全件確認は未完了。"
+    },
+    {
+      "id": "white_house",
+      "period": "前回以降の差分候補、全期間の網羅は未確認",
+      "status": "入口を取得。個別資料・表の全件確認は未完了。"
+    },
+    {
+      "id": "ofac",
+      "period": "前回以降の差分候補、全期間の網羅は未確認",
+      "status": "入口を取得。個別資料・表の全件確認は未完了。"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "前回以降の差分候補、全期間の網羅は未確認",
+      "status": "入口を取得。個別資料・表の全件確認は未完了。"
+    },
+    {
+      "id": "fec_results",
+      "period": "前回以降の差分候補、全期間の網羅は未確認",
+      "status": "入口を取得。個別資料・表の全件確認は未完了。"
+    },
+    {
+      "id": "cfius",
+      "period": "前回以降の差分候補、全期間の網羅は未確認",
+      "status": "入口を取得。個別資料・表の全件確認は未完了。"
+    }
+  ],
+  "facts": [
+    {
+      "document_id": "nyfed-20261202-securities-lending-exercise-postponement",
+      "url": "https://www.newyorkfed.org/markets/opolicy/operating_policy_261202",
+      "published": "2026-12-02 米東部時刻不明",
+      "retrieved_at": "2026-12-03T16:38:59+09:00",
+      "text": "少額の緊急時証券貸付訓練は12月3日から17日に延期。上限1億2500万ドル。既存記録の再利用。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "証券貸付訓練は担保市場の運用態勢を確認するもので国債の買入れ・売却とは異なる。実際の需給・金利への影響は結果と通常運営を確認して評価する。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "史料付き3ケースの当時の物価・金利・流動性・エネルギー構造との照合未完了。"
+    }
+  ],
+  "scenarios": {
+    "day": "日程と通常の貸付を確認",
+    "week": "証券貸付と担保需給の実績を確認",
+    "month": "訓練結果と資金調達環境を確認",
+    "pairs": "USD/JPY EUR/USD USD/CHF USD/CAD AUD/USD は双方の資料不足のため判断保留"
+  },
+  "invalidations": [
+    "日程の再変更",
+    "実際の結果が予定と異なる",
+    "流動性・金利の反応が仮説と整合しない"
+  ],
+  "missing_sources": [
+    "入札・買戻し・FRB売買の個別結果表",
+    "EIA・FinCEN PDF全ページ・表",
+    "州選挙認証",
+    "既存文書全件の重複照合",
+    "歴史事例・期限到来レビュー"
+  ],
+  "review_after": null,
+  "review_status": "実績と元分析の全件一覧不足のため未評価",
+  "diagnostics": {
+    "database": "直前コミットの同期ジョブは失敗。ログは接続先プーラーでテナントまたはユーザーが見つからないと報告。接続設定・サービス状態の確認が必要。PostgreSQL反映は未確認。",
+    "translation": "日本語成果物ジョブは既存BLS翻訳Markdownと生成内容の不変ファイル競合で停止。該当旧ファイルは変更していない。新規翻訳についても自動生成との整合は未確認。",
+    "github": "前回文書・訳文は保存済み",
+    "morning_digest": "取り込み未確認",
+    "pc_notification": "未確認"
+  },
+  "retry": [
+    "DB接続先の設定とサービス状態を確認し同期を再試行",
+    "既存BLS翻訳の不変競合を調査し履歴を保持した修正方法を検討",
+    "新規翻訳の自動生成との整合確認",
+    "個別表・PDF・州認証",
+    "既存記録全件と期限到来分"
+  ]
+}
