@@ -1,0 +1,27 @@
+{
+  "id": "20261203t064533z",
+  "run_at_jst": "2026-12-03T15:45:33+09:00",
+  "status": "partial",
+  "coverage": "前回15:29:53 JST以降の差分。対象期間の全個別資料の網羅は未確認。",
+  "new_records": [
+    "data/knowledge/jp/mof-20261203-10y-385-noncompetitive-ii.json"
+  ],
+  "findings": [
+    "第385回10年国債第II非価格競争入札の個別結果では応募なし。価格競争入札とは別。"
+  ],
+  "missing": [
+    "日銀12月3日のオペXLSXを再取得できず表未読",
+    "総裁会見PDF全7ページの視覚確認",
+    "既存日本レコード全件との網羅的重複照合",
+    "5年債発行予定の照合と保存",
+    "差分全体の網羅"
+  ],
+  "retry": [
+    "日銀オペ表",
+    "会見PDF",
+    "既存記録全件照合",
+    "5年債発行予定"
+  ],
+  "mac_notification": "実機未確認",
+  "notification_eligible": false
+}
