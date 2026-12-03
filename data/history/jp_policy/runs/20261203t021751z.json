@@ -1,0 +1,35 @@
+{
+  "id": "20261203t021751z",
+  "run_at_jst": "2026-12-03T11:17:51+09:00",
+  "status": "partial",
+  "coverage": "既存記録一覧を取得できず、差分期間を確定できない。暫定72時間のうち一部のみ確認。",
+  "findings": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261201.htm",
+      "published_at": "2026-12-01 時刻不明 JST",
+      "summary": "30年利付国債の12月債は12月8日に入札予定、額面6000億円程度。第92回債のリオープン。予定であり入札結果ではない。",
+      "dedup": "未確認"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
+      "published_at": "2026-11-30 時刻不明 JST",
+      "summary": "日銀は10～12月の長期国債買入れ日程を更新。予定額は目安で実施額ではない。",
+      "dedup": "未確認",
+      "missing": "PDFの全ページ画像の視覚確認未実施"
+    }
+  ],
+  "missing": [
+    "既存JPレコード一覧取得失敗、URL・公表時刻・内容による重複照合未完了",
+    "日銀12月1日・2日オファー／落札結果XLSXの本文・表は未取得",
+    "入札・買戻し、講演・会見・会合の対象期間内の網羅的確認未完了",
+    "再配布権の個別確認未完了",
+    "新規通知対象JSONの保存未実施"
+  ],
+  "retry": [
+    "既存data/knowledge/jp/の一覧取得と重複照合",
+    "日銀の個別XLSXとPDF全ページ再取得",
+    "財務省・日銀の対象期間個別一次資料の確認"
+  ],
+  "mac_notification": "実機未確認",
+  "notification_eligible": false
+}
