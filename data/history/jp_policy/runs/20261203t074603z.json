@@ -1,0 +1,47 @@
+{
+  "id": "20261203t074603z",
+  "run_at_jst": "2026-12-03T16:46:03+09:00",
+  "status": "partial",
+  "coverage": "前回15:45 JST以降の差分を優先し未取得資料も再試行。全件照合は未完了。",
+  "checks": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "入札カレンダーの一覧を取得。第385回の価格競争及び第II非価格競争結果は既存記録。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261203.htm",
+      "result": "5年債発行予定の個別ページの再取得に失敗。前回確認済み内容と重複照合は未完了。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261203a.htm",
+      "result": "第II非価格競争結果の個別ページ再取得は失敗。既存JSONは保持。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261203.xlsx",
+      "result": "オファー・落札結果ファイルの取得失敗。表は未読。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/index.htm",
+      "result": "会見・講演一覧取得、対象期間の個別PDF全ページ読解・視覚確認は未完了。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "result": "金融政策資料一覧取得、対象期間全個別資料の網羅は未確認。"
+    }
+  ],
+  "new_records": [],
+  "missing": [
+    "日銀オペXLSXの全表",
+    "総裁会見PDF全7ページの視覚確認",
+    "5年債発行予定の再取得と全件重複照合",
+    "既存日本レコード一覧と対象資料の網羅確認"
+  ],
+  "retry": [
+    "日銀オペXLSX",
+    "5年債発行予定と第II入札結果の個別ページ",
+    "総裁会見PDF",
+    "既存レコード全件照合"
+  ],
+  "notification_eligible": false,
+  "mac_notification": "実機未確認"
+}
