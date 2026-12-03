@@ -1,0 +1,114 @@
+{
+  "id": "20261203T042016Z-partial",
+  "as_of": "2026-12-03T13:20:16+09:00",
+  "status": "partial",
+  "period": "前回12月3日12:10 JSTからの差分、未解消の欠損は継続確認。資料ごとの保存時刻を起点に24時間重複する厳密な取得期間は未確定。",
+  "document_ids": [
+    "ofac-20261202-iran-designation-redacted",
+    "eia-20261202-weekly-petroleum-summary-nov27"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "一覧取得、全個別資料未確認",
+      "coverage": "差分候補、全期間の網羅は未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "入口取得、結果表未取得",
+      "coverage": "差分候補、全期間の網羅は未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "一覧取得、表データは動的表示のため未取得",
+      "coverage": "差分候補、全期間の網羅は未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "一覧取得、全個別資料未確認",
+      "coverage": "差分候補、全期間の網羅は未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "一覧取得、全個別資料未確認",
+      "coverage": "差分候補、全期間の網羅は未確認"
+    },
+    {
+      "id": "white_house",
+      "status": "一覧取得、全個別資料未確認",
+      "coverage": "差分候補、全期間の網羅は未確認"
+    },
+    {
+      "id": "ofac",
+      "status": "一覧取得、最新12月2日の既存記録を参照",
+      "coverage": "差分候補、全期間の網羅は未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "一覧取得、12月2日週報既存記録を参照",
+      "coverage": "差分候補、全期間の網羅は未確認"
+    },
+    {
+      "id": "fec_results",
+      "status": "一覧取得、全個別資料未確認",
+      "coverage": "差分候補、全期間の網羅は未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "一覧取得、全個別資料未確認",
+      "coverage": "差分候補、全期間の網羅は未確認"
+    }
+  ],
+  "facts": [
+    {
+      "document_id": "ofac-20261202-iran-designation-redacted",
+      "text": "OFAC一覧の最新記事は12月2日付のイラン関連指定。公表時刻は不明。",
+      "url": "https://ofac.treasury.gov/recent-actions/20261202"
+    },
+    {
+      "document_id": "eia-20261202-weekly-petroleum-summary-nov27",
+      "text": "11月27日終了週の米商業原油在庫は4億2220万バレルで前週比330万バレル増、既存記録を参照。",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "実際に石油輸送・決済の制約が生じ代替供給が不足すれば、供給減からエネルギー物価、実質所得、インフレと金融政策・資金需給に波及し得る。制裁公表だけで実際の供給減や市場の方向を断定できない。"
+  ],
+  "historical_comparisons": [
+    {
+      "case": "1973年石油ショック",
+      "status": "史料・当時と現在の初期インフレ、実質金利、流動性、輸出入構造の対照未完了。歴史類似は未検証。"
+    }
+  ],
+  "scenarios": {
+    "day": "制裁の適用と実際の決済・輸送の障害を確認",
+    "week": "在庫、輸出入、代替供給を確認",
+    "month": "インフレ・景気・金利・資金需給を確認",
+    "fx": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは双方の資料不足により判断保留"
+  },
+  "invalidations": [
+    "輸送・決済が維持される",
+    "代替供給が失われた量を相殺する",
+    "物価や実質金利が仮説と整合しない"
+  ],
+  "missing_sources": [
+    "入札・買戻し・NY連銀の個別結果表",
+    "EIA全表とPDF",
+    "FinCEN資料PDF",
+    "州認証",
+    "既存レコード全件と公表日時・ハッシュによる重複照合",
+    "歴史史料対照・期限到来レビュー"
+  ],
+  "review_after": null,
+  "review_status": "過去レビューは元分析・実績の一覧を取得できず未評価",
+  "database_sync": "未確認",
+  "morning_summary": "提供・取り込み未確認",
+  "pc_notification": "未確認",
+  "retry": [
+    "個別結果表",
+    "PDF未取得部分",
+    "過去レビュー",
+    "既存記録全件取得と重複照合"
+  ]
+}
