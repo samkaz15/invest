@@ -1,0 +1,32 @@
+{
+  "id": "ofac-20261202-iran-designation-redacted",
+  "source_url": "https://ofac.treasury.gov/recent-actions/20261202",
+  "title_en": "Iran-related Designation",
+  "title_ja": "OFAC、イラン関連の制裁指定を公表",
+  "published_at": null,
+  "published_date": "2026-12-02",
+  "received_at": "2026-12-03T10:58:37+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "sanctions",
+    "oil"
+  ],
+  "original_text": "Iran-related Designation\n\n12/02/2026\n\nSpecially Designated Nationals List Updates\n\nThe following individual has been added to OFAC's SDN List:\n\n[Personal identifiers omitted.]\n\nUnrelated Administrative List Changes:\n\nNone",
+  "translation_ja": "イラン関連の制裁指定\n\n2026年12月2日\n\n特別指定国民（SDN）リストの更新：個人1名をSDNリストに追加した。個人識別情報は省略。\n\n無関係の事務的なリスト変更：なし。",
+  "facts_ja": [
+    "OFACの12月2日公表資料は個人1名のSDNリスト追加を示す。",
+    "財務省発表へのリンクが掲載されており、既存のUAE銀行支店関連メールと同じ措置に対応する。",
+    "発表時刻は公表ページからは特定できない。"
+  ],
+  "inference_ja": [],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "個人情報をリポジトリに保存しない条件に従い、指定者の氏名・生年月日・旅券などの個人識別情報を原文と訳文から省略。",
+    "関連するFinCEN提案規則PDFは今回取得できず、全ページ未読。"
+  ],
+  "notification_eligible": false,
+  "notification_reason": "既存メール記録で報告済みの同一措置の一次資料確認であり重複通知を避ける。",
+  "related_record": "treasury-mail-20261202-ubl-uae-iran-sanctions",
+  "database_sync": "未確認"
+}
