@@ -1,0 +1,112 @@
+{
+  "id": "20261203T074008Z-nyfed",
+  "as_of": "2026-12-03T16:40:08+09:00",
+  "status": "partial",
+  "period": "前回15:46 JST以降の差分及び以前の未処理分。全既存文書の公表時刻を取得できず、24時間重複の厳密な開始点未確定。",
+  "document_ids": [
+    "nyfed-20261202-securities-lending-exercise-postponement"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period": "前回以降を優先。過去の欠損期間の網羅未確認",
+      "status": "入口取得、個別資料・表の網羅は未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "前回以降を優先。過去の欠損期間の網羅未確認",
+      "status": "入口取得、個別資料・表の網羅は未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "前回以降を優先。過去の欠損期間の網羅未確認",
+      "status": "入口取得、個別資料・表の網羅は未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "period": "前回以降を優先。過去の欠損期間の網羅未確認",
+      "status": "入口取得、個別資料・表の網羅は未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "前回以降を優先。過去の欠損期間の網羅未確認",
+      "status": "入口と12月2日の証券貸付訓練延期の個別本文を取得"
+    },
+    {
+      "id": "white_house",
+      "period": "前回以降を優先。過去の欠損期間の網羅未確認",
+      "status": "入口取得、個別資料・表の網羅は未確認"
+    },
+    {
+      "id": "ofac",
+      "period": "前回以降を優先。過去の欠損期間の網羅未確認",
+      "status": "入口取得、個別資料・表の網羅は未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "前回以降を優先。過去の欠損期間の網羅未確認",
+      "status": "入口取得、個別資料・表の網羅は未確認"
+    },
+    {
+      "id": "fec_results",
+      "period": "前回以降を優先。過去の欠損期間の網羅未確認",
+      "status": "入口取得、個別資料・表の網羅は未確認"
+    },
+    {
+      "id": "cfius",
+      "period": "前回以降を優先。過去の欠損期間の網羅未確認",
+      "status": "入口取得、個別資料・表の網羅は未確認"
+    }
+  ],
+  "facts": [
+    {
+      "document_id": "nyfed-20261202-securities-lending-exercise-postponement",
+      "url": "https://www.newyorkfed.org/markets/opolicy/operating_policy_261202",
+      "published": "2026年12月2日、米東部時刻不明",
+      "retrieved_at": "2026-12-03T16:38:59+09:00",
+      "text": "NY連銀は12月3日の緊急時対応用少額証券貸付訓練を12月17日に延期。上限1億2500万ドル。通常オペに追加、結果は実施後公表。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "訓練は証券貸付インフラの実施態勢を試すもので、FRBの国債購入・売却や財務省の買戻しではない。特定銘柄の需給への実際の影響は結果公表後も他要因と区別する必要がある。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "史料付き3初期ケースと当時のインフレ・金利・流動性・エネルギー構造の照合未完了。"
+    }
+  ],
+  "scenarios": {
+    "day": "延期と既存定例貸付を区別",
+    "week": "通常の貸付結果と担保需給を確認",
+    "month": "訓練結果と資金調達状況を確認",
+    "fx": "USD/JPY EUR/USD USD/CHF USD/CAD AUD/USDは双方の根拠不足で方向判断保留"
+  },
+  "invalidations": [
+    "実施予定が再変更される",
+    "実際の貸付結果が発表上限と異なる",
+    "金利・流動性が仮説と不整合"
+  ],
+  "missing_sources": [
+    "10情報源全ての個別資料・表の網羅",
+    "米国債入札・買戻し・FRB購入売却の個別結果",
+    "EIA PDF全ページの翻訳・視覚確認",
+    "FinCEN PDFと州選挙認証",
+    "US知識既存全件との重複照合",
+    "履歴比較・期限到来レビュー"
+  ],
+  "review_after": null,
+  "review_status": "過去分析一覧・実績不足で未評価",
+  "github_document_commit": "7331df97a4bc5f61469939576209f8d850d91d87",
+  "github_translation_commit": "3e9e96d96c57e46a4a6a69d147012136e7641f7b",
+  "database_sync": "該当コミットのUS knowledge database sync run 398はfailure。PostgreSQLへの反映は確認できず、失敗原因のログ未取得。",
+  "artifact_render": "US mail Japanese artifacts run 272はValidate and render Japanese textでfailure。原因ログ未取得。手動翻訳ファイルのGitHub保存は成功したが自動生成要件との一致は未確認。",
+  "morning_summary": "取り込み未確認",
+  "pc_notification": "未確認",
+  "retry": [
+    "失敗したDB同期と日本語成果物生成の原因調査・再試行",
+    "残り10情報源の個別資料・PDF",
+    "重複照合",
+    "期限到来レビュー"
+  ]
+}
