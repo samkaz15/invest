@@ -1,0 +1,21 @@
+{
+  "id": "mof-20261203-jgb10-385-auction-offer",
+  "title_ja": "10年利付国債第385回の入札発行通知",
+  "summary_ja": "財務省は10年国債第385回の入札を通知し、発行予定額を約2兆6000億円としました。",
+  "notification_eligible": true,
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261203.htm",
+  "published_at": null,
+  "published_date": "2026-12-03",
+  "published_time_note": "公表時刻不明（JST）",
+  "retrieved_at": "2026-12-04T05:32:37+09:00",
+  "facts_ja": [
+    "財務省は10年国債第385回の入札実施を通知。表面利率は年2.8％、発行予定額は約2兆6000億円。発行日は12月4日、償還期限は2036年9月20日。",
+    "これは入札実施通知であり、既存の入札結果文書とは別の公表資料。"
+  ],
+  "inference_ja": "発行予定は国債の供給を把握する材料となるが、金利やドル円への影響は需要や織り込みに左右される。",
+  "content_scope": "公式HTMLの要約。原文全文の複製なし。",
+  "missing_parts": [
+    "公表時刻不明。既存レコードとのURL・内容の全件照合は未完。添付資料の有無は未確認。"
+  ],
+  "rights": "財務省の利用規約ページは取得失敗。全文再配布はせず要約と公式URLのみ記録。"
+}
