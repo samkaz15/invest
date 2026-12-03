@@ -1,0 +1,39 @@
+{
+  "as_of": "2026-12-03T20:54:24+09:00",
+  "status": "partial",
+  "coverage_period_jst": "2026-12-03T19:40:11+09:00〜2026-12-03T20:54:24+09:00",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "status": "一覧確認、12月3日分XLSXを再取得できず"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/index.htm",
+      "status": "一覧確認、対象期間の個別資料を網羅確認していない"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+      "status": "一覧確認、対象期間の個別資料を網羅確認していない"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "一覧確認、個別結果の新規差分を網羅確認していない"
+    }
+  ],
+  "existing_records": [
+    "mof-20261203-10y-385-auction-result",
+    "mof-20261203-10y-385-noncompetitive-ii",
+    "mof-20261203-5y-december-issue-plan"
+  ],
+  "new_records": [],
+  "missing_parts": [
+    "日銀12月3日オペXLSXを再試行したが取得できず表の内容は未確認。https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261203.xlsx",
+    "対象期間の全資料と既存レコード本文の照合、修正有無の確認は未完了",
+    "Mac実機通知の成功は未確認"
+  ],
+  "note": "取得失敗は新着なしを意味しない。時刻のある新規一次資料の保存は今回なし。",
+  "retry": [
+    "日銀オペXLSXの取得と表読解",
+    "日銀・財務省の資料全体と既存内容の差分確認"
+  ]
+}
