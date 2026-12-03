@@ -1,0 +1,21 @@
+{
+  "id": "mof-20261203-10y-385-noncompetitive-ii",
+  "title_ja": "10年国債第385回の第Ⅱ非価格競争入札結果",
+  "summary_ja": "財務省によると、10年国債第385回の第Ⅱ非価格競争入札に応募はありませんでした。",
+  "notification_eligible": true,
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261203a.htm",
+  "published_at": null,
+  "published_date": "2026-12-03",
+  "published_time_note": "公表時刻不明（日本時間）",
+  "retrieved_at": "2026-12-03T15:45:33+09:00",
+  "facts_ja": [
+    "財務省は12月3日の10年利付国債第385回の第Ⅱ非価格競争入札について、応募がなかったと公表した。",
+    "同日の価格競争入札や第Ⅰ非価格競争入札とは別の結果である。"
+  ],
+  "inference_ja": "第Ⅱ非価格競争入札で追加発行の応募がないことはこの枠の需給を示すが、他の入札や流通市場全体の需要・価格方向を単独では示さない。",
+  "missing_parts": [
+    "既存レコードの一覧が取得できずURL・時刻・内容による網羅的重複照合は未完了。URLのコード検索では一致なし。"
+  ],
+  "rights": "全文再配布権未確認につき要約と公式URLのみを記録。",
+  "related_document": "mof-20261203-10y-385-auction-result"
+}
