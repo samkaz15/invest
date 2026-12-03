@@ -1,0 +1,36 @@
+{
+  "id": "20261203t084859z",
+  "run_at_jst": "2026-12-03T17:48:59+09:00",
+  "status": "partial",
+  "coverage": "前回16:46 JST以降の差分と以前の未処理分を確認、全個別資料と既存記録の網羅は未確認。",
+  "new_records": [
+    "data/knowledge/jp/mof-20261203-5y-december-issue-plan.json"
+  ],
+  "checks": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261203.htm",
+      "result": "前回再取得に失敗した5年国債発行予定の本文・表を入札カレンダー経由で取得。通知対象JSONを保存。予定と入札結果を区別。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261203.xlsx",
+      "result": "再取得失敗。表は未読。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf",
+      "result": "総裁会見PDF全7ページの視覚確認と既存文書照合は未完了。"
+    }
+  ],
+  "missing": [
+    "既存記録一覧が取得できず完全な重複照合不可。5年債の公式URLのコード検索は一致なし。",
+    "日銀オペXLSXの全表",
+    "総裁会見PDF全7ページの視覚確認",
+    "講演・会見・決定会合・国債関連発表の全件網羅"
+  ],
+  "retry": [
+    "既存記録一覧とのURL・日時・内容照合",
+    "日銀オペXLSX",
+    "総裁会見PDF未確認ページ"
+  ],
+  "mac_notification": "実機未確認",
+  "notification_eligible": false
+}
