@@ -1,0 +1,72 @@
+{
+  "id": "treasury-eftc-faq-20261205-partial",
+  "source_url": "https://home.treasury.gov/system/files/136/Treasury-ED%20EFTC%20FAQ.pdf",
+  "title_en": "Fact Sheet: President Trump Delivers Affordable School Choice Options Through Education Freedom Tax Credit",
+  "title_ja": "教育の自由税額控除のファクトシート（部分訳）",
+  "published_at": null,
+  "received_at": "2026-12-05T06:02:29+09:00",
+  "retrieved_at": "2026-12-05T06:03:55+09:00",
+  "topics": [
+    "other_us"
+  ],
+  "inference_ja": [],
+  "notification_eligible": false,
+  "supersedes": null,
+  "original_text": "Beginning January 1, 2027, the new federal tax credit provides up to $1,700 per individual (up to $3,400 for married couples filing jointly) for qualified cash contributions to a Scholarship Granting Organization (SGO).",
+  "translation_ja": "2027年1月1日から、新たな連邦税額控除は、奨学金支給団体（SGO）への適格な現金寄付について、個人当たり最大1,700ドル、夫婦合算申告では最大3,400ドルを提供する。",
+  "facts_ja": [
+    "財務省のPDFは5ページ。2027年からの適格寄付に対する控除上限を記載。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "5ページのPDFの検索サービス抽出本文を確認したが、記録済み原文・訳文は1ページの1文のみ。1ページの残りと2〜5ページ、脚注、視覚確認は未完。",
+    "PDFバイナリを取得していないためSHA256、埋込情報・再配布と個人情報の安全確認は未完。原本は未保存。"
+  ],
+  "pdf": {
+    "sha256": null,
+    "page_count": 5,
+    "ocr_used": false,
+    "pages": [
+      {
+        "page": 1,
+        "original_text": "Beginning January 1, 2027, the new federal tax credit provides up to $1,700 per individual (up to $3,400 for married couples filing jointly) for qualified cash contributions to a Scholarship Granting Organization (SGO).",
+        "translation_ja": "2027年1月1日から、新たな連邦税額控除は、奨学金支給団体（SGO）への適格な現金寄付について、個人当たり最大1,700ドル、夫婦合算申告では最大3,400ドルを提供する。",
+        "extraction_status": "partial",
+        "translation_status": "partial"
+      },
+      {
+        "page": 2,
+        "original_text": "",
+        "translation_ja": "",
+        "extraction_status": "not_recorded",
+        "translation_status": "pending"
+      },
+      {
+        "page": 3,
+        "original_text": "",
+        "translation_ja": "",
+        "extraction_status": "not_recorded",
+        "translation_status": "pending"
+      },
+      {
+        "page": 4,
+        "original_text": "",
+        "translation_ja": "",
+        "extraction_status": "not_recorded",
+        "translation_status": "pending"
+      },
+      {
+        "page": 5,
+        "original_text": "",
+        "translation_ja": "",
+        "extraction_status": "not_recorded",
+        "translation_status": "pending"
+      }
+    ],
+    "visual_review_complete": false,
+    "privacy_review_complete": false,
+    "original_saved": false,
+    "original_not_saved_reason": "バイナリ・埋込情報・再配布条件の確認が未完"
+  }
+}
