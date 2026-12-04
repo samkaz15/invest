@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-12-04T14:29:44+09:00",
+  "document_ids": [
+    "eia-wpsr-summary-20261202-nov27"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "10情報源の24時間重複期間の個別資料を網羅していない",
+    "財務省入札・買戻しの動的結果表未取得",
+    "EIA概要表8ページの全訳・視覚確認未完",
+    "歴史ケースおよび事後レビュー対象は今回未確認"
+  ],
+  "facts": [
+    "EIAによると11月27日週の商業原油在庫は前週比330万バレル増の4億2220万バレル。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：在庫は需給の一側面を示す。供給・需要の変化がエネルギー価格と物価に伝わり、政策金利や実質金利期待へ波及する可能性があるが、単一週では方向を確定できない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "在庫増加が需要鈍化を反映する場合と一時的な供給増の場合で価格反応は異なる。",
+    "weeks": "生産・輸入・製品供給の継続を確認。",
+    "months": "物価・金融政策の反応と相手国側のデータが不足し各通貨ペアの方向は保留。"
+  },
+  "invalidations": [
+    "在庫増が一時要因で反転、または供給障害等が優勢となること。"
+  ],
+  "review_after": null,
+  "review_status": "未確認",
+  "database": "対象コミットの同期は確認時キュー待ち、PostgreSQL反映未確認。前回別コミットはDB接続失敗。",
+  "pc_notification": "実機未確認"
+}
