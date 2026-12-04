@@ -1,0 +1,48 @@
+{
+  "id": "eia-wpsr-overview-20261202-excerpt",
+  "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/download/overview.pdf",
+  "title_en": "Weekly Petroleum Status Report Data Overview",
+  "title_ja": "EIA週間石油供給概要表（11月27日週、一部）",
+  "published_at": null,
+  "published_date": "2026-12-02",
+  "published_time_note": "米国12月2日公表。公表時刻不明。",
+  "received_at": "2026-12-04T17:43:23+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "oil"
+  ],
+  "original_text": "Table 1. U.S. Petroleum Balance Sheet, Week Ending 11/27/2026\nCommercial (Excluding SPR): Current Week 422.2; Week Ago 418.9; Difference 3.3 (Million Barrels).",
+  "translation_ja": "表1 米国石油需給表（2026年11月27日までの週）。商業原油在庫（戦略石油備蓄を除く、単位：百万バレル）は当週422.2、前週418.9、前週差3.3。",
+  "facts_ja": [
+    "商業原油在庫は前週比330万バレル増の4億2220万バレル。"
+  ],
+  "inference_ja": [
+    "在庫と需給の変化は物価や金利期待に影響し得るが価格や為替の方向は断定できない。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "1ページ目の大半と脚注は未翻訳、2〜8ページは原文・訳の保存と視覚確認が未完。原本バイナリは未取得で安全性・再配布確認未完。",
+    "既存検索は一致なしだが検索インデックス遅延による重複可能性が残る。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米商業原油在庫は11月27日週に330万バレル増え、4億2220万バレルとなる。",
+  "pdf": {
+    "sha256": null,
+    "page_count": 8,
+    "ocr_used": false,
+    "visual_review_complete": false,
+    "privacy_review_complete": false,
+    "pages": [
+      {
+        "page": 1,
+        "original_text": "Table 1. U.S. Petroleum Balance Sheet, Week Ending 11/27/2026\nCommercial (Excluding SPR): Current Week 422.2; Week Ago 418.9; Difference 3.3 (Million Barrels).",
+        "extraction_status": "partial",
+        "translation_ja": "表1 米国石油需給表（2026年11月27日までの週）。商業原油在庫（戦略石油備蓄を除く、単位：百万バレル）は当週422.2、前週418.9、前週差3.3。",
+        "translation_status": "partial"
+      }
+    ],
+    "original_saved": false,
+    "original_storage_reason": "バイナリの取得・安全確認未完"
+  }
+}
