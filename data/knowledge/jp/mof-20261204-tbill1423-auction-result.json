@@ -1,0 +1,24 @@
+{
+  "published_at": null,
+  "published_date_jst": "2026-12-04",
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-04T13:15:48+09:00",
+  "notification_eligible": true,
+  "rights_status": "財務省利用案内を参照し、全文複製せず要約とURLを記録。https://www.mof.go.jp/about_mof/notice/index.html",
+  "content_scope": "本文・表の要約",
+  "id": "mof-20261204-tbill1423-auction-result",
+  "title_ja": "国庫短期証券第1423回の入札結果",
+  "summary_ja": "財務省は国庫短期証券第1423回の入札結果を公表し、価格競争入札の平均利回りは1.3524％でした。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261204.htm",
+  "document_type": "国庫短期証券入札結果",
+  "facts_ja": [
+    "価格競争入札の応募額は8兆3215億円、募入決定額は2兆4445億円。募入最高利回りは1.3925％、平均利回りは1.3524％。",
+    "第Ⅰ非価格競争入札の募入決定額は6555億円。発行日2026年12月7日、償還期限2027年3月15日。入札決定であり、決済完了は未確認。"
+  ],
+  "inference_ja": [
+    "短期国債の需給と名目短期金利を判断する材料となるが、他の要因を含む金やドル円の方向は断定できない。"
+  ],
+  "missing_parts": [
+    "公表時刻および発行・払込の完了は未確認。"
+  ]
+}
