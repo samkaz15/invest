@@ -1,0 +1,24 @@
+{
+  "published_at": null,
+  "published_date_jst": "2026-12-04",
+  "published_time_note": "公式掲載時刻不明。",
+  "retrieved_at": "2026-12-04T10:54:37+09:00",
+  "notification_eligible": true,
+  "rights_status": "全文複製せず要約。財務省利用案内 https://www.mof.go.jp/about_mof/notice/index.html",
+  "content_scope": "本文・表の要約",
+  "id": "mof-20261204-tbill1423-auction-offer",
+  "title_ja": "国庫短期証券第1423回の入札実施を通知",
+  "summary_ja": "財務省は第1423回国庫短期証券の入札を通知し、発行予定額を約3兆1000億円としました。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261204.htm",
+  "document_type": "入札実施通知",
+  "facts_ja": [
+    "発行予定額は額面約3兆1000億円。発行日は12月7日、償還期限は2027年3月15日。",
+    "応募締切は12月4日11時30分。価格競争入札はコンベンショナル方式。入札結果ではない。"
+  ],
+  "inference_ja": [
+    "発行と償還、投資家需要の組み合わせが短期国債需給に影響し得るが金利やドル円の方向は断定できない。"
+  ],
+  "missing_parts": [
+    "公表時刻不明。入札結果未確認。"
+  ]
+}
