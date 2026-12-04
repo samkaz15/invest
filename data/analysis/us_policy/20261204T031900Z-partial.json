@@ -1,0 +1,46 @@
+{
+  "as_of": "2026-12-04T12:19:00+09:00",
+  "document_ids": [
+    "treasury-sb0703-20261203-bessent-katayama"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "10情報源の個別原文・表・24時間重複照合は未完",
+    "過去3史料および事後レビュー対象未確認",
+    "EIA 8ページの完全翻訳・視覚確認は未完",
+    "TreasuryDirect動的結果表未取得"
+  ],
+  "facts": [
+    "前回の米財務省発表はGitHub保存済み。",
+    "当該JSONのDB同期は接続先に該当テナント・ユーザーがないエラーで失敗。",
+    "日本語成果物ワークフローは既存翻訳ファイルのimmutable conflictで失敗。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "為替の相対的方向は両国の金融政策と金利等の資料不足により保留。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "日米当局の続報により政策期待が変化すれば相場に影響し得る。方向は保留。",
+    "weeks": "日米の金利と景気の比較を要する。",
+    "months": "中期の資金需給や政策経路が不明で判断保留。"
+  },
+  "invalidations": [
+    "当局の続報と市場・金利データにより仮説を再検証する。"
+  ],
+  "review_after": null,
+  "review_status": "資料不足により未評価",
+  "database": "GitHub Actions DB同期失敗、PostgreSQL未反映の可能性。",
+  "pc_notification": "実機未確認"
+}
