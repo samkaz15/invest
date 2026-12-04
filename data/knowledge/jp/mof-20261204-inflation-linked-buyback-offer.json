@@ -1,0 +1,24 @@
+{
+  "published_at": null,
+  "published_date_jst": "2026-12-04",
+  "published_time_note": "公式掲載時刻不明。",
+  "retrieved_at": "2026-12-04T10:54:37+09:00",
+  "notification_eligible": true,
+  "rights_status": "全文複製せず要約。財務省利用案内 https://www.mof.go.jp/about_mof/notice/index.html",
+  "content_scope": "本文・表の要約",
+  "id": "mof-20261204-inflation-linked-buyback-offer",
+  "title_ja": "財務省、物価連動国債の買入消却入札を通知",
+  "summary_ja": "財務省は物価連動国債の買入消却入札を通知し、買入予定額を約150億円としました。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/syokyaku/offer419.htm",
+  "document_type": "買入消却入札の実施通知",
+  "facts_ja": [
+    "買入予定総額は額面約150億円、対象は発行済み10年物価連動国債第22回から第30回。",
+    "買入日は12月7日、応募締切は12月4日11時30分。買入決定の方法はコンベンショナル方式。実際の買入結果ではない。"
+  ],
+  "inference_ja": [
+    "実施された買入れは対象債の市場供給に影響し得るが、実質金利や金・ドル円の方向は確定できない。"
+  ],
+  "missing_parts": [
+    "公表時刻不明。入札結果と決済の成立は未確認。"
+  ]
+}
