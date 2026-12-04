@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-12-04T13:05:55+09:00",
+  "document_ids": [
+    "treasury-sb0703-20261203-bessent-katayama"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "各情報源の24時間重複期間における個別資料と表の網羅的照合は未完",
+    "TreasuryDirectの動的な入札・買戻し結果表を取得できず",
+    "EIAの前回取得した8ページ表の全訳および視覚確認は未完。概要テキストへの今回直接アクセスは失敗",
+    "歴史3件とreview_after対象未確認"
+  ],
+  "facts": [
+    "米財務省によれば日米財務当局者が円見通しと為替市場を協議した。公表は米国12月3日、時刻不明。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：当局の追加発言や金融政策見通しが日米の金利差期待・為替に影響する可能性がある。協議だけでは介入や方向は判断できない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "追加発表が市場期待を変える可能性、方向は保留。",
+    "weeks": "日米金利・景気の比較資料不足で保留。",
+    "months": "持続的政策差・資金需給の資料不足で保留。"
+  },
+  "invalidations": [
+    "両当局の追加声明、実際の政策と金利差"
+  ],
+  "review_after": null,
+  "review_status": "未確認",
+  "db_status": "前回記録の対象コミットのDB同期は失敗。今回新規知見なし、DBの現在の実反映は未確認",
+  "pc_notification": "実機未確認"
+}
