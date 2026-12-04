@@ -1,0 +1,46 @@
+{
+  "as_of": "2026-12-04T17:00:55+09:00",
+  "document_ids": [
+    "treasury-sb0703-20261203-bessent-katayama",
+    "eia-wpsr-summary-20261202-nov27"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "各公的入口の取得のみでは24時間重複期間の個別原文・表を網羅していない",
+    "TreasuryDirectの入札と買戻し動的結果表未取得",
+    "EIA概要表PDFを再取得できず8ページの全訳・視覚確認未完",
+    "歴史3ケースおよびreview_after到来分を今回未確認"
+  ],
+  "facts": [
+    "米財務省の日米財務当局者会談概要は再取得済みで既存レコードあり。",
+    "前回EIA記録のDB同期は失敗。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "原油需給の変化はエネルギー物価や金融政策期待に影響し得るが、単独で為替・金の方向を決定できない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "原油需給や為替当局の追加情報を確認。",
+    "weeks": "日米など各国の相対金利・景気資料を待つ。",
+    "months": "双方の政策・資金需給の資料不足のため各通貨ペアを保留。"
+  },
+  "invalidations": [
+    "需給・政策期待が新たな資料で覆る場合は見直し。"
+  ],
+  "review_after": null,
+  "review_status": "未確認",
+  "database": "前回の対象コミットで同期失敗。現在のPostgreSQL実反映未確認。",
+  "pc_notification": "実機未確認"
+}
