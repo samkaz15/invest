@@ -1,0 +1,29 @@
+{
+  "id": "treasury-sb0703-20261203-bessent-katayama",
+  "source_url": "https://home.treasury.gov/news/press-releases/sb0703/",
+  "title_en": "READOUT: Secretary of the Treasury Scott Bessent’s Call with Japanese Minister of Finance Satsuki Katayama",
+  "title_ja": "米財務長官と日本財務相の協議に関する米財務省発表",
+  "published_at": null,
+  "published_date": "2026-12-03",
+  "published_time_note": "米国公表日。公表時刻およびJSTの日付は不明。",
+  "received_at": "2026-12-04T11:37:01+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "other_us"
+  ],
+  "original_text": "WASHINGTON – Today, Secretary of the Treasury Scott Bessent met virtually with the Japanese Minister of Finance Satsuki Katayama. The Secretary reaffirmed his strong confidence in the U.S.-Japan alliance and emphasized the importance of advancing shared economic and national security interests in the region.\nHe welcomed Japan’s continued engagement on supply chain resilience and critical minerals, and discussed the opportunities presented by Super Intelligence. Noting the importance of sound economic fundamentals, Secretary Bessent and Minister Katayama also discussed Japan’s yen outlook and developments in currency markets.",
+  "translation_ja": "ワシントン発。本日、スコット・ベッセント財務長官は片山さつき日本財務大臣とオンラインで会談した。長官は日米同盟への強い信頼を改めて表明し、域内における共通の経済および国家安全保障上の利益を前進させる重要性を強調した。\n長官は、サプライチェーンの強靱性と重要鉱物に関する日本の継続的な取り組みを歓迎し、スーパーインテリジェンスがもたらす機会について協議した。健全な経済の基礎条件の重要性に言及し、ベッセント長官と片山大臣は円の見通しと為替市場の動向についても協議した。",
+  "facts_ja": [
+    "米財務省は日米財務当局者が円の見通しと為替市場の動向を協議したと発表した。具体的な為替介入や合意は記載されていない。"
+  ],
+  "inference_ja": [
+    "為替政策に対する市場の期待に影響する可能性はあるが、この発表だけでは為替方向や介入を判断できない。"
+  ],
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "正確な公表時刻不明。電話会談の全文や日本側の説明は未取得。既存文書の検索インデックス遅延による重複可能性を完全には排除できない。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米財務長官と日本の財務相が遠隔で協議し、円の見通しや為替市場の動向を話し合った。"
+}
