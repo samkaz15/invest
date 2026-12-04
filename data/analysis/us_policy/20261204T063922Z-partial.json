@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-12-04T15:39:22+09:00",
+  "document_ids": [
+    "eia-wpsr-summary-20261202-nov27"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "各情報源の入口は再確認、24時間重複範囲の個別資料・表は網羅できず",
+    "入札と買戻しの動的結果表未取得",
+    "EIA 8ページ表の全訳と視覚確認未完",
+    "史料3件と到来した事後レビュー対象の確認未完"
+  ],
+  "facts": [
+    "EIA概要のGitHub保存コミットに対するDB同期は接続先のテナントまたはユーザーが見つからず失敗。",
+    "同コミットの成果物生成は既存翻訳との不変性競合で失敗。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "在庫変化が供給・需要を通じてエネルギー価格や物価、実質金利期待に作用する可能性はあるが、個別価格の方向は断定できない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "在庫増が供給要因か需要要因かは追加データ待ち。",
+    "weeks": "需給統計の継続を確認。",
+    "months": "各通貨ペアは双方の金利・景気資料不足により保留。"
+  },
+  "invalidations": [
+    "需給変化の反転または別の政策ショック。"
+  ],
+  "review_after": null,
+  "review_status": "今回未確認",
+  "db_status": "対象コミットの同期失敗。反映未確認",
+  "pc_notification": "実機未確認"
+}
