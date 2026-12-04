@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-12-04T15:00:13+09:00",
+  "document_ids": [
+    "eia-wpsr-summary-20261202-nov27",
+    "treasury-sb0703-20261203-bessent-katayama"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "10情報源の個別文書・表を24時間重ねて網羅照合していない",
+    "財務省入札・買戻し動的結果表未取得",
+    "EIA 8ページ表PDFは今回直接取得に失敗、全訳・視覚確認未完",
+    "歴史3ケースと事後レビュー対象未確認"
+  ],
+  "facts": [
+    "前回のEIA概要のGitHubコミットに対するDB同期と日本語成果物生成が失敗。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "原油在庫変化は需給と物価、金利期待に影響し得るが、単独で金・ドル円の方向を決定できない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "原油需給の追加情報次第。",
+    "weeks": "輸入・生産・製品供給が継続するか確認。",
+    "months": "相手国を含む政策・金利資料不足のため通貨ペアは保留。"
+  },
+  "invalidations": [
+    "在庫の増加が反転する場合や供給障害が優勢になる場合は見直す。"
+  ],
+  "review_after": null,
+  "db_status": "対象コミットのDB同期は失敗、PostgreSQL反映未確認",
+  "pc_status": "実機未確認"
+}
