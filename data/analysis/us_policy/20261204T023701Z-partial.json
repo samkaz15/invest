@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-12-04T11:37:01+09:00",
+  "document_ids": [
+    "treasury-sb0703-20261203-bessent-katayama"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "10情報源の入口は確認したが24時間重複の全個別資料・表の網羅的確認は未完",
+    "国債入札・買戻しの動的結果表は取得できず",
+    "EIA 8ページ表の完全翻訳・視覚確認は未完",
+    "FEC州認証の個別資料とCFIUS個別公表未確認",
+    "履歴3ケースを今回未読、事後レビュー対象も未確認"
+  ],
+  "facts": [
+    "米財務省が12月3日付で日米財務当局者による円見通しと為替市場動向の協議を公表。時刻不明。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：為替政策への市場期待を介する可能性はあるが具体的な行動・金利・為替方向は確認できない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "日米当局の追加説明が政策期待に影響する場合がある。方向は保留。",
+    "weeks": "両国の金利・景気と実際の政策を確認するまで保留。",
+    "months": "持続的な通貨方向は両国の金融政策・資金需給に依存し判断保留。"
+  },
+  "invalidations": [
+    "両当局の追加発表や実施された措置が今回の解釈と異なる場合は見直す。"
+  ],
+  "review_after": null,
+  "review_status": "事後レビュー未実施：対象とデータを未確認",
+  "db_status": "当該コミットのUS knowledge database sync実行中。PostgreSQL反映未確認",
+  "pc_notification": "実機未確認"
+}
