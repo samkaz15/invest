@@ -1,0 +1,23 @@
+{
+  "id": "mof-20261203-us-japan-finance-ministers-meeting",
+  "title_ja": "日米財務相が為替を含む市場動向で連携確認",
+  "summary_ja": "財務省によると、日米財務相は為替を含む市場動向を高い警戒感を持って注視し、連携を続けることで一致しました。",
+  "source_url": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261203171208.html",
+  "published_at": null,
+  "published_time_note": "公表日時は未記載。会談日時と混同しない。",
+  "retrieved_at": "2026-12-04T16:30:58+09:00",
+  "notification_eligible": true,
+  "document_type": "財務省による会談概要",
+  "rights_status": "財務省利用案内を参照し、全文複製せず要約と公式URLを記録。https://www.mof.go.jp/about_mof/notice/index.html",
+  "content_scope": "本文の要約",
+  "facts_ja": [
+    "財務省によると、日米財務相は12月3日23時JSTからオンライン会談し、為替を含む市場動向につき8月の協調介入時の声明に沿って、高い警戒感をもって連携を続けることで一致した。",
+    "AIの進展に伴う金融部門のサイバーセキュリティなども意見交換し、両国協力の強化を再確認した。今回の介入実施を発表したものではない。"
+  ],
+  "inference_ja": [
+    "政策対応への市場の期待に影響する可能性はあるが、実施措置と日米金利差次第であり、ドル円や金の方向は断定できない。"
+  ],
+  "missing_parts": [
+    "公式公表時刻不明。会談の逐語記録は未取得。"
+  ]
+}
