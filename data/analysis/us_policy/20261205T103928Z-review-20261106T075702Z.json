@@ -1,0 +1,13 @@
+{
+  "id": "20261205T103928Z-review-20261106T075702Z",
+  "reviewed_analysis_id": "20261106T075702Z-1e79b5a5",
+  "original_as_of": "2026-11-06T07:57:02Z",
+  "original_review_after": "2026-11-13T07:57:02Z",
+  "reviewed_at": "2026-12-05T10:39:28Z",
+  "status": "unassessed",
+  "reason": "当初シナリオに対応する設備投資、エネルギー供給障害、入札需要、実質金利、信用スプレッドの発表後時系列を今回取得しておらず、成否を判定できない。",
+  "next_steps": [
+    "出典と時刻を備えた当初as_of以後の時系列を取得し、元の分析を変更せず追記する"
+  ],
+  "prediction_accuracy_claim": null
+}
