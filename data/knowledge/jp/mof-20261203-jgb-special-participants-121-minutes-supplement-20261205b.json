@@ -1,0 +1,26 @@
+{
+  "id": "mof-20261203-jgb-special-participants-121-minutes-supplement-20261205b",
+  "supersedes": "mof-20261203-jgb-special-participants-121-minutes-supplement-20261205",
+  "title_ja": "物価連動国債の買入消却について参加者が提案",
+  "summary_ja": "国債市場特別参加者会合で、物価連動債の買入消却を毎月200億円に増やす参加者の提案が示されました。",
+  "source_url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261126.html",
+  "published_at": null,
+  "published_date": "2026-12-03",
+  "published_time_note": "財務省新着一覧掲載日、時刻不明。会合は11月26日。",
+  "retrieved_at": "2026-12-05T17:34:34+09:00",
+  "notification_eligible": true,
+  "facts_ja": [
+    "会合参加者の一人は物価連動債の市場機能改善策として、第II非価格競争入札の再開と合わせ、買入消却を毎月1回200億円とする案を提案した。",
+    "物価連動債の主幹事方式を巡っては、販売網を通じた需要拡大を期待する意見と、コストや事務負担を懸念する反対意見が示された。",
+    "いずれも参加者の意見・提案であり、財務省による採用や取引実施の決定を示すものではない。"
+  ],
+  "inference_ja": [
+    "将来の買入消却や発行方式が実際に変われば物価連動債の流動性や需給に影響し得るが、これらの提案だけで名目・実質金利や金・為替の方向を判断できない。"
+  ],
+  "missing_parts": [
+    "今回確認したのは本文193〜207行付近。ほかの本文の未確認箇所や関連PDF・図表は未取得。公表時刻不明。",
+    "旧記録は超長期債、流動性供給入札等の要約を保持。別文書『議事の要点』にも一部共通内容があり、内容全体の重複照合は未完。"
+  ],
+  "content_scope": "partial_summary",
+  "rights_note": "再配布権の確認が完了していないため、要約と公式URLのみ記録。"
+}
