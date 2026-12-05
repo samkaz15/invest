@@ -1,0 +1,23 @@
+{
+  "id": "mof-20261204-finance-minister-press-conference-budget-retail",
+  "title_ja": "財務相が予算編成方針と個人向け国債に言及",
+  "summary_ja": "片山財務相は2027年度予算編成の基本方針と個人向け国債の商品性見直しについて述べた。",
+  "source_url": "https://www.mof.go.jp/public_relations/conference/my20261204.html",
+  "published_at": null,
+  "published_date": "2026-12-04",
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-05T14:42:01+09:00",
+  "facts_ja": [
+    "財務相は2027年度予算編成の基本方針が同日の閣議で決定されたと説明し、強い経済と財政の持続可能性の両立を掲げた。",
+    "個人向け国債の商品性見直しの方向について、多様な資金形成ニーズや購入者層の拡大への期待を表明した。"
+  ],
+  "inference_ja": [
+    "予算編成や個人向け国債の商品設計の具体化は国債の将来の供給・需要に影響する可能性があるが、この会見だけでは発行額、実際の売買、金利や為替の方向は判断できない。"
+  ],
+  "missing_parts": [
+    "会見概要の公表時刻は不明。閣議決定の原文および商品性見直しの詳細は今回未取得。既存URL文字列照合済みだがURL表記ゆれや内容の完全照合は未完。"
+  ],
+  "rights_note": "再配布許可未確認のため原文全文は複製せず要約と公式URLを記録。",
+  "content_scope": "summary",
+  "notification_eligible": true
+}
