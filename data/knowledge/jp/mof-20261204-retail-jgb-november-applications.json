@@ -1,0 +1,23 @@
+{
+  "id": "mof-20261204-retail-jgb-november-applications",
+  "title_ja": "11月の個人向け国債応募額を公表",
+  "summary_ja": "財務省は11月の個人向け国債応募額を公表し、固定5年は7298億円、変動10年は1351億円だった。",
+  "source_url": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm",
+  "published_at": null,
+  "published_date": "2026-12-04",
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-05T13:40:46+09:00",
+  "facts_ja": [
+    "11月募集分の応募額は変動10年1351億円、固定5年7298億円、固定3年2512億円。発行日は12月15日の予定。",
+    "数値は取扱機関の報告に基づき、報告の訂正等により変わり得る。"
+  ],
+  "inference_ja": [
+    "個人の応募状況は国債の投資家別需要を把握する材料となるが、応募額だけで市場金利や金・為替の方向は判断できない。"
+  ],
+  "missing_parts": [
+    "公表時刻不明。URL一致の既存記録は確認されなかったが、URL表記ゆれや内容による完全な重複照合は未完。"
+  ],
+  "content_scope": "summary",
+  "rights_note": "再配布権を確認できていないため全文複製せず、要約と公式URLを記録。",
+  "notification_eligible": true
+}
