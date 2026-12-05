@@ -1,0 +1,48 @@
+{
+  "id": "eia-wpsr-overview-20261202-supplement-20261205",
+  "supersedes": "eia-wpsr-overview-20261202-excerpt",
+  "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/download/overview.pdf",
+  "title_en": "Weekly Petroleum Status Report Data Overview",
+  "title_ja": "EIA週間石油需給概要表（11月27日週、抜粋補完）",
+  "published_at": null,
+  "published_date": "2026-12-02",
+  "published_time_note": "公表時刻不明",
+  "received_at": "2026-12-05T11:40:40+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "oil"
+  ],
+  "original_text": "Table 1. U.S. Petroleum Balance Sheet, Week Ending 11/27/2026. Commercial (Excluding SPR): Current Week 422.2; Week Ago 418.9; Difference 3.3 (Million Barrels). Petroleum Supply (Thousand Barrels per Day), Current Week 11/27/26; Week Ago 11/20/26; Difference: Domestic Production: 14,088; 14,065; 23. Exports: 3,722; 3,269; 453.",
+  "translation_ja": "表1 米国石油需給表、2026年11月27日までの週。商業原油在庫（戦略石油備蓄を除く、単位：百万バレル）は当週422.2、前週418.9、前週差3.3。石油供給（単位：千バレル／日）、当週11月27日、前週11月20日、差の順：国内生産14,088、14,065、23。輸出3,722、3,269、453。",
+  "facts_ja": [
+    "国内生産は日量1408.8万バレル、輸出は日量372.2万バレル。"
+  ],
+  "inference_ja": [
+    "単週の供給変化のみで原油価格や為替方向は確定しない。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "検索サービスで抽出されたPDFテキストの一部を確認。原本URLからのバイナリ取得、各ページの視覚確認、表の他列・他行・脚注および残余ページの翻訳は未完。再試行対象。",
+    "既存文書とのURL照合済み。メール経路を含む完全なハッシュ照合は未確認。"
+  ],
+  "notification_eligible": false,
+  "pdf": {
+    "sha256": null,
+    "page_count": 8,
+    "ocr_used": false,
+    "visual_review_complete": false,
+    "privacy_review_complete": false,
+    "pages": [
+      {
+        "page": 1,
+        "original_text": "Petroleum Supply (Thousand Barrels per Day), Current Week 11/27/26; Week Ago 11/20/26; Difference: Domestic Production: 14,088; 14,065; 23. Exports: 3,722; 3,269; 453.",
+        "translation_ja": "石油供給（千バレル／日）、当週、前週、差：国内生産14,088、14,065、23。輸出3,722、3,269、453。",
+        "extraction_status": "partial",
+        "translation_status": "partial"
+      }
+    ],
+    "original_saved": false,
+    "original_storage_reason": "公式原本バイナリの取得・安全確認未完"
+  }
+}
