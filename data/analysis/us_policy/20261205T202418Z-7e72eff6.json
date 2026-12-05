@@ -1,0 +1,129 @@
+{
+  "as_of": "2026-12-06T05:24:18+09:00",
+  "document_ids": [
+    "treasury-sb0703-20261203-bessent-katayama"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "window_start_jst": "2026-12-04T17:32:00+09:00",
+      "window_end_jst": "2026-12-06T05:24:18+09:00",
+      "coverage": "partial",
+      "status": "入口を再取得。期間内個別文書・表の網羅は未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "window_start_jst": "2026-12-04T17:32:00+09:00",
+      "window_end_jst": "2026-12-06T05:24:18+09:00",
+      "coverage": "partial",
+      "status": "入口を再取得。期間内個別文書・表の網羅は未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "window_start_jst": "2026-12-04T17:32:00+09:00",
+      "window_end_jst": "2026-12-06T05:24:18+09:00",
+      "coverage": "partial",
+      "status": "入口を再取得。期間内個別文書・表の網羅は未完。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "window_start_jst": "2026-12-04T17:32:00+09:00",
+      "window_end_jst": "2026-12-06T05:24:18+09:00",
+      "coverage": "partial",
+      "status": "入口を再取得。期間内個別文書・表の網羅は未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "window_start_jst": "2026-12-04T17:32:00+09:00",
+      "window_end_jst": "2026-12-06T05:24:18+09:00",
+      "coverage": "partial",
+      "status": "入口を再取得。期間内個別文書・表の網羅は未完。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "window_start_jst": "2026-12-04T17:32:00+09:00",
+      "window_end_jst": "2026-12-06T05:24:18+09:00",
+      "coverage": "partial",
+      "status": "入口を再取得。期間内個別文書・表の網羅は未完。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "window_start_jst": "2026-12-04T17:32:00+09:00",
+      "window_end_jst": "2026-12-06T05:24:18+09:00",
+      "coverage": "partial",
+      "status": "入口を再取得。期間内個別文書・表の網羅は未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "window_start_jst": "2026-12-04T17:32:00+09:00",
+      "window_end_jst": "2026-12-06T05:24:18+09:00",
+      "coverage": "partial",
+      "status": "入口を再取得。期間内個別文書・表の網羅は未完。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "window_start_jst": "2026-12-04T17:32:00+09:00",
+      "window_end_jst": "2026-12-06T05:24:18+09:00",
+      "coverage": "partial",
+      "status": "入口を再取得。期間内個別文書・表の網羅は未完。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "window_start_jst": "2026-12-04T17:32:00+09:00",
+      "window_end_jst": "2026-12-06T05:24:18+09:00",
+      "coverage": "partial",
+      "status": "入口を再取得。期間内個別文書・表の網羅は未完。"
+    }
+  ],
+  "missing_sources": [
+    "保存済み最新公表時刻の確定と24時間重複照合",
+    "入札・買戻し個別結果表",
+    "https://markets.newyorkfed.org/api/tsy/all/results/summary/last/5.json 取得失敗",
+    "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/download/overview.pdf 取得失敗、全ページと図表及び訳は未確認",
+    "選挙の州認証と戦況の独立検証",
+    "メール経路を含む全レコードのURL・時刻・ハッシュ照合",
+    "両通貨側の金利・景気及び実質金利",
+    "過去のreview_after到来分の全件確認",
+    "今回の期間内の個別発表・表の網羅、旧レビュー到来分の全件照合は未完",
+    "EIA 12月2日号アーカイブHTMLの再取得失敗"
+  ],
+  "facts": [
+    {
+      "document_id": "treasury-sb0703-20261203-bessent-katayama",
+      "text": "米財務省は日米財務相が円の見通しと為替市場動向を協議したと発表。具体的介入は記載されない。発表日12月3日、時刻不明。既存文書の取得時刻12月4日11:37:01 JST。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: エネルギー供給制約が持続すれば物価と成長に影響し、政策・実質金利と資金需給へ波及し得る。実際の需要・市場織込次第で方向は変わる。"
+  ],
+  "historical_comparisons": [
+    {
+      "id": "oil-shock-1973-1974",
+      "similarities": "供給制約が物価と政策の双方に波及する可能性",
+      "differences": "現在の供給制約の有無と当時・現在のエネルギー貿易、為替制度、政策余地は未照合。当時のインフレ・実質金利・流動性・財政・ドル資金需要はvintage不足。後年の概説は当時利用可能な情報ではない。",
+      "limitations": "初期3件は要約で予測精度未検証"
+    }
+  ],
+  "scenarios": {
+    "day": "新規発表と実効日を確認。通貨両側の情報不足につきUSD/JPY等は判断保留。",
+    "week": "入札・買戻し・NY連銀実売買と原油需給を確認。",
+    "month": "物価・景気・実質金利を確認。供給制約の継続ならインフレ圧力、需要減なら景気下押しの両経路を検討。",
+    "pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USD及び金はいずれも根拠不足につき方向保留。"
+  },
+  "invalidations": [
+    "供給制約や在庫、実質金利、相手国の政策が想定と逆に動けば因果仮説を再検討。"
+  ],
+  "review_after": "2026-12-13T05:24:18+09:00",
+  "persistence": "GitHub記録対象。DB反映、朝6時まとめへの取り込み、PC通知は未確認。"
+}
