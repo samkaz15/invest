@@ -1,0 +1,23 @@
+{
+  "id": "mof-20261204-tbill1425-auction-plan",
+  "title_ja": "国庫短期証券第1425回の発行予定額を公表",
+  "summary_ja": "財務省は国庫短期証券第1425回について、12月11日入札、発行予定額3兆1000億円程度と公表した。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261204.htm",
+  "published_at": null,
+  "published_date": "2026-12-04",
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-05T12:26:40+09:00",
+  "notification_eligible": true,
+  "facts_ja": [
+    "入札予定日は2026年12月11日、発行予定日は12月14日、償還予定日は2027年3月23日。",
+    "発行予定額は額面3兆1000億円程度で、変更する場合は入札前日に再公表する予定。"
+  ],
+  "inference_ja": [
+    "予定額は短期国債の供給予定を示すが、入札結果や発行後の売買・金利・為替の方向を決めるものではない。"
+  ],
+  "missing_parts": [
+    "公表時刻不明。既存ディレクトリのファイル名とURLのコード検索を照合したが、コード検索はincomplete_resultsのため完全な重複確認は未完。"
+  ],
+  "rights_note": "公式文書の全文複製はせず、確認した要点とURLのみ保存。",
+  "content_scope": "summary"
+}
