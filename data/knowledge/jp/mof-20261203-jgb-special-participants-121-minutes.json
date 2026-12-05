@@ -1,0 +1,25 @@
+{
+  "id": "mof-20261203-jgb-special-participants-121-minutes",
+  "title_ja": "国債市場特別参加者会合の議事要旨を公表",
+  "summary_ja": "財務省の議事要旨では、来年度の国債発行計画を巡り、年限別の需給について当局と参加者の見方が示されました。",
+  "source_url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261126.html",
+  "published_at": null,
+  "published_date": "2026-12-03",
+  "published_time_note": "財務省新着情報の掲載日。公表時刻不明。会合は11月26日開催。",
+  "retrieved_at": "2026-12-05T16:15:58+09:00",
+  "notification_eligible": true,
+  "facts_ja": [
+    "財務省理財局は超長期債の需給がおおむね改善したと説明し、年限ごとの需給を踏まえ来年度発行計画を検討すると述べた。",
+    "出席者からは超長期債の需給に再び不均衡が生じているとして発行減額を求める意見もあった。これは参加者の意見であり、財務省の決定ではない。",
+    "財務省は個人向け国債の2026年度当初計画5.9兆円に対し11月分までの発行実績が8.2兆円と説明した。"
+  ],
+  "inference_ja": [
+    "将来の発行計画が年限別の発行額を変更すれば需給や金利に影響し得るが、意見段階の資料から発行計画や金・ドル円の方向は判断できない。"
+  ],
+  "missing_parts": [
+    "本文の後半と関連資料PDF・図表は今回未確認。掲載時刻不明。",
+    "同じ会合の別文書『議事の要点』は既存記録mof-20261127-jgb-special-participants-121-summary。議事要旨とは別URL・別文書。既存80件のURL文字列確認済みだが内容全体の重複検査は未完。"
+  ],
+  "content_scope": "partial_summary",
+  "rights_note": "財務省資料は全文を複製せず、要約と公式URLを記録。"
+}
