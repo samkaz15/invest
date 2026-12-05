@@ -1,0 +1,14 @@
+{
+  "id": "20261205T083228Z-review-20261106T060838Z",
+  "reviewed_analysis_id": "20261106T060838Z-e5cb5c48",
+  "original_as_of": "2026-11-06T06:08:38Z",
+  "original_review_after": "2026-11-13T06:08:38Z",
+  "reviewed_at": "2026-12-05T08:32:28Z",
+  "status": "unassessed",
+  "reason": "当初指定した観測期間・反証条件に対応する当時以後の価格、入札実績、在庫、停戦・制裁の一次時系列を今回取得できておらず、シナリオの成否は評価できない。",
+  "next_steps": [
+    "当初as_of後の時系列と出典・時刻を取得する",
+    "旧分析は変更せず、取得できた根拠に基づき後続レビューを追記する"
+  ],
+  "prediction_accuracy_claim": null
+}
