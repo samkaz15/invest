@@ -1,0 +1,38 @@
+{
+  "as_of": "2026-12-07T01:30:06+09:00",
+  "status": "partial",
+  "window_start": "2026-12-03T21:09:44+09:00",
+  "window_note": "暫定対象、個別資料の網羅は未完。",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/whatsnew/index.htm",
+      "status": "一覧取得、個別資料の全件照合未完"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "status": "一覧取得、12月4日の結果XLSX本文は未取得"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/202612.html",
+      "status": "一覧取得、全件の本文確認未完"
+    },
+    {
+      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html",
+      "status": "既存記録の資料を再取得。後半・関連PDF全体の精査未完"
+    }
+  ],
+  "document_ids": [
+    "mof-20261204-jgb-investor-meeting101-detailed-minutes"
+  ],
+  "missing": [
+    "12月4日オペ結果XLSX全表",
+    "議事要旨後半と関連PDF・図表",
+    "掲載時刻と個別資料の全件照合"
+  ],
+  "retry_targets": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261204.xlsx",
+    "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html"
+  ],
+  "new_knowledge_count": 0,
+  "mac_notification": "実機未確認"
+}
