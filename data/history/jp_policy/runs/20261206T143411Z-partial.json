@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-12-06T23:34:11+09:00",
+  "status": "partial",
+  "window_start": "2026-12-03T21:09:44+09:00",
+  "window_note": "暫定対象。前回まで個別資料の網羅は未完。",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/whatsnew/index.htm",
+      "status": "一覧取得。個別資料の全件照合未完"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "status": "一覧取得。12月4日オペ結果XLSXは再取得失敗"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/202612.html",
+      "status": "一覧取得、全件の本文確認未完"
+    },
+    {
+      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html",
+      "status": "既存記録済みの議事要旨を一部再確認。後半・関連PDFの全体精査は未完。"
+    }
+  ],
+  "document_ids": [
+    "mof-20261204-jgb-investor-meeting101-detailed-minutes"
+  ],
+  "facts": [
+    "財務省の議事要旨には、一部参加者による10年・20年債の減額余地についての意見と、別の参加者による現行発行計画の維持を支持する意見が記載される。参加者の意見であり、発行計画の決定ではない。12月4日掲載、公表時刻不明。"
+  ],
+  "inference": [
+    "年限別の発行計画が変われば需給に影響し得るが、正式計画・市場の織り込み・相手通貨の状況が未確認のため金やドル円の方向は保留。"
+  ],
+  "missing": [
+    "12月4日のオペ結果XLSX全表",
+    "議事要旨後半、関連PDF・図表",
+    "掲載時刻と個別資料の全件照合"
+  ],
+  "retry_targets": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261204.xlsx",
+    "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html"
+  ],
+  "rights": "日本語一次資料は全文複製せず要約とURLを使用。財務省利用案内 https://www.mof.go.jp/about_mof/notice/index.html",
+  "new_knowledge_count": 0,
+  "mac_notification": "実機未確認"
+}
