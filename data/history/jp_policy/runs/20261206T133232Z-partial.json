@@ -1,0 +1,39 @@
+{
+  "as_of": "2026-12-06T22:32:32+09:00",
+  "status": "partial",
+  "window_start": "2026-12-03T21:09:44+09:00",
+  "window_note": "暫定確認対象。最新公表時刻と完全な網羅は未確定。",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/whatsnew/index.htm",
+      "status": "入口確認、個別資料の全件確認未完"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "status": "入口確認。12月4日の結果XLSX再取得失敗"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/202612.html",
+      "status": "一覧確認、個別資料全件未確認"
+    },
+    {
+      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html",
+      "status": "12月4日掲載の議事要旨本文一部を取得。既存の議事の要点と別文書、長文後半と関連PDFは未確認"
+    }
+  ],
+  "document_ids": [
+    "mof-20261204-jgb-investor-meeting101-detailed-minutes"
+  ],
+  "save_status": "新規資料のGitHub保存成功",
+  "retry_targets": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261204.xlsx",
+    "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html"
+  ],
+  "missing": [
+    "日銀オペ結果XLSX",
+    "議事要旨後半、関連資料PDFと図表",
+    "公表時刻",
+    "他の講演・会見・入札等の全件確認"
+  ],
+  "mac_notification": "実機未確認"
+}
