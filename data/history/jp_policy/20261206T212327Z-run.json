@@ -1,0 +1,32 @@
+{
+  "checked_at": "2026-12-07T06:23:27+09:00",
+  "status": "partial",
+  "period": "既存記録を列挙できず差分開始点不明。暫定的に直近72時間を対象とする。",
+  "findings": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/syokyaku/resul419.htm",
+      "date": "2026-12-04",
+      "published_time": "不明",
+      "summary": "国債買入消却の入札は額面応募636億円、買入決定150億円、買入日12月7日。決定と受渡実績は別。",
+      "dedup": "未確認"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261204.htm",
+      "date": "2026-12-04",
+      "published_time": "不明",
+      "summary": "国庫短期証券第1423回は競争入札の募入決定2兆4445億円、平均利回り1.3524%。非競争入札6555億円。",
+      "dedup": "未確認"
+    }
+  ],
+  "missing": [
+    "data/knowledge/jp一覧取得失敗、既存記録との完全な照合不能。候補文書の新規通知保存を保留し次回再試行。",
+    "日銀の12月4日オペ結果XLSX未取得。講演、会見、会合と財務省発表の網羅的差分確認未完。",
+    "Mac実機通知未確認。"
+  ],
+  "retry": [
+    "data/knowledge/jp一覧および候補URLの既存記録との照合",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/",
+    "https://www.mof.go.jp/jgbs/auction/calendar/syokyaku/resul419.htm",
+    "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261204.htm"
+  ]
+}
