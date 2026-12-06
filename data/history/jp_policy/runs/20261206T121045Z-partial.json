@@ -1,0 +1,52 @@
+{
+  "as_of": "2026-12-06T21:10:45+09:00",
+  "status": "partial",
+  "window_start": "2026-12-03T21:09:44+09:00",
+  "window_note": "暫定72時間。既存記録との厳密な最終確認時刻は未確定。",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/whatsnew/index.htm",
+      "status": "一覧取得、個別講演・会見・会合全件は未確認"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "status": "一覧検索結果確認、個別オペの全表とExcel未取得"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/202612.html",
+      "status": "検索結果確認、全件未確認"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/syokyaku/resul419.htm",
+      "status": "本文・表取得、既存JSONと一致"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/syokyaku/offer419.htm",
+      "status": "本文・表取得、既存JSONと一致"
+    }
+  ],
+  "existing_document_ids": [
+    "mof-20261204-inflation-linked-buyback-result",
+    "mof-20261204-inflation-linked-buyback-offer"
+  ],
+  "facts": [
+    "財務省は12月4日の買入消却入札で応募額636億円、額面150億円の買入れを決定。買入日は12月7日。公表時刻不明。決済完了未確認。"
+  ],
+  "inference": [
+    "決済されれば対象債の市場残高に影響し得る。実質金利・金・ドル円の方向は不明。"
+  ],
+  "missing": [
+    "公表時刻、決済完了、全件照合、講演・会合・会見の個別本文、オペの個別表とExcel",
+    "取引主体を区別した資金需給と米国側金利"
+  ],
+  "rights": "財務省の利用案内を確認。全文複製せず要約と公式URLを使用。",
+  "retry_targets": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/",
+    "https://www.boj.or.jp/whatsnew/index.htm",
+    "https://www.mof.go.jp/public_relations/whats_new/202612.html"
+  ],
+  "new_knowledge_count": 0,
+  "github_status": "実行履歴の保存を試行",
+  "mac_notification": "実機未確認",
+  "automation": "既存設定は変更せず"
+}
