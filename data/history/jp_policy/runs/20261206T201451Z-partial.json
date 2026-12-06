@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-12-07T05:14:51+09:00",
+  "status": "partial",
+  "window_start": "2026-12-03T21:09:44+09:00",
+  "window_note": "暫定対象。個別資料の全件確認は未完。",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/whatsnew/index.htm",
+      "status": "一覧取得、個別資料の全件照合未完"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "status": "一覧取得、12月4日の結果XLSX再取得失敗"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/202612.html",
+      "status": "一覧取得、全件の本文確認未完"
+    },
+    {
+      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html",
+      "status": "既存の議事要旨を一部再確認。後半・関連PDF全体の精査未完"
+    }
+  ],
+  "document_ids": [
+    "mof-20261204-jgb-investor-meeting101-detailed-minutes"
+  ],
+  "facts": [
+    "議事要旨には、超長期債を主に投資する一参加者が発行減額後の入札が安定したとして現状維持がよいとの意見を述べた記載がある。個別参加者の見解であり政策決定ではない。12月4日掲載、時刻不明。"
+  ],
+  "inference": [
+    "国債需給と実質金利への影響は今後の正式計画と市場の織り込みに依存する。金・ドル円方向は相手国側資料不足で判断保留。"
+  ],
+  "missing": [
+    "12月4日オペ結果XLSX全表",
+    "議事要旨後半と関連PDF・図表",
+    "掲載時刻と個別資料の全件照合"
+  ],
+  "retry_targets": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261204.xlsx",
+    "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html"
+  ],
+  "rights": "財務省利用案内に基づき全文複製を避け要約とURLのみ。https://www.mof.go.jp/about_mof/notice/index.html",
+  "new_knowledge_count": 0,
+  "mac_notification": "実機未確認"
+}
