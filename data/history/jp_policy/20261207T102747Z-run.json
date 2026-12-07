@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-12-07T19:27:47+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261207T085038Z-run.json",
+  "scope": "前回2026-12-07 17:50 JST以降と前回未処理案件。既存資料の全一覧未取得につき開始点と網羅性は未確定。",
+  "checked": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/",
+    "https://www.boj.or.jp/about/press/index.htm",
+    "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+    "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+    "https://www.mof.go.jp/jgbs/auction/calendar/syokyaku/resul419.htm",
+    "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261204.htm"
+  ],
+  "facts": [
+    "財務省12月4日買入消却入札結果：応募額面636億円、買入決定額面150億円、買入日12月7日。公表時刻不明、取得2026-12-07 19:27 JST。入札の決定と実際の決済は区別する。",
+    "財務省12月4日第1423回国庫短期証券：価格競争応募8兆3215億円、募入決定2兆4445億円、平均利回り1.3524%。発行日12月7日。公表時刻不明、取得2026-12-07 19:27 JST。",
+    "日銀12月7日オペ結果XLSXを一覧で確認したが中身は未取得。"
+  ],
+  "inference": "これら入札の需給と名目利回りは国債の資金需給の一材料となるが、この資料だけで実質金利・ドル円・金の方向は判断できない。",
+  "missing": [
+    "既存knowledge全一覧は取得できずURL・日時・内容による重複訂正の網羅照合が未完。GitHub検索は該当0件だったが全件照合を保証しない。通知対象としての新規JSONは未保存。",
+    "12月4日・7日の日銀オペXLSX再取得失敗。シート・数値すべて未確認。月次11月オペも未読。講演、会見、入札の網羅的な差分確認未完。",
+    "Mac実機通知未確認。"
+  ],
+  "retry": [
+    "data/knowledge/jp一覧と候補2件の重複照合",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261204.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261207.xlsx",
+    "日銀11月の月次オペ本文・表の取得",
+    "講演・会見・入札の網羅確認"
+  ],
+  "copyright": "財務省・日銀資料は全文複製せず要約と公式URLのみ記録。"
+}
