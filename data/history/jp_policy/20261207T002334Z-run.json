@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-12-07T09:23:34+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261206T224006Z-run.json",
+  "scope": "前回以降と未処理資料。既存資料一覧未取得により差分開始点は確定不可。",
+  "checked": [
+    "https://www.mof.go.jp/public_relations/whats_new/202612.html",
+    "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/",
+    "https://www.boj.or.jp/about/calendar/"
+  ],
+  "facts": [
+    "日銀公表予定表には12月7日8時50分に11月のオペレーション公表が掲載。予定であり、結果表の内容は未取得。"
+  ],
+  "missing": [
+    "data/knowledge/jp一覧の取得がJSONDecodeErrorで失敗。候補2件の重複・訂正を確認できず通知対象レコード保存保留。",
+    "日銀12月4日オペ結果XLSXへのアクセスに失敗、表は未読。11月の月次オペ結果も未読。",
+    "講演・会見・決定・入札の網羅的な差分確認は未完。Mac実機通知は未確認。"
+  ],
+  "retry": [
+    "data/knowledge/jp一覧と候補2件のURL・公表日時・内容照合",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261204.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/",
+    "https://www.mof.go.jp/jgbs/auction/calendar/syokyaku/resul419.htm",
+    "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261204.htm"
+  ]
+}
