@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-12-07T20:26:39+09:00",
+  "previous_run": "data/history/jp_policy/20261207T102747Z-run.json",
+  "status": "partial",
+  "scope": "前回19:27:47 JST以降と既往未処理分。保存済み資料の全一覧を取得できず網羅的差分の開始点は未確定。",
+  "checked": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/",
+    "https://www.boj.or.jp/about/press/index.htm",
+    "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+    "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html"
+  ],
+  "facts": [
+    "日銀の公表一覧には12月7日の日次オファー・落札結果と11月の月次オペが掲載されている。ファイルの内容・数値は未取得。公表時刻不明、一覧取得2026-12-07 20:26 JST。",
+    "財務省の12月7日の国債新着一覧は12月4日の国債金利情報CSVを掲載。CSVの内容は未確認。"
+  ],
+  "missing": [
+    "data/knowledge/jpの全一覧をGitHubファイル取得APIで要求したところディレクトリ指定エラー。重複や訂正の全件照合は未完。通知対象JSON追加は未実施。",
+    "日銀12月4日と7日のオペXLSXは再取得失敗。全シート・図表の内容未確認。11月月次オペも未読。",
+    "講演・記者会見・金融政策決定・入札について個別文書の網羅的差分照合は未完。Mac実機通知は未確認。"
+  ],
+  "retry": [
+    "data/knowledge/jp一覧取得と前回の財務省入札2件のURL・公表時刻・内容照合",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261204.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261207.xlsx",
+    "11月の月次オペXLSXと財務省12月4日国債金利CSV",
+    "公式の講演、会見、決定、入札資料の網羅確認"
+  ],
+  "inference": "入札利回りや国債の需給は名目金利を分析する材料になるが、未取得のオペ数値や実質金利、海外側の情報を推測せず、ドル円・金の方向を保留する。",
+  "rights": "公式資料の全文を複製せず、独自の要約と公式URLを記録。"
+}
