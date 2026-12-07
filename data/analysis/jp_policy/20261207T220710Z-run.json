@@ -1,0 +1,32 @@
+{
+  "as_of": "2026-12-08T07:07:10+09:00",
+  "previous_run": "2026-12-08T06:20:55+09:00",
+  "sources_checked": [
+    "https://www.boj.or.jp/",
+    "https://www.boj.or.jp/about/press/koen_2026/index.htm",
+    "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+    "https://www.boj.or.jp/mopo/measures/mkt_ope/ope_f/",
+    "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+    "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html"
+  ],
+  "facts_ja": [
+    "日銀講演一覧の最新掲載は11月30日開催の植田総裁挨拶。",
+    "財務省の国債新着一覧には12月7日掲載の12月4日国債金利CSVがある。掲載日と観測日を区別する。",
+    "12月8日30年国債入札は予定であり、結果・実売買を確認したものではない。"
+  ],
+  "dedup_ja": "data/knowledge/jp/のディレクトリ一覧を取得し12月4日の買戻し公告・結果、国庫短期証券の公告・結果が既存であることを確認。個々の内容ハッシュと全資料の照合は未完。",
+  "missing_parts": [
+    "日銀11月オペレーション統計XLSXの取得に失敗。数値・表は未確認。",
+    "財務省国債金利CSVの値と差分未取得。",
+    "総裁会見・決定会合・個別オペの本文とPDFページを網羅確認していない。",
+    "公表時刻・内容による全件照合及び権利確認は未完。"
+  ],
+  "retry_targets": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+    "財務省12月4日国債金利CSV",
+    "総裁会見と個別オペ・会合本文、既存記録の詳細照合"
+  ],
+  "notification_records_created": 0,
+  "mac_notification": "実機未確認",
+  "result": "partial; 新着なしとは判断しない"
+}
