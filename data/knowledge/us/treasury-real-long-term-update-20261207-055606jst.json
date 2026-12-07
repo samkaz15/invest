@@ -1,0 +1,28 @@
+{
+  "id": "treasury-real-long-term-update-20261207-055606jst",
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_long_term&field_tdr_date_value=2026",
+  "title_en": "Daily Treasury Real Long-Term Rates Update",
+  "title_ja": "米財務省の実質長期金利更新通知",
+  "published_at": null,
+  "received_at": "2026-12-08T05:56:06+09:00",
+  "topics": [
+    "treasuries"
+  ],
+  "original_text": "You are subscribed to Daily Treasury Real Long-Term Rates for U.S. Department of the Treasury. This information has recently been updated, and is now available.",
+  "translation_ja": "米財務省の実質長期金利の配信にご登録いただいています。この情報は最近更新され、現在ご覧いただけます。",
+  "facts_ja": [
+    "財務省が実質長期金利の更新をメールで通知した。",
+    "公式表の実数値と対象日は確認できない。"
+  ],
+  "inference_ja": [],
+  "content_scope": "full_translation",
+  "translation_status": "partial",
+  "missing_parts": [
+    "公式ページの数値表と脚注は未取得。再試行する。",
+    "公表時刻不明。既存記録の完全な重複照合は未完。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米財務省が実質長期金利表の更新を通知、対象日数値は現時点では確認できていません。",
+  "document_kind": "メール本文",
+  "received_at_kind": "mail_received"
+}
