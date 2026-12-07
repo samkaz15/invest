@@ -1,0 +1,49 @@
+{
+  "as_of": "2026-12-08T06:20:55+09:00",
+  "checked_sources": [
+    {
+      "url": "https://www.boj.or.jp/",
+      "status": "新着一覧確認。12月7日11月オペレーション統計XLSX等を確認したが本文・表未取得。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/koen_2026/index.htm",
+      "status": "一覧を取得。講演本文・過去記録との網羅的照合未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/index.htm",
+      "status": "入口取得。会合資料の網羅的差分未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/measures/mkt_ope/index.htm",
+      "status": "入口取得。実施結果の個別表未取得。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "12月8日30年国債入札は予定と確認。結果は未確認。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "新着一覧取得。個別資料との差分照合未完。"
+    }
+  ],
+  "facts_ja": [
+    "財務省の12月入札カレンダーに12月8日30年利付国債の入札予定が掲載されている。入札結果や売買実施を意味しない。",
+    "日銀ホームページには12月7日付で11月オペレーション統計が掲載されている。数値は未確認。"
+  ],
+  "missing_parts": [
+    "最新の既存記録一覧、前回確認時刻、公表時刻・内容による完全な重複判定は未取得。",
+    "日銀11月オペレーションXLSXの本文・表、総裁会見・会合・オペ個別資料の網羅的確認は未完。",
+    "財務省の個別入札・買戻し資料とPDFの全ページ確認は未完。",
+    "日本語資料の再配布権は未確認。全文を保存していない。",
+    "取得範囲が不十分なため新着なしとは判断しない。"
+  ],
+  "retry_targets": [
+    "既存data/knowledge/jp/一覧と最新実行履歴を取得し重複照合",
+    "日銀11月オペレーション統計のXLSX本文・表",
+    "日銀の講演、会見、会合、売買オペ個別資料",
+    "財務省の入札・買戻し個別資料"
+  ],
+  "notification_records_created": 0,
+  "mac_notification": "実機未確認",
+  "result": "partial"
+}
