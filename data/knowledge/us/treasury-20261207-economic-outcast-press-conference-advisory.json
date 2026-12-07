@@ -1,0 +1,36 @@
+{
+  "id": "treasury-20261207-economic-outcast-press-conference-advisory",
+  "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4357f92",
+  "primary_context_url": "https://home.treasury.gov/news/press-releases/sb0701",
+  "title_en": "MEDIA ADVISORY: U.S. Secretary of the Treasury Scott Bessent to Hold Press Conference on Operation Economic Outcast",
+  "title_ja": "米財務長官、経済作戦に関する記者会見を予定",
+  "published_at": null,
+  "published_date": "2026-12-07",
+  "received_at": "2026-12-08T08:51:08+09:00",
+  "event_at": "2026-12-08T23:30:00+09:00",
+  "topics": [
+    "sanctions",
+    "oil",
+    "other_us"
+  ],
+  "original_text": "MEDIA ADVISORY: U.S. Secretary of the Treasury Scott Bessent to Hold Press Conference on Operation Economic Outcast\n\nWASHINGTON— U.S. Secretary of the Treasury Scott Bessent will hold a press conference on Operation Economic Outcast on December 8, 2026. The Secretary will be joined by Director of National Intelligence Jay Clayton.\n\nWHEN: Tuesday, December 8, 2026, at 9:30 AM ET\nWHERE: U.S. Department of the Treasury, 1500 Pennsylvania Ave. NW\nRSVP: Media must RSVP. Approved media will receive a confirmation email with additional details regarding event logistics, media access, and sweep times. Credentials are non-transferable. Please indicate in your RSVP whether you will be bringing camera equipment.\nThere will be a livestream available on X at the Treasury official account.",
+  "translation_ja": "報道案内：米財務長官ベッセント氏がオペレーション・エコノミック・アウトキャストに関する記者会見を開催予定。\n\nワシントン発――ベッセント米財務長官は2026年12月8日、この作戦について記者会見を開く予定で、国家情報長官ジェイ・クレイトン氏が同席する。\n\n日時：12月8日火曜日、米東部時間午前9時30分（日本時間同日午後11時30分）。場所：米財務省、ペンシルベニア通り北西1500番地。\n\n報道関係者は事前登録が必要。承認された報道関係者には、会場運営、取材の入場、保安確認の時間に関する詳細を記載した確認メールが送られる。入場資格は譲渡できない。カメラ機材を持参する場合は登録時にその旨を伝える。財務省のX公式アカウントでライブ配信を予定している。",
+  "facts_ja": [
+    "財務長官と国家情報長官が作戦に関する会見を予定。具体的な新措置・内容は本案内では示されていない。",
+    "財務省の12月2日公式発表では同作戦の対象にイランの石油販売ネットワークが含まれると説明。これは米政府の主張であり独立検証していない。"
+  ],
+  "inference_ja": [
+    "作戦には原油関連の制裁が含まれるため会見内容は原油供給の分析対象になり得るが、新規措置や市場影響は未確認。"
+  ],
+  "content_scope": "full_translation",
+  "translation_status": "partial",
+  "missing_parts": [
+    "一般公開版の本文URLは取得失敗。別個の公式資料、添付PDFの有無を確認できない。",
+    "連絡先メールアドレスなど個人情報に該当する連絡先は除外して実質本文・取材案内を記録。発表時刻は不明。",
+    "会見は予定であり、内容や措置の決定は未確認。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米財務長官が制裁作戦に関する会見を予定、具体的な新措置はまだ明らかにしていない。",
+  "document_kind": "メール本文",
+  "received_at_kind": "mail_received"
+}
