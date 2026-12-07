@@ -1,0 +1,142 @@
+{
+  "as_of": "2026-12-08T07:36:20+09:00",
+  "document_ids": [
+    "treasury-mail-20261207-sanctions-modernization-fourth"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "window_start_jst": "2026-12-08T05:37:41+09:00",
+      "window_end_jst": "2026-12-08T07:36:20+09:00",
+      "coverage": "partial",
+      "status": "入口を確認。個別文書、本文、表、脚注と期間内の差分確認は未完。 今回も入口と限られた再試行のみ。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "window_start_jst": "2026-12-08T05:37:41+09:00",
+      "window_end_jst": "2026-12-08T07:36:20+09:00",
+      "coverage": "partial",
+      "status": "入口を確認。個別文書、本文、表、脚注と期間内の差分確認は未完。 今回も入口と限られた再試行のみ。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "window_start_jst": "2026-12-08T05:37:41+09:00",
+      "window_end_jst": "2026-12-08T07:36:20+09:00",
+      "coverage": "partial",
+      "status": "入口を確認。個別文書、本文、表、脚注と期間内の差分確認は未完。 今回も入口と限られた再試行のみ。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "window_start_jst": "2026-12-08T05:37:41+09:00",
+      "window_end_jst": "2026-12-08T07:36:20+09:00",
+      "coverage": "partial",
+      "status": "入口を確認。個別文書、本文、表、脚注と期間内の差分確認は未完。 今回も入口と限られた再試行のみ。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "window_start_jst": "2026-12-08T05:37:41+09:00",
+      "window_end_jst": "2026-12-08T07:36:20+09:00",
+      "coverage": "partial",
+      "status": "入口を確認。結果APIの再取得失敗、実売買は未確認。 今回も入口と限られた再試行のみ。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "window_start_jst": "2026-12-08T05:37:41+09:00",
+      "window_end_jst": "2026-12-08T07:36:20+09:00",
+      "coverage": "partial",
+      "status": "入口を確認。個別文書、本文、表、脚注と期間内の差分確認は未完。 今回も入口と限られた再試行のみ。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "window_start_jst": "2026-12-08T05:37:41+09:00",
+      "window_end_jst": "2026-12-08T07:36:20+09:00",
+      "coverage": "partial",
+      "status": "入口を確認。12月7日個別指定一覧の再取得失敗。 今回も入口と限られた再試行のみ。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "window_start_jst": "2026-12-08T05:37:41+09:00",
+      "window_end_jst": "2026-12-08T07:36:20+09:00",
+      "coverage": "partial",
+      "status": "入口を確認。12月2日号PDF再取得失敗、全ページ・表・原文訳未取得。 今回も入口と限られた再試行のみ。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "window_start_jst": "2026-12-08T05:37:41+09:00",
+      "window_end_jst": "2026-12-08T07:36:20+09:00",
+      "coverage": "partial",
+      "status": "入口を確認。個別文書、本文、表、脚注と期間内の差分確認は未完。 今回も入口と限られた再試行のみ。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "window_start_jst": "2026-12-08T05:37:41+09:00",
+      "window_end_jst": "2026-12-08T07:36:20+09:00",
+      "coverage": "partial",
+      "status": "入口を確認。個別文書、本文、表、脚注と期間内の差分確認は未完。 今回も入口と限られた再試行のみ。"
+    }
+  ],
+  "missing_sources": [
+    "保存済み最新公表時刻と24時間重複を確定できない",
+    "期間内の個別文書・表・脚注の網羅、メール経路とのURL・日時・内容ハッシュ照合は未完",
+    "財務省入札と買戻しの個別結果表未取得、Fiscal Data API代替も取得失敗",
+    "NY連銀結果API取得失敗",
+    "EIA 12月2日号アーカイブおよびPDFの直接取得失敗。PDF全ページ・表・訳は未取得",
+    "州認証、戦況の独立検証、通貨両側の金利と景気",
+    "過去review_after到来分の全件確認",
+    "今回の調査でも対象期間の網羅的な差分確認は未完。新着なしとは判断できない。",
+    "今回の情報源確認は入口中心で個別文書・表の網羅的確認未完。",
+    "19:25以降の個別本文・表・24時間重複範囲の完全確認未完。前回までの欠損も残存。",
+    "今回も入口中心の確認。個別資料・表・脚注の網羅、既存文書との照合、24時間重複期間の完全確認は未完。",
+    "今回も入口中心の確認。個別本文・表・脚注の網羅、既存文書との照合、24時間重複期間の完全確認は未完。",
+    "OFAC 12月7日の個別指定一覧が取得不能、対象船舶の用途・原油物流関連は未確認。",
+    "今回も10情報源は入口中心。個別本文・表を網羅できず、取得失敗を新着なしと扱えない。",
+    "今回10入口を再確認したが、個別一次資料・表の網羅、最新公表時刻から24時間重複期間の確認は未完。",
+    "前回05:37以降の期間の個別資料を網羅しておらず、新着なしと判定できない。"
+  ],
+  "facts": [
+    {
+      "document_id": "treasury-mail-20261207-sanctions-modernization-fourth",
+      "text": "米財務省メールによればSDNリストから個人・団体・船舶63件を削除し6件を更新。稼働していない船舶を含む。米国日付12月7日、発表時刻不明、受信12月8日00:34:27 JST。個別対象と関連業種は未取得。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: エネルギー供給制約が持続すれば物価と成長に影響し、政策・実質金利と資金需給へ波及し得る。実際の需要・市場織込次第で方向は変わる。"
+  ],
+  "historical_comparisons": [
+    {
+      "id": "oil-shock-1973-1974",
+      "similarities": "供給制約が物価と政策の双方に波及する可能性",
+      "differences": "現在の供給制約の有無と当時・現在のエネルギー貿易、為替制度、政策余地は未照合。当時のインフレ・実質金利・流動性・財政・ドル資金需要はvintage不足。後年の概説は当時利用可能な情報ではない。",
+      "limitations": "初期3件は要約で予測精度未検証"
+    }
+  ],
+  "scenarios": {
+    "day": "新規発表と実効日を確認。通貨両側の情報不足につきUSD/JPY等は判断保留。",
+    "week": "入札・買戻し・NY連銀実売買と原油需給を確認。",
+    "month": "物価・景気・実質金利を確認。供給制約の継続ならインフレ圧力、需要減なら景気下押しの両経路を検討。",
+    "pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USD及び金はいずれも根拠不足につき方向保留。"
+  },
+  "invalidations": [
+    "供給制約や在庫、実質金利、相手国の政策が想定と逆に動けば因果仮説を再検討。"
+  ],
+  "review_after": "2026-12-15T07:36:20+09:00",
+  "persistence": "GitHub保存結果は別途確認。PostgreSQL反映、朝まとめ取込、PC通知は未確認。",
+  "retry_targets": [
+    "https://markets.newyorkfed.org/api/tsy/all/results/summary/last/5.json",
+    "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/download/overview.pdf",
+    "財務省入札・買戻し個別結果表",
+    "全保存文書の重複照合・レビュー到来分の確認",
+    "https://ofac.treasury.gov/recent-actions/20261207"
+  ]
+}
