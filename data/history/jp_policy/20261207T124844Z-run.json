@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-12-07T21:48:44+09:00",
+  "previous_run": "data/history/jp_policy/20261207T122813Z-run.json",
+  "status": "partial",
+  "scope": "前回21:28:13 JST以降および未処理資料。個別文書の完全な差分照合は未完。",
+  "checked": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/",
+    "https://www.boj.or.jp/about/press/index.htm",
+    "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+    "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html"
+  ],
+  "dedup": "前回の財務省12月4日買入消却入札結果および第1423回国庫短期証券結果は既存記録と一致済み。全資料の本文・日時・URLの照合は未完。",
+  "missing": [
+    "日銀12月4日と7日の日次オペXLSXを再取得できず、シート・表は未確認。",
+    "日銀11月月次オペXLSX、財務省国債利回りCSV、講演・会見・会合・入札の個別文書の網羅確認は未完。",
+    "個々の通知対象の確定と保存は未完。Mac実機通知未確認。"
+  ],
+  "retry": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261204.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261207.xlsx",
+    "11月の月次オペXLSXと財務省国債利回りCSV",
+    "全公式候補と既存文書の内容照合"
+  ],
+  "inference": "国債売買や入札は名目金利と需給に影響し得るが、未取得の実売買や実質金利、海外情報の不足により金・ドル円の方向は判断保留。",
+  "rights": "公的資料の全文複製を行わず要約とURLを記録。"
+}
