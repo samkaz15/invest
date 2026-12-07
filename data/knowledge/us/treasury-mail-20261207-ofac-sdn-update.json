@@ -1,0 +1,35 @@
+{
+  "id": "treasury-mail-20261207-ofac-sdn-update",
+  "source_url": "https://ofac.treasury.gov/recent-actions/20261207",
+  "title_en": "OFAC SDN List Update: Designations Updates; Designations Removals",
+  "title_ja": "OFAC制裁対象者リストの指定情報更新・削除",
+  "published_at": null,
+  "received_at": "2026-12-08T00:35:36+09:00",
+  "topics": [
+    "sanctions",
+    "other_us"
+  ],
+  "original_text": "Update to OFAC's list of Specially Designated Nationals (SDN) and Blocked Persons\n\nThe SDN list has recently been updated. Please visit this page to access the latest version of the SDN list. Check this page periodically as it may also be updated if a new list-related format or product is offered.\n\nPlease visit this link for more information on today's update.",
+  "translation_ja": "OFACの特別指定国民（SDN）および資産凍結対象者リストの更新\n\nSDNリストが最近更新されました。最新版は制裁リストのサービスページでご確認ください。リスト関連の新しい形式やデータが提供される際にも同ページが更新されることがあるため、定期的にご確認ください。\n\n本日の更新の詳細は、OFACの今回の更新ページをご覧ください。",
+  "facts_ja": [
+    "米財務省のメールはSDNリストの更新を通知し、件名は指定情報の更新と削除を示す。",
+    "メールには対象国、個別対象者、削除の理由、施行時刻の記載がない。リンク先個別資料の取得に失敗した。"
+  ],
+  "inference_ja": [
+    "対象が未確認のため、金、原油、国債に関する直接・間接の影響は判断保留。"
+  ],
+  "content_scope": "メールの実質本文全文。配信管理文言と個人化情報を除外。リンク先は未取得。",
+  "translation_status": "partial",
+  "missing_parts": [
+    "https://ofac.treasury.gov/recent-actions/20261207 は取得失敗。対象・公表時刻、リンク先本文と添付資料・PDFの有無は未確認。再試行。",
+    "メール本文以外の公開資料の原文・翻訳は未取得。金・原油・国債との関連性は未判定。"
+  ],
+  "notification_eligible": false,
+  "notification_decision": "リンク先が取得できず市場関連性を判定できないため保留。新規対象なしとはしない。",
+  "document_kind": "メール本文",
+  "published_date": "2026-12-07",
+  "publication_time_note": "メール件名と受信を確認。公式公表時刻不明。",
+  "retry_urls": [
+    "https://ofac.treasury.gov/recent-actions/20261207"
+  ]
+}
