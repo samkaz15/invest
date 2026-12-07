@@ -1,0 +1,35 @@
+{
+  "checked_at": "2026-12-07T21:28:13+09:00",
+  "previous_run": "data/history/jp_policy/20261207T112639Z-run.json",
+  "status": "partial",
+  "scope": "前回20:26:39 JST以降と前回からの未処理分。個別資料の完全な差分照合は未完。",
+  "checked": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/",
+    "https://www.boj.or.jp/about/press/index.htm",
+    "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+    "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html"
+  ],
+  "dedup": [
+    "前回未照合の財務省12月4日買入消却入札結果と国庫短期証券第1423回入札結果は既存JSONの原文URL、日付、要点と一致。公表時刻はいずれも不明。新規保存せず。"
+  ],
+  "knowledge_existing": [
+    "data/knowledge/jp/mof-20261204-inflation-linked-buyback-result.json",
+    "data/knowledge/jp/mof-20261204-tbill1423-auction-result.json"
+  ],
+  "facts": [
+    "日銀12月7日のオペ結果は一覧に掲載されるがXLSX本文は未取得。公表時刻不明。"
+  ],
+  "missing": [
+    "GitHubのディレクトリ一覧取得は成功したが全JSONの本文と公式全候補の照合は未完。",
+    "日銀12月7日のオペXLSX再取得失敗。12月4日のXLSXと11月月次オペの全シート、財務省国債利回りCSV、個別講演・会見・決定・入札の網羅確認は未完。",
+    "Mac実機での通知成功未確認。"
+  ],
+  "retry": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261204.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261207.xlsx",
+    "11月の月次オペXLSXおよび財務省国債利回りCSV",
+    "既存全資料の内容照合と全公式文書の差分確認"
+  ],
+  "inference": "日銀オペや国債入札は名目金利や需給の材料となるが、未取得のオペ内容・実質金利・米側資料を補わず、金・ドル円の方向を判断しない。",
+  "rights": "日本語一次資料の全文複製を行わず、要約と公式URLを記録。"
+}
