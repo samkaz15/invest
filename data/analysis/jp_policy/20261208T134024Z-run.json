@@ -1,0 +1,41 @@
+{
+  "as_of": "2026-12-08T22:40:24+09:00",
+  "previous_run_known": "2026-12-08T22:28:46+09:00",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "coverage": "2026年12月の日次・月次一覧",
+      "result": "一覧を再取得。前回確認した各XLSX本体の再取得はいずれも失敗。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "coverage": "12月の入札一覧",
+      "result": "入口を取得。個別原文・既存データとの完全照合は未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "coverage": "講演・会見一覧",
+      "result": "入口取得。個別資料とPDFの網羅確認未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "coverage": "2026年の政策決定一覧",
+      "result": "入口取得。個別資料とPDFの網羅確認未完。"
+    }
+  ],
+  "new_records": [],
+  "missing_parts": [
+    "12月8日オファー／落札XLSX、12月分国債補完供給XLSX、11月月次オペXLSXは再取得失敗。オペ種類、金額や実売却を確認できない。",
+    "会合・講演・会見・財務省の個別資料と既存レコードの網羅照合未完。"
+  ],
+  "retry_targets": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261208.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+    "個別資料と既存記録の照合"
+  ],
+  "notification_records_created": 0,
+  "mac_notification": "実機未確認",
+  "result": "部分確認。取得失敗を新着なしと扱わない。"
+}
