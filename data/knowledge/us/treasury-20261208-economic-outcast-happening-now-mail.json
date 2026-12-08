@@ -1,0 +1,38 @@
+{
+  "id": "treasury-20261208-economic-outcast-happening-now-mail",
+  "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4358c2f",
+  "primary_source_url": "https://x.com/USTreasury/status/2130307875457134657",
+  "title_en": "HAPPENING NOW: U.S. Secretary of the Treasury Scott Bessent to Hold Press Conference on Operation Economic Outcast",
+  "title_ja": "米財務省、経済制裁作戦に関する記者会見の開始を案内",
+  "published_at": null,
+  "published_date": "2026-12-08（米国日付、公表時刻不明）",
+  "received_at": "2026-12-08T23:29:55+09:00",
+  "received_at_kind": "mail_received",
+  "topics": [
+    "sanctions",
+    "oil",
+    "other_us"
+  ],
+  "original_text": "U.S. Department of the Treasury\nOffice of Public Affairs\nPress Release: December 8, 2026\n\nHAPPENING NOW: U.S. Secretary of the Treasury Scott Bessent Holds Press Conference in Minnesota on the Trump Administration's War on Fraud\n\nWASHINGTON, D.C.— Secretary of the Treasury Scott Bessent will host a press conference on Operation Economic Outcast at 9:30 AM EDT. He will be joined by Director of National Intelligence Jay Clayton.\n\nWatch the press conference here: https://x.com/USTreasury/status/2130307875457134657",
+  "translation_ja": "米財務省広報室\n報道発表：2026年12月8日\n\n現在進行中：米財務長官スコット・ベッセント氏が、トランプ政権の詐欺対策に関してミネソタ州で記者会見を開く。\n\nワシントン発――ベッセント財務長官は、オペレーション・エコノミック・アウトキャストについて、米東部夏時間午前9時30分に記者会見を主催する予定。国家情報長官ジェイ・クレイトン氏が同席する。\n\n会見の視聴先は財務省の公式X投稿。",
+  "facts_ja": [
+    "メールは会見の開始を案内している。実際の発言や新規措置は本文に記載されていない。",
+    "メール本文の見出しはミネソタ州での詐欺対策、本文は経済制裁作戦と記載し、内容が整合しない。",
+    "開始時刻は本文では9:30 EDTと表記。12月の米東部標準時に関する表記との矛盾があり、日時を確定しない。"
+  ],
+  "inference_ja": [
+    "同作戦に石油関連の制裁が含まれ得るため会見内容は原油供給に関連し得るが、新措置や市場への影響は未確認。"
+  ],
+  "content_scope": "full_translation",
+  "translation_status": "partial",
+  "missing_parts": [
+    "メール本文の連絡先メールアドレスと配信管理フッターは個人情報・追跡情報として除外。",
+    "会見のX投稿・映像と公開メール版は取得できず、会見内容・リンク先本文・PDFの有無は未確認。",
+    "見出しと本文の会見内容が不一致、時刻表記も12月の東部時間と整合せず、公式確認が必要。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米財務省は制裁作戦の会見を案内したが、会見内容や新たな措置は今確認できていない。",
+  "document_kind": "メール本文",
+  "related_document_id": "treasury-20261207-economic-outcast-press-conference-advisory",
+  "supersedes": null
+}
