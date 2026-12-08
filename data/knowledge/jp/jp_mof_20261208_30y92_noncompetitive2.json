@@ -1,0 +1,24 @@
+{
+  "id": "jp_mof_20261208_30y92_noncompetitive2",
+  "title_ja": "財務省、30年国債第92回の第II非価格競争入札結果を公表",
+  "summary_ja": "30年国債第92回の第II非価格競争入札は募入決定額548億円、発行価格103円68銭でした。",
+  "source": "財務省",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261208a.htm",
+  "published_at": null,
+  "published_date": "2026-12-08",
+  "published_time_ja": "不明（公表日2026年12月8日）",
+  "retrieved_at": "2026-12-08T18:35:33+09:00",
+  "notification_eligible": true,
+  "facts_ja": [
+    "第II非価格競争入札の募入決定額は548億円。発行価格は額面100円につき103円68銭、利回り3.931％。この発行価格は同日の価格競争入札の募入平均価格。",
+    "表面利率は年4.2％、発行日は2026年12月9日、償還期限は2056年9月20日。募入決定であり発行済みや市場での実売買の確認ではない。"
+  ],
+  "inference_ja": "追加の募入決定額は超長期国債の供給を把握する材料となる。金利や為替、金価格への影響は他の需給や金融政策にも左右され、この結果だけでは方向を判断できない。",
+  "content_scope": "公式HTMLの本文、表、注記を確認した要約。全文複製なし。PDFや図表へのリンクは当該本文に見当たらない。",
+  "source_rights_url": "https://www.mof.go.jp/about_mof/notice/index.html",
+  "rights_ja": "財務省サイトは原則として公共データ利用規約第1.0版が適用される旨を確認。全文複製せず要約と出典を記録。",
+  "missing_parts": [
+    "公表時刻不明"
+  ],
+  "supersedes": null
+}
