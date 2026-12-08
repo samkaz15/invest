@@ -1,0 +1,26 @@
+{
+  "id": "jp_mof_20261208_30y92_result",
+  "title_ja": "財務省、30年国債第92回の入札結果を公表",
+  "summary_ja": "30年国債第92回の価格競争入札は応募2兆513億円、募入4628億円、最高利回り3.944％でした。",
+  "source": "財務省",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261208.htm",
+  "published_at": null,
+  "published_date": "2026-12-08",
+  "published_time_ja": "不明（公表日2026年12月8日）",
+  "retrieved_at": "2026-12-08T12:39:39+09:00",
+  "notification_eligible": true,
+  "facts_ja": [
+    "価格競争入札の応募額2兆513億円、募入決定額4628億円、最低価格103円50銭、最高利回り3.944％、平均価格103円68銭、平均利回り3.931％。",
+    "第Ⅰ非価格競争入札の募入決定額1363億円。第Ⅱ非価格競争入札は同日14時から実施予定であり、結果は未公表。",
+    "発行日12月9日、表面利率4.2％。入札結果は実際の市場売買や発行済みの確認と区別する。"
+  ],
+  "inference_ja": "落札利回りは超長期債の需給を見る材料になるが、この結果だけで将来の金利、金価格、ドル円の方向は決まらない。",
+  "content_scope": "公式HTML本文と表を確認した要約。原文全文の複製なし。",
+  "source_rights_url": "https://www.mof.go.jp/about_mof/notice/index.html",
+  "rights_ja": "財務省サイトは原則として公共データ利用規約第1.0版が適用される旨を確認。全文複製せず要約と出典を記録。",
+  "missing_parts": [
+    "公表時刻不明",
+    "第Ⅱ非価格競争入札結果未取得"
+  ],
+  "supersedes": null
+}
