@@ -1,0 +1,121 @@
+{
+  "as_of": "2026-12-08T16:20:47+09:00",
+  "document_ids": [
+    "treasury-mail-20261207-sanctions-modernization-fourth"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "window_start_jst": "2026-12-08T15:24:58+09:00",
+      "window_end_jst": "2026-12-08T16:20:47+09:00",
+      "coverage": "入口取得、個別資料・表の網羅照合未完。以前の欠損も未解消。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "window_start_jst": "2026-12-08T15:24:58+09:00",
+      "window_end_jst": "2026-12-08T16:20:47+09:00",
+      "coverage": "入口取得、個別資料・表の網羅照合未完。以前の欠損も未解消。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "window_start_jst": "2026-12-08T15:24:58+09:00",
+      "window_end_jst": "2026-12-08T16:20:47+09:00",
+      "coverage": "入口取得、個別資料・表の網羅照合未完。以前の欠損も未解消。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "window_start_jst": "2026-12-08T15:24:58+09:00",
+      "window_end_jst": "2026-12-08T16:20:47+09:00",
+      "coverage": "入口取得、個別資料・表の網羅照合未完。以前の欠損も未解消。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "window_start_jst": "2026-12-08T15:24:58+09:00",
+      "window_end_jst": "2026-12-08T16:20:47+09:00",
+      "coverage": "入口取得、個別資料・表の網羅照合未完。以前の欠損も未解消。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "window_start_jst": "2026-12-08T15:24:58+09:00",
+      "window_end_jst": "2026-12-08T16:20:47+09:00",
+      "coverage": "入口取得、個別資料・表の網羅照合未完。以前の欠損も未解消。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "window_start_jst": "2026-12-08T15:24:58+09:00",
+      "window_end_jst": "2026-12-08T16:20:47+09:00",
+      "coverage": "入口取得、個別資料・表の網羅照合未完。以前の欠損も未解消。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "window_start_jst": "2026-12-08T15:24:58+09:00",
+      "window_end_jst": "2026-12-08T16:20:47+09:00",
+      "coverage": "入口取得、個別資料・表の網羅照合未完。以前の欠損も未解消。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "window_start_jst": "2026-12-08T15:24:58+09:00",
+      "window_end_jst": "2026-12-08T16:20:47+09:00",
+      "coverage": "入口取得、個別資料・表の網羅照合未完。以前の欠損も未解消。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "window_start_jst": "2026-12-08T15:24:58+09:00",
+      "window_end_jst": "2026-12-08T16:20:47+09:00",
+      "coverage": "入口取得、個別資料・表の網羅照合未完。以前の欠損も未解消。"
+    }
+  ],
+  "missing_sources": [
+    "NY連銀結果APIとEIA週報PDFの取得に失敗。PDFの原文・訳・各ページは未取得。",
+    "入札・買戻し結果表、州認証、既存文書との全件重複照合は未完。",
+    "review_after到来分の全件確認、当時と現在のインフレ・金利・流動性・エネルギー構造の数値比較は未完。",
+    "DB同期・朝のまとめへの取込・PC通知は未確認。"
+  ],
+  "facts": [
+    {
+      "document_id": "treasury-mail-20261207-sanctions-modernization-fourth",
+      "text": "米国12月7日付で財務省は制裁リストの63件削除、6件更新を発表。発表時刻不明、メール受信12月8日00:34:27 JST。",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0705/"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 制裁変更が実際の稼働資産や決済を変えれば供給・費用から物価、景気、実質金利、資金需給へ波及し得る。現時点で供給への実影響は未確認。"
+  ],
+  "historical_comparisons": [
+    {
+      "id": "oil-shock-1973-1974",
+      "similarities": "供給の変化が物価と景気に波及し得る点。",
+      "differences": "1973年の禁輸と減産に対し今回の供給変化は未確認。当時と現在の構造・数値比較未完。",
+      "limitations": "後年の解説であり当時の情報でない。初期要約は精度検証済みでない。"
+    }
+  ],
+  "scenarios": {
+    "days": "対象と実効を確認",
+    "weeks": "需給・在庫に変化があれば因果経路を再評価",
+    "months": "物価・成長・金利への波及の持続性を確認",
+    "currency_pairs": "通貨双方の資料不足につきUSD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDの方向は保留"
+  },
+  "invalidations": [
+    "実際の供給や取引費用に変化がなければ供給経路を見直す。"
+  ],
+  "review_after": "2026-12-15T16:20:47+09:00",
+  "retry_targets": [
+    "NY連銀結果APIとEIA週報PDFの取得に失敗。PDFの原文・訳・各ページは未取得。",
+    "入札・買戻し結果表、州認証、既存文書との全件重複照合は未完。",
+    "review_after到来分の全件確認、当時と現在のインフレ・金利・流動性・エネルギー構造の数値比較は未完。",
+    "DB同期・朝のまとめへの取込・PC通知は未確認。"
+  ],
+  "db_status": "未確認",
+  "pc_status": "実機未確認"
+}
