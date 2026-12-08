@@ -1,0 +1,30 @@
+{
+  "as_of": "2026-12-08T18:13:53+09:00",
+  "previous_run_known": "2026-12-08T16:51:49+09:00",
+  "sources_checked": [
+    "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+    "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+    "https://www.boj.or.jp/",
+    "https://www.boj.or.jp/about/press/koen_2026/index.htm",
+    "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+    "https://www.boj.or.jp/mopo/measures/mkt_ope/ope_f/"
+  ],
+  "new_records": [],
+  "existing_records_ja": "直近の結果・予定は前回保存済み。既存全記録のURL・公表時刻・内容の網羅照合は未完。",
+  "missing_parts": [
+    "日銀12月8日の日次オペXLSX再取得失敗。オペ種類や金額は未確認。",
+    "30年債第92回第II非価格競争入札結果の推定URL取得失敗。公開の有無は未判定。",
+    "日銀会見・会合・国債売買の個別資料とPDF各ページの網羅調査は未完。",
+    "国債金利CSV・日銀月次オペXLSXは今回再取得未実施。"
+  ],
+  "retry_targets": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261208.xlsx",
+    "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261208a.htm",
+    "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+    "日銀個別資料と既存記録の照合"
+  ],
+  "notification_records_created": 0,
+  "mac_notification": "実機未確認",
+  "result": "部分確認。取得失敗を新着なしと同一扱いしない。"
+}
