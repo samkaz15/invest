@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-12-08T10:55:37+09:00",
+  "previous_run": "2026-12-08T09:50:11+09:00",
+  "coverage_ja": "前回以降の差分を中心に公式一覧を確認。完全な個別資料の網羅性は未確認。",
+  "sources_checked": [
+    "https://www.boj.or.jp/",
+    "https://www.boj.or.jp/about/press/koen_2026/index.htm",
+    "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+    "https://www.boj.or.jp/mopo/measures/mkt_ope/ope_f/",
+    "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+    "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm"
+  ],
+  "new_records": [
+    "jp_mof_20261208_30y92_offer",
+    "jp_mof_20261208_liquidity467_plan"
+  ],
+  "dedup_ja": "既存一覧と2件のURL検索を確認。12月1日の30年債発行予定は既存記録であり、今回の12月8日の入札条件通知とは区別。全レコードの内容照合は未完。",
+  "missing_parts": [
+    "日銀個別の会見・会合・国債オペとPDF各ページの網羅的確認は未完。",
+    "財務省の国債金利CSVと日銀11月オペXLSXは取得失敗。",
+    "両資料の公表時刻は不明。30年債の入札結果は未確認。"
+  ],
+  "retry_targets": [
+    "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+    "日銀個別会見・会合・オペ資料と既存記録の照合",
+    "30年債第92回の入札結果"
+  ],
+  "notification_records_created": 2,
+  "github_save": "上記2件をmainに作成",
+  "mac_notification": "実機未確認",
+  "result": "部分確認。取得失敗を新着なしと扱わず、次回再試行。"
+}
