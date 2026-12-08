@@ -1,0 +1,133 @@
+{
+  "as_of": "2026-12-08T14:29:35+09:00",
+  "document_ids": [
+    "treasury-mail-20261207-sanctions-modernization-fourth"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "window_start_jst": "2026-12-08T13:35:15+09:00",
+      "window_end_jst": "2026-12-08T14:29:35+09:00",
+      "coverage": "部分",
+      "status": "入口と前回確認済みの12月7日財務省発表を照合。メール本文と重複。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "window_start_jst": "2026-12-08T13:35:15+09:00",
+      "window_end_jst": "2026-12-08T14:29:35+09:00",
+      "coverage": "部分",
+      "status": "入口取得。個別資料・表の網羅的確認は未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "window_start_jst": "2026-12-08T13:35:15+09:00",
+      "window_end_jst": "2026-12-08T14:29:35+09:00",
+      "coverage": "部分",
+      "status": "入口取得。個別資料・表の網羅的確認は未完。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "window_start_jst": "2026-12-08T13:35:15+09:00",
+      "window_end_jst": "2026-12-08T14:29:35+09:00",
+      "coverage": "部分",
+      "status": "入口取得。個別資料・表の網羅的確認は未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "window_start_jst": "2026-12-08T13:35:15+09:00",
+      "window_end_jst": "2026-12-08T14:29:35+09:00",
+      "coverage": "部分",
+      "status": "入口取得。個別資料・表の網羅的確認は未完。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "window_start_jst": "2026-12-08T13:35:15+09:00",
+      "window_end_jst": "2026-12-08T14:29:35+09:00",
+      "coverage": "部分",
+      "status": "入口取得。個別資料・表の網羅的確認は未完。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "window_start_jst": "2026-12-08T13:35:15+09:00",
+      "window_end_jst": "2026-12-08T14:29:35+09:00",
+      "coverage": "部分",
+      "status": "入口取得。個別資料・表の網羅的確認は未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "window_start_jst": "2026-12-08T13:35:15+09:00",
+      "window_end_jst": "2026-12-08T14:29:35+09:00",
+      "coverage": "部分",
+      "status": "入口取得。個別資料・表の網羅的確認は未完。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "window_start_jst": "2026-12-08T13:35:15+09:00",
+      "window_end_jst": "2026-12-08T14:29:35+09:00",
+      "coverage": "部分",
+      "status": "入口取得。個別資料・表の網羅的確認は未完。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "window_start_jst": "2026-12-08T13:35:15+09:00",
+      "window_end_jst": "2026-12-08T14:29:35+09:00",
+      "coverage": "部分",
+      "status": "入口取得。個別資料・表の網羅的確認は未完。"
+    }
+  ],
+  "missing_sources": [
+    "個別入札・買戻し・NY連銀売買・EIAの表・PDF、州認証は未取得。",
+    "保存文書681件の一覧取得。ただし全本文URL・時刻・ハッシュの照合は未完。",
+    "過去分析772件の一覧取得。ただし全件のreview_after確認は未完。",
+    "過去と現在のインフレ・実質金利・ドル資金需要・エネルギー構造の時点別数値未取得。",
+    "DB同期・朝のまとめへの反映・Mac通知は未確認。"
+  ],
+  "facts": [
+    {
+      "document_id": "treasury-mail-20261207-sanctions-modernization-fourth",
+      "text": "財務省は米国時間12月7日付で制裁リストから63件を削除、6件を更新したと発表。メールは12月8日00:34:27 JST受信、公表時刻不明。既存記録を再利用。",
+      "url": "https://home.treasury.gov/news/press-releases/sb0705/"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 制裁解除が実稼働資産や金融決済の制約を変化させれば供給・費用から物価、成長、金利や資金需要に波及し得る。今回は対象船舶が稼働していない場合を含み実際の供給増は未確認。"
+  ],
+  "historical_comparisons": [
+    {
+      "id": "oil-shock-1973-1974",
+      "similarity": "供給制約が物価と景気の両方に波及し得る点",
+      "difference": "1973年の禁輸・減産に対し今回の供給増減は未確認。インフレ・金利・流動性・エネルギー構造の比較数値は未取得。",
+      "caveat": "史料は後年の解説で当時の予測情報ではない。初期要約で精度未検証。"
+    }
+  ],
+  "scenarios": {
+    "days": "影響対象・実施内容を確認。",
+    "weeks": "供給や在庫が変われば物価や成長に影響し得る。変化がなければ経路は弱い。",
+    "months": "物価・景気・政策金利・資金需給への伝達は継続性次第。",
+    "pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは相手国資料不足で方向判断保留。"
+  },
+  "invalidations": [
+    "実稼働船・供給・物流や取引費用に変化がないことが確認されれば供給緩和の仮説を見直す。"
+  ],
+  "review_after": "2026-12-15T14:29:35+09:00",
+  "retry_targets": [
+    "個別入札・買戻し・NY連銀売買・EIAの表・PDF、州認証は未取得。",
+    "保存文書681件の一覧取得。ただし全本文URL・時刻・ハッシュの照合は未完。",
+    "過去分析772件の一覧取得。ただし全件のreview_after確認は未完。",
+    "過去と現在のインフレ・実質金利・ドル資金需要・エネルギー構造の時点別数値未取得。",
+    "DB同期・朝のまとめへの反映・Mac通知は未確認。"
+  ],
+  "persistence": "GitHub保存とDB同期は別。朝まとめへの反映は未確認。",
+  "pc_notification": "実機未確認"
+}
