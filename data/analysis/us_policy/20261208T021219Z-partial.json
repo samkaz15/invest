@@ -1,0 +1,107 @@
+{
+  "as_of": "2026-12-08T11:12:19+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "status": "個別発表本文確認",
+      "period": "前回成功時点未確認。12月5日〜8日JSTの網羅確認は未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "status": "入口のみ・結果表未取得",
+      "period": "前回成功時点未確認。12月5日〜8日JSTの網羅確認は未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "status": "入口のみ・個別結果未確認",
+      "period": "前回成功時点未確認。12月5日〜8日JSTの網羅確認は未完。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "status": "入口のみ",
+      "period": "前回成功時点未確認。12月5日〜8日JSTの網羅確認は未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "status": "入口のみ・個別取引未確認",
+      "period": "前回成功時点未確認。12月5日〜8日JSTの網羅確認は未完。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "status": "一覧確認・個別本文未確認",
+      "period": "前回成功時点未確認。12月5日〜8日JSTの網羅確認は未完。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "status": "12月7日分を開いたが個人情報を含むため保存せず",
+      "period": "前回成功時点未確認。12月5日〜8日JSTの網羅確認は未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "status": "入口確認・個別表未取得",
+      "period": "前回成功時点未確認。12月5日〜8日JSTの網羅確認は未完。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "status": "入口のみ・州認証未確認",
+      "period": "前回成功時点未確認。12月5日〜8日JSTの網羅確認は未完。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "status": "入口のみ",
+      "period": "前回成功時点未確認。12月5日〜8日JSTの網羅確認は未完。"
+    }
+  ],
+  "missing_sources": [
+    "既存記録の一覧とメール経路との厳密な重複照合が未完。",
+    "入札・買戻し・FRB取引・EIA表の個別内容は未取得。",
+    "OFAC詳細には個人情報が含まれ、取得範囲の再配布可能な資料化・翻訳は未完。",
+    "歴史ケースと期限到来レビューの一覧取得に失敗したため比較と事後検証は未完。",
+    "DB同期と朝のまとめへの実際の反映は未確認。"
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "text": "財務省は2026年12月7日付でOFACのSDNリストから個人・法人・船舶63件を削除、6件の掲載情報を更新したと発表。発表時刻不明。累計1100超は今回の削除数ではない。",
+      "url": "https://home.treasury.gov/news/press-releases/sb0705/",
+      "published_at": null,
+      "retrieved_at": "2026-12-08T11:12:19+09:00"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 制裁対象の削除が実際の物流や金融取引の制約を緩和する場合、供給や取引費用に影響し得る。ただし対象別の活動状況や市場反応が未検証で、原油供給増や価格方向は判断できない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "対象と実際の制約緩和を確認するまで判断保留。",
+    "weeks": "供給量・輸送・規制対象を確認するまで判断保留。",
+    "months": "継続的供給変化と物価、政策反応を確認するまで判断保留。",
+    "currency_pairs": "通貨両側の資料不足につきUSD/JPY等は判断保留。"
+  },
+  "invalidations": [
+    "対象の実取引への影響が認められない場合は供給緩和仮説を棄却。"
+  ],
+  "review_after": null,
+  "retry_targets": [
+    "既存記録の一覧とメール経路との厳密な重複照合が未完。",
+    "入札・買戻し・FRB取引・EIA表の個別内容は未取得。",
+    "OFAC詳細には個人情報が含まれ、取得範囲の再配布可能な資料化・翻訳は未完。",
+    "歴史ケースと期限到来レビューの一覧取得に失敗したため比較と事後検証は未完。",
+    "DB同期と朝のまとめへの実際の反映は未確認。"
+  ],
+  "github_status": "本分析と報告は別々に保存、文書保存は未完",
+  "database_sync": "未確認",
+  "pc_notification": "実機未確認"
+}
