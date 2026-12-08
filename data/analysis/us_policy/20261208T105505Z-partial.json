@@ -1,0 +1,100 @@
+{
+  "as_of": "2026-12-08T19:55:05+09:00",
+  "document_ids": [
+    "treasury-mail-20261207-sanctions-modernization-fourth"
+  ],
+  "sources_checked": [
+    {
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2026-12-08T19:55:05+09:00",
+      "coverage": "入口取得。全期間の本文・表・添付PDFを網羅確認できず、確認期間下限不明。"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2026-12-08T19:55:05+09:00",
+      "coverage": "入口取得。全期間の本文・表・添付PDFを網羅確認できず、確認期間下限不明。"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2026-12-08T19:55:05+09:00",
+      "coverage": "入口取得。全期間の本文・表・添付PDFを網羅確認できず、確認期間下限不明。"
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2026-12-08T19:55:05+09:00",
+      "coverage": "入口取得。全期間の本文・表・添付PDFを網羅確認できず、確認期間下限不明。"
+    },
+    {
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2026-12-08T19:55:05+09:00",
+      "coverage": "入口取得。全期間の本文・表・添付PDFを網羅確認できず、確認期間下限不明。"
+    },
+    {
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2026-12-08T19:55:05+09:00",
+      "coverage": "入口取得。全期間の本文・表・添付PDFを網羅確認できず、確認期間下限不明。"
+    },
+    {
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2026-12-08T19:55:05+09:00",
+      "coverage": "入口取得。全期間の本文・表・添付PDFを網羅確認できず、確認期間下限不明。"
+    },
+    {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2026-12-08T19:55:05+09:00",
+      "coverage": "入口取得。全期間の本文・表・添付PDFを網羅確認できず、確認期間下限不明。"
+    },
+    {
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2026-12-08T19:55:05+09:00",
+      "coverage": "入口取得。全期間の本文・表・添付PDFを網羅確認できず、確認期間下限不明。"
+    },
+    {
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2026-12-08T19:55:05+09:00",
+      "coverage": "入口取得。全期間の本文・表・添付PDFを網羅確認できず、確認期間下限不明。"
+    }
+  ],
+  "facts": [
+    {
+      "classification": "FACT",
+      "evidence_id": "treasury-mail-20261207-sanctions-modernization-fourth",
+      "detail": "既存メール文書に制裁リスト63件削除・6件更新の原文と日本語訳が保存されている。原資料は https://home.treasury.gov/news/press-releases/sb0705/ 。米国日付2026年12月7日、時刻不明。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE：影響は削除対象船とその活動状況、他の制限、原油需給の確認を条件とし、価格や金利への方向を断定しない。"
+  ],
+  "historical_comparisons": [
+    {
+      "case_id": "oil-shock-1973-1974",
+      "common": "制裁や供給制約がエネルギーに波及するかを確認する点。",
+      "difference": "1973年は禁輸・減産による供給制約。本件で供給の実変化は未確認。初期の実質金利・流動性・エネルギー構造の比較データは未取得。後年解説を当時の知識と扱わない。"
+    }
+  ],
+  "scenarios": {
+    "days": "供給への実影響が確認できるまで判断保留",
+    "weeks": "供給・需要と政策反応を確認するまで判断保留",
+    "months": "インフレ・金利と貿易構造を確認するまで判断保留",
+    "currency_pairs": "USD/JPY、EUR/USD等は両側の資料不足により判断保留"
+  },
+  "invalidations": [
+    "対象の実稼働や原油輸送への影響がないと確認されること",
+    "他の制裁の継続や代替供給を確認すること"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "全10情報源の個別資料、入札表、PDF、差分期間を網羅していない。",
+    "既存JSONすべてのURL・本文ハッシュの照合未完。",
+    "期限到来した過去の事後レビューは未評価。",
+    "US knowledge database syncの結果、PostgreSQL反映、PC通知、朝のまとめへの連携は未確認。"
+  ],
+  "retry_targets": [
+    "既存メールに含まれない財務省公式ページの別文書化についてURL・内容ハッシュを照合",
+    "https://ofac.treasury.gov/recent-actions/20261207",
+    "指定10情報源の本文・表・PDFおよび事後レビュー"
+  ],
+  "status": "partial",
+  "knowledge_saved": false
+}
