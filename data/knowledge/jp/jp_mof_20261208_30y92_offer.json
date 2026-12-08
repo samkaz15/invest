@@ -1,0 +1,26 @@
+{
+  "source": "財務省",
+  "published_date": "2026-12-08",
+  "published_at": null,
+  "published_time_ja": "不明（公表日2026年12月8日 JST）",
+  "retrieved_at": "2026-12-08T10:55:37+09:00",
+  "notification_eligible": true,
+  "source_rights_url": "https://www.mof.go.jp/about_mof/notice/index.html",
+  "rights_ja": "財務省サイト利用規約は原則PDL1.0適用とする。個別の権利表示・例外を踏まえ、ここでは要約と出典URLのみ記録。",
+  "content_scope": "公式HTML本文と表を確認し要約。全文複製なし",
+  "missing_parts": [
+    "公表時刻不明",
+    "公表後の入札結果は別資料として要確認"
+  ],
+  "supersedes": null,
+  "id": "jp_mof_20261208_30y92_offer",
+  "title_ja": "財務省、30年債第92回入札の条件を公表",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261208.htm",
+  "summary_ja": "財務省は30年債第92回について表面利率4.2％、発行予定約6000億円の入札条件を公表しました。",
+  "facts_ja": [
+    "価格競争入札等を通知。表面利率年4.2％、発行予定額は額面約6000億円。",
+    "入札申込締切は12月8日11時50分、発行・払込は12月9日、償還期限は2056年9月20日。",
+    "第II非価格競争入札は同日14時から予定。これは入札条件であり落札結果ではない。"
+  ],
+  "inference_ja": "追加供給は超長期債の需給に影響し得るが、実際の利回りやドル円、金への方向は他の需給や金利次第。"
+}
