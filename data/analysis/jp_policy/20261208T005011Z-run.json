@@ -1,0 +1,30 @@
+{
+  "as_of": "2026-12-08T09:50:11+09:00",
+  "previous_run": "2026-12-08T09:20:01+09:00",
+  "sources_checked": [
+    "https://www.boj.or.jp/",
+    "https://www.boj.or.jp/about/press/koen_2026/index.htm",
+    "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+    "https://www.boj.or.jp/mopo/measures/mkt_ope/ope_f/",
+    "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html"
+  ],
+  "facts_ja": [
+    "財務省12月1日公表済み30年債発行予定では12月8日入札、約6000億円の92回債リオープン。入札結果や売買実施を意味しない。"
+  ],
+  "fact_url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261201.htm",
+  "dedup_ja": "既存84文書の一覧確認。以前公表された予定は新発表としない。全URL・公表時刻・内容照合は未完。",
+  "missing_parts": [
+    "財務省12月入札カレンダーの直接取得、国債金利CSV、日銀11月オペXLSXが取得失敗。",
+    "日銀会見・会合・オペ個別資料とPDF全ページの網羅的確認未完。",
+    "再配布権の確認未完、原文全文の複製なし。"
+  ],
+  "retry_targets": [
+    "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+    "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+    "個別会見・オペ・会合資料と既存記録の照合"
+  ],
+  "notification_records_created": 0,
+  "mac_notification": "実機未確認",
+  "result": "部分確認。取得失敗を新着なしと扱わない。"
+}
