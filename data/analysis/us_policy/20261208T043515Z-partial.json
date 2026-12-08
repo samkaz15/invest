@@ -1,0 +1,93 @@
+{
+  "as_of": "2026-12-08T13:35:15+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "status": "一覧・12月7日制裁発表本文確認、前回既知",
+      "coverage": "2026-12-08 11:49–13:35 JSTを含む差分は個別調査未完。前回以前の欠損も未解消。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "status": "入口のみ。結果表未取得、FiscalData API取得失敗",
+      "coverage": "2026-12-08 11:49–13:35 JSTを含む差分は個別調査未完。前回以前の欠損も未解消。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "status": "入口のみ、個別結果未確認",
+      "coverage": "2026-12-08 11:49–13:35 JSTを含む差分は個別調査未完。前回以前の欠損も未解消。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "status": "入口のみ、個別資料未確認",
+      "coverage": "2026-12-08 11:49–13:35 JSTを含む差分は個別調査未完。前回以前の欠損も未解消。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "status": "入口のみ、個別売買未確認",
+      "coverage": "2026-12-08 11:49–13:35 JSTを含む差分は個別調査未完。前回以前の欠損も未解消。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "status": "入口のみ、個別文書未確認",
+      "coverage": "2026-12-08 11:49–13:35 JSTを含む差分は個別調査未完。前回以前の欠損も未解消。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "status": "入口のみ、個別変更照合未完",
+      "coverage": "2026-12-08 11:49–13:35 JSTを含む差分は個別調査未完。前回以前の欠損も未解消。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "status": "入口のみ、週報個別表未取得",
+      "coverage": "2026-12-08 11:49–13:35 JSTを含む差分は個別調査未完。前回以前の欠損も未解消。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "status": "入口のみ、州認証未確認",
+      "coverage": "2026-12-08 11:49–13:35 JSTを含む差分は個別調査未完。前回以前の欠損も未解消。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "status": "入口のみ、個別資料未確認",
+      "coverage": "2026-12-08 11:49–13:35 JSTを含む差分は個別調査未完。前回以前の欠損も未解消。"
+    }
+  ],
+  "missing_sources": [
+    "既存記録とメール経路の公開URL・時刻・ハッシュの照合未完。",
+    "入札・買戻し・NY連銀オペ・原油週報の個別資料と表は未取得。FiscalData APIとEIA個別ページ取得失敗。",
+    "史料ケースとreview_after到来分の一覧・比較は未確認。",
+    "DB同期・朝のまとめへの提供・PC通知は未確認。"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "資料不足により判断保留",
+    "weeks": "資料不足により判断保留",
+    "months": "資料不足により判断保留",
+    "currency_pairs": "両側の資料不足により判断保留"
+  },
+  "invalidations": [],
+  "review_after": null,
+  "retry_targets": [
+    "既存記録とメール経路の公開URL・時刻・ハッシュの照合未完。",
+    "入札・買戻し・NY連銀オペ・原油週報の個別資料と表は未取得。FiscalData APIとEIA個別ページ取得失敗。",
+    "史料ケースとreview_after到来分の一覧・比較は未確認。",
+    "DB同期・朝のまとめへの提供・PC通知は未確認。"
+  ],
+  "previous_analysis": "data/analysis/us_policy/20261208T024912Z-partial.json",
+  "database_sync": "未確認",
+  "pc_notification": "実機未確認"
+}
