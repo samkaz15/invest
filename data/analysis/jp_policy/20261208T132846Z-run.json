@@ -1,0 +1,41 @@
+{
+  "as_of": "2026-12-08T22:28:46+09:00",
+  "previous_run_known": "2026-12-08T21:07:48+09:00",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "日銀は12月8日のオファー／落札結果と12月分国債補完供給の売却銘柄ファイルを掲載している。一覧にはオファーがなかった日は表示しないとの注記がある。両XLSXは取得失敗。オペの種類、金額、実売却の内容は未確認。",
+      "coverage": "12月8日掲載の一覧"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "result": "最新記者会見欄の先頭は12月1日掲載の総裁会見。個別PDF未読。",
+      "coverage": "最新会見一覧"
+    },
+    {
+      "url": "https://www.boj.or.jp/whatsnew/index.htm",
+      "result": "12月8日の新着欄を確認。個別資料の網羅確認は未完。",
+      "coverage": "12月8日の一覧"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "12月8日30年債結果リンクを再確認。既存レコードあり。",
+      "coverage": "12月カレンダー"
+    }
+  ],
+  "new_records": [],
+  "missing_parts": [
+    "12月8日オファー／落札XLSX、12月分国債補完供給売却銘柄XLSX、11月月次オペXLSXは実リンクから取得を試みたが失敗。",
+    "日銀会合・会見・講演個別資料とPDF全ページの網羅照合未完。"
+  ],
+  "retry_targets": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261208.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+    "日銀個別資料と既存記録の照合"
+  ],
+  "notification_records_created": 0,
+  "mac_notification": "実機未確認",
+  "result": "部分確認。未取得を新着なしと扱わない。"
+}
