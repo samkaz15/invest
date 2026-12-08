@@ -1,0 +1,106 @@
+{
+  "as_of": "2026-12-09T00:05:44+09:00",
+  "previous_run": "2026-12-08T23:19:31+09:00",
+  "document_ids": [
+    "treasury-mail-20261208-economic-outcast-major-oil-network",
+    "treasury-mail-20261208-ofac-sdn-update"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "coverage": "入口取得。個別本文・表・PDFの網羅調査は未完。既存記録の最新公表時刻が不明で、対象期間下限未確定。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口取得。個別本文・表・PDFの網羅調査は未完。既存記録の最新公表時刻が不明で、対象期間下限未確定。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "coverage": "入口取得。個別本文・表・PDFの網羅調査は未完。既存記録の最新公表時刻が不明で、対象期間下限未確定。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "入口取得。個別本文・表・PDFの網羅調査は未完。既存記録の最新公表時刻が不明で、対象期間下限未確定。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "入口取得。個別本文・表・PDFの網羅調査は未完。既存記録の最新公表時刻が不明で、対象期間下限未確定。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "入口取得。個別本文・表・PDFの網羅調査は未完。既存記録の最新公表時刻が不明で、対象期間下限未確定。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "入口取得。個別本文・表・PDFの網羅調査は未完。既存記録の最新公表時刻が不明で、対象期間下限未確定。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "入口取得。個別本文・表・PDFの網羅調査は未完。既存記録の最新公表時刻が不明で、対象期間下限未確定。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "coverage": "入口取得。個別本文・表・PDFの網羅調査は未完。既存記録の最新公表時刻が不明で、対象期間下限未確定。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "coverage": "入口取得。個別本文・表・PDFの網羅調査は未完。既存記録の最新公表時刻が不明で、対象期間下限未確定。"
+    }
+  ],
+  "facts": [
+    {
+      "evidence_id": "treasury-mail-20261208-economic-outcast-major-oil-network",
+      "published_at": null,
+      "received_at": "2026-12-08T23:36:55+09:00",
+      "source_url": "https://ofac.treasury.gov/recent-actions/20261208",
+      "detail": "米財務省のメールはイラン石油輸送網への制裁と2隻の凍結対象財産の特定を発表。輸送と封鎖に関する記述は財務省の主張で独立未検証。本文の冒頭以外は翻訳未完。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：輸送・決済制限が実際の供給量を減らし、代替供給が十分でなければエネルギー価格からインフレと成長に波及する可能性がある。実質金利・安全資産需要を通じ金、各国金利差とリスク回避を通じ為替へ波及し得るが、方向は条件次第。"
+  ],
+  "historical_comparisons": [
+    {
+      "case_id": "oil-shock-1973-1974",
+      "common": "石油の供給制約が物価と景気に波及する可能性",
+      "difference": "1973年は禁輸・減産が実施されたが今回の実供給減少は未確認。両時点の初期インフレ、実質金利、流動性、産油輸出入構造を数値比較する資料は未取得。後年の解説を当時の情報と扱わない。"
+    }
+  ],
+  "scenarios": {
+    "days": "輸送の実影響が限定的なら需給反応も限定され得る一方、運航が阻害されれば供給不安が強まり得る。",
+    "weeks": "代替供給と在庫によって物価波及の程度は変わる。",
+    "months": "持続的価格上昇の有無と成長悪化の相対程度で政策金利期待は変わり得る。",
+    "pairs": "USD/JPY、EUR/USD、USD/CAD等は両側の政策・景気・金利資料が不足し判断保留。"
+  },
+  "invalidations": [
+    "対象船が既に非稼働で輸送供給への追加影響がない場合",
+    "代替供給や在庫が不足分を吸収する場合",
+    "原油市場の変化が需要側の縮小による場合"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "財務省メール本文の冒頭4段落以外の日本語訳未完。OFAC個別ページ・公開プレス本文・添付PDFは未取得。",
+    "国債入札・買戻し、FRB売買の個別表、その他10情報源は網羅未完。",
+    "過去review_after到来分は未評価。",
+    "US knowledge database syncは対象コミットで失敗、PostgreSQL反映は未確認。PC通知・朝のまとめ連携も未確認。"
+  ],
+  "retry_targets": [
+    "https://ofac.treasury.gov/recent-actions/20261208",
+    "treasury-mail-20261208-economic-outcast-major-oil-network の未翻訳部分",
+    "https://www.newyorkfed.org/markets/data-hub",
+    "指定10情報源個別資料・PDFと過去レビュー",
+    "US knowledge database sync"
+  ],
+  "status": "partial"
+}
