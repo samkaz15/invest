@@ -1,0 +1,36 @@
+{
+  "id": "treasury-mail-20261208-ofac-sdn-update",
+  "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4358c2a",
+  "primary_source_url": "https://ofac.treasury.gov/recent-actions/20261208",
+  "title_en": "OFAC SDN List Update: Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals",
+  "title_ja": "米財務省、イラン関連などの制裁リスト更新を通知",
+  "published_at": null,
+  "published_date": "2026-12-08（米国日付、時刻不明）",
+  "received_at": "2026-12-08T23:35:05+09:00",
+  "received_at_kind": "mail_received",
+  "topics": [
+    "sanctions",
+    "oil",
+    "other_us"
+  ],
+  "original_text": "OFAC SDN List Update: Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals\n\nUpdate to OFAC's list of Specially Designated Nationals (SDN) and Blocked Persons\n\nThe SDN list has recently been updated. Please visit this page to access the latest version of the SDN list. Check this page periodically as it may also be updated if a new list-related format or product is offered.\n\nPlease visit this link for more information on today's update: https://ofac.treasury.gov/recent-actions/20261208",
+  "translation_ja": "OFACのSDNリスト更新：イラン関連の指定、テロ対策に関する指定と指定解除、麻薬対策およびロシア関連の指定解除。\n\nOFACの特別指定国民・資産凍結対象者（SDN）リストの更新\n\nSDNリストが最近更新された。最新版はSDNリストのサービスページから確認できる。新しいリスト関連の形式や提供物が追加された場合にも更新されるため、定期的に確認されたい。\n\n本日の更新の詳細は、OFACの更新ページを参照。",
+  "facts_ja": [
+    "メールの件名はイラン関連の指定、テロ対策の指定・解除、麻薬対策およびロシア関連の指定解除を示している。",
+    "公式の個別更新ページは取得できず、対象、理由、発効時刻、原油・金との具体的な関連は未確認。"
+  ],
+  "inference_ja": [
+    "イラン関連指定が原油供給に影響するかは対象と適用範囲の確認が必要であり、現時点では方向を判断しない。"
+  ],
+  "content_scope": "full_translation",
+  "translation_status": "partial",
+  "missing_parts": [
+    "公式個別更新ページとリンク先資料・PDFは取得できず未読。",
+    "メールの配信管理・解除案内・個人向け情報は除外。",
+    "公表時刻は不明。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米財務省はイラン関連などの制裁一覧更新を通知、対象の詳細はまだ取得できていない。",
+  "document_kind": "メール本文",
+  "supersedes": null
+}
