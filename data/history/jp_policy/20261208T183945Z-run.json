@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-12-09T03:39:45+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261208T181702Z-run.json",
+  "coverage": "前回以後の差分を確認。公表時刻が不明な資料があり、全資料の内容・時刻照合は未完。",
+  "sources": [
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "result": "12月8日の30年債第92回の入札・第II入札と流動性供給入札予定は既存記録名を確認。個々の再照合は前回実施。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "result": "講演・会見一覧を取得、個別資料の網羅確認未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "result": "政策決定一覧を取得、個別資料の網羅確認未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "result": "12月8日のオファー／落札結果及び国債補完供給の売却銘柄のXLSX掲載を確認。本文は未取得。オファー、落札、売現先の区別を維持。"
+    }
+  ],
+  "new_documents": [],
+  "rights": {
+    "url": "https://www.boj.or.jp/about/copyright.htm",
+    "summary": "出所明記で転載・複製を認めるが商用、転載禁止注記部分、写真・画像は事前相談が必要。無断改変不可。今回全文複製なし。"
+  },
+  "facts": [
+    "日銀一覧に12月8日オファー／落札結果と12月分国債補完供給売却銘柄が掲載されている。個別XLSXが未取得のため内容・金額・公表時刻は不明。"
+  ],
+  "inference": "個別表未取得のため金利・金・ドル円への方向判断は保留。",
+  "missing": [
+    "12月8日オペ結果XLSX、売却銘柄XLSX、11月オペ統計XLSXはいずれもクリック取得に失敗。",
+    "既存文書のURL、公表時刻、内容の全件照合および会合個別文書の確認は未完。",
+    "Mac通知の実機結果未確認。"
+  ],
+  "retry_targets": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261208.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx"
+  ],
+  "mac_notification": "実機未確認"
+}
