@@ -1,0 +1,93 @@
+{
+  "as_of": "2026-12-08T19:10:03+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "coverage": "入口のみ確認。差分対象期間の網羅確認未完。個別本文・表は別途示した資料以外未取得。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口のみ確認。差分対象期間の網羅確認未完。個別本文・表は別途示した資料以外未取得。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "coverage": "入口のみ確認。差分対象期間の網羅確認未完。個別本文・表は別途示した資料以外未取得。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "入口のみ確認。差分対象期間の網羅確認未完。個別本文・表は別途示した資料以外未取得。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "入口のみ確認。差分対象期間の網羅確認未完。個別本文・表は別途示した資料以外未取得。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "入口のみ確認。差分対象期間の網羅確認未完。個別本文・表は別途示した資料以外未取得。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "入口のみ確認。差分対象期間の網羅確認未完。個別本文・表は別途示した資料以外未取得。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "入口のみ確認。差分対象期間の網羅確認未完。個別本文・表は別途示した資料以外未取得。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "coverage": "入口のみ確認。差分対象期間の網羅確認未完。個別本文・表は別途示した資料以外未取得。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "coverage": "入口のみ確認。差分対象期間の網羅確認未完。個別本文・表は別途示した資料以外未取得。"
+    }
+  ],
+  "missing_sources": [
+    "既存記録の最新時刻・メール経路との網羅照合未完。確認期間の下限未確定。",
+    "指定10情報源の個別資料・表・PDFの網羅取得未完。",
+    "過去の歴史ケースとreview_afterの確認未完。",
+    "GitHub US knowledge database sync、PostgreSQL反映およびPC通知は未確認。"
+  ],
+  "facts": [
+    {
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0705/",
+      "published_at": null,
+      "published_date": "2026-12-07",
+      "retrieved_at": "2026-12-08T19:10:03+09:00",
+      "fact_ja": "米財務省は制裁リストから63件を削除し6件を更新したと発表。削除対象には死亡者、解散企業、運航していない船舶が含まれると説明。公表時刻不明。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：制裁対象変更が原油供給や金融取引に波及するかは、対象と適用範囲の個別確認が必要。現段階では方向を判断できない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "資料不足のため判断保留",
+    "weeks": "資料不足のため判断保留",
+    "months": "資料不足のため判断保留"
+  },
+  "invalidations": [
+    "対象と適用範囲の一次資料、需給・両通貨圏の金利指標を確認する。"
+  ],
+  "review_after": null,
+  "retry_targets": [
+    "https://home.treasury.gov/news/press-releases/sb0705/",
+    "https://ofac.treasury.gov/recent-actions/20261207",
+    "指定10情報源の本文・表・PDFと既存メール記録の照合",
+    "履歴3件および過去review_afterの確認"
+  ],
+  "status": "partial",
+  "knowledge_saved": false
+}
