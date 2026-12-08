@@ -1,0 +1,49 @@
+{
+  "as_of": "2026-12-09T03:17:02+09:00",
+  "status": "partial",
+  "period": "既存記録との差分。最新公表時刻の完全照合は未完。",
+  "sources": [
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "一覧と12月8日30年債競争入札・第II非価格競争入札本文と表を確認。4件は既存記録名と一致。第II結果は既存別文書がある。公表時刻不明。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "status": "講演・会見一覧を確認。個別の網羅照合未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/",
+      "status": "日銀トップの金融政策・統計一覧を確認。日次オペ実績は未取得。"
+    }
+  ],
+  "verified": [
+    {
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261208.htm",
+      "existing_id": "jp_mof_20261208_30y92_result",
+      "fact": "応募2兆513億円、募入4628億円、募入最高利回り3.944％。価格競争入札結果であり発行済みや市場売買を意味しない。公表時刻不明。",
+      "retrieved_at": "2026-12-09T03:17:02+09:00"
+    },
+    {
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261208a.htm",
+      "existing_id": "jp_mof_20261208_30y92_noncompetitive2",
+      "fact": "第II非価格競争入札の募入決定額548億円。公表時刻不明。",
+      "retrieved_at": "2026-12-09T03:17:02+09:00"
+    }
+  ],
+  "inference": "条件付き推論：入札結果は超長期国債の需給の材料だが、これだけで金利、金やドル円の方向は決まらない。実質金利と名目利回りを混同しない。",
+  "new_documents": [],
+  "missing": [
+    "日銀の日次国債買入・売却オペ個別結果へのアクセス失敗、再試行要。",
+    "12月7日公表の日銀オペ統計XLSXおよびマネタリーベースPDFの全ページ・表は未取得。",
+    "既存の全レコードと公開時刻・内容ハッシュの完全照合、政策決定会合の個別発表確認は未完。",
+    "Mac通知の実機確認未実施。"
+  ],
+  "rights": "日銀の著作権ページを開いたが条項の詳細確認は未完。全文複製せず、要約と公開URLのみを記録。",
+  "retry": [
+    "日銀日次オペ結果",
+    "2026年11月オペ統計XLSX・マネタリーベースPDF",
+    "決定会合の個別資料",
+    "日銀著作権条項"
+  ],
+  "mac_notification": "実機未確認"
+}
