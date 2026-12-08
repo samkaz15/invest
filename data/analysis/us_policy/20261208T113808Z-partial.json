@@ -1,0 +1,101 @@
+{
+  "as_of": "2026-12-08T20:38:08+09:00",
+  "previous_run": "2026-12-08T19:55:05+09:00",
+  "document_ids": [
+    "treasury-mail-20261207-sanctions-modernization-fourth"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "coverage": "入口取得。個別文書・表・PDFの網羅照合は未完、確認期間の下限未確定。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口取得。個別文書・表・PDFの網羅照合は未完、確認期間の下限未確定。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "coverage": "入口取得。個別文書・表・PDFの網羅照合は未完、確認期間の下限未確定。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "入口取得。個別文書・表・PDFの網羅照合は未完、確認期間の下限未確定。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "入口取得。個別文書・表・PDFの網羅照合は未完、確認期間の下限未確定。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "入口取得。個別文書・表・PDFの網羅照合は未完、確認期間の下限未確定。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "入口取得。個別文書・表・PDFの網羅照合は未完、確認期間の下限未確定。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "入口取得。個別文書・表・PDFの網羅照合は未完、確認期間の下限未確定。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "coverage": "入口取得。個別文書・表・PDFの網羅照合は未完、確認期間の下限未確定。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "coverage": "入口取得。個別文書・表・PDFの網羅照合は未完、確認期間の下限未確定。"
+    }
+  ],
+  "facts": [
+    {
+      "evidence_id": "treasury-mail-20261207-sanctions-modernization-fourth",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0705/",
+      "text": "2026年12月7日（米国日付、公表時刻不明）の制裁リスト更新は既存メール記録に原文と日本語訳がある。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE：対象船の実稼働と輸送・代替供給が確認できないため、供給、物価、実質金利と金・為替への伝達方向は判断保留。"
+  ],
+  "historical_comparisons": [
+    {
+      "case_id": "oil-shock-1973-1974",
+      "comparison": "1973年は禁輸・減産を伴う供給制約。今回の措置の実供給への影響は未確認。当初の実質金利、インフレ、流動性、エネルギー構造に関する定量比較は未取得。後年の解説を当時の利用可能情報としない。"
+    }
+  ],
+  "scenarios": {
+    "days": "対象の実供給影響を確認するまで判断保留",
+    "weeks": "需給と金融政策反応を確認するまで判断保留",
+    "months": "インフレと両通貨圏の金利確認まで判断保留",
+    "currency_pairs": "USD/JPY・EUR/USD等は資料不足で判断保留"
+  },
+  "invalidations": [
+    "対象船が非稼働で供給に影響しないと確認されること",
+    "代替供給やその他制裁の適用範囲を確認すること"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "10情報源個別原文・表・PDFの全件確認未完。",
+    "NY連銀データハブで12月8日表示の検索結果があるが、個別オペ内容・結果は未取得。予定と実行を区別して再試行。",
+    "過去review_afterの到来分確認未完。",
+    "既存記録の内容ハッシュの網羅照合未完。",
+    "PostgreSQL同期、PC通知、朝のまとめへの連携は未確認。"
+  ],
+  "retry_targets": [
+    "https://www.newyorkfed.org/markets/data-hub",
+    "https://ofac.treasury.gov/recent-actions/20261207",
+    "指定10情報源の個別資料と過去レビュー"
+  ],
+  "status": "partial",
+  "knowledge_saved": false
+}
