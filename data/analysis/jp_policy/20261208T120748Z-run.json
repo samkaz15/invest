@@ -1,0 +1,41 @@
+{
+  "as_of": "2026-12-08T21:07:48+09:00",
+  "previous_run_known": "2026-12-08T19:58:27+09:00",
+  "sources_checked": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "12月8日の30年債入札・第II非価格競争入札の結果リンクを再確認。両結果は既存レコードあり。",
+      "coverage": "12月カレンダーの該当部分"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261208.xlsx",
+      "result": "取得失敗。オペの種類・金額を確認できず。",
+      "coverage": "12月8日"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "result": "検索結果で入口を確認。講演・会見の原文と個別PDFの網羅照合は未完。",
+      "coverage": "検索結果のみ、差分期間不明"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "検索結果で12月7日資料が表示。12月8日の発表の有無は未確定。",
+      "coverage": "検索結果のみ"
+    }
+  ],
+  "new_records": [],
+  "missing_parts": [
+    "日銀12月8日日次オペXLSXの取得失敗。",
+    "日銀会見・会合・国債売買の個別原文・PDFの網羅照合未完。",
+    "国債金利CSV・日銀月次オペXLSXは今回再取得していない。"
+  ],
+  "retry_targets": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261208.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+    "日銀会見・会合・オペ個別資料と既存記録の照合"
+  ],
+  "notification_records_created": 0,
+  "mac_notification": "実機未確認",
+  "result": "部分確認。取得失敗を新着なしと扱わない。"
+}
