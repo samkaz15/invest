@@ -1,0 +1,25 @@
+{
+  "source": "財務省",
+  "published_date": "2026-12-08",
+  "published_at": null,
+  "published_time_ja": "不明（公表日2026年12月8日 JST）",
+  "retrieved_at": "2026-12-08T10:55:37+09:00",
+  "notification_eligible": true,
+  "source_rights_url": "https://www.mof.go.jp/about_mof/notice/index.html",
+  "rights_ja": "財務省サイト利用規約は原則PDL1.0適用とする。個別の権利表示・例外を踏まえ、ここでは要約と出典URLのみ記録。",
+  "content_scope": "公式HTML本文と表を確認し要約。全文複製なし",
+  "missing_parts": [
+    "公表時刻不明",
+    "公表後の入札結果は別資料として要確認"
+  ],
+  "supersedes": null,
+  "id": "jp_mof_20261208_liquidity467_plan",
+  "title_ja": "財務省、流動性供給第467回の発行予定を公表",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261208.htm",
+  "summary_ja": "財務省は流動性供給第467回を12月15日に入札し、額面約5000億円を発行する予定と公表しました。",
+  "facts_ja": [
+    "入札予定日は12月15日、発行予定日は12月16日、発行予定額は額面約5000億円。",
+    "対象予定は10年債第365〜383回、20年債第132〜162回、30年債第6〜27回。"
+  ],
+  "inference_ja": "既発債の追加供給は対象銘柄の流動性や需給に影響し得るが、金利や為替の方向は確定しない。"
+}
