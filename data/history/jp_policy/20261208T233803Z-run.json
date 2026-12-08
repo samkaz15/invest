@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-12-09T08:38:03+09:00",
+  "previous_run": "data/history/jp_policy/20261208T225518Z-run.json",
+  "status": "partial",
+  "coverage": "前回以後の差分を一覧で確認。公表時刻不明と個別資料未取得のため網羅照合未完。",
+  "sources": [
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "一覧を取得。12月8日30年債入札と流動性供給予定に既存記録名あり。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "status": "講演・会見一覧を取得。個別資料の網羅確認未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "status": "決定事項一覧を取得。個別資料の網羅確認未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "status": "オペ一覧を取得。12月8日XLSX本体の再取得失敗。"
+    }
+  ],
+  "facts": [
+    "前回確認した12月8日の日銀オペ結果表は再取得できず、実績、金額、公表時刻不明。"
+  ],
+  "inference": "個別表不足につき金利、需給、金、ドル円の方向は判断保留。",
+  "new_documents": [],
+  "rights": {
+    "url": "https://www.boj.or.jp/about/copyright.htm",
+    "summary": "出所明記で原則転載可、商用・転載禁止部分・画像は事前相談、無断改変不可。全文複製なし。"
+  },
+  "missing": [
+    "日銀12月8日オペ結果XLSX再取得失敗。",
+    "補完供給銘柄及び11月月次オペXLSX、政策会合個別資料は今回未取得。",
+    "既存記録全件の公表時刻・内容の完全照合未完。",
+    "Mac通知は実機未確認。"
+  ],
+  "retry_targets": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261208.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx"
+  ],
+  "mac_notification": "実機未確認"
+}
