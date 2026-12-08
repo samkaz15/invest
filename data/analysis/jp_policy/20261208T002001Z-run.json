@@ -1,0 +1,26 @@
+{
+  "as_of": "2026-12-08T09:20:01+09:00",
+  "previous_run": "2026-12-08T07:56:04+09:00",
+  "sources_checked": [
+    "https://www.boj.or.jp/",
+    "https://www.boj.or.jp/about/press/koen_2026/index.htm",
+    "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+    "https://www.boj.or.jp/mopo/measures/mkt_ope/ope_f/",
+    "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+    "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html"
+  ],
+  "dedup_ja": "data/knowledge/jp/の84文書の一覧を確認。12月4日の国庫短期証券・買戻し公告と結果の記録がある。全件のURL・公表時刻・内容照合は未完。",
+  "missing_parts": [
+    "財務省国債金利CSVと日銀11月オペレーションXLSXは再取得失敗。数値と表は未確認。",
+    "総裁会見、決定会合、売買オペの個別文書・PDF全ページの網羅は未完。",
+    "日本語一次資料の再配布権は未確認。全文の複製は行っていない。"
+  ],
+  "retry_targets": [
+    "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+    "会見・オペ・会合の個別文書と既存記録の照合"
+  ],
+  "notification_records_created": 0,
+  "mac_notification": "実機未確認",
+  "result": "部分確認。取得失敗を新着なしと扱わない。"
+}
