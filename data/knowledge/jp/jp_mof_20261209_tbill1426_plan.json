@@ -1,0 +1,24 @@
+{
+  "source": "財務省",
+  "published_at": null,
+  "published_date": "2026-12-09",
+  "published_time_ja": "不明",
+  "retrieved_at": "2026-12-09T13:06:42+09:00",
+  "notification_eligible": true,
+  "content_scope": "公式HTMLの本文と表を確認した要約。原文全文の複製なし。",
+  "source_rights_url": "https://www.mof.go.jp/about_mof/notice/index.html",
+  "rights_ja": "財務省ウェブサイトの情報には、特記・権利表記がない限り公共データ利用規約第1.0版が適用される。要約と出典URLを記録。",
+  "missing_parts": [
+    "公表時刻不明"
+  ],
+  "supersedes": null,
+  "id": "jp_mof_20261209_tbill1426_plan",
+  "title_ja": "財務省、国庫短期証券第1426回の発行予定額を公表",
+  "summary_ja": "国庫短期証券第1426回の発行予定額は約1兆7000億円で、入札予定日は12月16日です。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261209.htm",
+  "facts_ja": [
+    "入札予定日は2026年12月16日、発行予定日は12月21日、償還予定日は2027年12月20日。発行予定額は額面で1兆7000億円程度。",
+    "予定額に変更がある場合は入札日の前日に再公表予定。発行額は予定であり入札結果や払込み済みの額ではない。"
+  ],
+  "inference_ja": "発行予定は短期国債の今後の供給を評価する材料だが、償還や需要も含めて評価する必要がある。"
+}
