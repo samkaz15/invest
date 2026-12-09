@@ -1,0 +1,72 @@
+{
+  "as_of": "2026-12-09 21:09:55 UTC",
+  "previous_analysis": "data/analysis/us_policy/20261209201029Z-partial.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "eia_petroleum",
+      "status": "個別アーカイブの再取得失敗",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_09/wpsr_2026_12_09.php"
+    },
+    {
+      "id": "ofac",
+      "status": "12月9日の個別ページ再取得失敗",
+      "url": "https://ofac.treasury.gov/recent-actions/20261209"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "一覧再取得失敗",
+      "url": "https://www.treasurydirect.gov/auctions/buy-backs/"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口取得。個別オペ結果未取得",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities"
+    },
+    {
+      "id": "treasury_news",
+      "status": "今回は未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "今回は未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "今回は未確認"
+    },
+    {
+      "id": "white_house",
+      "status": "今回は未確認"
+    },
+    {
+      "id": "fec_results",
+      "status": "今回は未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "今回は未確認"
+    }
+  ],
+  "missing_sources": [
+    "情報源別の最新保存時刻・24時間重複期間、既存メールとの完全重複照合",
+    "EIA・OFAC・買戻し資料の取得再試行",
+    "NY連銀オペ結果個別資料",
+    "FOMC声明のADR形式JSON、SEPの残る図表・PDF",
+    "歴史原資料・期限到来レビュー",
+    "DB同期・Mac通知"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "双方の資料不足で通貨別方向判断保留"
+    }
+  ],
+  "invalidations": [],
+  "review_after": null,
+  "status": "partial"
+}
