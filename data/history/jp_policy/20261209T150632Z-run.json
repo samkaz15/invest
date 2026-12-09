@@ -1,0 +1,62 @@
+{
+  "run_at": "2026-12-10T00:06:32+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261209T130630Z-run.json",
+  "coverage": "前回以降の差分を対象に公式入口を確認。全資料の網羅確認は未了。",
+  "checked": [
+    {
+      "source": "日銀講演・記者会見一覧",
+      "url": "https://www.boj.or.jp/about/press/",
+      "result": "講演一覧の最新は11月30日。会見一覧の詳細確認は未了。"
+    },
+    {
+      "source": "日銀金融政策講演一覧",
+      "url": "https://www.boj.or.jp/mopo/r_menu_koen/index.htm",
+      "result": "最新は11月30日。"
+    },
+    {
+      "source": "日銀オペ一覧",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "12月9日掲載の国債補完供給銘柄表を確認したが本文のExcelを取得できず。"
+    },
+    {
+      "source": "財務省国債新着",
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "result": "一覧へアクセス。前回以降の差分の網羅照合は未了。"
+    }
+  ],
+  "new_documents": [],
+  "missing_parts": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261209.xlsx",
+      "reason": "今回再取得を試みたが検索取得ツールでアクセス不可。データ表は未確認。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261208.xlsx",
+      "reason": "今回再取得を試みたが検索取得ツールでアクセス不可。データ表は未確認。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "reason": "今回再取得を試みたが検索取得ツールでアクセス不可。データ表は未確認。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+      "reason": "今回再取得を試みたが検索取得ツールでアクセス不可。データ表は未確認。",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "reason": "今回再取得を試みたが検索取得ツールでアクセス不可。データ表は未確認。",
+      "retry": true
+    }
+  ],
+  "additional_missing": [
+    "金融政策決定会合、財務省の入札・買戻し等の一覧と既存レコード全件の差分照合は未完了。",
+    "日銀オペの実売買・入札結果はExcel未取得のため判定不可。"
+  ],
+  "notification_status": "Mac実機で未確認",
+  "notes": "取得失敗は新着なしとは扱わない。"
+}
