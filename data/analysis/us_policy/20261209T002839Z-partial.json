@@ -1,0 +1,138 @@
+{
+  "as_of": "2026-12-09T00:28:39Z",
+  "previous_analysis": "data/analysis/us_policy/20261208T233622Z-partial.json",
+  "status": "partial",
+  "document_ids": [
+    "treasury-mail-20261208-economic-outcast-major-oil-network"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "status": "入口一覧取得。12月8日の発表は既存記録にある。",
+      "period_start": "2026-12-07T23:36:22Z",
+      "period_end": "2026-12-09T00:28:39Z",
+      "coverage": "暫定期間。公表時刻不明・個別資料未取得により網羅照合なし。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "status": "入口取得、個別入札結果表未取得。",
+      "period_start": "2026-12-07T23:36:22Z",
+      "period_end": "2026-12-09T00:28:39Z",
+      "coverage": "暫定期間。公表時刻不明・個別資料未取得により網羅照合なし。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "status": "入口取得。表は見出しのみで結果行を取得できず。",
+      "period_start": "2026-12-07T23:36:22Z",
+      "period_end": "2026-12-09T00:28:39Z",
+      "coverage": "暫定期間。公表時刻不明・個別資料未取得により網羅照合なし。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "status": "会合一覧のみ。12月会合の結果は未取得。",
+      "period_start": "2026-12-07T23:36:22Z",
+      "period_end": "2026-12-09T00:28:39Z",
+      "coverage": "暫定期間。公表時刻不明・個別資料未取得により網羅照合なし。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "status": "入口のみ、個別売買結果未取得。",
+      "period_start": "2026-12-07T23:36:22Z",
+      "period_end": "2026-12-09T00:28:39Z",
+      "coverage": "暫定期間。公表時刻不明・個別資料未取得により網羅照合なし。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "status": "入口のみ、個別文書の網羅照合未完。",
+      "period_start": "2026-12-07T23:36:22Z",
+      "period_end": "2026-12-09T00:28:39Z",
+      "coverage": "暫定期間。公表時刻不明・個別資料未取得により網羅照合なし。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions/20261208",
+      "status": "一覧と12月8日個別ページを取得。全項目の既存照合は未完。",
+      "period_start": "2026-12-07T23:36:22Z",
+      "period_end": "2026-12-09T00:28:39Z",
+      "coverage": "暫定期間。公表時刻不明・個別資料未取得により網羅照合なし。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "status": "入口のみ、週報の表・数値未取得。",
+      "period_start": "2026-12-07T23:36:22Z",
+      "period_end": "2026-12-09T00:28:39Z",
+      "coverage": "暫定期間。公表時刻不明・個別資料未取得により網羅照合なし。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "status": "案内のみ。州認証未確認。",
+      "period_start": "2026-12-07T23:36:22Z",
+      "period_end": "2026-12-09T00:28:39Z",
+      "coverage": "暫定期間。公表時刻不明・個別資料未取得により網羅照合なし。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "status": "入口のみ。個別政策未照合。",
+      "period_start": "2026-12-07T23:36:22Z",
+      "period_end": "2026-12-09T00:28:39Z",
+      "coverage": "暫定期間。公表時刻不明・個別資料未取得により網羅照合なし。"
+    }
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "document_id": "treasury-mail-20261208-economic-outcast-major-oil-network",
+      "url": "https://home.treasury.gov/news/press-releases/sb0706/",
+      "published_at": null,
+      "published_date": "2026-12-08 米国日付",
+      "mail_received_at": "2026-12-08T23:36:55+09:00",
+      "detail": "財務省はイラン石油輸送網を制裁し船舶2隻を凍結対象財産と特定したと発表。政府の戦況・供給への主張は独立検証していない。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 実輸送が減り代替供給が不足すれば原油価格・物価の上昇と成長の下押しを通じて政策や実質金利に影響し得る。供給減自体は未確認。"
+  ],
+  "historical_comparisons": [
+    {
+      "id": "oil-shock-1973-1974",
+      "common": "供給制約から物価と景気へ波及する経路。",
+      "difference": "当時の禁輸・減産と今回の制裁は異なり、今回の供給減は未確認。インフレ、実質金利、流動性、エネルギー構造の当初値は未取得。史料は後年の解説で当時の予測情報に使わない。"
+    }
+  ],
+  "scenarios": {
+    "days": "稼働船と輸送量の実績を確認",
+    "weeks": "代替供給と在庫で影響が変わる",
+    "months": "物価・景気と政策反応を検証",
+    "currency_pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは双方の資料不足で判断保留。"
+  },
+  "invalidations": [
+    "制裁対象船が既に停止しており追加供給減がない",
+    "代替供給や在庫が不足分を補う",
+    "価格変動の原因が需要変化"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "SB0706既存原文の未訳部分、個別入札・買戻し・NY連銀売買表、EIA週報表、州認証、PDFと脚注。",
+    "最新公表時刻と内容ハッシュに基づく完全な重複照合未完。",
+    "review_after到来分の一覧と時系列を未取得、事後レビュー未実施。",
+    "前回以後の完全な差分確認ではなく、入口と取得可能な個別ページに限定。",
+    "US knowledge database sync run 48159817421 は失敗。PostgreSQL反映未確認。Mac配信、朝6時まとめへの反映未確認。"
+  ],
+  "retry_targets": [
+    "SB0706既存原文の未訳部分、個別入札・買戻し・NY連銀売買表、EIA週報表、州認証、PDFと脚注。",
+    "最新公表時刻と内容ハッシュに基づく完全な重複照合未完。",
+    "review_after到来分の一覧と時系列を未取得、事後レビュー未実施。",
+    "前回以後の完全な差分確認ではなく、入口と取得可能な個別ページに限定。",
+    "US knowledge database sync run 48159817421 は失敗。PostgreSQL反映未確認。Mac配信、朝6時まとめへの反映未確認。"
+  ]
+}
