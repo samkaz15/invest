@@ -1,0 +1,33 @@
+{
+  "id": "treasury-mail-20261209-ofac-counter-terror-narcotics-list-update",
+  "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/435b7d0",
+  "primary_source_url": "https://ofac.treasury.gov/recent-actions/20261209",
+  "title_en": "OFAC SDN List Update: Counter Terrorism and Counter Narcotics Designations",
+  "title_ja": "OFAC、テロ・麻薬関連の制裁対象リスト更新を通知",
+  "published_at": null,
+  "published_date": "不明（メール本文に公表日時なし）",
+  "received_at": "2026-12-10T00:36:34+09:00",
+  "topics": [
+    "sanctions",
+    "other_us"
+  ],
+  "original_text": "Update to OFAC's list of Specially Designated Nationals (SDN) and Blocked Persons\n\nThe SDN list has recently been updated. Please visit this page to access the latest version of the SDN list [ https://ofac.treasury.gov/sanctions-list-service ]. Check this page periodically as it may also be updated if a new list-related format or product is offered.\n\nPlease visit this link for more information on today's update [ https://ofac.treasury.gov/recent-actions/20261209 ].",
+  "translation_ja": "OFACの特別指定国民（SDN）・資産凍結対象者リストの更新\n\nSDNリストが更新されました。最新版はOFACの制裁リストサービスで確認できます。新しいリスト形式や製品が提供された場合にも更新されることがあるため、定期的に確認してください。\n\n今回の更新の詳細は、OFACの2026年12月9日付の公表ページを参照してください。",
+  "facts_ja": [
+    "OFACのSDNリストが更新されたと財務省メールが通知。個別指定の詳細はリンク先を取得できず未確認。"
+  ],
+  "inference_ja": [],
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "リンク先OFAC個別指定ページは取得に失敗し原文・訳文・表の確認と別文書保存は未完了。既存の燃料窃盗関連制裁との関係を再確認。",
+    "配信時刻と公表時刻は異なり、公表時刻は不明。"
+  ],
+  "notification_eligible": false,
+  "related_documents": [
+    "treasury-mail-20261208-cjng-network-20261209-v2"
+  ],
+  "retry_urls": [
+    "https://ofac.treasury.gov/recent-actions/20261209"
+  ]
+}
