@@ -1,0 +1,61 @@
+{
+  "run_at": "2026-12-10T01:06:17+09:00",
+  "previous_run": "data/history/jp_policy/20261209T150632Z-run.json",
+  "status": "partial",
+  "coverage": "前回実行以降の差分を入口一覧で確認。日銀オペ表を未取得のため全件確認できず。",
+  "checked": [
+    {
+      "source": "日銀講演・会見",
+      "url": "https://www.boj.or.jp/about/press/",
+      "result": "一覧上の最新会見は12月1日掲載。"
+    },
+    {
+      "source": "日銀政策会合",
+      "url": "https://www.boj.or.jp/mopo/mpmsche_minu/index.htm",
+      "result": "2026年会合一覧を確認。個別PDFの網羅確認未了。"
+    },
+    {
+      "source": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "12月8日・9日の結果と12月の補完供給銘柄が一覧にあるが、表本文は取得不可。"
+    },
+    {
+      "source": "財務省国債新着",
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "result": "12月9日の短期証券3文書は既存記録のファイル名と照合。利回りCSVは未取得。"
+    }
+  ],
+  "new_documents": [],
+  "missing_parts": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261209.xlsx",
+      "reason": "再取得失敗、表の詳細未確認",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261208.xlsx",
+      "reason": "再取得失敗、表の詳細未確認",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "reason": "再取得失敗、表の詳細未確認",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+      "reason": "再取得失敗、表の詳細未確認",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "reason": "再取得失敗、表の詳細未確認",
+      "retry": true
+    }
+  ],
+  "additional_missing": [
+    "財務省と日銀の過去資料の全件・内容照合未完了。",
+    "実機のMac通知は未確認。"
+  ],
+  "notes": "取得失敗を新着なしと判定しない。"
+}
