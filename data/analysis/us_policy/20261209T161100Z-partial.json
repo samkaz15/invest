@@ -1,0 +1,86 @@
+{
+  "as_of": "2026-12-10T01:10:59+09:00",
+  "status": "partial",
+  "document_ids": [
+    "eia-wpsr-summary-week-ending-20261204"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "scope": "公式入口を確認。個別本文と期間全体は未確認。"
+    },
+    {
+      "id": "treasury_auctions",
+      "scope": "公式入口を確認。個別本文と期間全体は未確認。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "scope": "公式入口を確認。個別本文と期間全体は未確認。"
+    },
+    {
+      "id": "fed_fomc",
+      "scope": "公式入口を確認。個別本文と期間全体は未確認。"
+    },
+    {
+      "id": "nyfed_operations",
+      "scope": "公式入口を確認。個別本文と期間全体は未確認。"
+    },
+    {
+      "id": "white_house",
+      "scope": "公式入口を確認。個別本文と期間全体は未確認。"
+    },
+    {
+      "id": "ofac",
+      "scope": "公式入口を確認。個別本文と期間全体は未確認。"
+    },
+    {
+      "id": "eia_petroleum",
+      "scope": "一覧と週報要約本文を確認、表は未取得"
+    },
+    {
+      "id": "fec_results",
+      "scope": "公式入口を確認。個別本文と期間全体は未確認。"
+    },
+    {
+      "id": "cfius",
+      "scope": "公式入口を確認。個別本文と期間全体は未確認。"
+    }
+  ],
+  "missing_sources": [
+    "EIAの詳細CSV、PDFの全表・脚注は未取得。公表時刻不明。",
+    "他9情報源の個別資料・表、既存記録から24時間重複した期間の網羅照合は未完了。",
+    "過去review_afterの到来分と為替ペア双方の金利・景気データは未確認。",
+    "EIAレコードのDB同期とPC通知、朝のまとめへの取り込みは未確認。直前の別コミットのDB同期は失敗。"
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "document_id": "eia-wpsr-summary-week-ending-20261204",
+      "text": "12月4日週の商業原油在庫は前週比240万バレル増の4億2460万バレル。公表時刻不明。",
+      "url": "https://ir.eia.gov/wpsr/summary.txt"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 在庫増は当該週の需給を評価する一材料だが、先行期待や消費・輸出・輸送要因を確認できず価格方向は判定しない。原油価格が持続して変化すれば物価と実質所得を通じ金利に波及し得る。"
+  ],
+  "historical_comparisons": [
+    {
+      "id": "oil-shock-1973-1974",
+      "common": "石油供給と物価の伝達に注目",
+      "difference": "1973年は禁輸・減産であり今回の週次在庫変化は異なる。当時のインフレ、実質金利、流動性とエネルギー構造の公表時点値は未取得。後年の史料を当時の情報にしない。",
+      "url": "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74"
+    }
+  ],
+  "scenarios": [
+    "日・週・月：双方の金利・景気の資料不足のためUSD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDの方向判断は保留。"
+  ],
+  "invalidations": [
+    "次週以降の在庫減や需要・輸出の強まりが続けば在庫増の需給緩和という仮説は弱まる。"
+  ],
+  "review_after": null,
+  "retry": [
+    "https://ir.eia.gov/wpsr/table1.csv",
+    "EIA詳細PDF・脚注、他の9情報源の個別文書と過去レビュー"
+  ]
+}
