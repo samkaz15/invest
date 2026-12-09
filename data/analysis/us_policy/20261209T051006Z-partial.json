@@ -1,0 +1,113 @@
+{
+  "as_of": "2026-12-09T14:10:06+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261209T041003Z-partial.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "coverage": "12月8日制裁発表本文を再取得。図・全文訳未完。",
+      "period": "前回2026-12-09 13:10 JST以降の完全な差分確認は未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口取得。個別入札結果表未取得。",
+      "period": "前回2026-12-09 13:10 JST以降の完全な差分確認は未完"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "coverage": "入口取得。動的個別結果表未取得。",
+      "period": "前回2026-12-09 13:10 JST以降の完全な差分確認は未完"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "入口取得。個別声明未確認。",
+      "period": "前回2026-12-09 13:10 JST以降の完全な差分確認は未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "入口取得。個別購入・売却結果未確認。",
+      "period": "前回2026-12-09 13:10 JST以降の完全な差分確認は未完"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "入口取得。個別施策未確認。",
+      "period": "前回2026-12-09 13:10 JST以降の完全な差分確認は未完"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "入口と12月8日個別更新を取得。個人情報のある一覧は複製せず、詳細確認・翻訳未完。",
+      "period": "前回2026-12-09 13:10 JST以降の完全な差分確認は未完"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "入口取得。週次表の今回の値と時点の再照合未完。",
+      "period": "前回2026-12-09 13:10 JST以降の完全な差分確認は未完"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "coverage": "入口取得。州別認証未確認。",
+      "period": "前回2026-12-09 13:10 JST以降の完全な差分確認は未完"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "coverage": "入口取得。個別政策資料未確認。",
+      "period": "前回2026-12-09 13:10 JST以降の完全な差分確認は未完"
+    }
+  ],
+  "missing_sources": [
+    "10情報源すべての個別本文・表の網羅的確認未完。入札と買戻しの個別結果・NY連銀実売買未取得。歴史ケース・レビュー未確認。既存メール経路との完全照合、一次資料の全文翻訳・図確認は未完。"
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "text": "財務省は2026年12月8日、イラン原油関連の海運網に制裁を発表。発表時刻不明。封鎖等に関する政府の説明は独立検証していない。",
+      "url": "https://home.treasury.gov/news/press-releases/sb0706/",
+      "retrieved_at": "2026-12-09T14:10:06+09:00"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 実供給が減る場合、原油を通じて物価、景気、金利に影響し得る。代替供給や需要の反応も必要。"
+  ],
+  "historical_comparisons": [
+    "原史料と当初の経済条件を今回確認できず比較保留。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "実供給の減少が持続する場合と代替供給・需要減が相殺する場合を区別。両通貨の証拠が不足しドル円等の方向は判断保留。"
+    }
+  ],
+  "invalidations": [
+    "供給量の減少が確認されない、または代替供給が十分な場合。"
+  ],
+  "review_after": null,
+  "retry_targets": [
+    "https://home.treasury.gov/news/press-releases",
+    "https://www.treasurydirect.gov/auctions/results/",
+    "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+    "https://www.whitehouse.gov/presidential-actions/",
+    "https://ofac.treasury.gov/recent-actions",
+    "https://www.eia.gov/petroleum/supply/weekly/",
+    "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+    "https://www.cfius.gov/",
+    "https://home.treasury.gov/news/press-releases/sb0706/",
+    "https://ofac.treasury.gov/recent-actions/20261208"
+  ],
+  "storage": "個別知識JSONは重複照合・訳文・図確認未完のため未保存。",
+  "db_sync": "未確認",
+  "pc_notification": "未確認"
+}
