@@ -1,0 +1,99 @@
+{
+  "as_of": "2026-12-09T13:10:03+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "coverage": "12月8日掲載一覧と原油関連1件の本文を確認。公表時刻不明、図未確認。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口を取得。入札個別結果の表は未取得。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "coverage": "一覧枠取得、動的な結果表は表示されず個別結果未取得。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "会合一覧を取得、個別声明未確認。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "入口取得、個別売買結果未確認。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "入口取得、個別行動の網羅確認未完。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "12月8日の個別制裁リストを確認、一部一覧の個人情報は保存しない。全件の翻訳と照合は未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "週次供給表にアクセスしたが、日付・各値の厳密な照合が未完。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "coverage": "入口取得、州別認証は未取得。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "coverage": "入口取得、個別政策資料未確認。"
+    }
+  ],
+  "coverage_period": "2026年12月8日付の財務省・OFAC発表を重点確認。直近24時間の重複期間全体や、前回記録からの完全な差分確認は未完。",
+  "facts": [
+    {
+      "label": "FACT",
+      "text": "米財務省は12月8日、イラン原油関連の海運網を制裁し、石油・石化製品を運搬した2隻を資産凍結対象として特定したと発表。原油輸出・封鎖に関する政府説明は独立検証していない。",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0706/",
+      "published_at": null,
+      "published_date": "2026-12-08",
+      "retrieved_at": "2026-12-09T13:10:03+09:00"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 制裁で輸送・決済コストや供給制約が増え、実供給が減る場合、エネルギー価格とインフレに上押し圧力が生じ得る。代替供給と需要の反応が相殺し得る。"
+  ],
+  "historical_comparisons": [
+    "保存済み歴史ケースの原文を今回確認できず比較保留。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "実供給への制約が確認され持続する場合と、代替供給や需要減が相殺する場合を分ける。通貨ペアの両側の金利・景気資料は不足し方向判断保留。"
+    }
+  ],
+  "invalidations": [
+    "輸送量・供給の減少が確認されない、代替供給で相殺される場合。"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "全情報源の個別資料と表の網羅確認未完。入札・買戻し表未取得。過去レビューと3歴史ケース未確認。一次文書の完全訳・図未取得。既存メール記録とのURL・時刻・ハッシュ全件照合未完のため知識JSONの新規保存保留。DB反映・PC通知未確認。"
+  ],
+  "retry_targets": [
+    "https://home.treasury.gov/news/press-releases/sb0706/",
+    "https://ofac.treasury.gov/recent-actions/20261208",
+    "https://www.treasurydirect.gov/auctions/results/",
+    "https://www.treasurydirect.gov/auctions/buy-backs/",
+    "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+    "https://www.eia.gov/petroleum/supply/weekly/"
+  ],
+  "db_sync": "未確認",
+  "pc_notification": "未確認",
+  "github_save": "分析と報告を保存予定。個別知識文書は照合・完全訳未完のため未保存。"
+}
