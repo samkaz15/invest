@@ -1,0 +1,24 @@
+{
+  "source": "財務省",
+  "published_at": null,
+  "published_date": "2026-12-09",
+  "published_time_ja": "不明",
+  "retrieved_at": "2026-12-09T13:06:42+09:00",
+  "notification_eligible": true,
+  "content_scope": "公式HTMLの本文と表を確認した要約。原文全文の複製なし。",
+  "source_rights_url": "https://www.mof.go.jp/about_mof/notice/index.html",
+  "rights_ja": "財務省ウェブサイトの情報には、特記・権利表記がない限り公共データ利用規約第1.0版が適用される。要約と出典URLを記録。",
+  "missing_parts": [
+    "公表時刻不明"
+  ],
+  "supersedes": null,
+  "id": "jp_mof_20261209_tbill1424_offer",
+  "title_ja": "財務省、国庫短期証券第1424回の入札実施を通知",
+  "summary_ja": "国庫短期証券第1424回の発行予定額は約3兆円で、12月9日に入札が実施されました。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261209.htm",
+  "facts_ja": [
+    "額面で3兆円程度の発行を予定。発行日・払込期日は2026年12月10日、償還期限は2027年6月10日。",
+    "価格競争入札はコンベンショナル方式。申込締切は12月9日午前11時30分。これは実施通知であり、別途公表された入札結果や実際の払込みと区別する。"
+  ],
+  "inference_ja": "発行予定額は短期国債の供給を示すが、資金需給への影響は償還額や投資家需要にも依存する。"
+}
