@@ -1,0 +1,82 @@
+{
+  "as_of": "2026-12-09 20:10:29 UTC",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "fed_fomc",
+      "coverage": "12月9日声明・実施要領・見通し表1を確認。声明本文訳は報告に記載。見通し全図表・PDF未確認。",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "id": "eia_petroleum",
+      "coverage": "12月9日号の存在とアーカイブを確認。本文表未確認。",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_09/wpsr_2026_12_09.php"
+    },
+    {
+      "id": "ofac",
+      "coverage": "12月9日の個別公表ページに到達。本文詳細は未読。",
+      "url": "https://ofac.treasury.gov/recent-actions/20261209"
+    },
+    {
+      "id": "treasury_news",
+      "coverage": "入口のみ、個別資料未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "coverage": "入口のみ、個別資料未確認"
+    },
+    {
+      "id": "white_house",
+      "coverage": "入口のみ、個別資料未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "coverage": "今回未確認、前回入口確認のみ"
+    },
+    {
+      "id": "nyfed_operations",
+      "coverage": "今回未確認、前回入口確認のみ"
+    },
+    {
+      "id": "fec_results",
+      "coverage": "今回未確認、前回入口確認のみ"
+    },
+    {
+      "id": "cfius",
+      "coverage": "今回未確認、前回入口確認のみ"
+    }
+  ],
+  "missing_sources": [
+    "既存保存の最新公表時刻・24時間重複期間が特定できず情報源別期間の網羅確認不可",
+    "既存メール記録との完全照合未完了。声明JSON未保存、次回再照合",
+    "EIA原油統計表・入札/買戻し・NY連銀詳細、OFAC本文、SEP全図表・PDF未読",
+    "歴史ケース原資料および期日到来レビュー未確認",
+    "PostgreSQL同期・PC通知は未確認"
+  ],
+  "facts": [
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published_at": "2026-12-09T14:00:00-05:00",
+      "fact": "FOMCは12対0でFF目標誘導レンジを0.25ポイント引き上げ4.00〜4.25％とした。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "type": "INFERENCE",
+      "text": "市場が既に織り込んでいなければ政策金利上昇は資金調達費用・短期金利に上向き圧力を与え得る。景気や期待インフレと実質金利の変化次第で金への影響は変わる。"
+    }
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "日本側を含む両通貨の比較資料と市場織り込み不足により通貨ペアの方向判断を保留。"
+    }
+  ],
+  "invalidations": [
+    "利上げが既に完全に織り込まれていた場合、あるいは成長・将来金利期待が逆方向に変化した場合。"
+  ],
+  "review_after": null,
+  "status": "partial"
+}
