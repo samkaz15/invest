@@ -1,0 +1,81 @@
+{
+  "as_of": "2026-12-09 19:10:04 UTC",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "入口ページ取得",
+      "coverage": "今回の一覧取得のみ。対象期間の個別資料・表・差分は未確認。"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "入口ページ取得",
+      "coverage": "今回の一覧取得のみ。対象期間の個別資料・表・差分は未確認。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "入口ページ取得",
+      "coverage": "今回の一覧取得のみ。対象期間の個別資料・表・差分は未確認。"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "入口ページ取得",
+      "coverage": "今回の一覧取得のみ。対象期間の個別資料・表・差分は未確認。"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口ページ取得",
+      "coverage": "今回の一覧取得のみ。対象期間の個別資料・表・差分は未確認。"
+    },
+    {
+      "id": "white_house",
+      "status": "入口ページ取得",
+      "coverage": "今回の一覧取得のみ。対象期間の個別資料・表・差分は未確認。"
+    },
+    {
+      "id": "ofac",
+      "status": "入口ページ取得",
+      "coverage": "今回の一覧取得のみ。対象期間の個別資料・表・差分は未確認。"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "入口ページ取得",
+      "coverage": "今回の一覧取得のみ。対象期間の個別資料・表・差分は未確認。"
+    },
+    {
+      "id": "fec_results",
+      "status": "入口ページ取得",
+      "coverage": "今回の一覧取得のみ。対象期間の個別資料・表・差分は未確認。"
+    },
+    {
+      "id": "cfius",
+      "status": "入口ページ取得",
+      "coverage": "今回の一覧取得のみ。対象期間の個別資料・表・差分は未確認。"
+    }
+  ],
+  "missing_sources": [
+    "前回保存済み最新公表時刻と24時間重複期間の確認",
+    "10情報源の個別一次資料本文・表・PDF",
+    "メール経路を含む既存レコードのURL・時刻・ハッシュ重複照合",
+    "歴史3ケース原史料との比較",
+    "期限到来分の事後レビュー",
+    "通貨双方の金利・景気資料",
+    "PostgreSQL同期状態"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "資料不足",
+      "assessment": "判断保留"
+    }
+  ],
+  "invalidations": [],
+  "review_after": null,
+  "status": "partial",
+  "retry": "対象10情報源を個別資料まで取得し、既存記録と照合する。",
+  "notes": "一覧取得を新着なしと扱わない。GitHub保存とDB同期・PC通知は別。"
+}
