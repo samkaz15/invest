@@ -1,0 +1,52 @@
+{
+  "as_of": "2026-12-09T13:06:42+09:00",
+  "previous_run": "data/history/jp_policy/20261209T030624Z-run.json",
+  "status": "partial",
+  "coverage": "前回以降の差分を財務省国債新着一覧と日銀オペ一覧で確認。財務省の3文書は本文・表を取得。公表時刻と日銀個別資料の網羅確認は未完。",
+  "sources": [
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "一覧確認。12月9日国庫短期証券の入札結果、発行予定、入札実施通知の本文・表を取得。国債金利CSV未取得。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "status": "一覧確認。12月9日オペXLSXの取得失敗。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "status": "前回一覧確認済み。今回の個別資料の網羅確認未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "status": "前回一覧確認済み。今回の個別資料の網羅確認未完。"
+    }
+  ],
+  "new_documents": [
+    "data/knowledge/jp/jp_mof_20261209_tbill1424_result.json",
+    "data/knowledge/jp/jp_mof_20261209_tbill1426_plan.json",
+    "data/knowledge/jp/jp_mof_20261209_tbill1424_offer.json"
+  ],
+  "deduplication": "既存JPディレクトリ確認と公表URLのGitHub検索で一致なし。公表時刻は不明、全レコードの完全照合は未完。",
+  "rights": {
+    "url": "https://www.mof.go.jp/about_mof/notice/index.html",
+    "summary": "特記・権利表記のない情報には公共データ利用規約第1.0版が適用。全文複製せず要約とURLを保存。"
+  },
+  "missing": [
+    "公表時刻は3文書とも不明。",
+    "日銀12月9日および12月8日オペ結果XLSXは取得できず、当該表の内容は未確認。",
+    "国債金利CSV、補完供給銘柄と11月月次オペXLSX、日銀講演・決定会合の個別資料の網羅確認未完。",
+    "Mac通知は実機未確認。"
+  ],
+  "retry_targets": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261209.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261208.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+    "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+    "https://www.boj.or.jp/about/press/",
+    "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm"
+  ],
+  "mac_notification": "実機未確認",
+  "github_save": "3文書をmainへ保存。",
+  "inference": "入札需給と発行予定の評価には償還・投資家需要も必要。金利、金、ドル円の方向は判断保留。"
+}
