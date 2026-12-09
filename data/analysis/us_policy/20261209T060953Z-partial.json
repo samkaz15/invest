@@ -1,0 +1,113 @@
+{
+  "as_of": "2026-12-09T15:09:53+09:00",
+  "previous_run": "data/analysis/us_policy/20261209T051006Z-partial.json",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "coverage": "入口のみ。",
+      "period": "前回14:10 JSTから15:09 JSTの完全な差分は未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口のみ、個別入札表未取得。",
+      "period": "前回14:10 JSTから15:09 JSTの完全な差分は未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "coverage": "入口取得、結果表未取得。",
+      "period": "前回14:10 JSTから15:09 JSTの完全な差分は未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "一覧取得、個別声明未確認。",
+      "period": "前回14:10 JSTから15:09 JSTの完全な差分は未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "入口のみ、個別オペ結果未取得。",
+      "period": "前回14:10 JSTから15:09 JSTの完全な差分は未確認"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "入口のみ、個別施策未確認。",
+      "period": "前回14:10 JSTから15:09 JSTの完全な差分は未確認"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "一覧のみ、個別制裁詳細は今回未確認。",
+      "period": "前回14:10 JSTから15:09 JSTの完全な差分は未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "入口と週次供給表を確認。11月27日週までの表、12月2日公表分の可能性は個別報告との対応を未確認。",
+      "period": "前回14:10 JSTから15:09 JSTの完全な差分は未確認"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "coverage": "入口のみ、州別認証未確認。",
+      "period": "前回14:10 JSTから15:09 JSTの完全な差分は未確認"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "coverage": "入口のみ、個別資料未確認。",
+      "period": "前回14:10 JSTから15:09 JSTの完全な差分は未確認"
+    }
+  ],
+  "missing_sources": [
+    "全情報源の個別資料・表の網羅確認未完。入札、買戻し、FRB実売買、州認証、既存メール経路との完全照合未完。歴史ケースとreview_after未確認。EIA表と公表日・改定の厳密な照合、全文訳未完。"
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "text": "EIA週次供給表によると、11月27日週の米国商業原油在庫（リース在庫除く）は4億2219万4000バレル、11月20日週は4億1890万6000バレル。公表時刻は未確認。",
+      "source_url": "https://www.eia.gov/dnav/pet/pet_sum_sndw_dcus_nus_w.htm",
+      "retrieved_at": "2026-12-09T15:09:53+09:00"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 在庫増は需給を評価する一指標だが生産・輸出入・季節性と併せた検証が必要で、単独で価格や金利の方向は決まらない。"
+  ],
+  "historical_comparisons": [
+    "当初の構造と同時点資料未確認につき判断保留。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "供給増・需要減により在庫増が継続する場合と逆に供給が逼迫する場合を区別。各通貨の両側の根拠不足につきペア方向は保留。"
+    }
+  ],
+  "invalidations": [
+    "在庫増が輸入や一時的要因に由来し、後続週に反転する場合。"
+  ],
+  "review_after": null,
+  "retry_targets": [
+    "https://home.treasury.gov/news/press-releases",
+    "https://www.treasurydirect.gov/auctions/results/",
+    "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+    "https://www.whitehouse.gov/presidential-actions/",
+    "https://ofac.treasury.gov/recent-actions",
+    "https://www.eia.gov/petroleum/supply/weekly/",
+    "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+    "https://www.cfius.gov/",
+    "https://www.eia.gov/dnav/pet/pet_sum_sndw_dcus_nus_w.htm",
+    "https://home.treasury.gov/news/press-releases/sb0706/"
+  ],
+  "storage": "完全な照合・訳文未完のため個別知識JSONは未保存。",
+  "db_sync": "未確認",
+  "pc_notification": "未確認"
+}
