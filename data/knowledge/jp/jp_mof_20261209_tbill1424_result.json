@@ -1,0 +1,24 @@
+{
+  "source": "財務省",
+  "published_at": null,
+  "published_date": "2026-12-09",
+  "published_time_ja": "不明",
+  "retrieved_at": "2026-12-09T13:06:42+09:00",
+  "notification_eligible": true,
+  "content_scope": "公式HTMLの本文と表を確認した要約。原文全文の複製なし。",
+  "source_rights_url": "https://www.mof.go.jp/about_mof/notice/index.html",
+  "rights_ja": "財務省ウェブサイトの情報には、特記・権利表記がない限り公共データ利用規約第1.0版が適用される。要約と出典URLを記録。",
+  "missing_parts": [
+    "公表時刻不明"
+  ],
+  "supersedes": null,
+  "id": "jp_mof_20261209_tbill1424_result",
+  "title_ja": "財務省、国庫短期証券第1424回の入札結果を公表",
+  "summary_ja": "第1424回国庫短期証券の価格競争入札は応募9兆7656億円、募入2兆3163億9000万円、最高利回り1.5175％でした。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261209.htm",
+  "facts_ja": [
+    "価格競争入札の応募額9兆7656億円、募入決定額2兆3163億9000万円、最低価格99円24銭9厘、最高利回り1.5175％、最低価格の案分比率7.7070％、平均価格99円25銭6厘、平均利回り1.5032％。",
+    "第Ⅰ非価格競争入札の募入決定額6836億円、発行価格99円25銭6厘。発行日は12月10日、償還期限は2027年6月10日。募入決定は発行・払込み完了や市場での売買と区別する。"
+  ],
+  "inference_ja": "入札結果は短期国債の需給を見る一材料となるが、これだけで金利や金・ドル円の方向は決まらない。"
+}
