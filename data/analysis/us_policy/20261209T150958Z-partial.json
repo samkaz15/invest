@@ -1,0 +1,93 @@
+{
+  "as_of": "2026-12-10T00:09:58+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261209T141025Z-partial.json",
+  "document_ids": [
+    "treasury-mail-20261208-economic-outcast-major-oil-network"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "scope": "公式入口を開いた。個別資料と対象期間の網羅は未確認。"
+    },
+    {
+      "id": "treasury_auctions",
+      "scope": "公式入口を開いた。個別資料と対象期間の網羅は未確認。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "scope": "公式入口を開いた。個別資料と対象期間の網羅は未確認。"
+    },
+    {
+      "id": "fed_fomc",
+      "scope": "公式入口を開いた。個別資料と対象期間の網羅は未確認。"
+    },
+    {
+      "id": "nyfed_operations",
+      "scope": "公式入口を開いた。個別資料と対象期間の網羅は未確認。"
+    },
+    {
+      "id": "white_house",
+      "scope": "公式入口を開いた。個別資料と対象期間の網羅は未確認。"
+    },
+    {
+      "id": "ofac",
+      "scope": "公式入口を開いた。個別資料と対象期間の網羅は未確認。"
+    },
+    {
+      "id": "eia_petroleum",
+      "scope": "公式入口を開いた。個別資料と対象期間の網羅は未確認。"
+    },
+    {
+      "id": "fec_results",
+      "scope": "公式入口を開いた。個別資料と対象期間の網羅は未確認。"
+    },
+    {
+      "id": "cfius",
+      "scope": "公式入口を開いた。個別資料と対象期間の網羅は未確認。"
+    }
+  ],
+  "missing_sources": [
+    "10情報源の入口を確認したが、保存済み最新時刻から24時間重複の対象期間を確定できず、個別本文・表の網羅確認は未完了。",
+    "EIA週報のsummary.txtとtable1.csvは取得ツールでアクセス不可。",
+    "入札・買戻しの個別結果とNY連銀取引の表を未取得。",
+    "FOMC声明とEIA週報の更新状況は一覧のキャッシュの可能性を排除できず要再確認。",
+    "過去review_afterの到来分と相手国の金利・景気データは未確認。",
+    "PostgreSQL反映・PC通知・朝のまとめへの取り込みは未確認。"
+  ],
+  "facts": [
+    {
+      "type": "FACT",
+      "text": "取得したFOMC会合一覧では2026年12月8–9日の欄に声明リンクは表示されなかった。未公表や決定なしを意味しない。",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "type": "FACT",
+      "text": "財務省の12月8日石油輸送網制裁発表は既存メール経路の記録と重複。",
+      "url": "https://home.treasury.gov/news/press-releases/sb0706/"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 石油輸送制限が供給量又は輸送費を変えれば物価と実質所得を経て景気や金利に波及しうる。供給減は未検証。"
+  ],
+  "historical_comparisons": [
+    {
+      "case_id": "oil-shock-1973-1974",
+      "common": "供給制約を通じた物価・成長への経路",
+      "difference": "1973年は禁輸・減産。今回の実供給への影響は未確認。インフレ・実質金利・流動性とエネルギー構造の当時公表値は未取得。後年の史料を当時の予測根拠に使わない。"
+    }
+  ],
+  "scenarios": [
+    "日・週・月の各期間で、USD/JPY・EUR/USD・USD/CHF・USD/CAD・AUD/USDは両側の資料不足のため判断保留。"
+  ],
+  "invalidations": [
+    "輸送費と供給量に実質的な変化がなければ供給制約の仮説は弱まる。"
+  ],
+  "review_after": null,
+  "retry": [
+    "https://ir.eia.gov/wpsr/summary.txt",
+    "https://ir.eia.gov/wpsr/table1.csv",
+    "10情報源の個別資料・既存記録および評価対象を再確認"
+  ]
+}
