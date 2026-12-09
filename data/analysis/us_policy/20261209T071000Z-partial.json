@@ -1,0 +1,102 @@
+{
+  "as_of": "2026-12-09T16:10:00+09:00",
+  "previous_run": "data/analysis/us_policy/20261209T060953Z-partial.json",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "coverage": "入口を取得。個別本文・表の差分照合未完。",
+      "period": "前回15:09 JST以降、完全確認未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口を取得。個別本文・表の差分照合未完。",
+      "period": "前回15:09 JST以降、完全確認未完"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "coverage": "入口を取得。個別本文・表の差分照合未完。",
+      "period": "前回15:09 JST以降、完全確認未完"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "入口を取得。個別本文・表の差分照合未完。",
+      "period": "前回15:09 JST以降、完全確認未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "入口を取得。個別本文・表の差分照合未完。",
+      "period": "前回15:09 JST以降、完全確認未完"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "入口を取得。個別本文・表の差分照合未完。",
+      "period": "前回15:09 JST以降、完全確認未完"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "入口を取得。個別本文・表の差分照合未完。",
+      "period": "前回15:09 JST以降、完全確認未完"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "入口を取得。個別本文・表の差分照合未完。",
+      "period": "前回15:09 JST以降、完全確認未完"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "coverage": "入口を取得。個別本文・表の差分照合未完。",
+      "period": "前回15:09 JST以降、完全確認未完"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "coverage": "入口を取得。個別本文・表の差分照合未完。",
+      "period": "前回15:09 JST以降、完全確認未完"
+    }
+  ],
+  "missing_sources": [
+    "指定10情報源は入口のみ確認。個別の入札・買戻し・FRB実売買・州認証・一次文書翻訳および既存メールとの重複照合は未完。前回EIA表と発表日との照合は未完。歴史ケース・過去レビュー未確認。"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [
+    "新規根拠・歴史ケースの確認不足につき保留。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "個別公表と各通貨の双方の根拠が不足するため判断保留。"
+    }
+  ],
+  "invalidations": [
+    "資料取得後に設定。"
+  ],
+  "review_after": null,
+  "retry_targets": [
+    "https://home.treasury.gov/news/press-releases",
+    "https://www.treasurydirect.gov/auctions/results/",
+    "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+    "https://www.whitehouse.gov/presidential-actions/",
+    "https://ofac.treasury.gov/recent-actions",
+    "https://www.eia.gov/petroleum/supply/weekly/",
+    "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+    "https://www.cfius.gov/"
+  ],
+  "storage": "個別知識JSON未作成。",
+  "db_sync": "未確認",
+  "pc_notification": "未確認"
+}
