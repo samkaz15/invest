@@ -1,0 +1,85 @@
+{
+  "as_of": "2026-12-09T22:10:08+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "scope": "入口を開いた。対象期間全体の網羅確認は未完了。"
+    },
+    {
+      "id": "treasury_auctions",
+      "scope": "入口を開いた。対象期間全体の網羅確認は未完了。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "scope": "入口を開いた。対象期間全体の網羅確認は未完了。"
+    },
+    {
+      "id": "fed_fomc",
+      "scope": "入口を開いた。対象期間全体の網羅確認は未完了。"
+    },
+    {
+      "id": "nyfed_operations",
+      "scope": "入口を開いた。対象期間全体の網羅確認は未完了。"
+    },
+    {
+      "id": "white_house",
+      "scope": "入口を開いた。対象期間全体の網羅確認は未完了。"
+    },
+    {
+      "id": "ofac",
+      "scope": "入口を開いた。対象期間全体の網羅確認は未完了。"
+    },
+    {
+      "id": "eia_petroleum",
+      "scope": "入口を開いた。対象期間全体の網羅確認は未完了。"
+    },
+    {
+      "id": "fec_results",
+      "scope": "入口を開いた。対象期間全体の網羅確認は未完了。"
+    },
+    {
+      "id": "cfius",
+      "scope": "入口を開いた。対象期間全体の網羅確認は未完了。"
+    }
+  ],
+  "missing_sources": [
+    "10情報源の一覧は開いたが、個別本文・表の網羅的な確認および確認期間の確定は未完了",
+    "既存knowledge・メール経路との完全な照合未完了。検索0件は未登録の証拠ではない",
+    "ADR-016/017に従う原文・全文訳・図の取得と保存未完了",
+    "史料付き歴史ケース・過去review_afterの確認未完了",
+    "財務省入札・買戻し、NY連銀の個別取引とEIA統計表は未確認",
+    "PostgreSQL同期・Mac通知・朝のまとめへの取り込み未確認"
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "text": "米財務省は2026年12月8日、イラン産石油の輸送に関連するネットワークへの制裁と船舶2隻の資産凍結指定を発表した。輸送や封鎖に関する記述は米政府の主張であり独立検証していない。公表時刻不明。",
+      "url": "https://home.treasury.gov/news/press-releases/sb0706/"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "label": "INFERENCE",
+      "text": "制裁が実際に石油供給や輸送費を変える場合、エネルギー物価を通じインフレ・実質所得・金利に影響し得る。実際の供給減少は未確認。"
+    }
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "資料不足のため保留"
+    }
+  ],
+  "invalidations": [
+    "供給量や輸送費に影響が見られない場合、供給制約の仮説は弱まる。"
+  ],
+  "review_after": null,
+  "retry": [
+    "https://home.treasury.gov/news/press-releases/sb0706/",
+    "https://ofac.treasury.gov/recent-actions/20261208",
+    "10情報源の個別資料・表、既存記録と歴史ケースの確認"
+  ]
+}
