@@ -1,0 +1,97 @@
+{
+  "as_of": "2026-12-10T03:09:47+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261209T171040Z-partial.json",
+  "document_ids": [
+    "eia-wpsr-summary-week-ending-20261204"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "scope": "公式入口を開いた。確認対象期間と個別文書の網羅は未確定。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "scope": "公式入口を開いた。確認対象期間と個別文書の網羅は未確定。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "scope": "公式入口を開いた。確認対象期間と個別文書の網羅は未確定。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "scope": "公式入口を開いた。確認対象期間と個別文書の網羅は未確定。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "scope": "公式入口を開いた。確認対象期間と個別文書の網羅は未確定。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "scope": "公式入口を開いた。確認対象期間と個別文書の網羅は未確定。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "scope": "公式入口を開いた。確認対象期間と個別文書の網羅は未確定。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "scope": "公式入口を開いた。確認対象期間と個別文書の網羅は未確定。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "scope": "公式入口を開いた。確認対象期間と個別文書の網羅は未確定。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "scope": "公式入口を開いた。確認対象期間と個別文書の網羅は未確定。"
+    }
+  ],
+  "missing_sources": [
+    "EIA詳細表CSVとOFAC12月9日指定ページの再取得失敗。PDF、図表、脚注は未確認。",
+    "10情報源について既存の最新公表時刻と24時間の重複期間の確定・個別文書と表の網羅照合は未完了。",
+    "過去review_after到来分と通貨ペア双方の金利・景気資料は未確認。",
+    "前回EIA記録のGitHub保存は確認済みだがDB同期は失敗、PostgreSQL反映・Mac通知・朝まとめへの取り込みは未確認。"
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "document_id": "eia-wpsr-summary-week-ending-20261204",
+      "text": "12月4日週の米商業原油在庫は前週比240万バレル増の4億2460万バレル。既存記録。公表時刻不明。",
+      "url": "https://ir.eia.gov/wpsr/summary.txt"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 一週の在庫変化のみでは将来の原油価格を判定できない。供給・需要と市場の織り込みを確認する。"
+  ],
+  "historical_comparisons": [
+    {
+      "id": "oil-shock-1973-1974",
+      "common": "石油需給から物価への波及",
+      "difference": "1973年は禁輸・減産、現在は在庫の週次変動。初期の物価・実質金利・流動性の当時公表値は未取得。後年の解説を当時の情報として使わない。"
+    }
+  ],
+  "scenarios": [
+    "日・週・月：USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは両側の資料不足により方向判断を保留。"
+  ],
+  "invalidations": [
+    "在庫、輸入・生産・需要の詳細表や後の改定で需給解釈が変われば仮説を見直す。"
+  ],
+  "review_after": null,
+  "retry": [
+    "https://ir.eia.gov/wpsr/table1.csv",
+    "https://ofac.treasury.gov/recent-actions/20261209",
+    "残る一次資料・表、既存記録と過去レビューを照合"
+  ]
+}
