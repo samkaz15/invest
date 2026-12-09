@@ -1,0 +1,109 @@
+{
+  "as_of": "2026-12-09T19:09:55+09:00",
+  "previous_run": "data/analysis/us_policy/20261209T090954Z-partial.json",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "coverage": "入口を確認。個別文書の網羅的確認未完。",
+      "period": "前回18:09 JST以降の完全な差分未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口を確認。個別文書の網羅的確認未完。",
+      "period": "前回18:09 JST以降の完全な差分未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "coverage": "入口取得、動的結果表の行が取得できず。",
+      "period": "前回18:09 JST以降の完全な差分未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "入口を確認。個別文書の網羅的確認未完。",
+      "period": "前回18:09 JST以降の完全な差分未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "入口を確認。個別文書の網羅的確認未完。",
+      "period": "前回18:09 JST以降の完全な差分未確認"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "入口を確認。個別文書の網羅的確認未完。",
+      "period": "前回18:09 JST以降の完全な差分未確認"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "入口を確認。個別文書の網羅的確認未完。",
+      "period": "前回18:09 JST以降の完全な差分未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "最新要旨は11月27日週の既報であることを確認。最新公表日フィールドは空欄。",
+      "period": "前回18:09 JST以降の完全な差分未確認"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "coverage": "入口を確認。個別文書の網羅的確認未完。",
+      "period": "前回18:09 JST以降の完全な差分未確認"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "coverage": "入口を確認。個別文書の網羅的確認未完。",
+      "period": "前回18:09 JST以降の完全な差分未確認"
+    }
+  ],
+  "missing_sources": [
+    "買戻し・入札・FRB実売買・州認証の個別データ、EIA PDF全頁翻訳・視覚確認、メール経路との完全な重複照合、歴史ケースと事後レビュー未完。"
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "text": "EIA週次レポートの要旨リンク先は11月27日週の既報を返す。ページの最新週・公表日欄は空欄であり、それだけで次の発表がないと断定できない。",
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "retrieved_at": "2026-12-09T19:09:55+09:00"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [
+    "史料を今回未確認につき保留。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "個別公表および通貨双方の根拠不足で方向判断保留。"
+    }
+  ],
+  "invalidations": [
+    "必要な資料取得後に設定。"
+  ],
+  "review_after": null,
+  "retry_targets": [
+    "https://home.treasury.gov/news/press-releases",
+    "https://www.treasurydirect.gov/auctions/results/",
+    "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+    "https://www.whitehouse.gov/presidential-actions/",
+    "https://ofac.treasury.gov/recent-actions",
+    "https://www.eia.gov/petroleum/supply/weekly/",
+    "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+    "https://www.cfius.gov/"
+  ],
+  "storage": "個別知識JSON未保存。",
+  "db_sync": "未確認",
+  "pc_notification": "未確認"
+}
