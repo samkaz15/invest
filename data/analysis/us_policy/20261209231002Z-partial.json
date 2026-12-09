@@ -1,0 +1,86 @@
+{
+  "as_of": "2026-12-09 23:10:02 UTC",
+  "previous_analysis": "data/analysis/us_policy/20261209221022Z-partial.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "status": "12月9日公表の週次在庫表を確認。生産・輸出入や週報全文は未確認。"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "12月9日声明を再確認、前回報告済み。"
+    },
+    {
+      "id": "ofac",
+      "status": "個別資料の取得に失敗"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "取得に失敗"
+    },
+    {
+      "id": "treasury_news",
+      "status": "今回未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "今回未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "今回未確認"
+    },
+    {
+      "id": "white_house",
+      "status": "今回未確認"
+    },
+    {
+      "id": "fec_results",
+      "status": "今回未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "今回未確認"
+    }
+  ],
+  "facts": [
+    {
+      "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "date": "2026-12-04",
+      "release_date": "2026-12-09",
+      "publication_time": "unknown",
+      "unit": "千バレル",
+      "motor_gasoline": 223235,
+      "previous_motor_gasoline": 218820,
+      "spr": 267072,
+      "previous_spr": 270458
+    }
+  ],
+  "missing_sources": [
+    "FOMC・EIA原文知識JSONとメール経路の完全な重複照合",
+    "原油週報全体・製品需給、OFAC、国債入札・買戻し・FRBオペ、その他6情報源",
+    "履歴3件の史料比較、期限到来レビュー",
+    "PostgreSQL同期・PC通知"
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "type": "INFERENCE",
+      "text": "在庫増は需給緩和を示唆する場合があるが、供給・需要内訳と市場予想が未確認で価格の方向は判断不可。"
+    }
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "通貨双方の資料不足により判断保留"
+    }
+  ],
+  "invalidations": [
+    "需給の内訳、季節性または市場予想によって在庫増の解釈が変わる場合"
+  ],
+  "review_after": null,
+  "status": "partial"
+}
