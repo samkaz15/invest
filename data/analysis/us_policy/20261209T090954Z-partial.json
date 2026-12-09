@@ -1,0 +1,114 @@
+{
+  "as_of": "2026-12-09T18:09:54+09:00",
+  "previous_run": "data/analysis/us_policy/20261209T081001Z-partial.json",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "coverage": "入口確認。個別資料の網羅確認未完。",
+      "period": "前回17:10 JST以降の完全な差分未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口確認。個別資料の網羅確認未完。",
+      "period": "前回17:10 JST以降の完全な差分未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "coverage": "入口確認。個別資料の網羅確認未完。",
+      "period": "前回17:10 JST以降の完全な差分未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "入口確認。個別資料の網羅確認未完。",
+      "period": "前回17:10 JST以降の完全な差分未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "入口確認。個別資料の網羅確認未完。",
+      "period": "前回17:10 JST以降の完全な差分未確認"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "入口確認。個別資料の網羅確認未完。",
+      "period": "前回17:10 JST以降の完全な差分未確認"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "入口確認。個別資料の網羅確認未完。",
+      "period": "前回17:10 JST以降の完全な差分未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "前回取得の12月2日公表要旨全文を再取得・日本語訳。PDF全頁未確認。",
+      "period": "前回17:10 JST以降の完全な差分未確認"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "coverage": "入口確認。個別資料の網羅確認未完。",
+      "period": "前回17:10 JST以降の完全な差分未確認"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "coverage": "入口確認。個別資料の網羅確認未完。",
+      "period": "前回17:10 JST以降の完全な差分未確認"
+    }
+  ],
+  "missing_sources": [
+    "個別入札・買戻し・FRB売買・選挙認証等の完全な差分確認未完。EIA要旨以外の本文・表、PDF全8頁・脚注・図の完訳と視覚確認、既存メール経路の重複照合未完。歴史ケース・過去レビュー未確認。"
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/download/summary.txt",
+      "published_date": "2026-12-02",
+      "published_at": null,
+      "retrieved_at": "2026-12-09T18:09:54+09:00",
+      "translation_ja": "2026年11月27日までの週、米国の製油所は日量1740万バレルを処理し、前週から日量5万8000バレル増加し、設備稼働率は97.8％でした。ガソリン生産は日量平均960万バレル、留出油生産は日量550万バレルに増加しました。\n原油輸入は日量54万6000バレル減の570万バレルでしたが、4週間平均の610万バレルは前年同期を2.7％上回りました。ガソリン輸入は日量平均28万8000バレル、留出油輸入は9万4000バレルでした。\n商業原油在庫（戦略石油備蓄を除く）は330万バレル増の4億2220万バレルで、5年平均を2％下回りました。ガソリン在庫は110万バレル増え、5年平均を2％上回りました。留出油在庫は120万バレル増え、5年平均を8％下回りました。プロパン・プロピレン在庫は160万バレル減り、5年平均を10％上回りました。\n商業石油在庫総量は週間で220万バレル増加しました。\n直近4週間の石油製品供給量は日量平均2070万バレルで前年比1.7％増でした。ガソリン供給量の4週間平均は前年比0.9％増の日量870万バレル、留出油は前年比3.9％増の日量380万バレル、ジェット燃料の4週間平均は前年比0.5％増でした。",
+      "scope": "要旨テキスト全体の翻訳。古い資料であり新着発表ではない。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 在庫・輸入・精製量・供給を合わせ評価し、需給が物価と金利に影響するか継続観察。"
+  ],
+  "historical_comparisons": [
+    "史料未確認で判断保留。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "供給・需要の推移で経路が異なる。通貨ペア双方の根拠不足につき方向保留。"
+    }
+  ],
+  "invalidations": [
+    "後続週に在庫増が反転し、供給制約が確認される場合。"
+  ],
+  "review_after": null,
+  "retry_targets": [
+    "https://home.treasury.gov/news/press-releases",
+    "https://www.treasurydirect.gov/auctions/results/",
+    "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+    "https://www.whitehouse.gov/presidential-actions/",
+    "https://ofac.treasury.gov/recent-actions",
+    "https://www.eia.gov/petroleum/supply/weekly/",
+    "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+    "https://www.cfius.gov/"
+  ],
+  "storage": "個別知識JSONは重複照合未完のため未保存。",
+  "db_sync": "未確認",
+  "pc_notification": "未確認"
+}
