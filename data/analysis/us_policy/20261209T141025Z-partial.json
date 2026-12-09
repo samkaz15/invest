@@ -1,0 +1,103 @@
+{
+  "as_of": "2026-12-09T23:10:25+09:00",
+  "status": "partial",
+  "document_ids": [
+    "treasury-mail-20261208-economic-outcast-major-oil-network"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "checked_at": "2026-12-09T23:10:25+09:00",
+      "coverage": "入口にアクセス。既存最新公表時刻と重複24時間を含む期間の完全照合は未了。個別資料・表は未確認部分あり。"
+    },
+    {
+      "id": "treasury_auctions",
+      "checked_at": "2026-12-09T23:10:25+09:00",
+      "coverage": "入口にアクセス。既存最新公表時刻と重複24時間を含む期間の完全照合は未了。個別資料・表は未確認部分あり。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "checked_at": "2026-12-09T23:10:25+09:00",
+      "coverage": "入口にアクセス。既存最新公表時刻と重複24時間を含む期間の完全照合は未了。個別資料・表は未確認部分あり。"
+    },
+    {
+      "id": "fed_fomc",
+      "checked_at": "2026-12-09T23:10:25+09:00",
+      "coverage": "入口にアクセス。既存最新公表時刻と重複24時間を含む期間の完全照合は未了。個別資料・表は未確認部分あり。"
+    },
+    {
+      "id": "nyfed_operations",
+      "checked_at": "2026-12-09T23:10:25+09:00",
+      "coverage": "入口にアクセス。既存最新公表時刻と重複24時間を含む期間の完全照合は未了。個別資料・表は未確認部分あり。"
+    },
+    {
+      "id": "white_house",
+      "checked_at": "2026-12-09T23:10:25+09:00",
+      "coverage": "入口にアクセス。既存最新公表時刻と重複24時間を含む期間の完全照合は未了。個別資料・表は未確認部分あり。"
+    },
+    {
+      "id": "ofac",
+      "checked_at": "2026-12-09T23:10:25+09:00",
+      "coverage": "入口にアクセス。既存最新公表時刻と重複24時間を含む期間の完全照合は未了。個別資料・表は未確認部分あり。"
+    },
+    {
+      "id": "eia_petroleum",
+      "checked_at": "2026-12-09T23:10:25+09:00",
+      "coverage": "入口にアクセス。既存最新公表時刻と重複24時間を含む期間の完全照合は未了。個別資料・表は未確認部分あり。"
+    },
+    {
+      "id": "fec_results",
+      "checked_at": "2026-12-09T23:10:25+09:00",
+      "coverage": "入口にアクセス。既存最新公表時刻と重複24時間を含む期間の完全照合は未了。個別資料・表は未確認部分あり。"
+    },
+    {
+      "id": "cfius",
+      "checked_at": "2026-12-09T23:10:25+09:00",
+      "coverage": "入口にアクセス。既存最新公表時刻と重複24時間を含む期間の完全照合は未了。個別資料・表は未確認部分あり。"
+    }
+  ],
+  "missing_sources": [
+    "個別入札・買戻し・NY連銀取引とEIA最新表の取得未完了",
+    "全情報源の期間と完全性・未処理文書の照合未完了",
+    "財務省制裁文書の図版とリンク先の全訳・個別PDF未確認",
+    "過去review_after到来分の全面調査・時系列評価未了",
+    "通貨両側の最新金利と景気・織り込み未取得",
+    "PostgreSQL反映・PC通知・朝まとめへの取り込み未確認"
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "text": "12月8日公表の石油輸送網制裁は既存メール記録に存在。公表時刻不明。",
+      "url": "https://home.treasury.gov/news/press-releases/sb0706/",
+      "retrieved_at": "2026-12-09T23:10:25+09:00"
+    },
+    {
+      "label": "FACT",
+      "text": "FOMCの一覧には12月8～9日の会合が記載され、確認時点では同会合声明へのリンクは表示されていない。決定の不存在を意味しない。",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 輸送制約が現実の供給減や費用増を生じればエネルギー価格・物価・実質所得・政策金利期待へ波及し得る。実供給減は未確認。"
+  ],
+  "historical_comparisons": [
+    {
+      "case_id": "oil-shock-1973-1974",
+      "common": "石油供給制約を検討する点",
+      "difference": "1973年は禁輸と減産。今回の制裁が実供給を変えたか未確認。当時のインフレ・実質金利・流動性・エネルギー構造の定量vintageは未取得。後年の史料は当時の情報として使わない。",
+      "source": "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74"
+    }
+  ],
+  "scenarios": [
+    "日・週・月：米国と相手国の資料不足につきUSD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDの方向判断は保留。"
+  ],
+  "invalidations": [
+    "供給量と輸送費に変化が見られなければ制裁の供給経路は弱まる。"
+  ],
+  "review_after": null,
+  "retry": [
+    "上記の欠損資料と既存レコードの照合を継続",
+    "FOMC声明・EIA週報の更新を再確認"
+  ]
+}
