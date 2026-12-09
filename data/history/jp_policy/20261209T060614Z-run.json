@@ -1,0 +1,39 @@
+{
+  "as_of": "2026-12-09T15:06:14+09:00",
+  "previous_run": "data/history/jp_policy/20261209T050621Z-run.json",
+  "status": "partial",
+  "coverage": "前回14:06:21 JST以降の公式一覧を再確認。日銀オペ表は日中更新されるが取得できず、差分の完全な判定不可。",
+  "sources": [
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "12月9日の国庫短期証券3文書は前回保存済み。前回以降の一覧項目の追加は認められず。国債金利CSVは取得失敗。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "status": "最新講演は11月30日、最新会見掲載は12月1日。今回個別資料再確認なし。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "status": "一覧上の最新掲載は11月30日。個別資料再確認なし。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "status": "12月9日オペXLSX、12月補完供給XLSX、11月月次XLSXの取得を再試行し失敗。"
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "12月9日・8日オペXLSX本体未取得。12月8日分は今回再試行せず。",
+    "財務省国債金利CSV、12月補完供給・11月月次オペXLSX取得失敗。",
+    "掲載時刻不明のため差分の完全性未確認。Mac通知は実機未確認。"
+  ],
+  "retry_targets": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261209.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261208.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv"
+  ],
+  "mac_notification": "実機未確認",
+  "inference": "表の欠損により実施オペと金利・金・ドル円の方向は判断保留。"
+}
