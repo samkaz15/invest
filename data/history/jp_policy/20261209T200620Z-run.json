@@ -1,0 +1,62 @@
+{
+  "run_at_utc": "2026-12-09T20:06:20Z",
+  "previous_run": "data/history/jp_policy/20261209T190646Z-run.json",
+  "status": "partial",
+  "coverage": "前回2026-12-10 04:06 JSTから今回まで公式一覧を確認。日付単位の掲載表示のため厳密な公表時刻と更新履歴は不明。",
+  "checked": [
+    {
+      "source": "日銀講演・会見",
+      "url": "https://www.boj.or.jp/about/press/",
+      "result": "一覧の最新会見掲載は12月1日。前回確認から一覧上の変更なし。 今回の一覧でも同じ最新掲載日を確認。"
+    },
+    {
+      "source": "金融政策決定会合",
+      "url": "https://www.boj.or.jp/mopo/mpmsche_minu/index.htm",
+      "result": "一覧では次回は12月17・18日の予定。 今回の一覧でも同じ最新掲載日を確認。"
+    },
+    {
+      "source": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "一覧は12月9日まで。日次表等は未取得。 今回の一覧でも同じ最新掲載日を確認。"
+    },
+    {
+      "source": "財務省国債新着",
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "result": "最新欄は12月9日。短期証券3文書は前回履歴で既存ファイル名との照合済み。 今回の一覧でも同じ最新掲載日を確認。"
+    }
+  ],
+  "new_documents": [],
+  "missing_parts": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261209.xlsx",
+      "reason": "今回もWeb取得を再試行したがアクセス不可、表は未確認。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261208.xlsx",
+      "reason": "今回もWeb取得を再試行したがアクセス不可、表は未確認。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "reason": "今回もWeb取得を再試行したがアクセス不可、表は未確認。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+      "reason": "今回もWeb取得を再試行したがアクセス不可、表は未確認。",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "reason": "今回もWeb取得を再試行したがアクセス不可、表は未確認。",
+      "retry": true
+    }
+  ],
+  "additional_missing": [
+    "既存knowledge全体とのURL・公表時刻・内容の網羅照合未完了。",
+    "日銀オペ各表、財務省金利CSVは未取得。資料の欠損を新着なしと扱わない。",
+    "Mac実機通知は未確認。"
+  ],
+  "notes": "取得できない5件と網羅照合は次回再試行。"
+}
