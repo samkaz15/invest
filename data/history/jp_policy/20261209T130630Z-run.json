@@ -1,0 +1,54 @@
+{
+  "run_at": "2026-12-09T22:06:30+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261209T120622Z-run.json",
+  "scope": "前回実行以降の差分。過去の未取得資料も再試行対象に保持。",
+  "checked": [
+    {
+      "source": "日本銀行 講演・記者会見一覧",
+      "result": "一覧を確認。確認できた最新の講演は11月30日、記者会見は12月1日。"
+    },
+    {
+      "source": "日本銀行 金融政策関連一覧",
+      "result": "一覧を確認。確認できた最新掲載は11月30日。"
+    },
+    {
+      "source": "日本銀行 オペレーション関連一覧",
+      "result": "12月9日のオファーおよび12月分国債補完供給の一覧を確認。対象Excelの内容は取得できず。"
+    },
+    {
+      "source": "財務省 国債関連新着一覧",
+      "result": "12月9日の国庫短期証券関連3文書を確認。既存記録と照合済み。"
+    }
+  ],
+  "new_documents": [],
+  "missing_parts": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261209.xlsx",
+      "reason": "取得失敗。表の内容は未確認。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261208.xlsx",
+      "reason": "前回からの未取得。今回未再試行。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "reason": "取得失敗。表の内容は未確認。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+      "reason": "前回からの未取得。今回未再試行。",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "reason": "取得失敗。利回りデータは未確認。",
+      "retry": true
+    }
+  ],
+  "notification_status": "Mac実機の通知成功は未確認。",
+  "notes": "取得失敗は新着なしとは扱わない。既存の自動化やメール経路は変更しない。"
+}
