@@ -1,0 +1,40 @@
+{
+  "as_of_utc": "2026-12-10 12:06:53 UTC",
+  "coverage": "前回 2026-12-10 20:06:59 JST 以降を対象に入口再確認。対象期間全体および既存記録全件の照合は未完。",
+  "sources": [
+    {
+      "source": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "result": "12月10日分のオファー・落札結果と国債補完供給の銘柄XLSXが掲載されていることを確認。2ファイルの取得はツールで失敗し、表・内容は未読。",
+      "retry_urls": [
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261210.xlsx",
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+      ]
+    },
+    {
+      "source": "日銀講演・会見",
+      "url": "https://www.boj.or.jp/about/press/index.htm",
+      "result": "一覧を確認。個別本文やPDFは網羅未完。"
+    },
+    {
+      "source": "日銀金融政策",
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "result": "一覧を確認。個別PDFの全ページ未取得。"
+    },
+    {
+      "source": "財務省入札",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "一覧を確認。12月10日5年債入札と第II入札、20年債予定は前回既存記録と照合済み。買戻し資料と全期間の照合未完。"
+    }
+  ],
+  "new_documents": [],
+  "status": "partial_retry",
+  "missing": [
+    "2件のXLSX本体と全表",
+    "日銀の個別講演・会見・政策資料とPDF",
+    "財務省買戻しの個別資料",
+    "既存全件・期間全体の照合"
+  ],
+  "mac_notification": "実機未確認",
+  "retry": "取得失敗した資料を次回再取得。新着なしとは判断しない。"
+}
