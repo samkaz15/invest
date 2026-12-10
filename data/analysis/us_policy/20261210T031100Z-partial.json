@@ -1,0 +1,51 @@
+{
+  "as_of": "2026-12-10T12:11:00+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "前回確認期間",
+    "入札・買戻し動的表",
+    "NY連銀実績",
+    "EIA 12月9日資料の日付不一致",
+    "OFAC・財務省・ホワイトハウス・CFIUS・州選挙の個別資料",
+    "リンクPDFと見通し",
+    "既存文書との重複照合",
+    "歴史ケース・期限到来レビュー"
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published_at": "2026-12-10T04:00:00+09:00",
+      "text": "FOMCは誘導目標を0.25ポイント引き上げ4.00〜4.25％とした。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "金利→資金調達費用・実質金利→需要・物価。ただし実質金利未確認。"
+  ],
+  "historical_comparisons": [
+    "史料未読のため保留"
+  ],
+  "scenarios": [
+    "日・週・月：金融条件と物価の推移を確認。通貨ペア判断は両側資料不足で保留。"
+  ],
+  "invalidations": [
+    "金融条件や物価が仮定と異なる推移"
+  ],
+  "review_after": null,
+  "status": "partial_retry",
+  "report": "docs/reports/us_policy/20261210T031100Z-partial.md",
+  "database_sync": "未確認",
+  "pc_notification": "未確認"
+}
