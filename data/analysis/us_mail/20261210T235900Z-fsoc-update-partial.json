@@ -1,0 +1,13 @@
+{
+  "as_of": "2026-12-11T08:59:00+09:00",
+  "github": "FSOC更新通知と会合概要の部分訳、取得時刻訂正を保存。",
+  "database": "会合概要JSONのUS knowledge database sync run 48677349396はfailure。PostgreSQL反映未確認。",
+  "artifacts": "US mail Japanese artifacts run 48677349495 failure、原因未確認。",
+  "missing": [
+    "年次報告95ページと最終指針58ページはリンク経由でアクセスできたが本文・図表・脚注・訳は未確認。",
+    "会合概要PDFは2ページ視覚確認と日本語訳を作成したが原文のページ別保存・完全性確認・PDFバイナリ検査は未完了。",
+    "初回取得時刻の正確な秒は不明、訂正済み。",
+    "朝まとめへの提供、Mac通知は未確認。"
+  ],
+  "retry": true
+}
