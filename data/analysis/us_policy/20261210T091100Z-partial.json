@@ -1,0 +1,51 @@
+{
+  "as_of": "2026-12-10T18:09:55+09:00",
+  "document_ids": [
+    "fed-fomc-20261209-projections-excerpt",
+    "fed-fomc-20261209-implementation",
+    "eia-wpsr-summary-week-ending-20261204"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "入札・買戻し動的表",
+    "NY連銀取引結果",
+    "EIA全表・PDFとアーカイブ日付不一致",
+    "FRB見通しの残部・脚注・PDF",
+    "州認証・CFIUS・大統領令の個別資料",
+    "過去レビュー・価格時系列"
+  ],
+  "facts": [
+    {
+      "document_id": "fed-fomc-20261209-projections-excerpt",
+      "text": "2027年末FF金利見通し中央値4.6％、9月4.1％。政策決定ではない。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "金利経路と織り込みの差→名目・実質金利→債券・金・通貨。織り込みは未確認。"
+  ],
+  "historical_comparisons": [
+    "2020年は利下げ・購入。1973年と2007年は初期要約で各時点の経済構造の数値は未照合。"
+  ],
+  "scenarios": [
+    "日：織り込み、週：資金需給、月：物価景気。通貨ペアは両側資料不足で保留。"
+  ],
+  "invalidations": [
+    "既に織り込み済み、物価や実質金利が仮定と逆方向"
+  ],
+  "review_after": null,
+  "status": "partial_retry",
+  "database_sync": "前回接続失敗、反映未確認",
+  "pc_notification": "未確認"
+}
