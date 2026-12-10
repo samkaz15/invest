@@ -1,0 +1,45 @@
+{
+  "as_of_utc": "2026-12-10 19:06:21 UTC",
+  "period_start_jst": "2026-12-11T03:06:23+09:00",
+  "status": "partial_retry",
+  "sources": [
+    {
+      "name": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "result": "入口確認。12月10日オペ結果と補完供給XLSXは再取得失敗、全表未読。",
+      "retry_urls": [
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261210.xlsx",
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+      ]
+    },
+    {
+      "name": "日銀講演・会見",
+      "url": "https://www.boj.or.jp/about/press/index.htm",
+      "result": "入口確認。個別本文・PDFの網羅は未確認。"
+    },
+    {
+      "name": "日銀金融政策",
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "result": "入口確認。個別資料・PDFの網羅は未確認。"
+    },
+    {
+      "name": "財務省",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "入口確認。5年債入札の個別結果再取得失敗。買戻し個別資料未確認。"
+    }
+  ],
+  "existing_records": [
+    "jp-mof-20261210-5y-190-auction-result",
+    "jp-mof-20261210-20y-dec-issuance-plan",
+    "mof-20261210-jgb5-190-noncompetitive-ii-result"
+  ],
+  "new_documents": [],
+  "missing": [
+    "XLSX 2件の全表",
+    "財務省5年債個別結果の再取得",
+    "日銀講演・会見・政策の個別資料とPDF",
+    "買戻し資料と既存全件の照合"
+  ],
+  "retry": "取得できない資料を再試行。取得失敗を新着なしとみなさない。",
+  "mac_notification": "実機未確認"
+}
