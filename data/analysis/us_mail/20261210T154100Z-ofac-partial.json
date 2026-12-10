@@ -1,0 +1,23 @@
+{
+  "as_of_utc": "2026-12-10 15:40:52 UTC",
+  "source": "OFAC Treasury mail",
+  "status": "partial_retry",
+  "documents": [
+    "ofac-20261210-sdn-venezuela-5bb-mail",
+    "ofac-faq-595-20261210-gl5bb",
+    "ofac-faq-595-20261210-gl5bb-time-correction"
+  ],
+  "facts": [
+    "FAQはPdVSA 2020年8.5%債のCITGO株担保に関する一般許可の発効を2027年1月22日まで延期と説明。"
+  ],
+  "missing": [
+    "https://ofac.treasury.gov/media/937406/download?inline PDF取得失敗。ページ数、各ページの原文・訳、画像・表、メタデータ及び再配布・プライバシー確認未完。原本未保存。",
+    "https://ofac.treasury.gov/recent-actions/20261210 当日SDN指定の詳細ページ取得失敗。",
+    "FAQの正確な取得時刻を記録できなかった。先行記録の取得時刻は推定であり新IDで訂正。"
+  ],
+  "retry": "未取得PDFと当日更新ページを再取得し、未処理文書を追記。",
+  "github": "メール及びFAQ等のJSON・日本語訳をmainに保存済み。",
+  "database": "保存直後に確認した同期は処理中・保留またはキャンセル、PostgreSQL反映未確認。以前の同期は失敗。",
+  "mac": "実機未確認",
+  "morning_summary": "提供・配信は未確認"
+}
