@@ -1,0 +1,20 @@
+{
+  "as_of": "2026-12-11T08:01:00+09:00",
+  "document_ids": [
+    "treasury-fsoc-final-guidance-20261210-mail"
+  ],
+  "github": "メール本文JSONと日本語翻訳はmainに保存",
+  "database": "当該commitのpushワークフローは照会時に未表示、PostgreSQL反映未確認。過去run 48657468922失敗。",
+  "missing": [
+    "指針、年次報告、会合概要のPDF3件が取得不可。全ページ・翻訳・図表・脚注は未取得。",
+    "公表時刻不明",
+    "既存全件の重複照合未完了",
+    "朝のまとめへの提供とMac通知は未確認"
+  ],
+  "retry_urls": [
+    "https://home.treasury.gov/system/files/261/2026-Interpretive-Guidance-Regarding-Authority-to-Require-Supervision-and-Regulation-of-Certain-Nonbank-Financial-Companies.pdf",
+    "https://home.treasury.gov/system/files/261/FSOC2026AnnualReport.pdf",
+    "https://home.treasury.gov/system/files/261/FSOC_20261210_Readout.pdf"
+  ],
+  "retry": true
+}
