@@ -1,0 +1,27 @@
+{
+  "id": "mof-20261210-energy-special-account-loan-result-time-correction",
+  "source": "財務省",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/energy-result261210.htm",
+  "title_ja": "エネルギー対策特別会計の借入金入札結果",
+  "summary_ja": "エネルギー対策特別会計の借入金入札結果について、記録の取得時刻を訂正した。",
+  "notification_eligible": true,
+  "published_at": null,
+  "published_date_jst": "2026-12-10",
+  "published_time_note": "公表時刻は資料に明記されていない",
+  "retrieved_at": "2026-12-10T14:06:39+09:00",
+  "facts": [
+    "借入日は2026年12月21日、償還期限は2027年12月20日で一括償還。",
+    "応募額2兆4827億円、募入決定額7853億円、募入最高利率1.853％、平均利率1.813％、最高利率での案分比率11.4428％。",
+    "特別会計の借入金の入札であり国債の発行や日銀による買入れではない。"
+  ],
+  "inference": [
+    "政府の資金調達条件を示すが、当該入札だけで国債金利や為替の方向は判断できない。"
+  ],
+  "content_scope": "公表本文の要約",
+  "rights_note": "公式URLと要約のみ保存。",
+  "missing_parts": [
+    "公表時刻不明"
+  ],
+  "supersedes": "mof-20261210-energy-special-account-loan-result",
+  "correction_note": "旧記録の取得時刻が実際の処理時刻より未来となっていたため訂正。時刻は資料取得済みを確認した時点。"
+}
