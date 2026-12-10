@@ -1,0 +1,33 @@
+{
+  "id": "fed-fomc-20261209-implementation",
+  "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+  "title_en": "Implementation Note issued December 9, 2026",
+  "title_ja": "FRB、12月9日の金融政策実施要領を公表",
+  "published_at": null,
+  "published_date": "2026-12-09（米国日付、公表時刻不明）",
+  "received_at": "2026-12-10T14:09:55+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "monetary_policy",
+    "treasuries",
+    "gold"
+  ],
+  "original_text": "Decisions Regarding Monetary Policy Implementation\n\nThe Federal Reserve has made the following decisions to implement the monetary policy stance announced by the Federal Open Market Committee in its statement on December 9, 2026:\n\nThe Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 4.15 percent, effective December 10, 2026.\n\nAs part of its policy decision, the Federal Open Market Committee voted to direct the Open Market Desk at the Federal Reserve Bank of New York, until instructed otherwise, to execute transactions in the System Open Market Account in accordance with the following domestic policy directive:\n\nEffective December 10, 2026, the Federal Open Market Committee directs the Desk to:\n• Undertake open market operations as necessary to maintain the federal funds rate in a target range of 4 to 4-1/4 percent.\n• Conduct standing overnight repurchase agreement operations at a rate of 4.25 percent.\n• Conduct standing overnight reverse repurchase agreement operations at an offering rate of 4.0 percent and with a per-counterparty limit of $160 billion per day.\n• When appropriate, increase the System Open Market Account holdings of securities through purchases of Treasury bills and, if needed, other Treasury securities with remaining maturities of 3 years or less to maintain an ample level of reserves.\n• Roll over at auction all principal payments from the Federal Reserve's holdings of Treasury securities. Reinvest all principal payments from the Federal Reserve's holdings of agency securities into Treasury bills.\n\nIn a related action, the Board of Governors of the Federal Reserve System voted unanimously to approve a 1/4 percentage point increase in the primary credit rate to 4.25 percent, effective December 10, 2026. In taking this action, the Board approved requests to establish that rate submitted by the Board of Directors of the Federal Reserve Banks of Boston, New York, Philadelphia, Cleveland, Richmond, Atlanta, Chicago, St. Louis, Kansas City, Dallas, and San Francisco.\n\nThis information will be updated as appropriate to reflect decisions of the Federal Open Market Committee or the Board of Governors regarding details of the Federal Reserve's operational tools and approach used to implement monetary policy.\n\nMore information regarding open market operations and reinvestments may be found on the Federal Reserve Bank of New York's website.",
+  "translation_ja": "金融政策の実施に関する決定\n\n連邦準備制度は、連邦公開市場委員会（FOMC）が2026年12月9日の声明で発表した金融政策の方針を実施するため、以下を決定した。\n\n連邦準備制度理事会は全会一致で、準備残高への付利を2026年12月10日から4.15％に引き上げることを決定した。\n\nFOMCは政策決定の一環として、ニューヨーク連銀の市場デスクに対し、別段の指示があるまで、以下の国内政策指令に従い公開市場勘定で取引を実施するよう指示した。\n\n2026年12月10日から、FOMCは市場デスクに次を指示する。\n・フェデラルファンド金利を4〜4.25％の誘導目標範囲に維持するため、必要に応じ公開市場操作を行う。\n・常設翌日物レポを4.25％の金利で実施する。\n・常設翌日物リバースレポを提示金利4.0％、取引先ごとに1日1600億ドルの上限で実施する。\n・潤沢な準備を維持するため、適切な場合は短期国債、必要なら残存期間3年以下のその他の国債を購入し、公開市場勘定の証券保有を増やす。\n・FRBが保有する国債の元本償還金をすべて入札でロールオーバーし、政府機関証券の元本償還金をすべて短期国債に再投資する。\n\n関連措置として、理事会はプライマリー・クレジット金利を0.25ポイント引き上げ、2026年12月10日から4.25％とすることを全会一致で承認した。この際、ボストン、ニューヨーク、フィラデルフィア、クリーブランド、リッチモンド、アトランタ、シカゴ、セントルイス、カンザスシティ、ダラス、サンフランシスコの各連銀の理事会から提出された当該金利設定の要請を承認した。\n\n金融政策の実施に用いるFRBの操作手段と手法の詳細についてFOMCまたは理事会が決定した場合、この情報は適宜更新される。\n\n公開市場操作と再投資についてはニューヨーク連銀のウェブサイトでさらに情報を得られる。",
+  "facts_ja": [
+    "準備残高付利を2026年12月10日から4.15％に引き上げ。",
+    "必要に応じ短期国債等を購入し潤沢な準備を維持する方針。個別の購入実績を示す資料ではない。"
+  ],
+  "inference_ja": [
+    "準備の維持や再投資は国債需給に影響し得るが、実際の購入額と市場反応は未確認。"
+  ],
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "公表時刻は本文に明記なし。",
+    "個別オペの実績とリンク先資料は未確認。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "ＦＲＢは準備残高付利を年率４・１５％とし、必要に応じ短期国債を買う方針を示した。",
+  "supersedes": null
+}
