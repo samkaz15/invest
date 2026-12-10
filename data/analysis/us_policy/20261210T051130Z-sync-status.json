@@ -1,0 +1,9 @@
+{
+  "observed_at": "2026-12-10T14:11:30+09:00",
+  "analysis": "data/analysis/us_policy/20261210T051100Z-partial.json",
+  "workflow": "https://github.com/samkaz15/invest/actions/runs/48477535147",
+  "github_commit": "55792f3ed9077505cdf6e95b44460baf180a6cbb",
+  "workflow_conclusion": "failure",
+  "postgresql": "反映未確認、再試行対象",
+  "pc_notification": "未確認"
+}
