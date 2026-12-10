@@ -1,0 +1,83 @@
+{
+  "as_of": "2026-12-10 01:10:01 UTC",
+  "previous_analysis": "data/analysis/us_policy/20261209231002Z-partial.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "status": "12月9日公表週次表の留出油在庫を確認。週報全文の再取得は失敗。"
+    },
+    {
+      "id": "ofac",
+      "status": "個別資料の再取得失敗"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "一覧の再取得失敗"
+    },
+    {
+      "id": "treasury_news",
+      "status": "今回未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "今回未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "今回未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "今回未確認"
+    },
+    {
+      "id": "white_house",
+      "status": "今回未確認"
+    },
+    {
+      "id": "fec_results",
+      "status": "今回未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "今回未確認"
+    }
+  ],
+  "facts": [
+    {
+      "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "release_date": "2026-12-09",
+      "publication_time": "unknown",
+      "observation_date": "2026-12-04",
+      "distillate_thousand_barrels": 112703,
+      "previous_thousand_barrels": 106809
+    }
+  ],
+  "missing_sources": [
+    "情報源別の網羅期間とメール経路の完全重複照合",
+    "原油週報全文、制裁・買戻し資料、他7情報源の個別資料",
+    "EIA原文知識JSON、史料付き比較、期日到来レビュー",
+    "PostgreSQL同期とPC通知"
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "type": "INFERENCE",
+      "text": "留出油在庫増は需給の緩和を示唆し得るが輸出入・精製・需要と市場予想の確認が必要。"
+    }
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "通貨双方の資料不足で方向判断保留"
+    }
+  ],
+  "invalidations": [
+    "供給需要の内訳や市場予想の情報により在庫増の解釈が変わる場合"
+  ],
+  "review_after": null,
+  "status": "partial"
+}
