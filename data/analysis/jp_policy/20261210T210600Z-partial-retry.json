@@ -1,0 +1,54 @@
+{
+  "as_of_jst": "2026-12-11T06:06:15+09:00",
+  "period_start_jst": "2026-12-11T05:06:34+09:00",
+  "status": "partial_retry",
+  "sources": [
+    {
+      "name": "財務省５年債入札結果",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210.htm",
+      "result": "個別本文・表再取得。価格競争応募6兆4648億円、募入1兆8963億円、最高利回り2.081%、平均2.067%。公表時刻不明。",
+      "existing_id": "jp-mof-20261210-5y-190-auction-result"
+    },
+    {
+      "name": "５年債第II非価格競争",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210a.htm",
+      "result": "個別本文・表再取得。募入2390億円、発行価格100円14銭、2.067%。時刻不明。",
+      "existing_id": "mof-20261210-jgb5-190-noncompetitive-ii-result"
+    },
+    {
+      "name": "20年債発行予定",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261210.htm",
+      "result": "個別本文再取得。12月17日入札予定、約7000億円。予定であり実績ではない。公表時刻不明。",
+      "existing_id": "jp-mof-20261210-20y-dec-issuance-plan"
+    },
+    {
+      "name": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "一覧確認。両XLSXの再取得失敗、表未読。",
+      "retry_urls": [
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261210.xlsx",
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+      ]
+    },
+    {
+      "name": "日銀講演・会見",
+      "url": "https://www.boj.or.jp/about/press/index.htm",
+      "result": "入口確認、個別資料の網羅は未確認。"
+    },
+    {
+      "name": "金融政策",
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "result": "入口確認、個別資料とPDF網羅は未確認。"
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "過去記録の全件・内容の照合未完了",
+    "日銀XLSX２件",
+    "講演・会見・政策の個別資料およびPDF",
+    "財務省買戻しの個別資料"
+  ],
+  "retry": "欠損を再取得し差分を検証。新着なしとは判定しない。",
+  "mac_notification": "実機未確認",
+  "inference": "入札結果と事前の市場予想との差があれば名目金利や需給に影響し得るが、比較資料未取得のため相場方向は保留。"
+}
