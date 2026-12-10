@@ -1,0 +1,25 @@
+{
+  "source": "財務省",
+  "published_date_jst": "2026-12-10",
+  "published_at": null,
+  "published_time_note": "公表時刻は原資料に明記されていない",
+  "retrieved_at": "2026-12-10T12:06:40+09:00",
+  "notification_eligible": true,
+  "content_scope": "公式資料の要約",
+  "rights_note": "公式URLと要約のみを保存し、原文の全文複製は行わない",
+  "missing_parts": [],
+  "supersedes": null,
+  "id": "jp-mof-20261210-20y-dec-issuance-plan",
+  "title_ja": "20年利付国債12月債の発行予定",
+  "summary_ja": "財務省は20年債12月債を7,000億円程度発行し、12月17日に入札する予定を公表した。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261210.htm",
+  "facts": [
+    "入札予定日は2026年12月17日、発行予定日は12月18日、償還予定日は2046年9月20日。",
+    "発行予定額は額面で7,000億円程度。10月債の第198回債のリオープン発行。",
+    "入札予定日午後2時から、入札結果に基づき特別参加者向け第Ⅱ非価格競争入札を予定。",
+    "発行予定であり入札結果や実際の発行額ではない。"
+  ],
+  "inference": [
+    "超長期債の予定供給は需給に影響し得るが、市場金利への影響は需要などの条件による。"
+  ]
+}
