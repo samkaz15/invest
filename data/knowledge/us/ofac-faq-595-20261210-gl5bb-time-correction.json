@@ -1,0 +1,32 @@
+{
+  "id": "ofac-faq-595-20261210-gl5bb-time-correction",
+  "source_url": "https://ofac.treasury.gov/faqs/595",
+  "title_en": "What does Venezuela-related General License 5BB authorize?",
+  "title_ja": "OFAC FAQ 595：ベネズエラ一般許可5BBの発効時期",
+  "published_at": null,
+  "published_date": "2026-12-10",
+  "published_time_note": "更新時刻不明",
+  "received_at": "2026-12-11T00:35:10+09:00",
+  "retrieved_at": null,
+  "topics": [
+    "sanctions",
+    "oil"
+  ],
+  "original_text": "What does Venezuela-related General License 5BB authorize?\n\nThe President issued Executive Order (E.O.) 13835 on May 21, 2018. Subsection 1(a)(iii) of E.O. 13835 prohibits U.S. persons from engaging in transactions related to the sale, transfer, assignment, or pledging as collateral by the Government of Venezuela (GOV) of any equity interest in an entity owned 50 percent or more by the GOV. One effect of subsection 1(a)(iii) is to require authorization before U.S. persons may engage in certain transactions regarding any equity interest in an entity owned 50 percent or more by the GOV. Subsequent to the issuance of E.O. 13835, OFAC received inquiries about how and whether subsection 1(a)(iii) of E.O. 13835 could affect the ability to enforce bondholder rights to the CITGO shares serving as collateral for the Petróleos de Venezuela, S.A. (PdVSA) 2020 8.5 percent bond. OFAC issued General License (GL) 5 on July 19, 2018, which removed E.O. 13835 as an obstacle to holders of the PdVSA 2020 8.5 percent bond gaining access to their collateral.\n\nGeneral License 5 was replaced and superseded by General License 5A on October 24, 2019 with a delay in the effectiveness of the authorization in the general license. Since that date, OFAC has extended the delay in effectiveness multiple times. Most recently, OFAC issued General License 5BB on December 10, 2026, which further delays the effectiveness of the authorization in GL 5 until January 22, 2027.\n\nBetween October 24, 2019 and January 22, 2027 (the date the authorization in General License 5BB becomes effective), there is no authorization in effect that licenses against subsection 1(a)(iii) of E.O. 13835 applicable to the holders of the PdVSA 2020 8.5 percent bond. As a result, during such period, transactions related to the sale or transfer of CITGO shares in connection with the PdVSA 2020 8.5 percent bond are prohibited, unless specifically authorized by OFAC.\n\nTo the extent an agreement may be reached on proposals to restructure or refinance payments due to the holders of the PdVSA 2020 8.5 percent bond, additional licensing requirements may apply. OFAC would encourage parties to apply for a specific license and would have a favorable licensing policy toward such an agreement.",
+  "translation_ja": "ベネズエラ関連一般許可5BBは何を認めるか。\n\n大統領は2018年5月21日に大統領令13835を発した。同令1条(a)(iii)は、ベネズエラ政府が50％以上を所有する事業体の持分について、同政府による売却、移転、譲渡、担保差入れに関連する取引を米国人が行うことを禁止する。その結果、このような持分に関する一定の取引には事前の許可が必要となる。同令発出後、OFACは、PdVSAの2020年満期・利率8.5％社債の担保であるCITGO株式について、債権者の権利行使に同条がどう影響するかとの照会を受けた。OFACは2018年7月19日に一般許可5を発行し、同社債保有者の担保へのアクセスを妨げる大統領令13835上の障害を取り除いた。\n\n一般許可5は2019年10月24日、許可の効力発生を延期する一般許可5Aに置き換えられた。以後、OFACは発効の延期を複数回延長した。直近では2026年12月10日に一般許可5BBを発行し、一般許可5に基づく許可の発効を2027年1月22日までさらに延期した。\n\n2019年10月24日から2027年1月22日までの間、この社債の保有者に適用される大統領令13835の1条(a)(iii)に対する許可は有効ではない。そのため、その期間に当該社債に関連するCITGO株式の売却または移転に関する取引は、OFACの個別許可がない限り禁止される。\n\n同社債保有者への支払いを再編または借り換える提案について合意に達する場合には、追加の許可要件が適用される可能性がある。OFACは当事者に個別許可の申請を促し、そのような合意に対し前向きな許可方針をとる。",
+  "facts_ja": [
+    "FAQは一般許可5に係る許可の発効を2027年1月22日まで延期したと説明。",
+    "対象はPdVSA社債担保CITGO株式関連の取引であり、一般的な原油取引の全面禁止・解禁を意味するとの記載はない。"
+  ],
+  "inference_ja": [
+    "担保権の実行時期を通じ企業資産の管理に影響し得るが、実際の原油供給や相場への影響は未確認。"
+  ],
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "リンク先の一般許可5BB PDF本体は取得失敗。"
+  ],
+  "notification_eligible": false,
+  "supersedes": "ofac-faq-595-20261210-gl5bb",
+  "retrieved_at_note": "正確な取得時刻は記録できず不明。先行記録の00:38:00は推定であり正確な取得時刻ではない。"
+}
