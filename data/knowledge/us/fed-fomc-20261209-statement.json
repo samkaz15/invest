@@ -1,0 +1,31 @@
+{
+  "id": "fed-fomc-20261209-statement",
+  "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "title_en": "Federal Reserve issues FOMC statement",
+  "title_ja": "FOMC、政策金利の誘導目標を4〜4.25％に引き上げ",
+  "published_at": "2026-12-09T14:00:00-05:00",
+  "received_at": "2026-12-10T13:10:00+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "monetary_policy",
+    "treasuries",
+    "gold"
+  ],
+  "original_text": "The Federal Open Market Committee approved the following statement for release by a 12-0 vote:\n\nThe Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system.\n\nEconomic activity is expanding at a strong pace. While uncertainty remains elevated owing, in part, to geopolitical developments, domestic spending has been resilient. Productivity growth is strong, and capital investment is robust. Job gains have kept pace with the workforce, and the unemployment rate has changed little.\n\nInflation remains elevated. Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal. The Committee will deliver price stability.",
+  "translation_ja": "連邦公開市場委員会は、以下の声明を12対0の賛成多数で公表することを承認した。\n\n委員会は、連邦準備制度の二つの責務を支えるため、フェデラルファンド金利の誘導目標範囲を0.25ポイント引き上げ、4.00〜4.25％とすることを決定した。委員会は、銀行システムに潤沢な準備を維持する方針を継続する。\n\n経済活動は力強いペースで拡大している。地政学的な動向などにより不確実性は引き続き高いが、国内支出は底堅い。生産性の伸びは力強く、設備投資も堅調である。雇用の増加は労働力人口の増加に歩調を合わせており、失業率はほとんど変化していない。\n\nインフレ率は引き続き高い。本日の政策措置は、インフレ率を委員会の2％目標に適時に戻すことを支援する。委員会は物価の安定を実現する。",
+  "facts_ja": [
+    "FOMCは0.25ポイントの利上げを12対0で承認した。",
+    "銀行の潤沢な準備を維持する方針を継続すると表明した。"
+  ],
+  "inference_ja": [
+    "金融条件は資金調達費用や実質金利を通じて需要と金に影響し得るが、為替と金の方向は他の条件に依存する。"
+  ],
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "声明と同一掲載のPDF原本は未取得・未視覚確認。経済見通しと実施要領は別文書として未保存。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米連邦公開市場委員会は政策金利を引き上げ、誘導目標を年４〜４・２５％と決定した。",
+  "supersedes": null
+}
