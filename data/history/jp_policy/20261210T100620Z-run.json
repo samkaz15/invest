@@ -1,0 +1,19 @@
+{
+  "run_at": "2026-12-10T19:06:20+09:00",
+  "previous_run": "data/history/jp_policy/20261210T090612Z-run.json",
+  "coverage": "前回18:06 JST以降。日銀ニュース・会合・オペ一覧、財務省国債新着一覧を確認。",
+  "new_records": [],
+  "result": "一覧上は前回保存済み以外の対象を確認できず。フェイル統計PDFは再取得したが文字抽出の行・列対応が崩れており、11月の数値の照合未完。",
+  "retry": [
+    "https://www.boj.or.jp/statistics/set/bffail/sjgb2611.pdf（11月の表数値・脚注の照合）",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261210.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261209.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261208.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv"
+  ],
+  "missing": "日銀オペ5件と財務省金利CSVは再取得できず、新着なしとは扱わない。",
+  "mac_notification": "実機通知は未確認。",
+  "automation": "既存設定は変更していない。"
+}
