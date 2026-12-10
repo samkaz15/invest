@@ -1,0 +1,21 @@
+{
+  "run_at": "2026-12-10T13:06:35+09:00",
+  "previous_run": "data/history/jp_policy/20261210T030640Z-run.json",
+  "coverage": "前回2026-12-10 12:06 JSTから今回まで。日銀ニュース・会合案内・オペ一覧、財務省国債新着一覧を確認。",
+  "new_records": [
+    "data/knowledge/jp/jp-mof-20261210-5y-190-auction-result.json"
+  ],
+  "github_commit": "51dcc62ed1c8377cd25cad3334322c8d4f509d6b",
+  "deduplication": "公式結果URLの検索で既存一致は返らず、前回保存した入札発行・20年債予定とは別資料。検索インデックスの網羅性は未確認。",
+  "retry": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261210.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261209.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261208.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv"
+  ],
+  "missing": "日銀XLSX・財務省CSVは取得できず内容未確認。第Ⅱ非価格競争入札結果は次回確認。取得失敗を新着なしとは扱わない。",
+  "mac_notification": "実機での成功未確認。",
+  "automation": "設定は変更していない。"
+}
