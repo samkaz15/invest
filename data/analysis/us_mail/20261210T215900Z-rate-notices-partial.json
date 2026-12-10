@@ -1,0 +1,18 @@
+{
+  "as_of": "2026-12-11T06:59:00+09:00",
+  "documents": [
+    "treasury-real-long-term-update-20261210-215558z",
+    "treasury-bill-update-20261210-215616z",
+    "treasury-long-term-update-20261210-215623z",
+    "treasury-yield-curve-update-20261210-215624z"
+  ],
+  "github": "4件のJSON及び翻訳をmainに保存",
+  "database": "GitHub Actionsは一部cancelled、最新はpending。PostgreSQL反映未確認。run 48657468922",
+  "artifacts": "US mail Japanese artifacts run 48657442796 failed、最新48657468950は実行中。原因未確認。",
+  "missing": [
+    "公式利回り表の値・対象日・前日比・表訳は未取得、各公式URLを再試行",
+    "既存記録全件との完全な重複確認未完了",
+    "朝6時まとめへの配信とMac通知は未確認"
+  ],
+  "retry": true
+}
