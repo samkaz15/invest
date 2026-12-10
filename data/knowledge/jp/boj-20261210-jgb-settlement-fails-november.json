@@ -1,0 +1,31 @@
+{
+  "id": "boj-20261210-jgb-settlement-fails-november",
+  "title_ja": "日銀、2026年11月の国債決済フェイル発生状況を公表",
+  "summary_ja": "日銀は11月の国債決済フェイル発生状況を公表した。統計表の数値は確認中。",
+  "notification_eligible": true,
+  "source": "日本銀行金融市場局",
+  "source_url": "https://www.boj.or.jp/statistics/set/bffail/sjgb2611.pdf",
+  "published_at": null,
+  "published_date_jst": "2026-12-10",
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-10T17:06:29+09:00",
+  "facts": [
+    "日銀が2026年11月の国債決済フェイル発生状況を公表した。",
+    "フェイルは、国債の受け方が予定決済日を過ぎても渡し方から対象国債を受け取れない状態。",
+    "フェイルの発生件数・額面総額や期間等を受け方への調査に基づき集計する。"
+  ],
+  "inference": [
+    "決済不履行の状況は国債市場の決済円滑性を確認する一材料となり得るが、数値の照合が完了しておらず需給や金利への影響は判断保留。"
+  ],
+  "content_scope": "公式1ページPDFの文章部分を要約",
+  "rights_note": "日本銀行資料の全文再配布条件を個別に確認できていないため、公式URLと要約のみ保存。",
+  "missing_parts": [
+    "PDFは全1ページを表示したが、抽出時に表の列と行の対応が崩れ、11月の各数値を正確に検証できていない。表の数値と脚注の詳細を次回再確認する。",
+    "公表時刻不明。"
+  ],
+  "pdf": {
+    "page_count": 1,
+    "visual_review": "1ページを表示。表の数値と列の照合は未完了。"
+  },
+  "supersedes": null
+}
