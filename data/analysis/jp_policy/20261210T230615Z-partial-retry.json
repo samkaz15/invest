@@ -1,0 +1,46 @@
+{
+  "as_of_jst": "2026-12-11T08:06:15+09:00",
+  "period_start_jst": "2026-12-11T07:06:08+09:00",
+  "status": "partial_retry",
+  "sources": [
+    {
+      "name": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "一覧取得。12月10日のオファー・落札と国債補完供給の2件のXLSXは取得不可、表未読。",
+      "retry_urls": [
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261210.xlsx",
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+      ]
+    },
+    {
+      "name": "日銀講演・会見",
+      "url": "https://www.boj.or.jp/about/press/index.htm",
+      "result": "入口確認。個別資料の網羅未確認。"
+    },
+    {
+      "name": "日銀金融政策",
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "result": "入口確認。個別資料・PDFの網羅未確認。"
+    },
+    {
+      "name": "財務省入札・買戻し",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "入口確認。個別資料・買戻しの網羅未確認。"
+    }
+  ],
+  "previously_recorded_ids": [
+    "jp-mof-20261210-5y-190-auction-result",
+    "mof-20261210-jgb5-190-noncompetitive-ii-result",
+    "jp-mof-20261210-20y-dec-issuance-plan"
+  ],
+  "new_documents": [],
+  "missing": [
+    "日銀オペXLSX二件の全表",
+    "講演・会見・政策の個別資料・PDF",
+    "財務省買戻し個別資料",
+    "既存記録全件との照合"
+  ],
+  "retry": "欠損資料を次回再取得。新着なしとは判定しない。",
+  "mac_notification": "実機未確認",
+  "inference": "市場予想および相手国の金利の同時点資料が不足し金・ドル円の方向は保留。"
+}
