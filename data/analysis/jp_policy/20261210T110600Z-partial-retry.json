@@ -1,0 +1,47 @@
+{
+  "run_at_utc": "2026-12-10 11:06:59 UTC",
+  "run_at_jst": "2026-12-10 11:06:59 UTC +09:00 = 2026-12-10 20時台 JST",
+  "status": "partial_retry",
+  "coverage": "既存記録との差分確認。直前実行時刻は履歴一覧が1000件に制限され特定できず、十分な重複期間を網羅したとは言えない。",
+  "checks": [
+    {
+      "source": "財務省12月入札カレンダー",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "12月10日5年国債入札と第II非価格競争入札は既存記録あり。20年債予定は個別本文・表と既存URL、日付、内容が一致。"
+    },
+    {
+      "source": "日銀講演",
+      "url": "https://www.boj.or.jp/about/press/koen_2026/index.htm",
+      "result": "一覧確認。すべての個別講演・会見本文、PDFを網羅していない。"
+    },
+    {
+      "source": "日銀金融政策",
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "result": "一覧確認。個別PDFは網羅していない。"
+    },
+    {
+      "source": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "result": "12月10日のオファー／落札結果XLSXの存在を確認したが、中身未取得。買入・売却の有無や金額を判定できない。"
+    }
+  ],
+  "duplicates": [
+    "jp-mof-20261210-20y-dec-issuance-plan",
+    "jp-mof-20261210-5y-190-auction-result",
+    "mof-20261210-jgb5-190-noncompetitive-ii-result"
+  ],
+  "new_documents": [],
+  "missing": [
+    "日銀12月10日オペ結果XLSX本体と全表",
+    "日銀会見、講演、金融政策個別資料とPDF",
+    "既存の全履歴・全レコードの照合、前回実行時刻の確認",
+    "財務省買戻しの個別資料と全対象期間の網羅"
+  ],
+  "retry": [
+    "日銀オペXLSXを取得し全表を確認",
+    "前回履歴・既存全件を取得して重複照合",
+    "講演・会見・政策・買戻しの未読一次資料を再取得"
+  ],
+  "mac_notification": "実機未確認",
+  "note": "資料取得失敗を新着なしと扱わない。GitHub保存と通知成功は別。"
+}
