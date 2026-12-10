@@ -1,0 +1,26 @@
+{
+  "id": "mof-20261210-jgb5-190-noncompetitive-ii-result",
+  "title_ja": "5年利付国債第190回の第Ⅱ非価格競争入札結果",
+  "summary_ja": "5年国債第190回の第Ⅱ非価格競争入札は、募入決定額2390億円、発行価格100円14銭となった。",
+  "notification_eligible": true,
+  "source": "財務省",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210a.htm",
+  "published_at": null,
+  "published_date_jst": "2026-12-10",
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-10T16:06:28+09:00",
+  "facts": [
+    "募入決定額は2390億円、発行価格は100円14銭、利回りは2.067％。発行価格は同日の価格競争入札における募入平均価格。",
+    "表面利率は年2.1％、発行日は2026年12月11日、償還期限は2031年9月20日。",
+    "第Ⅱ非価格競争入札の募入決定であり、日銀による買入れや市場での売買ではない。"
+  ],
+  "inference": [
+    "追加発行は国債需給に影響し得るが、他の需要・供給を確認しておらず金利や為替の方向は判断できない。"
+  ],
+  "content_scope": "公式資料の要約",
+  "rights_note": "全文複製を行わず要約と公開URLを保存。",
+  "missing_parts": [
+    "公表時刻不明"
+  ],
+  "supersedes": null
+}
