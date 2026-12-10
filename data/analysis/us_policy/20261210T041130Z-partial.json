@@ -1,0 +1,52 @@
+{
+  "as_of": "2026-12-10T13:10:00+09:00",
+  "document_ids": [
+    "fed-fomc-20261209-statement",
+    "treasury-mail-20261208-economic-outcast-major-oil-network"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "入札・買戻し動的表",
+    "NY連銀実績",
+    "EIAアーカイブ日付不一致",
+    "FRB実施要領の翻訳・見通し・PDF",
+    "制裁文書の残部日本語訳",
+    "州認証・CFIUS・大統領令個別資料",
+    "過去レビューと価格時系列"
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published_at": "2026-12-09T14:00:00-05:00",
+      "text": "FF目標を0.25ポイント引上げ、4〜4.25％とした。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "輸送供給制約→エネルギー価格・物価→金利と資金需給。実需給は未確認。"
+  ],
+  "historical_comparisons": [
+    "1973年石油ショック：供給制約の類似は条件付き、後年史料に注意。2020年FRBは利下げ・購入方針で現在と異なる。2007〜09年は信用収縮が中心。"
+  ],
+  "scenarios": [
+    "日：輸送状況、週：EIA、月：物価・金融条件を確認。主要通貨ペアは両側データ不足で判断保留。"
+  ],
+  "invalidations": [
+    "代替供給が制約を補う、需要が低下する、実質金利が仮定と逆に動く"
+  ],
+  "review_after": null,
+  "status": "partial_retry",
+  "database_sync": "9ea66b2f2ad5ae2e5b2ea2c11e4698f5e01242b6で開始したワークフロー実行中、反映未確認",
+  "pc_notification": "未確認"
+}
