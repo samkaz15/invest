@@ -1,0 +1,49 @@
+{
+  "as_of": "2026-12-10T16:09:52+09:00",
+  "document_ids": [
+    "fed-fomc-20261209-projections-excerpt"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "TreasuryDirect入札・買戻し動的表・候補PDF",
+    "NY連銀実績",
+    "EIA全表とPDF・アーカイブ日付不一致",
+    "FRB見通し残部・脚注・PDF",
+    "州認証・CFIUS・大統領令個別文書",
+    "過去レビュー・価格データ"
+  ],
+  "facts": [
+    {
+      "document_id": "fed-fomc-20261209-projections-excerpt",
+      "text": "2027年末FF金利の参加者見通し中央値4.6％、9月は4.1％。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "政策見通しと市場織り込みの差→金利・実質金利→債券・金・為替。織り込みは未確認。"
+  ],
+  "historical_comparisons": [
+    "2020年は利下げと購入。1973年と2007年は初期要約、各時点の物価・実質金利等は未照合。"
+  ],
+  "scenarios": [
+    "日：織り込み、週：国債需給、月：物価・景気。通貨ペアは資料不足で判断保留。"
+  ],
+  "invalidations": [
+    "既に織り込み済み、実質金利・物価が仮定と逆に動く"
+  ],
+  "review_after": null,
+  "status": "partial_retry",
+  "database_sync": "前回ジョブは接続先テナントまたはユーザーが見つからず失敗。PostgreSQL反映未確認。",
+  "pc_notification": "未確認"
+}
