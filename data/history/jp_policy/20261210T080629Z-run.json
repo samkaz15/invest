@@ -1,0 +1,21 @@
+{
+  "run_at": "2026-12-10T17:06:29+09:00",
+  "previous_run": "data/history/jp_policy/20261210T070628Z-run.json",
+  "coverage": "前回16:06 JST以降。財務省国債新着、日銀ニュース、会合、オペ一覧を確認。",
+  "new_records": [
+    "data/knowledge/jp/boj-20261210-jgb-settlement-fails-november.json"
+  ],
+  "github_commit": "5570e20670a3a4d211a3ce506bce4b13f9fa5dd1",
+  "missing_retry": [
+    "日銀フェイル統計PDFの11月数値・表列と脚注の正確な照合",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261210.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261209.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261208.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv"
+  ],
+  "note": "ファイル6件は取得ツールからアクセスできず、新着なしと判定しない。PDFは1ページを表示したが表数値の列対応は未検証。",
+  "mac_notification": "実機通知は未確認",
+  "automation": "既存設定は変更しない"
+}
