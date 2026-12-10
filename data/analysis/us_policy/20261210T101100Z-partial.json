@@ -1,0 +1,107 @@
+{
+  "as_of": "2026-12-10T10:11:46+00:00",
+  "period_start": "2026-12-10T18:09:55+09:00",
+  "period_end": "2026-12-10T10:11:46+00:00",
+  "overlap": "前回以前の未取得分と原則24時間重複を再確認。欠損により全期間網羅は未検証。",
+  "sources": [
+    {
+      "id": "treasury_news",
+      "name": "財務省発表",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "status": "入口確認。期間内の全個別文書・表の網羅は未検証。"
+    },
+    {
+      "id": "treasury_auctions",
+      "name": "財務省入札",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "status": "動的な個別入札結果表とAPI取得失敗。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "name": "財務省買戻し",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "status": "個別買戻し結果の動的表・API取得失敗。"
+    },
+    {
+      "id": "fed_fomc",
+      "name": "FRB",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "status": "見通し表の中央値・注記を確認。中心傾向・レンジ、図、PDFの訳と視覚確認は未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "name": "NY連銀",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "status": "オペ説明確認。個別の実際の購入・売却結果とAPI未取得。"
+    },
+    {
+      "id": "white_house",
+      "name": "大統領府",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "status": "入口確認。期間中の個別大統領令全文の網羅は未確認。"
+    },
+    {
+      "id": "ofac",
+      "name": "OFAC",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "status": "入口確認。期間中の個別制裁・一般許可の網羅と適用日の確認は未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "name": "EIA",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "status": "既存要約を参照。全表・PDF未取得、アーカイブ日付の不一致未解決。"
+    },
+    {
+      "id": "fec_results",
+      "name": "FEC",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "status": "入口確認。州ごとの認証文書は未取得、速報とは区別。"
+    },
+    {
+      "id": "cfius",
+      "name": "CFIUS",
+      "url": "https://www.cfius.gov/",
+      "status": "入口確認。期間中の個別資料の網羅は未確認。"
+    }
+  ],
+  "document_ids": [
+    "fed-fomc-20261209-projections-excerpt-september-notes"
+  ],
+  "facts": [
+    "FOMC参加者の2027年末FF金利見通し中央値は12月4.6%、9月4.1%。2027年PCE見通し中央値は12月2.4%、9月2.3%。参加者個別の条件付き見通しで政策決定ではない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "想定される政策経路と市場の織り込みに差がある場合、国債の名目利回りとインフレ期待を通じ実質金利に影響し、金と為替に波及し得る。市場の織り込み・実質金利は未確認。"
+  ],
+  "historical_comparisons": [
+    "2020年3月の同時代FRB発表は緩和・購入が中心。1973年石油危機と2007～09年のケースは後年の史料を含む初期要約で、当時知り得た情報として扱わない。各時点の当初のインフレ・金利・流動性・エネルギー構造の定量比較は未完。"
+  ],
+  "scenarios": [
+    "日：市場が見通しを未織り込みなら金利再評価の可能性。",
+    "週：国債供給・購入と資金需給の実績次第で影響が変わる。",
+    "月：物価・景気の実績と政策判断次第で経路が変わる。",
+    "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは相手国側の同時点資料不足につき方向保留。"
+  ],
+  "invalidations": [
+    "既に市場に織り込まれていた場合",
+    "物価・実質金利・資金需給が想定と反対に動いた場合"
+  ],
+  "review_after": null,
+  "review_status": "到来した過去レビュー全件と価格時系列未確認。次回再試行。",
+  "status": "partial_retry",
+  "database_sync": "当該コミットの同期結果未確定。前回はDB接続先テナントまたはユーザーが見つからず失敗。",
+  "pc_notification": "実機未確認",
+  "morning_delivery": "朝のまとめへの提供・配信は未確認",
+  "retry": [
+    "財務省入札・買戻し動的表とAPI",
+    "NY連銀取引結果とAPI",
+    "EIA全表・PDFと日付不一致",
+    "FOMC見通し表の残り・図・PDF",
+    "大統領令・制裁・CFIUSの個別資料",
+    "州選挙認証",
+    "到来レビューと価格時系列",
+    "GitHub ActionsのDB同期結果"
+  ]
+}
