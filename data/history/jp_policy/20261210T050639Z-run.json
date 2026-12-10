@@ -1,0 +1,23 @@
+{
+  "run_at": "2026-12-10T14:06:39+09:00",
+  "previous_run": "data/history/jp_policy/20261210T040635Z-run.json",
+  "coverage": "2026-12-10 13:06 JST以降。財務省国債新着、日銀ニュース、会合一覧、オペ一覧を確認。",
+  "new_records": [
+    "data/knowledge/jp/mof-20261210-energy-special-account-loan-result.json",
+    "data/knowledge/jp/mof-20261210-energy-special-account-loan-result-time-correction.json"
+  ],
+  "correction": "初回記録の取得時刻が実際の処理時刻より未来だったため新IDで訂正。旧記録は保持。",
+  "deduplication": "既存95件のファイル名および前回実行記録を確認。URL内容全件の照合は未完了。",
+  "missing_retry": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261210.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261209.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261208.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+    "5年利付国債第190回の第II非価格競争入札結果：一覧未掲載"
+  ],
+  "missing_note": "ファイル6件は再取得に失敗。日銀オペの日次ファイルは前回から更新されているが内容は未確認。取得失敗は新着なしと扱わない。",
+  "notification": "Macの実機通知は未確認。",
+  "automation": "設定は変更していない。"
+}
