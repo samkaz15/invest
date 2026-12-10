@@ -1,0 +1,56 @@
+{
+  "as_of": "2026-12-10T14:09:55+09:00",
+  "document_ids": [
+    "fed-fomc-20261209-implementation",
+    "fed-fomc-20261209-statement",
+    "eia-wpsr-summary-week-ending-20261204"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "財務省個別発表",
+    "入札・買戻し動的表",
+    "NY連銀実績",
+    "EIA全表とPDF・アーカイブ日付不一致",
+    "州認証・CFIUS・大統領令個別資料",
+    "過去レビュー"
+  ],
+  "facts": [
+    {
+      "document_id": "fed-fomc-20261209-implementation",
+      "text": "準備残高付利4.15％。必要に応じ短期国債等を購入する方針。"
+    },
+    {
+      "document_id": "eia-wpsr-summary-week-ending-20261204",
+      "text": "12月4日週の商業原油在庫は前週比240万バレル増。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "準備維持の購入や再投資→国債需給",
+    "原油在庫・需給→エネルギー価格・物価→金利と資金需給"
+  ],
+  "historical_comparisons": [
+    "2020年3月は利下げ・資産買入れ、今回とは目的・状況が異なる。1973年と2007年は初期要約で実質金利等未検証。"
+  ],
+  "scenarios": [
+    "日：金融市場、週：石油需給、月：物価と金利。主要通貨ペアは両側資料不足で保留。"
+  ],
+  "invalidations": [
+    "実際の購入不足、代替供給、需要減、実質金利の逆方向の動き"
+  ],
+  "review_after": null,
+  "status": "partial_retry",
+  "database_sync": "実施要領のコミットで開始した同期は確認時に実行中",
+  "pc_notification": "未確認"
+}
