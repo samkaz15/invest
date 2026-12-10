@@ -1,0 +1,27 @@
+{
+  "id": "20261210-mof-tbill-1427-issuance-plan",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261210.htm",
+  "title_ja": "国庫短期証券第1427回の発行予定",
+  "summary_ja": "財務省は国庫短期証券第1427回を約3兆1000億円発行する予定です。入札は12月17日です。",
+  "published_at": null,
+  "published_date": "2026-12-10",
+  "retrieved_at": "2026-12-10T02:06:44Z",
+  "notification_eligible": true,
+  "topics": [
+    "treasuries",
+    "issuance"
+  ],
+  "facts_ja": [
+    "財務省は発行予定額を額面3兆1000億円程度と公表した。",
+    "入札予定日は2026年12月17日、発行予定日は12月21日、償還予定日は2027年3月29日。",
+    "予定額を変更する場合は入札前日に再公表予定。"
+  ],
+  "inference_ja": [
+    "発行予定は短期国債の供給を示すが、償還や投資家需要も資金需給に影響するため、この資料だけで金利や為替の方向は判断できない。"
+  ],
+  "missing_parts": [
+    "公表時刻は一次資料で確認できず不明。入札結果は未公表。"
+  ],
+  "content_scope": "summary",
+  "rights_note": "公式日本語資料の全文は複製せず要約と公開URLを保存。"
+}
