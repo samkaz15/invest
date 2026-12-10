@@ -1,0 +1,25 @@
+{
+  "source": "財務省",
+  "published_date_jst": "2026-12-10",
+  "published_at": null,
+  "published_time_note": "公表時刻は原資料に明記されていない",
+  "retrieved_at": "2026-12-10T12:06:40+09:00",
+  "notification_eligible": true,
+  "content_scope": "公式資料の要約",
+  "rights_note": "公式URLと要約のみを保存し、原文の全文複製は行わない",
+  "missing_parts": [],
+  "supersedes": null,
+  "id": "jp-mof-20261210-5y-190-auction-offer",
+  "title_ja": "5年利付国債第190回の入札発行",
+  "summary_ja": "財務省は5年債第190回について、表面利率2.1％、発行予定額2兆5,000億円程度の入札を通知した。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261210.htm",
+  "facts": [
+    "入札日は2026年12月10日、発行・払込日は12月11日、償還期限は2031年9月20日。",
+    "表面利率は年2.1％、発行予定額は額面で2兆5,000億円程度。",
+    "価格競争・非競争・特別参加者向け第Ⅰ非価格競争入札を実施し、同日午後2時から第Ⅱ非価格競争入札を予定。",
+    "この資料は入札通知であり、落札結果や実際の発行額を示していない。"
+  ],
+  "inference": [
+    "予定供給は国債需給に影響し得るが、金利や為替の方向は落札結果と市場の需要次第。"
+  ]
+}
