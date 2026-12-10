@@ -1,0 +1,82 @@
+{
+  "as_of": "2026-12-10 02:10:14 UTC",
+  "previous_analysis": "data/analysis/us_policy/20261210011001Z-partial.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases/sb0706",
+      "status": "12月8日の原油輸送ネットワーク制裁について公式本文を部分確認。後半の全対象・脚注は未確認。公表時刻不明。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/dnav/pet/pet_sum_sndw_dcus_nus_4.htm",
+      "status": "4週間平均需給表を確認。週報全文の取得は失敗。"
+    },
+    {
+      "id": "ofac",
+      "status": "個別ページの取得失敗"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "取得失敗"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "今回未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "今回未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "今回未確認"
+    },
+    {
+      "id": "white_house",
+      "status": "今回未確認"
+    },
+    {
+      "id": "fec_results",
+      "status": "今回未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "今回未確認"
+    }
+  ],
+  "facts": [
+    {
+      "url": "https://home.treasury.gov/news/press-releases/sb0706",
+      "published_date": "2026-12-08",
+      "publication_time": null,
+      "text": "米財務省はイラン原油の輸送に関わるネットワークへの制裁を発表。実際の輸送・供給への影響は独立検証していない。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "type": "INFERENCE",
+      "text": "制裁が実際に輸出・輸送量を減らし代替供給が不足すれば原油供給を引き締め、物価と金利期待へ波及し得る。影響規模は未検証。"
+    }
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "両通貨の資料、市場の織り込み、実供給の確認不足につき方向判断保留。"
+    }
+  ],
+  "invalidations": [
+    "対象取引が継続する場合、代替供給・需要の変化で供給減が相殺される場合"
+  ],
+  "missing_sources": [
+    "財務省原文の全対象と脚注・制裁リスト",
+    "メール経路との完全な重複照合と原文知識JSON",
+    "EIA週報全文、買戻し・OFAC詳細、残り6情報源",
+    "歴史ケース比較、期限到来レビュー、DB同期とPC通知"
+  ],
+  "review_after": null,
+  "status": "partial"
+}
