@@ -1,0 +1,28 @@
+{
+  "run_at": "2026-12-10T12:06:40+09:00",
+  "previous_run": "data/history/jp_policy/20261210T020655Z-run.json",
+  "scope": "前回確認以降の差分。日銀の公表・金融政策決定会合・オペと財務省国債情報の公開一覧を確認。",
+  "sources_checked": [
+    "日本銀行の公表一覧・金融政策決定会合一覧・オペ一覧",
+    "財務省2026年国債新着一覧"
+  ],
+  "new_records": [
+    "data/knowledge/jp/jp-mof-20261210-5y-190-auction-offer.json",
+    "data/knowledge/jp/jp-mof-20261210-20y-dec-issuance-plan.json"
+  ],
+  "github_commits": [
+    "285d40632b34a171de636591a7facaf63b1413c7",
+    "308e505585ebf8b26ff10be8733fe2fce5591c47"
+  ],
+  "deduplication": "公式URLのGitHub検索で既存一致なし。既存の国庫短期証券第1427回の予定は重複保存しない。",
+  "missing_and_retry": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261209.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261208.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv"
+  ],
+  "missing_note": "上記5ファイルは再取得できず、内容の確認および新着有無の判定を保留し次回再試行する。",
+  "mac_notification": "実機で未確認。GitHub保存は通知成功を意味しない。",
+  "automation": "既存の自動化設定は変更していない。"
+}
