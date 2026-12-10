@@ -1,0 +1,31 @@
+{
+  "id": "treasury-real-yield-update-20261210-215603z",
+  "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/435f0fc",
+  "primary_source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026",
+  "title_en": "Daily Treasury Real Yield Curve Rates Update",
+  "title_ja": "米財務省の日次実質利回り曲線の更新通知",
+  "published_at": null,
+  "received_at": "2026-12-11T06:56:03+09:00",
+  "topics": [
+    "treasuries",
+    "monetary_policy",
+    "gold"
+  ],
+  "original_text": "You are subscribed to Daily Treasury Real Yield Curve Rates for U.S. Department of the Treasury. This information has recently been updated, and is now available.",
+  "translation_ja": "米財務省の日次実質利回り曲線の配信にご登録いただいています。この情報は最近更新され、現在ご覧いただけます。",
+  "facts_ja": [
+    "メールは実質利回り曲線の更新を通知した。",
+    "公式ページの表は取得できず利回りや前日比は確認できない。"
+  ],
+  "inference_ja": [],
+  "content_scope": "full_translation",
+  "translation_status": "partial",
+  "missing_parts": [
+    "リンク先の利回り表と表全体の原文・訳は未取得。数値を再取得する。",
+    "公式資料の公表時刻不明。既存記録全件の照合は未完了。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米財務省は実質利回り曲線の更新を通知したが、対象日の数値は未取得で確認できない。",
+  "received_at_kind": "mail_received",
+  "document_kind": "メール本文"
+}
