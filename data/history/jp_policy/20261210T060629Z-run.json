@@ -1,0 +1,19 @@
+{
+  "run_at": "2026-12-10T15:06:29+09:00",
+  "previous_run": "data/history/jp_policy/20261210T050639Z-run.json",
+  "coverage": "前回14:06 JSTから今回15:06 JST。財務省国債新着・日銀ニュース・金融政策決定会合・オペ一覧を確認。",
+  "results": "一覧で前回から新たな対象文書を確認できず。5年債第II非価格競争入札結果は未掲載・未取得。未取得資料について新着なしとは判定しない。",
+  "new_records": [],
+  "retry": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261210.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261209.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261208.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+    "5年債第190回の第II非価格競争入札結果"
+  ],
+  "reason": "日銀5件・財務省CSVは取得ツールでアクセス不可。",
+  "mac_notification": "実機未確認。",
+  "automation": "設定変更なし"
+}
