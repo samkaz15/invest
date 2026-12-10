@@ -1,0 +1,7 @@
+{
+  "analysis": "data/analysis/us_policy/20261210T061100Z-partial.json",
+  "workflow": "https://github.com/samkaz15/invest/actions/runs/48485223971",
+  "status": "failure",
+  "postgresql": "未確認、再試行対象",
+  "pc_notification": "未確認"
+}
