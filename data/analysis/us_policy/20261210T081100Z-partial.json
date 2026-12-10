@@ -1,0 +1,51 @@
+{
+  "as_of": "2026-12-10T17:09:54+09:00",
+  "document_ids": [
+    "fed-fomc-20261209-projections-excerpt",
+    "fed-fomc-20261209-implementation",
+    "eia-wpsr-summary-week-ending-20261204"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "入札と買戻し動的表",
+    "NY連銀取引API",
+    "EIA全表とPDF",
+    "FRB見通し表・脚注・PDF未訳",
+    "州認証とCFIUS・大統領令個別資料",
+    "レビュー・価格時系列"
+  ],
+  "facts": [
+    {
+      "document_id": "fed-fomc-20261209-projections-excerpt",
+      "text": "2027年末の適切な政策金利見通し中央値4.6％。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "政策経路と織り込み→名目・実質金利→債券・金・通貨。市場織り込み未確認。"
+  ],
+  "historical_comparisons": [
+    "2020年は利下げと資産買入れ、1973年と2007年は初期要約。初期状態の詳細未照合。"
+  ],
+  "scenarios": [
+    "日：織り込み、週：債券需給、月：物価景気。相手国資料が不足し通貨ペア判断保留。"
+  ],
+  "invalidations": [
+    "既に織り込み済み、実質金利・物価が逆方向に推移"
+  ],
+  "review_after": null,
+  "status": "partial_retry",
+  "database_sync": "前回ジョブ失敗、テナントまたはユーザーが見つからず接続拒否。反映未確認",
+  "pc_notification": "未確認"
+}
