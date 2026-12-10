@@ -1,0 +1,21 @@
+{
+  "run_at": "2026-12-10T16:06:28+09:00",
+  "previous_run": "data/history/jp_policy/20261210T060629Z-run.json",
+  "coverage": "前回15:06 JST以降。日銀ニュース・金融政策決定会合・オペ一覧と財務省国債新着一覧を確認。",
+  "new_records": [
+    "data/knowledge/jp/mof-20261210-jgb5-190-noncompetitive-ii-result.json"
+  ],
+  "github_commit": "41b73616613af01f5e95c1d2ef1ef5416ce70343",
+  "deduplication": "既存の同銘柄の発行通知と価格競争等の結果とは別の第Ⅱ入札結果。ディレクトリの同日・同銘柄ファイル名を確認。全件内容によるURL照合は未完。",
+  "retry": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261210.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261209.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261208.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv"
+  ],
+  "missing": "日銀のオペ資料5件と財務省金利CSVは取得できず。国債補完供給の一覧は12月10日掲載に更新されたが内容を未確認。新着なしと扱わない。",
+  "mac_notification": "実機での通知成功は未確認。",
+  "automation": "既存設定は変更していない。"
+}
