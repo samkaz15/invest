@@ -1,0 +1,103 @@
+{
+  "as_of": "2026-12-11T21:09:59+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "scope": "入口ページへのアクセスのみ",
+      "checked_at": "2026-12-11T21:09:59+09:00",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "treasury_auctions",
+      "scope": "入口ページへのアクセスのみ",
+      "checked_at": "2026-12-11T21:09:59+09:00",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "treasury_buybacks",
+      "scope": "入口ページへのアクセスのみ",
+      "checked_at": "2026-12-11T21:09:59+09:00",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "fed_fomc",
+      "scope": "入口ページへのアクセスのみ",
+      "checked_at": "2026-12-11T21:09:59+09:00",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "nyfed_operations",
+      "scope": "入口ページへのアクセスのみ",
+      "checked_at": "2026-12-11T21:09:59+09:00",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "white_house",
+      "scope": "入口ページへのアクセスのみ",
+      "checked_at": "2026-12-11T21:09:59+09:00",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "ofac",
+      "scope": "入口ページへのアクセスのみ",
+      "checked_at": "2026-12-11T21:09:59+09:00",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "eia_petroleum",
+      "scope": "入口ページへのアクセスのみ",
+      "checked_at": "2026-12-11T21:09:59+09:00",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "fec_results",
+      "scope": "入口ページへのアクセスのみ",
+      "checked_at": "2026-12-11T21:09:59+09:00",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "cfius",
+      "scope": "入口ページへのアクセスのみ",
+      "checked_at": "2026-12-11T21:09:59+09:00",
+      "coverage_start": null,
+      "coverage_end": null
+    }
+  ],
+  "missing_sources": [
+    "全10情報源で指定期間の個別資料本文・表の網羅確認は未完了。",
+    "既存の最新公表時刻・メール経路との重複照合は未完了。",
+    "史料付き3事例、期限到来レビュー、通貨両側データは未確認。",
+    "対象期間は最新記録を確認できず確定不能。",
+    "PostgreSQL同期とPC通知は未確認。"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "status": "partial",
+  "retry": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ]
+}
