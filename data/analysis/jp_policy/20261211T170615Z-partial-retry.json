@@ -1,0 +1,28 @@
+{
+  "as_of_jst": "2026-12-12T02:06:15+09:00",
+  "prior_run": "data/analysis/jp_policy/20261211T160618Z-partial-retry.json",
+  "status": "partial",
+  "sources": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210.htm",
+      "scope": "12月10日付5年利付国債第190回の入札結果本文・表",
+      "published_date": "2026-12-10",
+      "published_time": "不明",
+      "fact": "価格競争入札の応募額6兆4648億円、募入決定額1兆8963億円、募入最高利回り2.081％。表面利率2.1％。",
+      "inference": "入札条件の確認に使えるが、単独では流通市場の売買や金利方向を特定できない。",
+      "dedup_status": "既存知識全件の照合未完了のため新規性未確定。"
+    }
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261210.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+  ],
+  "missing_parts": [
+    "日銀オペ表3件は再取得失敗。",
+    "既存JSON全件の重複確認と今回確認した5年国債資料の知識JSON保存は未完了。",
+    "日銀講演・政策・会見の個別資料と財務省資料の網羅確認は未完了。"
+  ],
+  "finding": "新規対象の有無は未確定。",
+  "mac_delivery": "実機未確認"
+}
