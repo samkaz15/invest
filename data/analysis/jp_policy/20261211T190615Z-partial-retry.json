@@ -1,0 +1,27 @@
+{
+  "as_of_jst": "2026-12-12T04:06:15+09:00",
+  "prior_run": "data/analysis/jp_policy/20261211T180613Z-partial-retry.json",
+  "status": "partial",
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmsche_minu/index.htm",
+      "scope": "会合一覧の検索結果を確認。12月17・18日は予定であり政策決定ではない。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210.htm",
+      "scope": "前回確認した5年国債入札結果の検索結果を再確認。知識レコードとの照合未完了。"
+    }
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261210.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+  ],
+  "missing_parts": [
+    "オペXLSX3件は今回も取得失敗。",
+    "既存知識一覧の取得を再試行したがアクセスできず、5年国債資料の重複照合・JSON保存は未完了。",
+    "個別政策・講演・会見・国債資料の網羅確認は未完了。"
+  ],
+  "finding": "新規対象の有無は未確定。",
+  "mac_delivery": "実機未確認"
+}
