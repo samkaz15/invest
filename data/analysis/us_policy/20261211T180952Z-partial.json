@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-12-12T03:09:52+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "nyfed_research",
+      "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/the-new-york-fed-dsge-model-forecast-december-2026/",
+      "scope": "12月11日付DSGE予測記事の本文・予測値を確認。図表視覚確認と全訳は未了。",
+      "coverage": "2026年12月11日付の一件"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/dnav/pet/PET_SUM_SNDW_DCUS_NUS_W.htm",
+      "scope": "週次表を再確認",
+      "coverage": "12月4日終了週"
+    }
+  ],
+  "missing_sources": [
+    "残る指定情報源の個別文書と期間全体の確認",
+    "DSGE記事の図表・全訳、既存記録との重複照合、個別JSON",
+    "歴史史料と期限到来レビュー、通貨両側データ",
+    "PostgreSQL反映とMac通知"
+  ],
+  "facts": [
+    {
+      "text": "NY連銀研究者によるDSGEモデルの2026年実質GDP成長予測は2.6％、コアPCE予測は3.2％。公式予測ではない。",
+      "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/the-new-york-fed-dsge-model-forecast-december-2026/"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "自然実質金利が高い場合、同じ名目政策金利の制約度の評価が変わる可能性。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [
+    "将来の成長・インフレ実績やモデル推計が前提と乖離すれば再評価。"
+  ],
+  "review_after": null,
+  "retry": [
+    "記事全訳・図表と重複照合、個別JSON",
+    "全情報源・史料・事後レビュー"
+  ]
+}
