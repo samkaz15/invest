@@ -1,0 +1,40 @@
+{
+  "as_of": "2026-12-12T04:10:00+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "scope": "11月16日〜12月11日を対象とした月次国債再投資購入予定額の表を確認。公表時刻不明。",
+      "coverage": "該当する月次予定1件のみ"
+    }
+  ],
+  "missing_sources": [
+    "他の9情報源の今回の個別資料と期間の網羅確認。",
+    "NY連銀の個別実施結果および次期間の日程。",
+    "既存記録との重複照合、個別文書JSONと本文全文訳。",
+    "歴史事例・事後レビュー・為替両側の資料。",
+    "DB反映とMac通知。"
+  ],
+  "facts": [
+    {
+      "text": "11月16日〜12月11日の月次予定は再投資買入れ約140億ドル、準備管理目的の買入れは予定なし。予定であり実績ではない。",
+      "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "再投資買入れは短期国債需給と銀行準備に影響し得るが実際の取引額・資金需要に依存。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [
+    "実施結果や準備需要が予定から乖離すれば再評価。"
+  ],
+  "review_after": null,
+  "retry": [
+    "個別実施結果・次の予定・10情報源の差分取得",
+    "既存文書照合と史料比較"
+  ]
+}
