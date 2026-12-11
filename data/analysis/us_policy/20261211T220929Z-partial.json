@@ -1,0 +1,48 @@
+{
+  "as_of": "2026-12-12T07:09:29+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/ambs/ambs_schedule",
+      "scope": "MBS月次予定と結果予定の表を確認。更新時刻不明、既存の予定で新規とは未確認。国債オペ結果は未確認。"
+    }
+  ],
+  "missing_sources": [
+    "指定10情報源について前回06:09 JSTの入口確認以降の差分・24時間重複範囲は未確認。個別の国債入札、買戻し、FOMC、ホワイトハウス、OFAC、EIA、FEC州認証、CFIUSの本文・表・PDFの網羅調査未完了。",
+    "既存メール経路を含むURL・公表時刻・内容ハッシュ照合と一次資料の原文・全文訳の保存未完了。",
+    "過去のreview_after到来分の評価、両通貨の金利・景気、実質金利・価格データ未確認。",
+    "PostgreSQL反映、Mac通知及び朝6時まとめへの反映は未確認。"
+  ],
+  "facts": [
+    {
+      "text": "NY連銀のMBS月次予定表は2026年11月16日〜12月11日の少額売却予定を約1.5億ドルと記し、同期間の結果は12月14日午後3時公表予定と記載。公表時刻は不明で新規発表とは確認できない。MBS売却予定であり国債売買実績ではない。",
+      "url": "https://www.newyorkfed.org/markets/ambs/ambs_schedule"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "一般論としてMBS売却が実施されれば市場の保有リスクと資金需給に影響し得るが、この少額予定のみから相場方向を判断できない。"
+  ],
+  "historical_comparisons": [
+    {
+      "case": "fed-response-2020-03-15",
+      "comparison": "両者は中央銀行の証券オペに関係する。2020年の当時の実施要領は国債・MBS保有増を示し、現在の資料は少額MBS売却予定で規模・目的・方向が異なる。当初の実質金利や流動性、エネルギー構造の比較データは未取得。",
+      "limitations": "2020年ケースは初期要約で価格時系列・事後検証なし。"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "両通貨の資料不足でUSDJPY等は判断保留。"
+    }
+  ],
+  "invalidations": [
+    "予定変更や公表結果で売却の実施額が異なれば評価を更新。"
+  ],
+  "review_after": null,
+  "retry": [
+    "未取得の指定10情報源の個別資料と表・PDF、既存記録との重複照合と翻訳、過去分析レビューを再試行。"
+  ]
+}
