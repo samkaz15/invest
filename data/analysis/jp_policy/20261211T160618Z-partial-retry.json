@@ -1,0 +1,33 @@
+{
+  "as_of_jst": "2026-12-12T01:06:18+09:00",
+  "prior_run": "data/analysis/jp_policy/20261211T150617Z-partial-retry.json",
+  "status": "partial",
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
+      "published_at_date": "2026-11-30",
+      "published_time": "不明",
+      "scope": "1ページを抽出し視覚確認。四半期買入れ予定で実施結果ではない。",
+      "fact": "月間オファー額目安は計2兆3000億円。市場動向により回数変更の可能性があり、実際のオファー額は通知で確認が必要。新規72時間の資料ではない。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/syokyaku/resul419.htm",
+      "published_at_date": "2026-12-04",
+      "published_time": "不明",
+      "scope": "買入消却入札結果の本文と表を確認。直近72時間外。",
+      "fact": "応募額636億円、買入決定額150億円、買入日12月7日。"
+    }
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261210.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+  ],
+  "missing_parts": [
+    "日銀オペ表3件は取得失敗、本文数値未確認。",
+    "その他個別講演・会見・政策資料、既存知識JSONとの全件照合は未完了。",
+    "日銀PDFの再配布権は未確認のため全文複製していない。"
+  ],
+  "finding": "今回確認した個別資料はいずれも直近72時間外。新規対象の有無は未確定。",
+  "mac_delivery": "実機未確認"
+}
