@@ -1,0 +1,70 @@
+{
+  "as_of": "2026-12-12T06:09:26+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "一覧を開いた。個別本文未確認。"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "一覧を開いた。個別入札表未取得。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "入口を開いた。個別結果未確認。"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "会合カレンダーを開いた。個別資料未確認。"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口を開いた。オペ個別結果未確認。"
+    },
+    {
+      "id": "white_house",
+      "status": "一覧を開いた。個別措置未確認。"
+    },
+    {
+      "id": "ofac",
+      "status": "一覧を開いた。個別措置未確認。"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "週報入口を開いた。前回取得の12月4日終了週生産表以外は未確認。"
+    },
+    {
+      "id": "fec_results",
+      "status": "選挙情報入口を開いた。州の認証・集計は未確認。"
+    },
+    {
+      "id": "cfius",
+      "status": "入口を開いた。個別資料未確認。"
+    }
+  ],
+  "missing_sources": [
+    "10情報源の最新保存時刻を基点とした24時間重複範囲は未確定。各個別資料・表・PDF・翻訳、公開時刻とハッシュによる既存メール経路を含む完全な照合は未完了。",
+    "史料付き歴史ケースの読み込み、比較、review_after到来分のレビューは未実施。",
+    "通貨両側の一次資料、価格・実質金利の検証データ、PostgreSQL同期とPC通知の結果は未確認。"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "資料不足のため判断保留"
+    }
+  ],
+  "invalidations": [
+    "資料と両通貨の状況が取得できれば再評価。"
+  ],
+  "review_after": null,
+  "retry": [
+    "各10情報源の個別一次資料・表・脚注・PDF、既存文書との照合、翻訳と不変保存を再試行。",
+    "歴史比較とレビュー期限到来分を確認。"
+  ]
+}
