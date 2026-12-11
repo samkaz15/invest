@@ -1,0 +1,31 @@
+{
+  "as_of_jst": "2026-12-12T03:06:13+09:00",
+  "prior_run": "data/analysis/jp_policy/20261211T170615Z-partial-retry.json",
+  "status": "partial",
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+      "scope": "決定事項一覧を再取得"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "scope": "講演・会見一覧を再取得"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "scope": "国債入札カレンダーを再取得"
+    }
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261210.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+  ],
+  "missing_parts": [
+    "オペのXLSX3件は取得失敗で中身未確認。",
+    "GitHubのdata/knowledge/jpディレクトリ取得がエラーで既存全件との重複照合を完了できず、前回の5年国債資料を知識JSONに保存できていない。",
+    "個別講演・会見PDFと全入札・買戻し資料の網羅確認は未了。"
+  ],
+  "finding": "新規対象の有無は未確定。",
+  "mac_delivery": "実機未確認"
+}
