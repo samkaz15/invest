@@ -1,0 +1,62 @@
+{
+  "as_of": "2026-12-11T10:09:26Z",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "入口確認。個別本文・表と対象期間の網羅は未確認。"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "入口確認。個別本文・表と対象期間の網羅は未確認。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "入口確認。個別本文・表と対象期間の網羅は未確認。"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "入口確認。個別本文・表と対象期間の網羅は未確認。"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口確認。個別本文・表と対象期間の網羅は未確認。"
+    },
+    {
+      "id": "white_house",
+      "status": "入口確認。個別本文・表と対象期間の網羅は未確認。"
+    },
+    {
+      "id": "ofac",
+      "status": "入口確認。個別本文・表と対象期間の網羅は未確認。"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "入口確認。個別本文・表と対象期間の網羅は未確認。"
+    },
+    {
+      "id": "fec_results",
+      "status": "入口確認。個別本文・表と対象期間の網羅は未確認。"
+    },
+    {
+      "id": "cfius",
+      "status": "入口確認。個別本文・表と対象期間の網羅は未確認。"
+    }
+  ],
+  "coverage": "前回18:09 JST以降の差分確認を試行。最新保存公表時刻と24時間重複期間は未確定。",
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "missing_sources": [
+    "財務省入札・買戻し、NY連銀取引の個別結果と表・脚注",
+    "EIA週報PDF9ページ全体の目視・訳、メール経路のURL・公表時刻・内容ハッシュによる重複照合",
+    "OFAC 5BB PDFの視覚確認・保存、歴史事例・通貨両側情報・期日到来レビュー",
+    "PostgreSQL同期、PC通知、朝のまとめへの提供は未確認"
+  ],
+  "review_after": null,
+  "status": "partial_retry",
+  "retry_required": true
+}
