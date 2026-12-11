@@ -1,0 +1,21 @@
+{
+  "run_at": "2026-12-12T07:09:30+09:00",
+  "status": "partial",
+  "new_records": [
+    "mof-20261211-jgb5-190-retail-terms"
+  ],
+  "existing_matches": [
+    "mof-jgb-tbill-1425-auction-offer-20261211",
+    "mof-jgb-tbill-1425-auction-result-20261211"
+  ],
+  "checked": [
+    "財務省12月入札一覧、5年債第190回窓口販売条件の本文・表",
+    "日銀オペ・講演一覧"
+  ],
+  "dedup": "data/knowledge/jp 101件を読み窓口販売条件のURLと記述の一致なし。",
+  "missing_parts": [
+    "日銀12月11日オペ結果XLSXは再取得を試みたが取得失敗、未読。https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx",
+    "前回からの全発表の網羅確認と全PDF確認は未完了。"
+  ],
+  "notification_status": "GitHub保存済み。Mac実機通知は未確認。"
+}
