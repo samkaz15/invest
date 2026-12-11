@@ -1,0 +1,28 @@
+{
+  "id": "mof-jgb-tbill-1425-auction-offer-20261211",
+  "title_ja": "財務省、国庫短期証券第1425回の入札実施を通知",
+  "summary_ja": "財務省は国庫短期証券第1425回について、発行予定額3兆1000億円程度の入札実施を通知しました。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261211.htm",
+  "published_at": null,
+  "published_date": "2026-12-11",
+  "retrieved_at": "2026-12-11T11:06:37+09:00",
+  "notification_eligible": true,
+  "topics": [
+    "jgb",
+    "issuance",
+    "auction"
+  ],
+  "facts_ja": [
+    "入札参加者に価格競争入札と国債市場特別参加者・第Ⅰ非価格競争入札の実施を通知。",
+    "発行予定額は額面3兆1000億円程度、発行日は12月14日、償還期限は2027年3月23日、申込締切は12月11日11時30分。",
+    "入札条件の通知であり結果や実売買を示さない。"
+  ],
+  "inference_ja": [
+    "短期国債の供給と投資家の応募状況は、条件次第で短期資金需給に影響し得る。結果・事前予想は未確認で相場方向は保留。"
+  ],
+  "missing_parts": [
+    "公表時刻は不明。入札結果未公表・未確認。",
+    "既存全件の重複照合は未完了。"
+  ],
+  "reuse": "公式資料の要約とURLのみ。全文複製なし。"
+}
