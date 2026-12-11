@@ -1,0 +1,26 @@
+{
+  "id": "treasury-yield-curve-update-20261211-email",
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+  "title_en": "Daily Treasury Yield Curve Rates Update",
+  "title_ja": "米財務省の日次利回り曲線情報の更新",
+  "published_at": null,
+  "received_at": "2026-12-12T05:56:43+09:00",
+  "topics": [
+    "treasuries"
+  ],
+  "original_text": "You are subscribed to Daily Treasury Yield Curve Rates for U.S. Department of the Treasury. This information has recently been updated, and is now available.",
+  "translation_ja": "米国財務省の日次利回り曲線情報を購読されています。この情報は最近更新され、現在利用可能です。",
+  "facts_ja": [
+    "メールは当該情報の更新を伝えている。",
+    "公式ページは表示されたが数値表を取得できず、更新箇所・利回り・発表時刻は未確認。再試行する。"
+  ],
+  "inference_ja": [],
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "公式ページは表示されたが数値表を取得できず、更新箇所・利回り・発表時刻は未確認。再試行する。",
+    "既存記録の網羅的な重複照合は未完了。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米国財務省が日次利回り曲線の情報を更新、数値表は未取得で引き続き確認が必要です。"
+}
