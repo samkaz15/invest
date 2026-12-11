@@ -1,0 +1,66 @@
+{
+  "as_of": "2026-12-11T04:09:26Z",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "eia_petroleum",
+      "status": "12月9日版リンク先アーカイブを取得したが、表示上の対象週は11月27日、公表日は12月2日。日付不整合で12月9日版と断定不可、表・脚注は未確認。",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_09/wpsr_2026_12_09.php"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "入口の取得に失敗",
+      "url": "https://www.treasurydirect.gov/auctions/buy-backs/"
+    },
+    {
+      "id": "ofac",
+      "status": "12月10日発表・5BBの1ページのテキストを再取得。PDFの目視確認、重複照合は未完了",
+      "url": "https://ofac.treasury.gov/recent-actions/20261210"
+    },
+    {
+      "id": "treasury_news",
+      "status": "入口のみ確認。個別本文・表・対象期間の網羅は未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "入口のみ確認。個別本文・表・対象期間の網羅は未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "入口のみ確認。個別本文・表・対象期間の網羅は未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口のみ確認。個別本文・表・対象期間の網羅は未確認"
+    },
+    {
+      "id": "white_house",
+      "status": "入口のみ確認。個別本文・表・対象期間の網羅は未確認"
+    },
+    {
+      "id": "fec_results",
+      "status": "入口のみ確認。個別本文・表・対象期間の網羅は未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "入口のみ確認。個別本文・表・対象期間の網羅は未確認"
+    }
+  ],
+  "coverage": "2026-12-11 12:09 JST以降の差分確認を試行。最新保存時刻と契約上の24時間重複期間、各ソースの確認済み期間は未確定。",
+  "facts": [
+    "EIAの12月9日アーカイブURLの表示本文は11月27日対象、12月2日公表と記載。対象週不一致の原因は未確認。"
+  ],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "missing_sources": [
+    "EIAの正しい対象週と表・脚注、財務省買戻し、全源の個別資料、メール経路との重複及び内容ハッシュ、歴史比較・事後レビュー",
+    "5BB PDF原本保存・ページ目視確認・完全翻訳",
+    "PostgreSQL反映、PC通知、朝のまとめへの提供は未確認"
+  ],
+  "review_after": null,
+  "status": "partial_retry",
+  "retry_required": true
+}
