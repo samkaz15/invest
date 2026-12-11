@@ -1,0 +1,30 @@
+{
+  "run_at": "2026-12-12T06:05:50+09:00",
+  "status": "partial",
+  "checked": [
+    "財務省2026年12月入札カレンダー及び第1425回入札発行・結果本文と表",
+    "日銀オペレーション一覧"
+  ],
+  "existing_matches": [
+    "mof-jgb-tbill-1425-auction-offer-20261211",
+    "mof-jgb-tbill-1425-auction-result-20261211"
+  ],
+  "new_records": [],
+  "missing_parts": [
+    "日銀2026年12月11日オファー・落札結果XLSXを取得できず表の中身は未確認。https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx を再試行。",
+    "日銀発言・決定会合・会見と財務省の全対象期間について差分確認未完了。直近の完全な確認時点は特定できていない。",
+    "既存記録全件について本文・URL・時刻の網羅的照合未完了。"
+  ],
+  "facts_ja": [
+    "第1425回国庫短期証券の価格競争入札の応募額は9兆3252億円、募入決定額2兆3927億9000万円、平均利回り1.3862％。既存記録と一致。発表時刻不明。"
+  ],
+  "inference_ja": [
+    "事前予想や他の需給要因が未確認のため、金利や為替への方向判断は保留。"
+  ],
+  "notification_status": "Mac実機未確認",
+  "reuse": "財務省の公開規約を確認。本文を転載せず要約とURLを記載。",
+  "sources": [
+    "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261211.htm",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/"
+  ]
+}
