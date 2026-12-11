@@ -1,0 +1,34 @@
+{
+  "as_of": "2026-12-11T02:09:26Z",
+  "document_ids": [],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "coverage": "全10情報源の入口を確認。個別文書・表・PDFの網羅確認は未完了。最新保存日時と24時間重複期間、メール経路を含む重複照合は未完了。",
+  "facts": [
+    "2026-12-10付OFAC発表はベネズエラ関連一般許可5BBとFAQ595改定を案内。公表時刻不明。https://ofac.treasury.gov/recent-actions/20261210",
+    "EIAの週報一覧に2026-12-09版が掲載。表の数値は今回未確認。https://www.eia.gov/petroleum/supply/weekly/"
+  ],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "missing_sources": [
+    "全情報源の確認期間、個別文書・表・PDF、既存メール経路との重複、史料付き歴史比較、通貨両側の資料、期日到来レビューは未確認。",
+    "OFAC許可5BB・FAQ本文と付随PDF、EIA表の取得と翻訳は再試行対象。新着なしとは判定しない。",
+    "DB同期及びPC通知は未確認。"
+  ],
+  "review_after": null,
+  "status": "partial_retry",
+  "retry_required": true
+}
