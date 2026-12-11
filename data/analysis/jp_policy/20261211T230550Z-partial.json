@@ -1,0 +1,35 @@
+{
+  "run_at": "2026-12-12T08:05:50+09:00",
+  "status": "partial",
+  "checked": [
+    {
+      "source": "日銀 講演・会見一覧",
+      "url": "https://www.boj.or.jp/about/press/",
+      "scope": "一覧の最新3件を確認。最新講演は11月30日、最新会見掲載は12月1日。個別全文は今回未再読。"
+    },
+    {
+      "source": "財務省入札カレンダー",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "scope": "12月の一覧を確認。12月11日第1425回入札の通知・結果は既存記録。"
+    },
+    {
+      "source": "日銀金融政策決定事項一覧",
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+      "scope": "一覧を開いた。全個別資料の差分は未確認。"
+    }
+  ],
+  "existing_records": [
+    "mof-20261211-jgb5-190-retail-terms",
+    "mof-jgb-tbill-1425-auction-offer-20261211",
+    "mof-jgb-tbill-1425-auction-result-20261211"
+  ],
+  "new_records": [],
+  "missing_parts": [
+    "日銀12月11日オファー・落札結果XLSXを再取得できず表は未読。https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx",
+    "前回からの全発表の網羅確認、既存記録全件の再照合、個別PDF・図表の確認は未完了。取得失敗は新着なしを意味しない。"
+  ],
+  "retry": [
+    "上記XLSXおよび未確認の個別一次資料と既存記録を再照合。"
+  ],
+  "notification_status": "Mac実機通知は未確認。"
+}
