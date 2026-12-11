@@ -1,0 +1,27 @@
+{
+  "id": "mof-20261211-jgb5-190-retail-terms",
+  "title_ja": "財務省、5年利付国債第190回の窓口販売条件を公表",
+  "summary_ja": "5年利付国債第190回の窓口販売は表面利率年2.1％、募集価格は額面100円につき100円43銭です。",
+  "source_url": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/shinmado20261211.htm",
+  "published_at": null,
+  "published_date": "2026-12-11",
+  "retrieved_at": "2026-12-12T07:09:00+09:00",
+  "notification_eligible": true,
+  "topics": [
+    "jgb",
+    "issuance",
+    "retail"
+  ],
+  "facts_ja": [
+    "募集期間は2026年12月15日から30日。表面利率は年2.1％、募集価格は額面100円につき100円43銭。",
+    "発行日は2027年1月14日、償還期限は2031年9月20日。窓口販売条件であり、募入実績ではない。"
+  ],
+  "inference_ja": [
+    "窓口販売への応募状況は家計等の国債需要をみる一材料となり得るが、応募実績や他の需給要因は未確認で市場方向は判断保留。"
+  ],
+  "missing_parts": [
+    "公表時刻は不明。応募実績は未確認。"
+  ],
+  "reuse": "財務省利用規約を確認し要約と公式URLのみを保存。",
+  "supersedes": null
+}
