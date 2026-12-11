@@ -1,0 +1,62 @@
+{
+  "as_of": "2026-12-11T05:09:30Z",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "入口の再取得を試行。個別発表、表・脚注の網羅は未確認。確認期間は未確定。"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "入口の再取得を試行。個別発表、表・脚注の網羅は未確認。確認期間は未確定。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "入口の再取得を試行。個別発表、表・脚注の網羅は未確認。確認期間は未確定。"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "入口の再取得を試行。個別発表、表・脚注の網羅は未確認。確認期間は未確定。"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口の再取得を試行。個別発表、表・脚注の網羅は未確認。確認期間は未確定。"
+    },
+    {
+      "id": "white_house",
+      "status": "入口の再取得を試行。個別発表、表・脚注の網羅は未確認。確認期間は未確定。"
+    },
+    {
+      "id": "ofac",
+      "status": "入口の再取得を試行。個別発表、表・脚注の網羅は未確認。確認期間は未確定。"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "入口の再取得を試行。個別発表、表・脚注の網羅は未確認。確認期間は未確定。"
+    },
+    {
+      "id": "fec_results",
+      "status": "入口の再取得を試行。個別発表、表・脚注の網羅は未確認。確認期間は未確定。"
+    },
+    {
+      "id": "cfius",
+      "status": "入口の再取得を試行。個別発表、表・脚注の網羅は未確認。確認期間は未確定。"
+    }
+  ],
+  "coverage": "前回2026-12-11 13:09 JST以降の差分を試行。既存記録の最新公表時刻および24時間の重複期間は未確定。",
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "missing_sources": [
+    "12月9日EIA週報の対象週と本文の不一致を再確認、表・脚注は未取得。",
+    "買戻しや入札の個別資料、NY連銀オペ、個別一次資料の全文とPDF、メール経路とのURL・公表時刻・ハッシュ照合、履歴3例と期日到来レビューは未確認。",
+    "OFAC一般許可5BBは原文抽出済みだが視覚確認・全文訳・PDF安全確認・knowledge保存は未了。",
+    "PostgreSQL同期、PC通知、朝のまとめの反映は未確認。"
+  ],
+  "review_after": null,
+  "status": "partial_retry",
+  "retry_required": true
+}
