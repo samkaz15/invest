@@ -1,0 +1,41 @@
+{
+  "as_of_jst": "2026-12-11T09:06:13+09:00",
+  "period_start_jst": "2026-12-11T08:06:15+09:00",
+  "status": "partial_retry",
+  "sources": [
+    {
+      "name": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "一覧を確認。12月10日のオファー・落札、補完供給の2件のXLSX取得に失敗。表未読。",
+      "retry_urls": [
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261210.xlsx",
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+      ]
+    },
+    {
+      "name": "日銀講演・会見",
+      "url": "https://www.boj.or.jp/about/press/index.htm",
+      "result": "入口を確認。個別資料は網羅未確認。"
+    },
+    {
+      "name": "日銀金融政策",
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "result": "入口を確認。個別資料・PDFは網羅未確認。"
+    },
+    {
+      "name": "財務省入札・買戻し",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "一覧を確認。個別資料・買戻しは網羅未確認。"
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "日銀オペXLSX2件の全表",
+    "講演・会見・政策の個別資料・PDF",
+    "財務省買戻し個別資料",
+    "既存記録全件との照合"
+  ],
+  "retry": "未取得を再試行。新着なしと判定しない。",
+  "inference": "市場予想と相手国の金利の同時点資料が不足し、金・ドル円の方向は保留。",
+  "mac_notification": "実機未確認"
+}
