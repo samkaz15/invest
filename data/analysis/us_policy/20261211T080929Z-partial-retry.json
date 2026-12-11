@@ -1,0 +1,65 @@
+{
+  "as_of": "2026-12-11T08:09:29Z",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "入口確認、個別資料と対象期間の網羅未確認。"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "入口確認、個別資料と対象期間の網羅未確認。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "入口確認、個別資料と対象期間の網羅未確認。"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "入口確認、個別資料と対象期間の網羅未確認。"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口確認、個別資料と対象期間の網羅未確認。"
+    },
+    {
+      "id": "white_house",
+      "status": "入口確認、個別資料と対象期間の網羅未確認。"
+    },
+    {
+      "id": "ofac",
+      "status": "入口確認、個別資料と対象期間の網羅未確認。"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "12月4日終了週の要約本文と9ページPDFの冒頭表を再取得。全表・脚注・画像確認未完了。"
+    },
+    {
+      "id": "fec_results",
+      "status": "入口確認、個別資料と対象期間の網羅未確認。"
+    },
+    {
+      "id": "cfius",
+      "status": "入口確認、個別資料と対象期間の網羅未確認。"
+    }
+  ],
+  "coverage": "前回16:09 JST以降の差分を試行。最新の保存公表時刻と24時間重複期間は未確定。",
+  "facts": [
+    "EIA週報要約によると12月4日終了週の商業用原油在庫は4億2460万バレル、前週比240万バレル増。 https://www.eia.gov/petroleum/supply/weekly/"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：在庫増が続き他の条件が同じなら供給逼迫を緩和し得る。単週の変化から価格方向は断定できない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "missing_sources": [
+    "EIA要約を再取得したがメール経路との重複・ハッシュ確認、9ページの全表と脚注・目視・翻訳は未完了。",
+    "財務省入札・買戻し、NY連銀オペの個別結果、OFAC PDF、歴史3事例、両通貨資料、レビューは未完了。",
+    "PostgreSQL、PC通知及び朝のまとめ反映は未確認。"
+  ],
+  "review_after": null,
+  "status": "partial_retry",
+  "retry_required": true
+}
