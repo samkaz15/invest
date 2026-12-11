@@ -1,0 +1,155 @@
+{
+  "as_of": "2026-12-11T00:09:59+00:00",
+  "document_ids": [
+    "fed-fomc-20261209-projections-excerpt-september-notes",
+    "ofac-20261210-sdn-venezuela-5bb-mail",
+    "ofac-faq-595-20261210-gl5bb-time-correction",
+    "treasury-real-long-term-update-20261210-215558z",
+    "treasury-bill-update-20261210-215616z",
+    "treasury-long-term-update-20261210-215623z",
+    "treasury-yield-curve-update-20261210-215624z",
+    "treasury-fsoc-final-guidance-20261210-mail",
+    "treasury-fsoc-20261210-meeting-readout-excerpt-time-correction"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "attempted_period_start": "2026-12-10T08:09:57+09:00",
+      "attempted_period_end": "2026-12-11T09:09:59+09:00",
+      "result": "入口確認。FSOCの既存メール・会合概要記録を照合、直接の声明ページ取得は今回失敗。",
+      "missing": "個別プレスリリースの全文・表は網羅未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "attempted_period_start": "2026-12-10T08:09:57+09:00",
+      "attempted_period_end": "2026-12-11T09:09:59+09:00",
+      "result": "入口を確認。期間内の個別資料・表の網羅は未確認。",
+      "missing": "財務省API再取得失敗。動的な個別入札結果表は未取得。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "attempted_period_start": "2026-12-10T08:09:57+09:00",
+      "attempted_period_end": "2026-12-11T09:09:59+09:00",
+      "result": "入口を確認。期間内の個別資料・表の網羅は未確認。",
+      "missing": "買戻し個別結果と動的表未取得"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "attempted_period_start": "2026-12-10T08:09:57+09:00",
+      "attempted_period_end": "2026-12-11T09:09:59+09:00",
+      "result": "入口を確認。期間内の個別資料・表の網羅は未確認。",
+      "missing": "見通しの中心傾向・全レンジ・図とPDFは未訳・未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "attempted_period_start": "2026-12-10T08:09:57+09:00",
+      "attempted_period_end": "2026-12-11T09:09:59+09:00",
+      "result": "入口を確認。期間内の個別資料・表の網羅は未確認。",
+      "missing": "個別購入・売却結果表未取得"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "attempted_period_start": "2026-12-10T08:09:57+09:00",
+      "attempted_period_end": "2026-12-11T09:09:59+09:00",
+      "result": "入口を確認。期間内の個別資料・表の網羅は未確認。",
+      "missing": "個別大統領令・発効日を網羅未確認"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "attempted_period_start": "2026-12-10T08:09:57+09:00",
+      "attempted_period_end": "2026-12-11T09:09:59+09:00",
+      "result": "FAQ 595を再確認。一般許可PDFは再取得失敗。",
+      "missing": "FAQ 595を確認済み。一般許可5BBのPDFと12月10日更新詳細は再取得失敗。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "attempted_period_start": "2026-12-10T08:09:57+09:00",
+      "attempted_period_end": "2026-12-11T09:09:59+09:00",
+      "result": "入口を確認。期間内の個別資料・表の網羅は未確認。",
+      "missing": "週報全表とPDF未取得、アーカイブ日付不一致未解決。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "attempted_period_start": "2026-12-10T08:09:57+09:00",
+      "attempted_period_end": "2026-12-11T09:09:59+09:00",
+      "result": "入口を確認。期間内の個別資料・表の網羅は未確認。",
+      "missing": "各州の認証文書未取得"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "attempted_period_start": "2026-12-10T08:09:57+09:00",
+      "attempted_period_end": "2026-12-11T09:09:59+09:00",
+      "result": "入口を確認。期間内の個別資料・表の網羅は未確認。",
+      "missing": "個別投資審査・規制資料の網羅未確認"
+    }
+  ],
+  "missing_sources": [
+    "個別プレスリリースの全文・表は網羅未確認",
+    "財務省API再取得失敗。動的な個別入札結果表は未取得。",
+    "買戻し個別結果と動的表未取得",
+    "見通しの中心傾向・全レンジ・図とPDFは未訳・未確認",
+    "個別購入・売却結果表未取得",
+    "個別大統領令・発効日を網羅未確認",
+    "FAQ 595を確認済み。一般許可5BBのPDFと12月10日更新詳細は再取得失敗。",
+    "週報全表とPDF未取得、アーカイブ日付不一致未解決。",
+    "各州の認証文書未取得",
+    "個別投資審査・規制資料の網羅未確認",
+    "2026年12月9日の声明PDFの図表・全ページの視覚確認、旧記録全件との重複照合",
+    "FSOC会合概要2ページは前回視覚確認・部分訳済みだが原文保存と完全性検証が未完了。最終指針58ページ・年次報告95ページは本文全体・図表・訳が未確認。発効日は未確認。"
+  ],
+  "facts": [
+    "12月9日米東部14時公表のFOMC見通しでは2027年末のFF金利中央値は4.6％、9月の4.1％。参加者の条件付き見通しで政策決定ではない。既存資料との重複につき新規保存なし。",
+    "OFAC FAQ 595は、PdVSA社債担保のCITGO株取引に関する一般許可の発効を2027年1月22日まで延期したと説明。公表日12月10日、時刻不明。メール経路保存済み。",
+    "FRBの2026年12月9日14時EST声明はFF目標レンジを0.25ポイント引き上げ4.00〜4.25%と決定、12対0で承認。対象は政策決定であり予測値ではない。NY連銀PDF本文より。公表は12月10日04:00 JST。",
+    "同時刻の実施決定は、必要に応じ短期国債等を購入して十分な準備を維持すると指示。実際の購入額ではない。",
+    "FSOCはノンバンク指定の最終解釈指針と2026年年次報告の承認を全会一致で決議したと財務省メールが発表。公表日12月10日、時刻不明、受信12月11日07:59:59 JST。指針は官報掲載30日後に発効。本文・訳はメール経路保存済み。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "政策見通しと織り込みとの差が国債名目金利、期待インフレ、実質金利を通じ金・為替へ波及し得る。実際の織り込みは未確認。"
+  ],
+  "historical_comparisons": [
+    "2020年3月の同時代資料はゼロ近傍への利下げと資産購入を示し今回の見通し上方修正とは異なる。1973年供給制約と2007～09年の信用収縮は後年の回顧であり当時利用可能情報として使わない。初期インフレ・実質金利・流動性・エネルギー構造は未照合。"
+  ],
+  "scenarios": [
+    "日：想定と市場の織り込みの差が金利再評価を促す可能性。",
+    "週：実際の国債入札、買戻しとFRB取引、流動性によって需給は変化。",
+    "月：物価と実体経済、政策反応次第。USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは相手側の同時点資料が不足し方向保留。"
+  ],
+  "invalidations": [
+    "織り込み済み",
+    "実質金利や資金需給が仮定と異なる"
+  ],
+  "review_after": null,
+  "review_status": "期限到来分の探索と価格時系列は未確認。再試行。",
+  "status": "partial_retry",
+  "database_sync": "US knowledge database sync run 48677349396 failure。PostgreSQL反映未確認。",
+  "pc_notification": "実機未確認",
+  "morning_delivery": "提供・配信未確認",
+  "retry": [
+    "個別プレスリリースの全文・表は網羅未確認",
+    "財務省API再取得失敗。動的な個別入札結果表は未取得。",
+    "買戻し個別結果と動的表未取得",
+    "見通しの中心傾向・全レンジ・図とPDFは未訳・未確認",
+    "個別購入・売却結果表未取得",
+    "個別大統領令・発効日を網羅未確認",
+    "FAQ 595を確認済み。一般許可5BBのPDFと12月10日更新詳細は再取得失敗。",
+    "週報全表とPDF未取得、アーカイブ日付不一致未解決。",
+    "各州の認証文書未取得",
+    "個別投資審査・規制資料の網羅未確認",
+    "2026年12月9日の声明PDFの図表・全ページの視覚確認、旧記録全件との重複照合",
+    "FSOC会合概要2ページは前回視覚確認・部分訳済みだが原文保存と完全性検証が未完了。最終指針58ページ・年次報告95ページは本文全体・図表・訳が未確認。発効日は未確認。",
+    "既存記録全件・期限到来レビューの照合",
+    "利回り表と市場時系列"
+  ]
+}
