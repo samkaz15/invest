@@ -1,0 +1,50 @@
+{
+  "as_of": "2026-12-11T22:09:54+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "eia_petroleum",
+      "scope": "12月9日発表の週次供給表と生産基準調整注記",
+      "url": "https://www.eia.gov/dnav/pet/PET_SUM_SNDW_DCUS_NUS_W.htm",
+      "coverage": "12月4日終了週のみ"
+    },
+    {
+      "id": "ofac",
+      "scope": "12月10日の措置と12月8日の石油関連発表を特定",
+      "url": "https://ofac.treasury.gov/recent-actions/20261210",
+      "coverage": "2026-12-08〜2026-12-10の一覧と対象ページ発見。詳細翻訳は未完了"
+    }
+  ],
+  "missing_sources": [
+    "既存記録全件と公開URL・公表時刻・内容ハッシュの照合未完了。EIAとOFAC文書のADR形式JSONと全文訳は未保存。",
+    "指定10情報源のうち残る8情報源の今回の差分調査未完了。",
+    "歴史事例・過去review_after・相手通貨側データ未確認。",
+    "EIA原資料PDF全ページ・脚注およびOFAC一般許可文書未確認。",
+    "PostgreSQL同期とPC配信は未確認。"
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "description": "EIAの12月4日週の商業原油在庫は4億2455万5000バレルで、前週4億2219万4000バレルから236万1000バレル増。12月9日発表の表を参照。",
+      "url": "https://www.eia.gov/dnav/pet/PET_SUM_SNDW_DCUS_NUS_W.htm"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "label": "INFERENCE",
+      "text": "原油在庫が持続的に積み上がれば需給緩和を通じエネルギー価格と物価圧力を弱め得るが、単週の在庫増だけでは価格や政策金利の方向は決まらない。"
+    }
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [
+    "供給途絶や需要増で在庫が再減少する場合、需給緩和の推論を再評価する。"
+  ],
+  "review_after": null,
+  "retry": [
+    "EIA原文、表、PDF、OFAC制裁及びライセンスの本文翻訳と保存",
+    "10情報源および既存レコードの網羅照合"
+  ]
+}
