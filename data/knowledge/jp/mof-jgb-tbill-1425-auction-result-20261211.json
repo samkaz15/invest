@@ -1,0 +1,27 @@
+{
+  "id": "mof-jgb-tbill-1425-auction-result-20261211",
+  "title_ja": "財務省、国庫短期証券第1425回の入札結果を公表",
+  "summary_ja": "第1425回国庫短期証券の価格競争入札は応募額9兆3252億円、平均利回り1.3862％でした。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261211.htm",
+  "published_at": null,
+  "published_date": "2026-12-11",
+  "retrieved_at": "2026-12-11T16:05:52+09:00",
+  "notification_eligible": true,
+  "topics": [
+    "jgb",
+    "auction",
+    "interest_rate"
+  ],
+  "facts_ja": [
+    "価格競争入札の応募額9兆3252億円、募入決定額2兆3927億9000万円、最高利回り1.3970％、平均利回り1.3862％。",
+    "第Ⅰ非価格競争入札の募入決定額は7072億円。発行日12月14日、償還期限2027年3月23日。",
+    "入札結果であり、日銀による国債売買を示すものではない。"
+  ],
+  "inference_ja": [
+    "短期国債の応募・募入状況は短期資金需給をみる材料になるが、市場予想との比較や他の需給要因が未確認のため金利・為替方向は判断保留。"
+  ],
+  "missing_parts": [
+    "公表時刻不明。既存全件の照合は未完了。"
+  ],
+  "reuse": "公式資料の要約とURLのみ。全文複製なし。"
+}
