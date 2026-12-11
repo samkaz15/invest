@@ -1,0 +1,31 @@
+{
+  "as_of_jst": "2026-12-11T23:06:10+09:00",
+  "prior_run": "data/analysis/jp_policy/20261211T130551Z-partial-retry.json",
+  "status": "partial",
+  "checked_sources": [
+    {
+      "url": "https://www.boj.or.jp/about/calendar",
+      "scope": "公表予定を確認。会合日程は予定であって決定ではない。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "scope": "入札カレンダーにアクセス"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "scope": "講演・会見一覧にアクセス"
+    }
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261210.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+  ],
+  "missing_parts": [
+    "日銀オペの3つのXLSXを再取得できず、内容未確認。",
+    "政策決定・講演・会見PDFと買戻しの網羅確認、および既存JSONの全件照合は未完了。",
+    "各情報源の完全な確認期間は確定できない。"
+  ],
+  "finding": "新規対象の有無は未確定。",
+  "mac_delivery": "実機で未確認"
+}
