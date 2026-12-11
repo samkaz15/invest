@@ -1,0 +1,89 @@
+{
+  "as_of": "2026-12-11T23:09:51+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions/20261210",
+      "scope": "12月10日発表本文、許可PDF及びFAQへのリンクを確認",
+      "coverage": "12月10日の一件のみ"
+    },
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases/sb0706/",
+      "scope": "12月8日制裁発表本文",
+      "coverage": "12月8日の一件のみ"
+    },
+    {
+      "id": "eia_petroleum",
+      "scope": "入口のみ",
+      "coverage": null
+    },
+    {
+      "id": "treasury_auctions",
+      "scope": "入口のみ",
+      "coverage": null
+    },
+    {
+      "id": "fed_fomc",
+      "scope": "入口のみ",
+      "coverage": null
+    },
+    {
+      "id": "nyfed_operations",
+      "scope": "入口のみ",
+      "coverage": null
+    },
+    {
+      "id": "white_house",
+      "scope": "入口のみ",
+      "coverage": null
+    },
+    {
+      "id": "fec_results",
+      "scope": "入口のみ",
+      "coverage": null
+    },
+    {
+      "id": "cfius",
+      "scope": "入口のみ",
+      "coverage": null
+    },
+    {
+      "id": "treasury_buybacks",
+      "scope": "入口取得失敗",
+      "coverage": null
+    }
+  ],
+  "missing_sources": [
+    "一般許可PDFの視覚確認、全文訳、再配布・個人情報の安全確認、FAQ全文訳",
+    "文書JSONと既存メール記録の重複照合",
+    "残り個別資料・表と全情報源の完全な確認期間",
+    "史料ケース、事後レビュー、通貨両側の根拠",
+    "DB反映・Mac通知"
+  ],
+  "facts": [
+    {
+      "text": "OFACが2026年12月10日付で一般許可5BB及び改訂FAQ 595を公表。",
+      "url": "https://ofac.treasury.gov/recent-actions/20261210"
+    },
+    {
+      "text": "財務省が12月8日、イラン産石油に関わる海運網への制裁を発表。政府説明の独立検証は未実施。",
+      "url": "https://home.treasury.gov/news/press-releases/sb0706/"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "制裁が実供給を制約すればエネルギー価格、物価、金利に波及する可能性。実供給への影響は未確認。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [
+    "制裁が実供給を制約しない、または代替供給が十分なら仮説を再評価。"
+  ],
+  "review_after": null,
+  "retry": [
+    "10情報源の個別資料、一般許可PDF、FAQ、EIA表、既存記録および過去レビュー"
+  ]
+}
