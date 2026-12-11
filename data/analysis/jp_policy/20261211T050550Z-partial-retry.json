@@ -1,0 +1,44 @@
+{
+  "as_of_jst": "2026-12-11T14:05:50+09:00",
+  "period_start_jst": "2026-12-11T13:05:50+09:00",
+  "status": "partial_retry",
+  "sources": [
+    {
+      "name": "財務省入札・買戻し",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "一覧にアクセス。1425回入札結果個別URLの取得に失敗、結果は未確認。買戻し個別資料も網羅未確認。",
+      "retry_urls": [
+        "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261211.htm"
+      ]
+    },
+    {
+      "name": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "一覧確認。12月11日オファー／落札結果及び国債補完供給のXLSXは取得失敗、内容は未確認。12月10日XLSXは今回再取得していない。",
+      "retry_urls": [
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx",
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261210.xlsx",
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+      ]
+    },
+    {
+      "name": "日銀講演・会見",
+      "url": "https://www.boj.or.jp/about/press/index.htm",
+      "result": "入口のみ。個別資料・図表の網羅未確認。"
+    },
+    {
+      "name": "金融政策",
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "result": "入口のみ。個別資料・PDFの網羅未確認。"
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "入札結果",
+    "日銀オペXLSX3件の全表",
+    "政策、講演、買戻し資料及び過去の欠損の網羅",
+    "既存記録全件の照合"
+  ],
+  "retry": "欠損資料と入札結果を再取得。新着なしとは断定しない。",
+  "mac_notification": "実機未確認"
+}
