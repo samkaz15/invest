@@ -1,0 +1,34 @@
+{
+  "as_of_jst": "2026-12-11T21:05:50+09:00",
+  "coverage_start_jst": "2026-12-11T20:05:51+09:00",
+  "status": "partial",
+  "findings": "前回記録との差分確認を実施。新規対象の有無は未確定。",
+  "sources": [
+    {
+      "source": "日本銀行 オペレーション",
+      "status": "partial",
+      "missing": "日次オペレーション表2件および補完貸付表1件を取得できず、内容を確認できていない。"
+    },
+    {
+      "source": "日本銀行 講演・金融政策",
+      "status": "partial",
+      "missing": "個別の講演・政策関連PDFの網羅確認は未完了。"
+    },
+    {
+      "source": "財務省 国債発行・入札・買戻し",
+      "status": "partial",
+      "missing": "買戻し資料を含む個別資料の網羅確認は未完了。"
+    }
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261210.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+  ],
+  "missing_parts": [
+    "既存の日本知識記録全件との照合は未完了。",
+    "未取得の表・PDFに新規対象が含まれるかは未確認。"
+  ],
+  "notification_status": "Mac実機での通知成功は未確認。",
+  "prior_run": "data/analysis/jp_policy/20261211T110551Z-partial-retry.json"
+}
