@@ -1,0 +1,66 @@
+{
+  "as_of": "2026-12-11T03:09:27Z",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "ofac",
+      "status": "発表、5BB本文、FAQ595確認。PDF視覚確認・保存と重複照合未了"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "12月9日週報アーカイブ取得失敗。表未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "入口取得失敗"
+    },
+    {
+      "id": "treasury_news",
+      "status": "入口のみ確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "入口のみ確認"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "入口のみ確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口のみ確認"
+    },
+    {
+      "id": "white_house",
+      "status": "入口のみ確認"
+    },
+    {
+      "id": "fec_results",
+      "status": "入口のみ確認"
+    },
+    {
+      "id": "cfius",
+      "status": "入口のみ確認"
+    }
+  ],
+  "coverage": "前回2026-12-11 11:09 JST以降の差分を目的に確認。最新保存公表時刻と24時間重複範囲は未確定。各入口は個別資料の網羅や確認期間の保証を意味しない。",
+  "facts": [
+    "OFACは2026-12-10付一般許可5BBでPDVSAの2020年償還8.5%債について一部取引の許可を2027-01-22以降に指定。12月10日から5AAを置換。https://ofac.treasury.gov/media/937406/download?inline=",
+    "FAQ595は指定日まで関連CITGO株式の売却・譲渡取引には別途許可が必要と説明。https://ofac.treasury.gov/faqs/595"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：担保処分の時期は債権回収と資産処分に影響し得るが、これだけでは原油供給量や相場方向は判断できない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "missing_sources": [
+    "重複照合未完了のためknowledgeへの原文訳保存は保留、PDFは1ページ原文抽出済みだが目視確認・全訳・安全性確認・原本保存は未完了。",
+    "最新発表時刻基準の確認範囲、各情報源の本文・表・脚注、歴史事例・通貨両側資料と期限到来レビューは未確認。",
+    "DB同期・PC通知・朝のまとめ反映は未確認。"
+  ],
+  "review_after": null,
+  "status": "partial_retry",
+  "retry_required": true
+}
