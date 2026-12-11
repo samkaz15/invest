@@ -1,0 +1,32 @@
+{
+  "as_of_jst": "2026-12-12T00:06:17+09:00",
+  "prior_run": "data/analysis/jp_policy/20261211T140610Z-partial-retry.json",
+  "status": "partial",
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+      "result": "政策決定事項一覧を確認。掲載上の最新項目は11月30日の長期国債買入れ四半期日程更新。該当PDF本文は未確認。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "12月入札・買入消却の一覧を確認。個別の全資料と既存レコードの照合は未完了。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "result": "講演・会見の一覧にアクセス。個別PDFの網羅確認は未完了。"
+    }
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261210.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+  ],
+  "missing_parts": [
+    "日銀オペの3つのXLSXを再取得できず内容未確認。",
+    "日銀政策・講演・会見PDF及び財務省の個別買戻し資料の網羅確認未完了。",
+    "既存知識JSON全件との公開URL・公表時刻・内容の照合未完了。",
+    "確認期間の完全性を確認できない。"
+  ],
+  "finding": "新規情報の有無は未確定。",
+  "mac_delivery": "実機通知未確認"
+}
