@@ -1,0 +1,62 @@
+{
+  "as_of": "2026-12-11T06:09:28Z",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "入口確認。個別本文・表・対象期間の網羅は未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "入口確認。個別本文・表・対象期間の網羅は未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "入口を取得、結果表は行が表示されず未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "入口確認。個別本文・表・対象期間の網羅は未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口確認。個別本文・表・対象期間の網羅は未確認"
+    },
+    {
+      "id": "white_house",
+      "status": "入口確認。個別本文・表・対象期間の網羅は未確認"
+    },
+    {
+      "id": "ofac",
+      "status": "入口確認。個別本文・表・対象期間の網羅は未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "入口を取得、12月9日版と表示内容の不整合は未解決"
+    },
+    {
+      "id": "fec_results",
+      "status": "入口確認。個別本文・表・対象期間の網羅は未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "入口確認。個別本文・表・対象期間の網羅は未確認"
+    }
+  ],
+  "coverage": "2026-12-11 14:09 JST以降の差分を試行。最新記録の公表時刻及び24時間の重複期間は未確定。",
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "missing_sources": [
+    "財務省買戻し一覧ページは取得できたが結果表のデータ行なし。個別の実施・落札額は不明。",
+    "EIAの対象週日付不整合、個別発表・表・脚注・PDF、メール経路との重複、歴史比較及び期限到来レビューは未確認。",
+    "OFAC許可5BBの視覚確認、全文訳、原本安全確認及びknowledge保存は未完了。",
+    "PostgreSQL、PC通知、朝のまとめへの反映は未確認。"
+  ],
+  "review_after": null,
+  "status": "partial_retry",
+  "retry_required": true
+}
