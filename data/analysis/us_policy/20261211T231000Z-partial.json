@@ -1,0 +1,58 @@
+{
+  "as_of": "2026-12-12T08:10:00+09:00",
+  "status": "partial",
+  "document_ids": [
+    "ofac-venezuela-general-license-5bb-20261210"
+  ],
+  "sources_checked": [
+    {
+      "id": "ofac",
+      "scope": "12月10日公表の個別措置・5BB PDF 1ページ・FAQ595を確認。時刻不明。",
+      "url": "https://ofac.treasury.gov/recent-actions/20261210"
+    },
+    {
+      "id": "eia_petroleum",
+      "scope": "12月4日終了週の生産表を再確認。",
+      "url": "https://www.eia.gov/dnav/pet/PET_SUM_SNDW_DCUS_NUS_W.htm"
+    },
+    {
+      "id": "nyfed_operations",
+      "scope": "国債オペ詳細入口を確認。個別結果未確認。",
+      "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details"
+    }
+  ],
+  "missing_sources": [
+    "他7情報源および上記3情報源の全個別資料、24時間重複期間の網羅的確認未完了。",
+    "5BB PDFバイナリの取得・SHA256・プライバシー確認未完了。FAQ別文書の全訳・保存とメール経路を含む網羅的重複確認未完了。",
+    "過去review_after到来分、両通貨の資料、PostgreSQL同期・Mac通知・朝まとめへの反映は未確認。"
+  ],
+  "facts": [
+    {
+      "document_id": "ofac-venezuela-general-license-5bb-20261210",
+      "text": "OFACは5AAを12月10日に置換し、PDVSA 2020年8.5％債関連の一定取引の許可開始を2027年1月22日とした。FAQは延期と説明。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "担保権・資金調達を通じ企業に影響し得るが、原油供給への影響と市場方向は未確認。"
+  ],
+  "historical_comparisons": [
+    {
+      "case": "oil-shock-1973-1974",
+      "comparison": "1973年の石油禁輸と異なり、この資料は債券関連許可であり物理供給の制限は示していない。初期物価・金利・流動性や現在のエネルギー構造は未比較。"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "供給量及び両通貨の資料不足により通貨ペア方向は判断保留。"
+    }
+  ],
+  "invalidations": [
+    "実際の生産・供給の変化や制裁の追加・変更が確認されれば評価を更新。"
+  ],
+  "review_after": null,
+  "retry": [
+    "PDF原本の安全確認、FAQ取得済み範囲の別文書保存、指定情報源と事後レビューを再試行。"
+  ]
+}
