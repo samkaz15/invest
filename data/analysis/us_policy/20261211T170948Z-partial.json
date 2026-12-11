@@ -1,0 +1,84 @@
+{
+  "as_of": "2026-12-12T02:09:48+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "scope": "入口のみ",
+      "coverage": null
+    },
+    {
+      "id": "treasury_auctions",
+      "scope": "入口のみ",
+      "coverage": null
+    },
+    {
+      "id": "treasury_buybacks",
+      "scope": "入口のみ",
+      "coverage": null
+    },
+    {
+      "id": "fed_fomc",
+      "scope": "2026年12月9日声明・実施要領PDFを再確認し実施要領を訳出",
+      "coverage": "2026-12-09公表の1件"
+    },
+    {
+      "id": "nyfed_operations",
+      "scope": "入口のみ",
+      "coverage": null
+    },
+    {
+      "id": "white_house",
+      "scope": "入口のみ",
+      "coverage": null
+    },
+    {
+      "id": "ofac",
+      "scope": "入口のみ",
+      "coverage": null
+    },
+    {
+      "id": "eia_petroleum",
+      "scope": "入口のみ",
+      "coverage": null
+    },
+    {
+      "id": "fec_results",
+      "scope": "入口のみ",
+      "coverage": null
+    },
+    {
+      "id": "cfius",
+      "scope": "入口のみ",
+      "coverage": null
+    }
+  ],
+  "missing_sources": [
+    "他9情報源の個別資料と網羅期間",
+    "FOMC PDF・関連レコードの重複照合と知識JSON",
+    "PDF原本の安全確認及び保存",
+    "歴史比較・期限到来レビュー・為替両側情報",
+    "PostgreSQLとMac通知"
+  ],
+  "facts": [
+    {
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf",
+      "text": "2026年12月10日から準備預金付利4.15％、常設翌日物レポ4.25％、翌日物リバースレポ4.00％。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "準備と資金需給に影響し得るが指示と実際の取引を分ける。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [
+    "実際の取引結果と資金需要が仮説に反する場合は再評価。"
+  ],
+  "review_after": null,
+  "retry": [
+    "個別資料の取得、既存記録との照合、JSON及びPDF原本の安全確認",
+    "歴史事例と期限到来レビュー"
+  ]
+}
