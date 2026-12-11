@@ -1,0 +1,47 @@
+{
+  "as_of": "2026-12-12T01:10:01+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "fed_fomc",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf",
+      "published_at": "2026-12-09T14:00:00-05:00",
+      "scope": "声明及び実施要領PDFの本文取得、両ページ視覚確認。声明の日本語訳は報告に保存。実施要領の全文訳は未了。",
+      "coverage": "2026年12月9日公表の一件"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "scope": "月次計画の表を確認、実取引の網羅確認未完了。",
+      "coverage": null
+    }
+  ],
+  "missing_sources": [
+    "その他8情報源の個別資料は今回未確認。",
+    "既存メール経路との完全な重複照合及び個別JSON未保存。",
+    "PDF実施要領の全文訳、原本メタデータ・再配布の確認と原本保存未了。",
+    "歴史事例・過去レビュー・日本側同時点データは未確認。",
+    "PostgreSQL同期とMac通知は未確認。"
+  ],
+  "facts": [
+    {
+      "text": "FOMCは12月9日、FF誘導目標を0.25ポイント引き上げ4.00〜4.25％と決定。",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "利上げの金への影響は実質金利、ドルとリスク選好に依存し、単独では方向を断定できない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [
+    "実質金利が上昇しない、又は金の安全需要が優勢なら再評価。"
+  ],
+  "review_after": null,
+  "retry": [
+    "10情報源の個別資料と既存記録を照合",
+    "実施要領全文訳、PDF安全確認、個別JSON保存、歴史比較"
+  ]
+}
