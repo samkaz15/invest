@@ -1,0 +1,49 @@
+{
+  "as_of": "2026-12-13T03:09:26+09:00",
+  "status": "partial",
+  "document_ids": [
+    "nyfed-treasury-20261116-20261211-schedule-20261114"
+  ],
+  "sources_checked": [
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/treasury-securities-schedule-past/HTPC_1116_1211_2026.pdf",
+      "period": "2026-11-16〜12-11の予定表",
+      "scope": "PDFの抽出本文と表を確認。公表時刻、原本バイナリ、視覚確認と全訳、実約定は未確認。既存の一覧記録はあるがPDFは別文書であり未保存。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/buy-backs/",
+      "period": "今回の個別実績期間は未確認",
+      "scope": "ページの入口を取得。個別結果表を取得できず。"
+    }
+  ],
+  "facts": [
+    "NY連銀の暫定予定表は12月7日に短期証券購入の最大額35.11億ドルを記載。予定であり実約定を意味しない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "購入が実行されれば国債需給や銀行準備に作用し得るが、発行・償還や資金需要との相殺を確認する必要がある。"
+  ],
+  "historical_comparisons": [
+    "2020年3月の緊急市場機能支援と平時の再投資は目的が異なる。当初のインフレ、実質金利、流動性、エネルギー構造の数値比較は未取得。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "国債約定、日米等の金利・景気資料不足により各通貨ペアは判断保留。"
+    }
+  ],
+  "invalidations": [
+    "約定結果、国債発行・償還および各国金利を取得し見直す。"
+  ],
+  "missing_sources": [
+    "NY連銀PDF原本・全訳と視覚確認・保存、実約定および財務省買戻し結果未取得。",
+    "他8情報源の個別資料と対象期間、重複ハッシュ照合、過去レビューは今回未確認。",
+    "DB同期・Mac通知・朝まとめ反映未確認。"
+  ],
+  "review_after": null,
+  "retry": [
+    "NY連銀PDFを独立文書として完全処理、買戻し実績、指定資料、過去レビューを再取得"
+  ]
+}
