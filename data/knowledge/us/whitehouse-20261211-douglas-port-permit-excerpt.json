@@ -1,0 +1,32 @@
+{
+  "id": "whitehouse-20261211-douglas-port-permit-excerpt",
+  "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/",
+  "title_en": "Presidential Permit: Douglas Commercial Land Port of Entry",
+  "title_ja": "米国、ダグラス商用国境施設の条件付き許可",
+  "published_at": null,
+  "published_date": "2026-12-11",
+  "received_at": "2026-12-12T17:09:26+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "other_us",
+    "investment_policy"
+  ],
+  "original_text": "By virtue of the authority vested in me as President of the United States of America (the “President”), I hereby grant permission, subject to the conditions set forth herein, to the General Services Administration (the “permittee”), to construct, maintain, and operate the Douglas Commercial Land Port of Entry between Agua Prieta, Mexico, and Douglas, Arizona, as described in the “Application for Presidential Permit Douglas Commercial Port of Entry” dated August 5, 2025 (the “Application”), submitted by the permittee to the Secretary of State in accordance with 33 U.S.C. 535d and associated procedures.",
+  "translation_ja": "米国大統領として付与された権限に基づき、私は、ここに定める条件の下で、一般調達局（被許可者）に対し、同局が合衆国法典第33編535d条および関連手続に従って国務長官に提出した2025年8月5日付「ダグラス商用入国港に関する大統領許可申請書」に記載される、メキシコのアグアプリエタとアリゾナ州ダグラスの間のダグラス商用陸上入国港の建設、維持および運営を許可する。",
+  "facts_ja": [
+    "施設の建設・維持・運営を条件付きで許可した。",
+    "第8条は着工前に米墨間の外交文書交換の完了通知を受けることを求める。"
+  ],
+  "inference_ja": [
+    "施設が完成し処理能力が増える場合、通関や輸送に影響し得るが、完成時期や能力は未確認。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "冒頭の許可文のみ原文・訳文を保存。第1〜13条、施設定義および末尾署名の全文翻訳は未保存。",
+    "公表時刻不明。建設開始や貿易量への影響は未確認。",
+    "既存メール経路を含む内容ハッシュ全件照合は未完了。"
+  ],
+  "notification_eligible": false,
+  "supersedes": null
+}
