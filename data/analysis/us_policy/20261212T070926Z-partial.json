@@ -1,0 +1,75 @@
+{
+  "as_of": "2026-12-12T16:09:26+09:00",
+  "status": "partial",
+  "document_ids": [
+    "fed-fomc-20261209-statement"
+  ],
+  "sources_checked": [
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "scope": "12月9日14時ESTの声明本文と既存レコードを照合。利上げ決定は既存。PDF未確認。",
+      "period": "12月9日声明のみ"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "scope": "一覧と12月11日のダグラス商用国境施設許可全文、およびNSPM-19の一部を確認。",
+      "period": "12月11日掲載2件のみ"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/auction-results/",
+      "scope": "結果ページを取得したが動的な入札結果表が表示されず個別結果は未取得。",
+      "period": "未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "scope": "入口を取得したが動的な操作結果表は空。",
+      "period": "未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "scope": "入口のみ。個別売買結果未取得。",
+      "period": "未確認"
+    }
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/",
+      "published_at": null,
+      "published_date": "2026-12-11",
+      "retrieved_at": "2026-12-12T16:09:26+09:00",
+      "text": "米大統領はメキシコ・アグアプリエタとアリゾナ州ダグラス間の商用国境施設の建設・維持・運営を条件付きで許可。着工前に米墨の外交文書交換完了通知などが必要。公表時刻不明。",
+      "missing": "原文・全文翻訳のknowledge保存及び既存レコードとのURL・ハッシュ照合は未完了。建設開始や貿易量への影響は未確認。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：将来の施設完成後に国境通過能力が増えれば輸送コストや供給に影響し得るが、完成時期・処理能力・相手国側資料が不足し影響方向は保留。"
+  ],
+  "historical_comparisons": [
+    "1973年石油危機、2007–09年危機、2020年FRB対応の既存3件はいずれも今回の国境許可との比較に必要な当初条件が不足。後年の解説を当時の情報にしない。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "相手国の資料及び時間・能力の裏付け不足につき通貨ペアは判断保留。"
+    }
+  ],
+  "invalidations": [
+    "計画中止、外交条件未達、能力向上が示されない場合は供給改善仮説を撤回。"
+  ],
+  "missing_sources": [
+    "ホワイトハウスの2資料の全文訳・重複照合及びknowledge保存は未完了、NSPM-19後半未読。",
+    "財務省発表、OFAC、EIA、FEC、CFIUSは今回未確認。",
+    "全情報源の差分・PDF・過去review_after到来分のレビュー未完了。",
+    "PostgreSQL、PC通知、朝まとめの反映は未確認。"
+  ],
+  "review_after": null,
+  "retry": [
+    "新規候補の全文翻訳・重複照合・保存、入札・買戻しの実数表及び過去レビューを再試行。"
+  ]
+}
