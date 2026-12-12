@@ -1,0 +1,20 @@
+{
+  "checked_at_jst": "2026-12-13T05:05:50+09:00",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261208.htm",
+      "period": "2026年12月8日公表、時刻不明",
+      "scope": "流動性供給第467回の本文・表と既存記録を照合。入札・発行予定日、対象銘柄、予定額が一致。",
+      "result": "既存記録に一致し再保存なし。これは発行予定で結果ではない。"
+    }
+  ],
+  "missing_parts": [
+    "日銀オペ・補完供給XLSX、金融政策・講演・会見PDFと財務省入札・買戻しの全件差分は今回未確認。"
+  ],
+  "retry": [
+    "前回失敗したXLSXおよび他の未確認一次資料の取得と既存記録照合"
+  ],
+  "new_records_saved": 0,
+  "mac_notification": "実機未確認"
+}
