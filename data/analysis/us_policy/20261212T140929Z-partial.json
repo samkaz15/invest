@@ -1,0 +1,71 @@
+{
+  "as_of": "2026-12-12T23:09:29+09:00",
+  "status": "partial",
+  "document_ids": [
+    "nyfed-20261214-20270114-treasury-planned-operations"
+  ],
+  "sources_checked": [
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "period": "2026-12-14〜2027-01-14",
+      "scope": "予定額表を再確認、既存記録に一致。個別実績未取得。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/auction-results/",
+      "period": "未確認",
+      "scope": "取得エラー"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "period": "未確認",
+      "scope": "入口のみ、実績表の行は未取得"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "period": "今回詳細未確認",
+      "scope": "入口のみ"
+    },
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "period": "今回詳細未確認",
+      "scope": "入口のみ"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period": "表示された一覧のみ",
+      "scope": "入口のみ"
+    }
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [
+    "NY連銀の買入れ予定は実約定ではない。国債発行・償還、銀行の準備需要がネットの需給効果を左右する。"
+  ],
+  "historical_comparisons": [
+    "2020年FRBの危機対応と今回の準備管理は目的が異なる。当初インフレ・実質金利・流動性・エネルギー構造の定量比較は未確認。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "日米を含む両通貨の資料が不足するため判断保留。"
+    }
+  ],
+  "invalidations": [
+    "約定と発行・償還、金利や対外条件が判明すれば再評価。"
+  ],
+  "missing_sources": [
+    "財務省入札結果取得エラー、買戻しおよびNY連銀実施結果と全資料のPDF・ハッシュ照合未了。",
+    "FRB、ホワイトハウス、FEC、CFIUSは今回未確認。過去レビュー未完了。",
+    "GitHub Actionsワークフロー一覧の取得が無効なURLとして拒否され、DB同期・PC通知・朝まとめ反映は未確認。"
+  ],
+  "review_after": null,
+  "retry": [
+    "未取得の入札・買戻し・約定、各情報源の資料と過去レビュー、DB同期結果を再確認。"
+  ]
+}
