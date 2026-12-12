@@ -1,0 +1,51 @@
+{
+  "id": "20261212T060550Z-partial",
+  "run_at_jst": "2026-12-12T15:05:50+09:00",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "scope": "12月の入札と買入消却一覧"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261211.htm",
+      "scope": "国庫短期証券第1425回の入札通知本文・表"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261211.htm",
+      "scope": "同入札結果本文・表"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "scope": "オペ一覧と12月11日分へのリンク"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/koen_2026/index.htm",
+      "scope": "講演一覧"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmsche_minu/index.htm",
+      "scope": "政策決定会合入口"
+    }
+  ],
+  "dedup": "第1425回の入札通知と結果はURL・公表日・内容を既存2記録と照合済み。公表時刻は不明。",
+  "knowledge_records_created": 0,
+  "missing_parts": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx",
+      "description": "12月11日のオファー・落札結果のリンク先取得エラー、表は未読。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "description": "国債補完供給の売却銘柄表取得エラー、未読。",
+      "retry": true
+    },
+    {
+      "description": "総裁会見・講演・決定会合、買戻しを含む全個別資料及び全対象期間の網羅照合は未完了。",
+      "retry": true
+    }
+  ],
+  "result": "一部資料の取得失敗があり、網羅的な新着なしとは判定できない。",
+  "mac_notification": "実機未確認"
+}
