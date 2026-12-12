@@ -1,0 +1,61 @@
+{
+  "as_of": "2026-12-12T12:09:27+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/dnav/pet/PET_SUM_SNDW_DCUS_NUS_W.htm",
+      "scope": "12月4日終了週の国内原油生産推計の表を再確認。表全体・PDFは未検証。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "scope": "一覧を確認、12月10日分は前回の既存記録と照合済み。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "scope": "会合一覧のみ。個別資料未確認。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "scope": "入口のみ。個別結果表未確認。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "scope": "一覧のみ。個別措置未確認。"
+    }
+  ],
+  "missing_sources": [
+    "残る5情報源および確認した入口の全個別資料と24時間重複期間は未確認。",
+    "PDF原本・全文翻訳、メール経路を含むURL・内容ハッシュの全件照合、期限到来分の事後レビューは未完了。",
+    "DB同期・Mac通知・朝まとめへの反映は未確認。"
+  ],
+  "facts": [
+    {
+      "text": "EIA表の12月4日終了週の米国内原油生産推計は日量1421.5万バレル。前回分析にも記載済み。",
+      "url": "https://www.eia.gov/dnav/pet/PET_SUM_SNDW_DCUS_NUS_W.htm"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推計には基準調整が含まれるため増加をすべて実供給の増加と断定できない。実供給と在庫が継続増加する場合は価格・物価を通じ金利に影響し得る。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "両通貨の資料不足のため判断保留。"
+    }
+  ],
+  "invalidations": [
+    "後続の生産・在庫で実供給増を確認できなければ仮説を再検討。"
+  ],
+  "review_after": null,
+  "retry": [
+    "未確認の個別資料・PDF・レビューを再試行。"
+  ]
+}
