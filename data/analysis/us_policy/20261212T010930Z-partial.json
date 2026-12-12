@@ -1,0 +1,50 @@
+{
+  "as_of": "2026-12-12T10:09:30+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "scope": "一覧を確認、最新表示12月10日。対象期間の全件照合は未完了。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "scope": "一覧入口のみ。個別入札表は未取得。"
+    },
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026",
+      "scope": "実質利回りページを再取得、数値表は取得できず。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "scope": "会合一覧のみ。個別文書は未確認。"
+    }
+  ],
+  "missing_sources": [
+    "他6指定情報源及び上記4情報源の個別資料、発表時刻と24時間重複期間を網羅確認していない。",
+    "財務省利回り数値表、入札結果、PDF原本の未取得分とメール経路を含む内容ハッシュ重複照合は再試行。",
+    "事後レビュー対象を直近分析40件のみ確認、期限到来分なし。残りは未確認。",
+    "PostgreSQL同期、Mac通知、朝まとめへの反映は未確認。"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "両通貨の資料不足により判断保留。"
+    }
+  ],
+  "invalidations": [
+    "資料取得後に再評価。"
+  ],
+  "review_after": null,
+  "retry": [
+    "未取得の資料と既存文書の照合、残りのレビュー対象を再確認。"
+  ]
+}
