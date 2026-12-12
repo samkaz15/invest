@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-12-13T02:09:26+09:00",
+  "status": "partial",
+  "document_ids": [
+    "ofac-20261210-sdn-venezuela-5bb-mail",
+    "ofac-venezuela-general-license-5bb-20261210"
+  ],
+  "sources_checked": [
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions/20261210",
+      "period": "2026-12-10公表、時刻不明",
+      "scope": "個別本文と一般許可5BBの既存レコードを照合。個人情報は保存しない。別PDF・FAQの今回の原本再取得は未実施。"
+    }
+  ],
+  "facts": [
+    "OFACは12月10日にベネズエラ関連一般許可5BBとFAQ改訂を公表。2027年1月22日以降のPDVSA 2020年満期8.5%債に係る一定の取引に関するもの。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 債券に関する制裁条件は資金調達や担保権に関係し得るが、この発表だけでは原油供給や価格方向を結論できない。"
+  ],
+  "historical_comparisons": [
+    "1973年石油危機は実際の供給制約を伴い、債券取引許可の変更とは異なる。両時点のインフレ、実質金利、流動性、エネルギー輸出入構造の定量値は未取得。後年の史料を当時の情報として使わない。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "原油の需給および両通貨の金利・景気資料が不足し通貨ペア方向は判断保留。"
+    }
+  ],
+  "invalidations": [
+    "実際の資金調達・原油生産と各国政策が取得されれば因果経路を再評価。"
+  ],
+  "missing_sources": [
+    "財務省、入札、買戻し、FRB、NY連銀、ホワイトハウス、EIA、FEC、CFIUSの個別本文・対象期間は今回未確認。",
+    "OFAC許可PDF原本・FAQの今回再確認、全文ハッシュ照合、他の指定者の機微情報を除く文書翻訳、過去レビューは未完了。",
+    "PostgreSQL同期、Mac通知、朝まとめ反映は未確認。"
+  ],
+  "review_after": null,
+  "retry": [
+    "未取得9情報源とOFACリンク先、既存記録、過去レビューと同期結果を確認"
+  ]
+}
