@@ -1,0 +1,41 @@
+{
+  "id": "20261212T080550Z-partial",
+  "run_at_jst": "2026-12-12T17:05:50+09:00",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "url": "https://www.mof.go.jp/public_relations/conference/my20261211.html",
+      "scope": "12月11日財務大臣会見本文を確認し、既存ディレクトリとURL検索を照合。公開時刻不明。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/202612.html",
+      "scope": "12月新着一覧を確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/index.htm",
+      "scope": "講演・会見一覧を確認。"
+    }
+  ],
+  "knowledge_records_created": [
+    "mof-20261211-katayama-fx-press-conference"
+  ],
+  "github_save": "成功、mainに記録を追加",
+  "missing_parts": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx",
+      "description": "再取得エラー、オペの表は未読。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "description": "再取得エラー、売却銘柄表は未読。",
+      "retry": true
+    },
+    {
+      "description": "対象期間内の全資料とPDFの網羅照合、会見発表時刻と介入実績は未確認。",
+      "retry": true
+    }
+  ],
+  "mac_notification": "実機で未確認",
+  "result": "新規会見を1件保存。未取得分は新着なしとみなさない。"
+}
