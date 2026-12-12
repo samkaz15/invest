@@ -1,0 +1,33 @@
+{
+  "id": "nyfed-20261214-20270114-treasury-planned-operations",
+  "source_url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+  "title_en": "Treasury Securities Operational Details: December 14, 2026 to January 14, 2027",
+  "title_ja": "ＮＹ連銀、12月14日からの国債買入れ予定を公表",
+  "published_at": null,
+  "published_date": "不明",
+  "received_at": "2026-12-12T19:09:27+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "treasuries",
+    "monetary_policy"
+  ],
+  "original_text": "12/14/2026 - 1/14/2027 | The Desk plans to conduct approximately $12.4 billion in reinvestment purchases and an additional approximately $10 billion in reserve management purchases over the noted monthly period.",
+  "translation_ja": "2026年12月14日から2027年1月14日まで：デスクは、同月間期間に約124億ドルの再投資買入れと、追加で約100億ドルの準備管理目的の買入れを実施する予定である。",
+  "facts_ja": [
+    "2026年12月14日〜2027年1月14日の期間に再投資目的で約124億ドル、準備管理目的で追加約100億ドルを買い入れる予定。",
+    "前期間は再投資約140億ドル、準備管理目的の買入れは予定なし。これらは予定であり実際の約定額ではない。",
+    "ＦＲＢの二次市場オペであり、財務省による買戻しとは別。"
+  ],
+  "inference_ja": [
+    "条件次第では民間の国債保有量や準備預金に影響するが、発行・償還・資金需要などが不明なため金利や為替方向は判断保留。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "可変ページの対象期間の表の一行だけ原文・訳文を保存。関連する全日程表、前期間の実施結果XLSXおよび脚注は未取得。",
+    "掲載日時・公表時刻不明。既存メールレコードとの全文ハッシュ照合未完了。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "ＮＹ連銀は再投資１２４億ドルと準備管理１００億ドルの国債買入れを予定と発表した。",
+  "supersedes": null
+}
