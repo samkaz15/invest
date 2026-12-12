@@ -1,0 +1,47 @@
+{
+  "as_of": "2026-12-13T00:09:27+09:00",
+  "status": "partial",
+  "document_ids": [
+    "nyfed-20261214-20270114-treasury-planned-operations"
+  ],
+  "sources_checked": [
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "period": "2026-12-14〜2027-01-14予定表",
+      "scope": "既存分析と同一の予定表を参照、今回個別取引未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "period": "直近24時間の網羅性未確認",
+      "scope": "入口のみ、個別結果未取得"
+    }
+  ],
+  "missing_sources": [
+    "財務省ニュース、買戻し、FRB、ホワイトハウス、OFAC、EIA、FEC、CFIUSは個別本文・表の対象期間を確認できず、再試行が必要。",
+    "入札結果、NY連銀実取引、全対象のPDF・翻訳・ハッシュ照合、既存メールとの完全な照合は未完了。",
+    "過去分析のreview_after到来分の点検未了。同期・朝まとめ反映・PC通知は未確認。"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [
+    "国債購入の予定が実行される場合の需給効果は国債発行・償還や準備需要にも左右される。予定は約定を示さない。"
+  ],
+  "historical_comparisons": [
+    "2020年3月FRBによる金融市場機能支援と現在の運営は目的・環境の違いを確認する必要がある。初期物価、実質金利、流動性、エネルギー構造の比較値は未取得。1973年石油危機と2007〜09年危機は後年の回顧記録を当時の情報と扱わない。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "対米・相手通貨双方の情報不足のためUSD/JPY等の方向は判断保留。"
+    }
+  ],
+  "invalidations": [
+    "購入実績・発行償還と日米金利条件の取得後に再評価。"
+  ],
+  "review_after": null,
+  "retry": [
+    "10情報源の個別文書・PDF・既存記録照合、過去レビューと同期状況を再確認"
+  ]
+}
