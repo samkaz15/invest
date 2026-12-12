@@ -1,0 +1,53 @@
+{
+  "as_of": "2026-12-12T09:09:26+09:00",
+  "status": "partial",
+  "document_ids": [
+    "ofac-faq-595-20261210-gl5bb-time-correction",
+    "ofac-20261210-sdn-venezuela-5bb-mail",
+    "ofac-venezuela-general-license-5bb-20261210-dedup-correction"
+  ],
+  "sources_checked": [
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/faqs/595",
+      "scope": "FAQ本文と保存済みFAQ・メール・PDF記録を照合。更新日12月10日、時刻不明。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/dnav/pet/PET_SUM_SNDW_DCUS_NUS_W.htm",
+      "scope": "週次表の入口確認のみ。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "scope": "入口確認のみ、個別結果未取得。"
+    }
+  ],
+  "missing_sources": [
+    "他7情報源および上記の個別資料の全件・対象期間は未確認。",
+    "PDFバイナリ保存・ハッシュ・メタデータ安全確認は未完了。全件URL・内容ハッシュによる照合および期限到来レビュー未完了。",
+    "DB同期、Mac通知、朝まとめへの反映は未確認。"
+  ],
+  "facts": [
+    "FAQ595はすでに翻訳・別文書として保存済み。前回報告のFAQ未保存という記載は誤り。",
+    "同じ許可の先行メール通知が存在。PDF本文は補完資料だが通知対象とした前回レコードは重複の恐れがあるため、旧記録を保持し通知対象外の訂正を追加した。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "当該許可はPDVSA債関連であり、原油の実際の供給変化を示さない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "比較対象通貨・需給の一次資料不足により判断保留"
+    }
+  ],
+  "invalidations": [
+    "資料や政策の変更を確認すれば再評価。"
+  ],
+  "review_after": null,
+  "retry": [
+    "未確認情報源、PDF原本、全件照合および期限到来レビューを再試行。"
+  ]
+}
