@@ -1,0 +1,95 @@
+{
+  "as_of": "2026-12-12T21:09:29+09:00",
+  "status": "partial",
+  "document_ids": [
+    "nyfed-20261214-20270114-treasury-planned-operations"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "period": "今回表示された一覧・入口のみ。完全な差分期間は未確認。",
+      "scope": "入口・一覧を開いた。個別文書・表・PDFは未確認。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "period": "今回表示された一覧・入口のみ。完全な差分期間は未確認。",
+      "scope": "入口・一覧を開いた。個別文書・表・PDFは未確認。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "period": "今回表示された一覧・入口のみ。完全な差分期間は未確認。",
+      "scope": "入口・一覧を開いた。個別文書・表・PDFは未確認。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "period": "今回表示された一覧・入口のみ。完全な差分期間は未確認。",
+      "scope": "入口・一覧を開いた。個別文書・表・PDFは未確認。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "period": "今回表示された一覧・入口のみ。完全な差分期間は未確認。",
+      "scope": "予定額表を確認し既存記録と照合。約定結果未取得。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "period": "今回表示された一覧・入口のみ。完全な差分期間は未確認。",
+      "scope": "入口・一覧を開いた。個別文書・表・PDFは未確認。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period": "今回表示された一覧・入口のみ。完全な差分期間は未確認。",
+      "scope": "入口・一覧を開いた。個別文書・表・PDFは未確認。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "period": "今回表示された一覧・入口のみ。完全な差分期間は未確認。",
+      "scope": "12月9日版の保管入口を開いた。各表・PDF未確認。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "period": "今回表示された一覧・入口のみ。完全な差分期間は未確認。",
+      "scope": "入口・一覧を開いた。個別文書・表・PDFは未確認。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "period": "今回表示された一覧・入口のみ。完全な差分期間は未確認。",
+      "scope": "入口・一覧を開いた。個別文書・表・PDFは未確認。"
+    }
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [
+    "既存NY連銀の再投資・準備管理買入れ額は予定。実際の取引、発行や償還、流動性条件が揃うまでは金利への影響を断定しない。"
+  ],
+  "historical_comparisons": [
+    "2020年危機時のFRB買入れと今回の予定は背景・目的が異なる。初期インフレ・実質金利・エネルギー構造の比較資料不足。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "両通貨の資料不足により通貨ペア判断保留"
+    }
+  ],
+  "invalidations": [
+    "予定変更、実約定、国債発行や相手国金利のデータ取得後に再評価。"
+  ],
+  "missing_sources": [
+    "指定10情報源の個別資料・全表・PDF、24時間重複期間の全件確認及びメール経路とのハッシュ照合は未完了。",
+    "入札と財務省買戻しの実績表、NY連銀取引結果、過去レビューは未取得。",
+    "PostgreSQL反映、PC通知、朝まとめへの提供は未確認。"
+  ],
+  "review_after": null,
+  "retry": [
+    "個別一次資料・PDF、入札/買戻し実績、NY連銀約定、期限到来レビューを再試行。"
+  ]
+}
