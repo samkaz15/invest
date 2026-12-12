@@ -1,0 +1,20 @@
+{
+  "checked_at_jst": "2026-12-13T07:05:52+09:00",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261210.htm",
+      "period": "2026年12月10日公表、時刻不明",
+      "scope": "国庫短期証券第1427回の発行予定の本文・表と既存JSONを照合し、発行予定額、入札・発行・償還予定日および変更条件が一致。",
+      "result": "既存文書に一致し再保存なし。入札結果とは区別。"
+    }
+  ],
+  "missing_parts": [
+    "日銀オペ・補完供給XLSX、講演・会見・政策資料と財務省入札・買戻しの全件差分は今回未確認。"
+  ],
+  "retry": [
+    "取得失敗した日銀XLSXおよび未確認一次資料と既存記録を照合"
+  ],
+  "new_records_saved": 0,
+  "mac_notification": "実機未確認"
+}
