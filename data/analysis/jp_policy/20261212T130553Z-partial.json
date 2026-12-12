@@ -1,0 +1,52 @@
+{
+  "id": "20261212T130553Z-partial",
+  "run_at_jst": "2026-12-12T22:05:53+09:00",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "scope": "新着一覧"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+      "scope": "金融政策決定事項一覧"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "scope": "国債入札・買入消却一覧"
+    },
+    {
+      "url": "https://www.boj.or.jp/research/brp/rer/data/rerb261211a.pdf",
+      "scope": "既存の賃金調査PDFを再取得し要旨等を確認。図表の視覚確認を試行したが結果を確認できず。"
+    }
+  ],
+  "existing_records": [
+    "boj-20261211-sakura-wage-stance-2027",
+    "boj-20261211-diet-monetary-report-summary"
+  ],
+  "knowledge_records_created": [],
+  "missing_parts": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx",
+      "description": "再取得エラー。オペ表は未読。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "description": "再取得エラー。補完供給銘柄表は未読。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/research/brp/rer/data/rerb261211a.pdf",
+      "description": "全事例・図表・脚注の確認、図表視覚確認は未完了。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/diet/d_report_2026/semi2612a.pdf",
+      "description": "前回から継続、本文大部分と図表視覚確認未了。",
+      "retry": true
+    }
+  ],
+  "result": "今回新規文書を保存せず。取得失敗・未確認があるため全体の新着なしとは断定しない。",
+  "mac_notification": "実機未確認"
+}
