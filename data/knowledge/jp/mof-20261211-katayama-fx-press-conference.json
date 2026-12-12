@@ -1,0 +1,26 @@
+{
+  "id": "mof-20261211-katayama-fx-press-conference",
+  "title_ja": "片山財務相、為替について必要なら果断な措置と発言",
+  "summary_ja": "片山財務相は為替について、必要があれば躊躇なく果断な措置を取ると述べました。",
+  "source_url": "https://www.mof.go.jp/public_relations/conference/my20261211.html",
+  "published_at": null,
+  "published_date": "2026-12-11",
+  "retrieved_at": "2026-12-12T17:05:50+09:00",
+  "notification_eligible": true,
+  "topics": [
+    "fx",
+    "fiscal_policy"
+  ],
+  "facts_ja": [
+    "片山財務相は12月11日の会見で、為替について必要があれば躊躇なく果断な措置を取ると発言した。実際の為替介入を発表したものではない。",
+    "消費税・支援金法案は参議院で審議中と説明し、成立に向けて取り組むと述べた。"
+  ],
+  "inference_ja": [
+    "発言は為替政策の受け止めを通じドル円に影響し得るが、実施の有無や時期、市場反応は未確認。"
+  ],
+  "missing_parts": [
+    "会見概要の公開時刻不明。為替介入の実施状況は未確認。"
+  ],
+  "reuse": "公式ページの要約とURLのみ。全文は複製していない。",
+  "supersedes": null
+}
