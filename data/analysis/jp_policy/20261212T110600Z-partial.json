@@ -1,0 +1,48 @@
+{
+  "id": "20261212T110600Z-partial",
+  "run_at_jst": "2026-12-12T20:06:00+09:00",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "scope": "日銀新着一覧"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/outline/notice_2026/not261211a.pdf",
+      "scope": "12月11日公表、3ページの貸出約定平均金利の系列更新停止通知をテキストで確認。信用金庫の短期・長期系列の統計公表に関する変更であり、政策金利の決定ではない。図表・別紙の視覚確認は未実施。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+      "scope": "金融政策決定事項一覧"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "scope": "財務省の入札・買入消却一覧"
+    }
+  ],
+  "knowledge_records_created": [],
+  "result": "確認範囲では新たな通知対象文書を保存せず。未取得資料があるため全体の新着なしとは判定しない。",
+  "missing_parts": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx",
+      "description": "再取得エラー。オペ表未読。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "description": "再取得エラー。補完供給銘柄表未読。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/diet/d_report_2026/semi2612a.pdf",
+      "description": "国会報告書の大部分と図表の視覚確認未了。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/research/brp/rer/data/rerb261211a.pdf",
+      "description": "賃金調査の事例・図表・脚注の全体確認未了。",
+      "retry": true
+    }
+  ],
+  "mac_notification": "実機未確認"
+}
