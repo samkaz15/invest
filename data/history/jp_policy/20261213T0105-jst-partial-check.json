@@ -1,0 +1,32 @@
+{
+  "checked_at_jst": "2026-12-13T01:05:51+09:00",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261211.htm",
+      "scope": "2026年12月11日第1425回発行通知の本文・表と既存JSONを照合。URL・発行予定額・発行日・償還日・申込締切は一致。公表時刻不明。",
+      "result": "既存記録のため重複保存なし"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261211.htm",
+      "scope": "検索一覧および既存JSONは確認。公式結果本文を開くとエラー",
+      "result": "表の値と訂正有無は再確認必要"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "scope": "12月11日のオペ結果・国債補完供給のXLSXリンクを試行、取得不可",
+      "result": "対象表未読"
+    }
+  ],
+  "missing_parts": [
+    "日銀2026年12月11日オファー落札結果XLSX https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx",
+    "日銀国債補完供給XLSX https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "財務省第1425回入札結果本文・表",
+    "日銀講演・会見・決定、財務省その他入札買戻し全件差分は未確認"
+  ],
+  "retry": [
+    "上記の取得失敗資料、未確認分と既存レコード全体の照合を再試行"
+  ],
+  "new_records_saved": 0,
+  "mac_notification": "実機未確認"
+}
