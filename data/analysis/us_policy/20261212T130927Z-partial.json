@@ -1,0 +1,65 @@
+{
+  "as_of": "2026-12-12T22:09:27+09:00",
+  "status": "partial",
+  "document_ids": [
+    "nyfed-20261214-20270114-treasury-planned-operations"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/auction-results/",
+      "period": "未確認",
+      "scope": "再取得エラー"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "period": "未確認",
+      "scope": "入口のみ、結果表未取得"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "period": "12月14日〜1月14日の予定",
+      "scope": "既存記録を参照、実際の結果API再取得失敗"
+    },
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "period": "表示一覧のみ",
+      "scope": "入口"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period": "表示一覧のみ",
+      "scope": "入口"
+    }
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [
+    "前回保存済みのNY連銀の再投資・準備管理買入れ予定は実約定ではなく、実績と国債の発行・償還を確認して評価する。"
+  ],
+  "historical_comparisons": [
+    "2020年の危機時購入と今回の準備管理は目的が異なる。当初の物価・実質金利・流動性・エネルギー構造の具体的比較は未確認。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "両国の金利・景気資料不足で通貨ペア判断保留"
+    }
+  ],
+  "invalidations": [
+    "予定変更・実約定・米国債発行償還と対比する相手国資料を確認し再評価"
+  ],
+  "missing_sources": [
+    "財務省入札結果ページ・NY連銀結果JSONは取得エラー。買戻し結果表の個別行未確認。",
+    "FRB、ホワイトハウス、EIA、FEC、CFIUSは今回未確認。PDF全文・図表・既存メールのハッシュ照合、到来レビュー未完了。",
+    "PostgreSQL、PC通知、朝まとめへの反映は未確認。"
+  ],
+  "review_after": null,
+  "retry": [
+    "米国債入札・買戻しとNY連銀実売買の再取得、残る資料とPDF、既存記録との照合とレビュー。"
+  ]
+}
