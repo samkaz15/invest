@@ -1,0 +1,28 @@
+{
+  "run_at": "2026-12-12T12:05:51+09:00",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "scope": "講演・会見一覧を確認。個別本文・既存全記録との照合は未完了。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+      "scope": "金融政策決定事項一覧を確認。個別資料は未確認。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "scope": "入札一覧を確認。個別資料の網羅的照合は未完了。"
+    }
+  ],
+  "new_records": [],
+  "missing_parts": [
+    "日銀12月11日のオペ結果XLSXは再取得失敗、表は未読。https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx",
+    "全対象資料・PDFの確認および既存レコードとの網羅的照合が未完了。"
+  ],
+  "retry": [
+    "XLSXおよび未確認一次資料・既存記録の照合を再試行。"
+  ],
+  "notification_status": "Mac実機通知は未確認",
+  "note": "取得失敗は新着なしと区別。"
+}
