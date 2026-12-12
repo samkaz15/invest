@@ -1,0 +1,28 @@
+{
+  "checked_at_jst": "2026-12-13T00:05:51+09:00",
+  "status": "partial",
+  "checked": [
+    "日銀オペ一覧",
+    "財務省2026年12月入札カレンダー",
+    "日本向け既存レコードのファイル名"
+  ],
+  "observations": [
+    "12月11日第1425回国庫短期証券の入札通知と結果は既存ファイル名に存在するが、内容・公表時刻の照合は未完了"
+  ],
+  "missing_parts": [
+    "日銀12月11日オファー・落札結果および国債補完供給のXLSX本文と表",
+    "日銀講演・会見・会合全件の差分照合",
+    "既存JSON全件のURL・時刻・内容照合",
+    "日銀資料と財務省資料の権利確認"
+  ],
+  "retry": [
+    "日銀12月11日オペXLSXの取得と表確認",
+    "講演・会見・会合および財務省の差分照合"
+  ],
+  "new_records_saved": 0,
+  "notification_status": "Mac実機未確認",
+  "sources": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/",
+    "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm"
+  ]
+}
