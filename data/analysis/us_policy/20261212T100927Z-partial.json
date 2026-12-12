@@ -1,0 +1,70 @@
+{
+  "as_of": "2026-12-12T19:09:27+09:00",
+  "status": "partial",
+  "document_ids": [
+    "nyfed-20261214-20270114-treasury-planned-operations"
+  ],
+  "sources_checked": [
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "period": "2026年12月14日〜2027年1月14日予定と前期間",
+      "scope": "公式表の当該行を確認、原文・日本語訳を保存。公開時刻不明、全日程と前期間の結果ファイル未取得。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/auction-results/",
+      "scope": "取得エラー",
+      "period": "未確認"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "scope": "一覧のみ",
+      "period": "12月8〜10日の掲載分"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "scope": "入口のみ",
+      "period": "個別差分未確認"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "scope": "入口のみ",
+      "period": "個別差分未確認"
+    }
+  ],
+  "facts": [
+    {
+      "document_id": "nyfed-20261214-20270114-treasury-planned-operations",
+      "text": "期間中の再投資約124億ドル、準備管理約100億ドルは買入れ予定。前期間の予定は各140億ドル、ゼロ。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "買入れ実施なら民間保有国債と準備預金に影響し得るが、財務省発行、償還や資金需要でネットの影響は変わる。"
+  ],
+  "historical_comparisons": [
+    "2020年FRB購入は市場機能支援を含む危機対応であり、今回の再投資・準備管理とは背景と目的が異なる。インフレ、実質金利、流動性およびエネルギー条件は追加資料不足。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "日米の金利・景気情報不足で通貨ペアの優劣は判断保留。"
+    }
+  ],
+  "invalidations": [
+    "予定変更・約定額、発行と償還、金融条件の実績によって再評価。"
+  ],
+  "missing_sources": [
+    "入札結果ページ取得エラー。NY連銀前期間実施結果XLSXと全日程、掲載時刻、重複ハッシュ照合未完了。",
+    "財務省発表・買戻し・EIA・FEC・CFIUSは今回未確認。全文PDFや過去レビューも未完了。",
+    "DB反映、PC通知、朝まとめへの反映は未確認。"
+  ],
+  "review_after": null,
+  "retry": [
+    "前期間の結果・当月日程・入札及び各情報源の未取得を再試行し、過去レビューを行う。"
+  ]
+}
