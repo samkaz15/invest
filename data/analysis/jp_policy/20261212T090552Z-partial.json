@@ -1,0 +1,46 @@
+{
+  "id": "20261212T090552Z-partial",
+  "run_at_jst": "2026-12-12T18:05:52+09:00",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "scope": "12月11日掲載の通貨及び金融の調節に関する報告書を発見。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/diet/d_report_2026/semi2612a.pdf",
+      "scope": "全257ページのうち要旨のPDF上6〜9ページ付近をテキストで部分確認。図表の視覚確認は未実施。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+      "scope": "政策決定事項の一覧"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/202612.html",
+      "scope": "財務省新着一覧"
+    }
+  ],
+  "knowledge_records_created": [
+    "boj-20261211-diet-monetary-report-summary"
+  ],
+  "dedup": "既存記録の検索で報告書PDFのURL一致なし。内容が過去の決定再掲であることを記載。全件照合未完了。",
+  "missing_parts": [
+    {
+      "url": "https://www.boj.or.jp/mopo/diet/d_report_2026/semi2612a.pdf",
+      "description": "本文の大部分、図表・脚注、視覚確認未完了。既存IDを上書きせず新IDとsupersedesで補完。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx",
+      "description": "オペ表の再取得エラー。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "description": "補完供給銘柄表の再取得エラー。",
+      "retry": true
+    }
+  ],
+  "github_save": "成功",
+  "mac_notification": "実機で未確認"
+}
