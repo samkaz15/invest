@@ -1,0 +1,20 @@
+{
+  "checked_at_jst": "2026-12-13T06:05:51+09:00",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261209.htm",
+      "period": "2026年12月9日公表、時刻不明",
+      "scope": "第1426回国庫短期証券発行予定本文・表と既存JSONの予定日・金額・変更条件を照合、一致。",
+      "result": "既存記録のため重複保存なし"
+    }
+  ],
+  "missing_parts": [
+    "日銀オペ・補完供給XLSX、講演・会見・政策資料と財務省その他の入札・買戻しの全件差分は今回未確認。"
+  ],
+  "retry": [
+    "前回取得失敗した日銀XLSXとその他の未確認一次資料の取得・既存記録照合"
+  ],
+  "new_records_saved": 0,
+  "mac_notification": "実機未確認"
+}
