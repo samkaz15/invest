@@ -1,0 +1,41 @@
+{
+  "run_id": "20261212T230957Z",
+  "run_at_jst": "2026-12-13T08:09:57+09:00",
+  "status": "partial",
+  "facts": [
+    "既存記録はNY連銀による2026年12月14日から2027年1月14日までの国債買入れ予定について、再投資約124億ドルと準備管理目的約100億ドルを記載している。予定は実施済額ではなく、財務省買戻しでもない。",
+    "EIAの12月9日公表ページは週間石油統計への案内を表示する。既存のEIA要約と重複する可能性がある。"
+  ],
+  "source_checks": [
+    {
+      "source": "NY連銀",
+      "period": "既存レコード対象期間 2026-12-14〜2027-01-14。新着差分の期間は網羅未確認",
+      "result": "既存GitHubレコードを読み、公式ページ直接取得を試みたがアクセス不可。検索結果の抜粋は取得したが対象行と表全体は未確認。",
+      "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "retry": true
+    },
+    {
+      "source": "EIA",
+      "period": "2026-12-09公表分の検索結果のみ。差分期間全体は未確認",
+      "result": "公式統計の検索抜粋のみ取得。表の列見出し、日付と数値の組を本文で再確認できていない。",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "retry": true
+    },
+    {
+      "source": "財務省報道、TreasuryDirect、FRB、ホワイトハウス、OFAC、FEC、CFIUS",
+      "period": "今回未確認",
+      "result": "取得未実施。新着なしとは判定できない。",
+      "retry": true
+    }
+  ],
+  "dedup": "既存NY連銀レコードのURL・対象期間と照合。メール経路全体のハッシュ照合は未実施。新規文書なしと断定できない。",
+  "inference": "国債買入れが実施され他条件が一定なら民間の国債保有と準備預金に影響しうる。発行・償還・資金需要が不明で金利及び為替方向は判断保留。",
+  "scenarios": "日・週・月のいずれも対比通貨、需給、実施額の一次資料不足で判断保留。反証条件：予定が縮小・取消し、又は発行・償還等が影響を上回る場合。",
+  "history": "既存の史料ケースは初期要約に限る。今回の情報源欠損のため当初のインフレ・金利・流動性・エネルギー構造との比較と事後レビューは未完了。",
+  "missing": "NY連銀個別表と実績、EIA本文表、PDF、残る情報源の差分、既存メールとの完全照合。再取得する。",
+  "github_save": "当該文書の保存結果はGitHubの履歴で確認すること。",
+  "database_sync": "未確認",
+  "morning_summary": "保存先からの取得可否は未確認",
+  "pc_notification": "未確認",
+  "review_after": null
+}
