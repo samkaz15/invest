@@ -1,0 +1,45 @@
+{
+  "id": "20261212T140551Z-partial",
+  "run_at_jst": "2026-12-12T23:05:51+09:00",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "scope": "11月企業物価速報の6ページ中、冒頭と寄与度表をテキストで確認。公表12月10日08:50 JST、URLを既存検索。"
+    },
+    {
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "scope": "日銀の新着一覧"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "scope": "財務省の入札・買入消却一覧"
+    }
+  ],
+  "knowledge_records_created": [
+    "boj-20261210-cgpi-november-preliminary"
+  ],
+  "missing_parts": [
+    {
+      "url": "https://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "description": "詳細表・脚注・グラフの全体および視覚確認未了。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx",
+      "description": "再取得エラー。オペ表未読。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "description": "再取得エラー。補完供給表未読。",
+      "retry": true
+    },
+    {
+      "description": "既存国会報告書・賃金調査PDFの全図表確認未了。",
+      "retry": true
+    }
+  ],
+  "github_save": "成功",
+  "mac_notification": "実機未確認"
+}
