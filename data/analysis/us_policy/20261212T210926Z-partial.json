@@ -1,0 +1,42 @@
+{
+  "as_of": "2026-12-13T06:09:26+09:00",
+  "status": "partial",
+  "document_ids": [
+    "fed-fomc-20261209-implementation"
+  ],
+  "sources_checked": [
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "period": "2026-12-09米国日付、公表時刻不明",
+      "scope": "金融政策実施要領本文を確認し既存JSONと照合。記載は一致。個別取引・リンク先は未確認。"
+    }
+  ],
+  "facts": [
+    "12月10日から準備残高付利4.15%。国債元本は入札でロールオーバーし、政府機関証券の元本は短期国債に再投資する指令。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 再投資・必要な買入れは資金需給に作用し得るが、発行・償還と実際の約定次第であり予定から価格方向を断定しない。"
+  ],
+  "historical_comparisons": [
+    "2020年3月の緊急買入れは市場機能支援が主目的であり、現在の準備維持・再投資とは区別。インフレ・実質金利・流動性・エネルギー構造の定量比較は未取得。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "通貨両側の金利・景気・織り込みの不足により方向を保留。"
+    }
+  ],
+  "invalidations": [
+    "実際の約定・発行・償還および他国金利で再評価。"
+  ],
+  "missing_sources": [
+    "他9情報源の個別本文・表、期間、実際のNY連銀取引、過去レビューは今回未確認。",
+    "GitHub保存後のPostgreSQL同期、Mac通知、朝まとめ反映は未確認。"
+  ],
+  "review_after": null,
+  "retry": [
+    "未確認個別資料・既存全件・過去レビュー・同期を再試行"
+  ]
+}
