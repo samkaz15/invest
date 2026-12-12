@@ -1,0 +1,43 @@
+{
+  "as_of": "2026-12-13T05:09:26+09:00",
+  "status": "partial",
+  "document_ids": [
+    "fed-fomc-20261209-statement"
+  ],
+  "sources_checked": [
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "period": "2026年12月9日14:00 EST（12月10日04:00 JST）",
+      "scope": "声明本文を取得し既存JSONと照合。声明は既出、PDF・見通し・実施要領は今回未再照合。"
+    }
+  ],
+  "facts": [
+    "FOMCは政策金利目標を0.25ポイント引き上げ4〜4.25％とする決定を12対0で承認し、潤沢な準備を維持すると述べた。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 金融引締めが資金調達費用を高めれば支出や物価圧力を抑え得る。実質金利と金・為替は期待インフレや他国条件にも依存する。"
+  ],
+  "historical_comparisons": [
+    "2020年3月のFRBは市場機能支援と利下げを実施したが、今回の利上げとは政策方向が異なる。初期のインフレ、実質金利、流動性、エネルギー構造の定量比較は未取得。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "日本等の政策・景気および市場織り込みが不足するため通貨ペア方向を保留。"
+    }
+  ],
+  "invalidations": [
+    "対外金利・期待インフレ・信用と労働市場のデータ取得後に再評価。"
+  ],
+  "missing_sources": [
+    "声明PDF、見通し、実施要領の今回再確認および他9情報源の個別本文・表は未確認。",
+    "期限到来レビューと既存全件の内容ハッシュ照合は未完了。",
+    "PostgreSQL同期・Mac通知・朝まとめ反映未確認。"
+  ],
+  "review_after": null,
+  "retry": [
+    "未取得資料、既存文書、過去レビューと同期を再確認"
+  ]
+}
