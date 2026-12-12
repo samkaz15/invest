@@ -1,0 +1,95 @@
+{
+  "as_of": "2026-12-12T14:09:27+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "scope": "入口ページを開いた。個別資料・表・PDFの網羅的確認は未完了。",
+      "period": "前回記録以降を含む差分の確認を試行。正確な開始点と網羅期間は未確認。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "scope": "入口ページを開いた。個別資料・表・PDFの網羅的確認は未完了。",
+      "period": "前回記録以降を含む差分の確認を試行。正確な開始点と網羅期間は未確認。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "scope": "入口ページを開いた。個別資料・表・PDFの網羅的確認は未完了。",
+      "period": "前回記録以降を含む差分の確認を試行。正確な開始点と網羅期間は未確認。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "scope": "入口ページを開いた。個別資料・表・PDFの網羅的確認は未完了。",
+      "period": "前回記録以降を含む差分の確認を試行。正確な開始点と網羅期間は未確認。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "scope": "入口ページを開いた。個別資料・表・PDFの網羅的確認は未完了。",
+      "period": "前回記録以降を含む差分の確認を試行。正確な開始点と網羅期間は未確認。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "scope": "入口ページを開いた。個別資料・表・PDFの網羅的確認は未完了。",
+      "period": "前回記録以降を含む差分の確認を試行。正確な開始点と網羅期間は未確認。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "scope": "入口ページを開いた。個別資料・表・PDFの網羅的確認は未完了。",
+      "period": "前回記録以降を含む差分の確認を試行。正確な開始点と網羅期間は未確認。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "scope": "入口ページを開いた。個別資料・表・PDFの網羅的確認は未完了。",
+      "period": "前回記録以降を含む差分の確認を試行。正確な開始点と網羅期間は未確認。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "scope": "入口ページを開いた。個別資料・表・PDFの網羅的確認は未完了。",
+      "period": "前回記録以降を含む差分の確認を試行。正確な開始点と網羅期間は未確認。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "scope": "入口ページを開いた。個別資料・表・PDFの網羅的確認は未完了。",
+      "period": "前回記録以降を含む差分の確認を試行。正確な開始点と網羅期間は未確認。"
+    }
+  ],
+  "missing_sources": [
+    "10情報源の個別本文・表・PDFと24時間重複期間の網羅確認",
+    "既存メール経路とのURL・公表時刻・ハッシュによる全件照合",
+    "過去のreview_after到来分と評価用データ",
+    "個別資料の全文翻訳、未取得PDFのページ別状態",
+    "PostgreSQL同期と朝まとめへの反映、PC通知状態"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [
+    "既存の1973年石油危機及び2007–09年危機は後年の解説、2020年FRB事例は当時の一次資料。今回の現況資料が不足するため定量比較は保留。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "両通貨の資料不足につき判断保留"
+    }
+  ],
+  "invalidations": [
+    "資料取得後に再評価"
+  ],
+  "review_after": null,
+  "retry": [
+    "個別一次資料、PDF、重複照合及び期限到来レビューを再試行"
+  ],
+  "db_sync": "未確認",
+  "pc_notification": "未確認"
+}
