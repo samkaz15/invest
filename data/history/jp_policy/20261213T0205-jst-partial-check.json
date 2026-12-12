@@ -1,0 +1,29 @@
+{
+  "checked_at_jst": "2026-12-13T02:05:53+09:00",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261211.htm",
+      "scope": "12月11日第1425回入札結果本文・表を既存JSONと照合。応募額、決定額、最高・平均利回り、第I非価格募入額、発行・償還日は一致。公表時刻不明。",
+      "result": "既存文書のため再保存なし"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "scope": "講演・会見一覧を確認。個別PDFと全期間の照合は未了。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+      "scope": "金融政策決定事項一覧を確認。個別PDFと全件照合は未了。"
+    }
+  ],
+  "missing_parts": [
+    "日銀12月11日オペ結果 https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx は再取得失敗",
+    "日銀国債補完供給 https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx は再取得失敗",
+    "日銀講演・会見PDF全件、財務省入札・買戻しの差分照合未完了"
+  ],
+  "retry": [
+    "取得失敗のXLSXと未確認資料の差分を再試行"
+  ],
+  "new_records_saved": 0,
+  "mac_notification": "実機未確認"
+}
