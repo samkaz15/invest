@@ -1,0 +1,79 @@
+{
+  "as_of": "2026-12-12T18:09:26+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_buybacks",
+      "url": "https://home.treasury.gov/system/files/221/Tentative-Buyback-Schedule.pdf",
+      "period": "2026年11月4日公表の暫定予定表",
+      "scope": "1ページのPDFテキストと画像を確認。予定であり実施結果ではない。XMLは取得失敗。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/auction-results/",
+      "period": "未確認",
+      "scope": "取得エラー。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "period": "未確認",
+      "scope": "入口のみ。個別取引未取得。"
+    },
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "period": "一覧のみ",
+      "scope": "入口を取得、個別資料未確認。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "period": "12月9日版へのリンク確認",
+      "scope": "入口のみ。詳細表・PDF未確認。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period": "一覧表示分",
+      "scope": "一覧のみ。個別措置未確認。"
+    }
+  ],
+  "facts": [
+    {
+      "source_url": "https://home.treasury.gov/system/files/221/Tentative-Buyback-Schedule.pdf",
+      "published_at": null,
+      "published_date": "2026-11-04",
+      "retrieved_at": "2026-12-12T18:09:26+09:00",
+      "text": "11月公表の暫定予定表は、12月16日に現金管理目的の名目利付債買戻しについて最大125億ドルを記載。実施結果ではない。公表時刻不明。",
+      "translation_status": "partial",
+      "missing_parts": "PDF全表・脚注の全文翻訳、原本の再配布と個人情報確認、知見JSONへの保存は未完了。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：買戻しが実施されれば対象銘柄の市場流通量と財務省の現金残高に影響し得るが、実施額や資金調達条件が未確認のため金利への方向は判断保留。"
+  ],
+  "historical_comparisons": [
+    "2020年FRB資産購入は金融政策、財務省の買戻しは債務管理で目的と主体が異なる。開始時のインフレ、実質金利、流動性、エネルギー構造の比較資料不足。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "相手国を含む資料不足のため通貨ペア判断保留"
+    }
+  ],
+  "invalidations": [
+    "予定の変更・中止、約定額や資金供給条件を確認後に再評価。"
+  ],
+  "missing_sources": [
+    "入札結果API・買戻しの実際の結果、PDFの全表と脚注の翻訳、重複照合、元PDFの保存・安全確認は未完了。",
+    "FRB、ホワイトハウス、FEC、CFIUSの今回確認、過去レビューは未完了。",
+    "DB同期、PC通知、朝まとめの反映は未確認。"
+  ],
+  "review_after": null,
+  "retry": [
+    "動的な入札・買戻し結果の取得、PDF全文訳・安全確認・重複照合、残りの情報源と期限到来レビューを再試行。"
+  ]
+}
