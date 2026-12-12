@@ -1,0 +1,67 @@
+{
+  "as_of": "2026-12-12T15:09:29+09:00",
+  "status": "partial",
+  "document_ids": [
+    "eia-wpsr-summary-week-ending-20261204",
+    "ofac-20261210-sdn-venezuela-5bb-mail"
+  ],
+  "sources_checked": [
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/dnav/pet/PET_SUM_SNDW_DCUS_NUS_W.htm",
+      "scope": "週次供給表を取得、12月4日までの列を確認。要約は既存記録、表自体の保存・全件照合は未完了。",
+      "period": "表示対象10月30日週〜12月4日週、最新以後の全資料は未確認"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions/20261210",
+      "scope": "12月10日の措置本文を確認。同日のメール・一般許可・FAQは既存記録あり。全文ハッシュによる完全な重複照合未完了。",
+      "period": "12月10日の措置のみ"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/buy-backs/",
+      "scope": "取得エラー。",
+      "period": "未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "scope": "入口ページのみ、個別約定未確認。",
+      "period": "未確認"
+    }
+  ],
+  "missing_sources": [
+    "財務省発表・入札、FOMC、ホワイトハウス、FEC、CFIUSは今回未確認。",
+    "財務省買戻しページは取得失敗。対象期間の全資料、リンク先PDF、原文全体および表脚注、既存メールとのハッシュ照合は未完了。",
+    "事後レビュー、DB反映、PC通知、朝まとめへの反映は未確認。"
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.eia.gov/dnav/pet/PET_SUM_SNDW_DCUS_NUS_W.htm",
+      "text": "EIA供給表の12月4日終了週の国内原油生産推計は日量1421万5000バレル。取得日2026年12月12日JST、公表時刻不明。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：生産供給の増加が他条件一定で需給を緩める可能性はあるが、需要、輸出入、在庫、織り込みが変われば効果は異なる。方向は断定できない。"
+  ],
+  "historical_comparisons": [
+    "1973年石油危機は供給制約を扱う初期要約だが、現代のエネルギー構造・インフレ・金利の比較に必要な資料は不足。後年解説を当時の情報として扱わない。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "両通貨の資料不足で判断保留"
+    }
+  ],
+  "invalidations": [
+    "需給・輸出入・実質金利及び両国資料の取得後に再評価"
+  ],
+  "review_after": null,
+  "retry": [
+    "買戻しページ、各個別本文・PDF、ハッシュ照合と過去分析の事後評価"
+  ],
+  "database_sync": "未確認",
+  "pc_notification": "未確認"
+}
