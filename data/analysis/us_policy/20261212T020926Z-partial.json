@@ -1,0 +1,50 @@
+{
+  "as_of": "2026-12-12T11:09:26+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "scope": "結果一覧を確認、個別入札表は未取得。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "scope": "一覧を確認。表示の12月10日分は既存記録と照合済み。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "scope": "週報入口のみ、個別表の差分確認は未実施。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "scope": "国債オペ入口のみ、個別結果未取得。"
+    }
+  ],
+  "missing_sources": [
+    "他6情報源及び上記の全個別本文・表・PDF、最終保存時刻からの24時間重複期間は未確認。",
+    "入札結果PDF候補への直接アクセスは失敗、存在の有無も確認できない。",
+    "メール経路を含めた全件URL・公表時刻・ハッシュ照合及び期限到来分の全レビューは未完了。",
+    "DB反映・Mac通知・朝まとめへの反映は未確認。"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "通貨両側の資料不足につき判断保留。"
+    }
+  ],
+  "invalidations": [
+    "資料取得後に評価。"
+  ],
+  "review_after": null,
+  "retry": [
+    "個別入札結果とPDF、全情報源・既存記録の照合、期限到来レビューの確認。"
+  ]
+}
