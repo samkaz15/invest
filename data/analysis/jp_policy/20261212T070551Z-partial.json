@@ -1,0 +1,45 @@
+{
+  "id": "20261212T070551Z-partial",
+  "run_at_jst": "2026-12-12T16:05:51+09:00",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/shinmado20261211.htm",
+      "scope": "12月11日公表の5年190回窓口販売条件本文・表を確認。既存記録とURL・公表日・内容一致。時刻は不明。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/index.htm",
+      "scope": "講演・会見の最新一覧を確認。総裁会見は12月1日掲載分が一覧の最新。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+      "scope": "決定事項一覧を確認。最上段は11月30日掲載の国債買入日程更新。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "scope": "12月の入札・買入消却一覧を確認。"
+    }
+  ],
+  "dedup": [
+    "mof-20261211-jgb5-190-retail-terms"
+  ],
+  "knowledge_records_created": 0,
+  "missing_parts": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx",
+      "description": "再試行したが取得エラー。12月11日オペの表は未読。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "description": "再試行したが取得エラー。国債補完供給の銘柄表は未読。",
+      "retry": true
+    },
+    {
+      "description": "会見・決定事項の既存PDFを今回ページ別に再読していない。対象期間全体の照合・国債売買・買戻しの全資料確認は未完了。",
+      "retry": true
+    }
+  ],
+  "result": "一部取得失敗と未確認資料が残り、全体の新着なしとは判定できない。",
+  "mac_notification": "実機未確認"
+}
