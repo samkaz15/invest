@@ -1,0 +1,64 @@
+{
+  "as_of": "2026-12-12T17:09:26+09:00",
+  "status": "partial",
+  "document_ids": [
+    "whitehouse-20261211-douglas-port-permit-excerpt"
+  ],
+  "sources_checked": [
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/",
+      "period": "12月11日公表資料1件",
+      "scope": "本文を確認、冒頭原文と訳を部分保存。公表時刻不明。URL検索で既存一致なし、ハッシュ全件照合未完了。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/auction-results/",
+      "period": "未確認",
+      "scope": "再取得エラー"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "period": "未確認",
+      "scope": "ページを取得したが結果表の行が表示されず"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period": "一覧の12月8日〜10日表示分",
+      "scope": "一覧確認。個別本文は今回未読"
+    }
+  ],
+  "facts": [
+    {
+      "document_id": "whitehouse-20261211-douglas-port-permit-excerpt",
+      "text": "ダグラス商用国境施設の建設、維持、運営を条件付きで許可。着工や処理能力は未確認。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：施設が完成し通過能力が上がれば供給網の輸送費に影響し得る。規模と相手国の条件が未確認のため物価・金利への方向は判断保留。"
+  ],
+  "historical_comparisons": [
+    "1973年、2007–09年、2020年の3件は初期要約。今回の事案との当初条件・エネルギー構造の比較は資料不足で保留。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "相手国側・米国側の比較資料が不足し通貨ペアの優劣は保留。"
+    }
+  ],
+  "invalidations": [
+    "外交条件未充足、事業中止、能力増加が確認されない場合は供給改善仮説を再評価。"
+  ],
+  "missing_sources": [
+    "許可文書第1〜13条と施設定義の全文訳、全文ハッシュ照合は未完了。",
+    "財務省発表・FRB・NY連銀・EIA・FEC・CFIUSの今回確認は未実施。",
+    "他のPDF、過去のreview_afterに達した分析の検証、DB・PC・朝まとめ反映未確認。"
+  ],
+  "review_after": null,
+  "retry": [
+    "入札結果と買戻し結果表、全情報源差分、許可文書の残りの原文・翻訳を新IDとsupersedesで補完、レビューを再試行。"
+  ]
+}
