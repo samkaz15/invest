@@ -1,0 +1,25 @@
+{
+  "checked_at_jst": "2026-12-13T04:05:50+09:00",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261210.htm",
+      "period": "2026年12月10日公表、時刻不明",
+      "scope": "20年債発行予定の本文・表・脚注と既存記録を照合。発行予定額7000億円程度、入札12月17日、リオープン等が一致。",
+      "result": "既存記録のため再保存なし"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "scope": "12月入札日程一覧を確認、他の個別資料の全件照合は未完了"
+    }
+  ],
+  "missing_parts": [
+    "前回取得失敗の日銀オペ・補完供給XLSXは今回再取得未実施",
+    "日銀講演・会見・金融政策決定の個別PDF、財務省入札・買戻し全件差分は未確認"
+  ],
+  "retry": [
+    "日銀12月11日XLSX、残る個別資料と既存URL・時刻・内容の照合"
+  ],
+  "new_records_saved": 0,
+  "mac_notification": "実機未確認"
+}
