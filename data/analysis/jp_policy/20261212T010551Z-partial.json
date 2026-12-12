@@ -1,0 +1,24 @@
+{
+  "run_at": "2026-12-12T10:05:51+09:00",
+  "status": "partial",
+  "checked": [
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "scope": "講演・会見一覧。個別本文の差分は未確認。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "scope": "入札一覧。第1425回通知・結果は既存レコードあり。"
+    }
+  ],
+  "new_records": [],
+  "missing_parts": [
+    "日銀12月11日オペ結果XLSX再取得失敗。表は未読。https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx",
+    "前回以降の全対象資料・既存記録の網羅的照合とPDF・図表の検証は未完了。"
+  ],
+  "retry": [
+    "日銀オペXLSX、個別資料及び既存レコードとの照合を再試行。"
+  ],
+  "notification_status": "Mac通知は実機未確認",
+  "note": "取得失敗は新着なしと扱わない。"
+}
