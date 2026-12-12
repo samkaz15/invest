@@ -1,0 +1,20 @@
+{
+  "checked_at_jst": "2026-12-13T08:05:50+09:00",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210.htm",
+      "period": "2026-12-10公表、時刻不明",
+      "scope": "5年利付国債第190回の入札結果について、公式本文・表と既存JSONの金額・利回り・日付を照合し一致。第II非価格競争は別資料。",
+      "result": "既存記録のため重複保存なし"
+    }
+  ],
+  "missing_parts": [
+    "日銀オペ・補完供給XLSX、講演・会見・政策資料と財務省その他の入札・買戻しの全件差分は今回未確認。"
+  ],
+  "retry": [
+    "取得に失敗した日銀XLSXと未確認一次資料・既存記録の照合"
+  ],
+  "new_records_saved": 0,
+  "mac_notification": "実機未確認"
+}
