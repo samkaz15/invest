@@ -1,0 +1,49 @@
+{
+  "as_of": "2026-12-12T13:09:28+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "scope": "国債オペ詳細ページを確認。個別の約定結果は未取得。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "scope": "一覧のみ、個別入札表未取得。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "scope": "一覧のみ、全個別措置は未確認。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/dnav/pet/PET_SUM_SNDW_DCUS_NUS_W.htm",
+      "scope": "週次推計表を確認、全資料・PDFは未確認。"
+    }
+  ],
+  "missing_sources": [
+    "他6情報源及び上記4情報源の個別文書・表・PDFと24時間重複期間の網羅確認は未完了。",
+    "既存メール経路との全件重複照合・期限到来レビューは未完了。",
+    "DB同期、Mac通知及び朝まとめへの反映は未確認。"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "condition": "両通貨の資料が不足し判断保留。"
+    }
+  ],
+  "invalidations": [
+    "資料取得後に再評価。"
+  ],
+  "review_after": null,
+  "retry": [
+    "入札・オペ個別結果、未取得PDF、全情報源の差分及びレビュー期限を再確認。"
+  ]
+}
