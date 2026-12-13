@@ -1,0 +1,66 @@
+{
+  "as_of": "2026-12-13T16:09:26+09:00",
+  "status": "partial",
+  "document_ids": [
+    "ofac-venezuela-general-license-5bb-20261210-dedup-correction",
+    "ofac-faq-595-20261210-gl5bb-time-correction"
+  ],
+  "sources_checked": [
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions/20261210",
+      "published_date": "2026-12-10",
+      "published_time": null,
+      "retrieved_at": "2026-12-13T16:09:26+09:00",
+      "coverage": "2026-12-10の個別発表を確認。完全な差分期間やPDF全ページは未確認。",
+      "status": "partial"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "OFACの12月10日発表はベネズエラ一般許可5BBとFAQ 595の改訂を掲げる。公表時刻は不明。",
+    "既存記録によれば、5BBはPDVSA 2020年8.5%債の一定の取引を2027年1月22日以降に認める。対象は債券であり原油取引一般の解除を意味しない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：債券と担保の取引制限は、対象資産の流動性や資金調達条件に影響し得るが、原油供給への影響は確認できない。"
+  ],
+  "historical_comparisons": "対象ケースとの比較に必要な当初条件と今回の比較可能なデータを確認できず保留。",
+  "scenarios": {
+    "days": "対象市場の取引や許可の適用範囲を確認するまで方向判断保留。",
+    "weeks": "対象債券市場の流動性が変化した場合は資金調達経路を検討する。",
+    "months": "原油供給への影響は実際の生産・輸出データが確認できた場合に検討する。",
+    "fx": "相手国側の資料不足によりUSD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは判断保留。金も実質金利等の確認不足で方向判断保留。"
+  },
+  "invalidations": [
+    "許可原文に対象範囲・発効日の異なる規定がある場合",
+    "対象資産の取引状況や供給統計が仮説と一致しない場合"
+  ],
+  "review_after": null,
+  "review_status": "過去の到来分は未確認、再試行",
+  "missing_parts": [
+    "各情報源の既存最新記録から24時間重複した確認期間の特定",
+    "9情報源の個別資料・本文・表",
+    "OFAC関連PDF全ページ、原文・訳・表の完備状況",
+    "既存文書との原文内容ハッシュ照合",
+    "過去review_afterの一覧・事後データ",
+    "US knowledge database sync、朝6時まとめへの取込、PC通知の状態"
+  ],
+  "retry": [
+    "不足する9情報源とOFAC PDFを取得",
+    "公表時刻と原文ハッシュによる重複確認",
+    "履歴ケースと期限到来レビューの検証",
+    "DB同期および朝のまとめ取込を確認"
+  ],
+  "storage": "本分析と報告はGitHub保存を試行。DB反映・通知成功は未確認。"
+}
