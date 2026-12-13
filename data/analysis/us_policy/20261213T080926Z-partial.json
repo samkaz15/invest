@@ -1,0 +1,57 @@
+{
+  "as_of": "2026-12-13T17:09:26+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "retrieved_at": "2026-12-13T17:09:26+09:00",
+      "published_at": null,
+      "coverage": "月次表を確認。個別結果XLSX取得失敗。最新保存済み公表時刻からの重複期間は未確定。"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "NY連銀の月次表は2026年12月14日〜2027年1月14日の再投資購入予定約124億ドル、準備管理購入予定約100億ドルを掲載。公表日時は不明。予定であり実行済みではない。",
+    "前期間11月16日〜12月11日は再投資購入予定約140億ドル、準備管理購入予定なし。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：実際に買い入れれば民間が保有する国債と準備預金の組合せに影響し得る。財務省の買戻しとは別。金利や為替の方向は他の需給・織り込み次第。"
+  ],
+  "historical_comparisons": "当初条件と対象ケースを確認できず保留。",
+  "scenarios": {
+    "days": "オペの公表内容と実績を確認。",
+    "weeks": "実績と財務省発行を照合。",
+    "months": "準備需要・物価と景気を確認。",
+    "pairs": "相手通貨側や実質金利の資料不足につきUSDJPY、EURUSD、USDCHF、USDCAD、AUDUSD、金の方向判断保留。"
+  },
+  "invalidations": [
+    "実際の購入額が予定から変わる",
+    "準備や需給の観測が仮説と異なる"
+  ],
+  "review_after": null,
+  "missing_parts": [
+    "個別オペ結果XLSXが取得不可",
+    "予定表詳細、全文とPDF、原文ハッシュおよび既存メール経路との重複照合",
+    "9情報源の個別資料と各確認期間",
+    "歴史史料とreview_after到来分",
+    "PostgreSQL同期・朝まとめへの取込・PC通知"
+  ],
+  "retry": [
+    "結果XLSX再取得",
+    "既存記録照合",
+    "他の9情報源と過去レビューを確認"
+  ]
+}
