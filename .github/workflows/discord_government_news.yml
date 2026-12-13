@@ -1,0 +1,41 @@
+name: Government news Discord
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '3-58/5 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'data/knowledge/us/**'
+      - 'data/knowledge/jp/**'
+permissions:
+  contents: write
+concurrency:
+  group: government-news-discord
+  cancel-in-progress: false
+jobs:
+  dispatch:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dispatch
+        env:
+          DISCORD_TREASURY_WEBHOOK: ${{ secrets.DISCORD_TREASURY_WEBHOOK }}
+          DISCORD_BONDS_WEBHOOK: ${{ secrets.DISCORD_BONDS_WEBHOOK }}
+          DISCORD_FRB_WEBHOOK: ${{ secrets.DISCORD_FRB_WEBHOOK }}
+          DISCORD_BOJ_WEBHOOK: ${{ secrets.DISCORD_BOJ_WEBHOOK }}
+        run: python3 ops/discord_government_news.py
+      - name: Persist delivery state
+        if: always()
+        run: |
+          if [ -f data/discord_government_news/seen.json ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/discord_government_news/seen.json
+            if ! git diff --cached --quiet; then
+              git commit -m "Record government news delivery state"
+              git pull --rebase origin main
+              git push origin HEAD:main
+            fi
+          fi
