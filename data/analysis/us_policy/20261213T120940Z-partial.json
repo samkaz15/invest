@@ -1,0 +1,59 @@
+{
+  "as_of": "2026-12-13T21:09:40+09:00",
+  "status": "partial",
+  "document_ids": [
+    "fed-fomc-20261209-implementation"
+  ],
+  "sources_checked": [
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "published_date": "2026-12-09",
+      "published_at": null,
+      "retrieved_at": "2026-12-13T21:09:40+09:00",
+      "coverage": "実施要領本文を確認。保存済み同URL文書と主要内容一致。内容ハッシュと最新保存以降の全期間は未確認。"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "FRBの実施要領は12月10日から準備残高付利を4.15%とし、潤沢な準備維持のため適切な場合に短期国債等を購入するよう指示。実績を示すものではない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：実際の購入や再投資は国債需給と準備に影響し得る。市場の織り込みと実績に依存し、金利や為替の方向は決められない。"
+  ],
+  "historical_comparisons": "当初条件と史料が未確認のため保留。履歴3件は初期要約。",
+  "scenarios": {
+    "days": "個別オペ実績と市場反応を確認。",
+    "weeks": "準備需要と国債需給を照合。",
+    "months": "実質金利、物価、景気への影響を検討。",
+    "pairs": "相手通貨側を含む資料不足でUSDJPY等および金の方向を保留。"
+  },
+  "invalidations": [
+    "実際のオペが指示や予定と異なる場合",
+    "需給・実質金利の観測が仮説に反する場合"
+  ],
+  "review_after": null,
+  "missing_parts": [
+    "9情報源の個別資料と確認期間",
+    "個別オペ実績・関連PDFと全表",
+    "過去の期限到来レビュー・史料比較",
+    "既存全件の内容ハッシュ照合",
+    "DB同期・朝まとめ・PC通知"
+  ],
+  "retry": [
+    "個別オペ結果の取得",
+    "他の情報源と既存記録の照合",
+    "レビューと同期状態の確認"
+  ]
+}
