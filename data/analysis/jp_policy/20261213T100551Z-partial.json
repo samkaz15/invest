@@ -1,0 +1,33 @@
+{
+  "run_at_jst": "2026-12-13T19:05:51+09:00",
+  "status": "partial",
+  "checks": [
+    {
+      "source_url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "retrieved_at": "2026-12-13T19:05:51+09:00",
+      "result": "12月11日掲載のオファー・落札結果と12月国債補完供給のXLSXリンクを確認。両ファイルとも取得ツールでアクセス不可。取引の有無、額、対象銘柄は未確認。",
+      "missing_urls": [
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx",
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+      ]
+    },
+    {
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261211.htm",
+      "result": "第1425回入札結果は先行分析に記録済み。通知用原文記録の既存全件照合はGitHubディレクトリ取得失敗のため未完。",
+      "published_date": "2026-12-11",
+      "published_at": null
+    }
+  ],
+  "missing_parts": [
+    "日銀XLSXの全シートと表",
+    "既存knowledge/jp全件のURL・公表時刻・内容照合",
+    "日銀講演・会見・政策決定会合と財務省関連発表の差分全体",
+    "Mac実機の通知状態"
+  ],
+  "retry": [
+    "両XLSXを再取得して内容を確認",
+    "GitHubディレクトリ取得と重複照合",
+    "未確認資料の差分を確認"
+  ],
+  "note": "取得失敗は新着なしではない。GitHub保存とMac通知成功は区別する。"
+}
