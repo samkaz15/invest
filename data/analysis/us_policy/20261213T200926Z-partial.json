@@ -1,0 +1,143 @@
+{
+  "as_of": "2026-12-14T05:09:26+09:00",
+  "document_ids": [
+    "nyfed-20261214-20270114-treasury-planned-operations"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "scope": "入口。個別文書の網羅確認未了"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "scope": "入口。個別文書の網羅確認未了"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "scope": "入口。個別文書の網羅確認未了"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "scope": "入口。個別文書の網羅確認未了"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "scope": "入口と個別予定表"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "scope": "入口。個別文書の網羅確認未了"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "scope": "入口。個別文書の網羅確認未了"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "scope": "入口。個別文書の網羅確認未了"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "scope": "入口。個別文書の網羅確認未了"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "scope": "入口。個別文書の網羅確認未了"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "period": "既存記録の起点未確定。暫定12月11日05:09〜14日05:09 JST",
+      "missing": "個別本文・表・PDFとURL・日時・ハッシュ全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "既存記録の起点未確定。暫定12月11日05:09〜14日05:09 JST",
+      "missing": "個別本文・表・PDFとURL・日時・ハッシュ全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "既存記録の起点未確定。暫定12月11日05:09〜14日05:09 JST",
+      "missing": "個別本文・表・PDFとURL・日時・ハッシュ全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "period": "既存記録の起点未確定。暫定12月11日05:09〜14日05:09 JST",
+      "missing": "個別本文・表・PDFとURL・日時・ハッシュ全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "既存記録の起点未確定。暫定12月11日05:09〜14日05:09 JST",
+      "missing": "個別本文・表・PDFとURL・日時・ハッシュ全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "period": "既存記録の起点未確定。暫定12月11日05:09〜14日05:09 JST",
+      "missing": "個別本文・表・PDFとURL・日時・ハッシュ全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "period": "既存記録の起点未確定。暫定12月11日05:09〜14日05:09 JST",
+      "missing": "個別本文・表・PDFとURL・日時・ハッシュ全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "既存記録の起点未確定。暫定12月11日05:09〜14日05:09 JST",
+      "missing": "個別本文・表・PDFとURL・日時・ハッシュ全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "period": "既存記録の起点未確定。暫定12月11日05:09〜14日05:09 JST",
+      "missing": "個別本文・表・PDFとURL・日時・ハッシュ全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "period": "既存記録の起点未確定。暫定12月11日05:09〜14日05:09 JST",
+      "missing": "個別本文・表・PDFとURL・日時・ハッシュ全件照合未完",
+      "retry": true
+    }
+  ],
+  "facts": [
+    "12月14日〜1月14日、NY連銀の国債再投資予定約124億ドル、準備管理目的予定約100億ドル。前期間の予定はそれぞれ約140億ドル、ゼロ。実約定ではない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "実施された場合、国債保有構成・準備預金へ作用し得るが発行・償還・市場需給も重要。"
+  ],
+  "historical_comparisons": [
+    "2020年FRBの資産購入方針との共通点は市場・流動性だが、目的・規模・経済環境は異なる。初期インフレや実質金利等の比較は未完。"
+  ],
+  "scenarios": {
+    "days": "双方の金利・景気不足で通貨ペアと金の方向保留",
+    "weeks": "日程と実約定、国債発行を確認",
+    "months": "物価・政策・準備預金を確認"
+  },
+  "invalidations": [
+    "買入れが未実施、又は流動性・発行・実質金利が前提と異なれば再評価"
+  ],
+  "review_after": null,
+  "review_status": "既存の期限到来分を全件確認できず未評価",
+  "dedup": "同一NY連銀URLの既存記録を確認。他全文・ハッシュ照合未完",
+  "db_sync": "未確認",
+  "pc_notification": "未確認"
+}
