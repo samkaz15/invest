@@ -1,0 +1,48 @@
+{
+  "id": "ustr-20261211-mexico-section301-determination-excerpt",
+  "source_url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/Structural%20Excess%20Capacity%20and%20Production%20301%20Mexico%20FRN%20%28121126%29.pdf",
+  "title_en": "Notice of Determination in the Section 301 Investigation of Acts, Policies, and Practices of Mexico Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+  "title_ja": "米通商代表部、メキシコ製造業の過剰生産調査で判断を公表",
+  "published_at": null,
+  "published_date": "2026-12-11（判断日、米国日付、公表時刻不明）",
+  "received_at": "2026-12-13T14:09:26+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "trade",
+    "tariffs"
+  ],
+  "original_text": "The United States Trade Representative (Trade Representative) has determined that Mexico’s acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act).",
+  "translation_ja": "米国通商代表は、製造業における構造的過剰生産能力および生産に関連するメキシコの行為、政策および慣行が不合理であり、米国の通商に負担を課すか制限すると判断した。そのため、改正後の1974年通商法301条に基づく措置の対象となり得る。",
+  "facts_ja": [
+    "USTRは2026年12月11日を判断日とするメキシコの製造業過剰生産能力に関する301条調査の判断通知を公表。",
+    "措置の有無は今後の手続で扱うと通知末尾に明記。関税の発動決定ではない。",
+    "メキシコ政府は意見書で北米の供給網統合と市場原理を主張し除外を求めたが、USTRはその主張を認めなかった。"
+  ],
+  "inference_ja": [
+    "実際に制限措置が課されれば、越境供給・コスト・物価に影響する可能性がある。措置内容と両国の市場資料がないため為替方向は判断保留。"
+  ],
+  "pdf": {
+    "page_count": 16,
+    "pages": [
+      {
+        "page": 1,
+        "status": "partial",
+        "missing_parts": [
+          "要旨のみ訳し、表題・日付・連絡欄・その他の完全な原文訳は未保存。視覚確認未実施。"
+        ]
+      }
+    ],
+    "missing_parts": [
+      "ページ2〜16の原文・訳は保存未了、視覚確認未実施。報告書本体未取得。"
+    ],
+    "original_pdf_saved": false
+  },
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "PDFの抽出テキストは閲覧したがページ2〜16を含む全文訳・視覚確認は未実施。図表・脚注の完全性未検証。",
+    "正式公表時刻とメール経路のURL・ハッシュ全件照合は未確認。"
+  ],
+  "notification_eligible": false,
+  "supersedes": null
+}
