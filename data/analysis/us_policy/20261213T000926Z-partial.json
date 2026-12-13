@@ -1,0 +1,48 @@
+{
+  "as_of": "2026-12-13T09:09:26+09:00",
+  "document_ids": [
+    "treasury-20261208-sb0706-official-excerpt",
+    "treasury-mail-20261208-economic-outcast-major-oil-network"
+  ],
+  "sources_checked": [
+    {
+      "source": "米財務省",
+      "url": "https://home.treasury.gov/news/press-releases/sb0706/",
+      "period": "2026-12-08の個別文書。直近差分全体は未確認",
+      "status": "本文を確認、図とリンク先未取得"
+    }
+  ],
+  "missing_sources": [
+    "TreasuryDirect入札",
+    "TreasuryDirect買戻し",
+    "FRB",
+    "NY連銀",
+    "ホワイトハウス",
+    "OFAC個別措置",
+    "EIA",
+    "FEC",
+    "CFIUS",
+    "財務省他の差分"
+  ],
+  "facts": [
+    "12月8日、米財務省は石油輸送網への制裁と船舶2隻の凍結対象財産指定を発表。"
+  ],
+  "reported": [
+    "封鎖・輸送の成果は米政府の主張であり独立検証未了。"
+  ],
+  "causal_channels": "輸送制約→供給が実際に減少し代替不足の場合→原油・物価上昇圧力→政策金利・実質金利と資金需要への影響は条件次第。",
+  "historical_comparisons": "既存ケースの当初のインフレ・金利・流動性・エネルギー構造との照合は今回未完了。歴史3件は初期要約。",
+  "scenarios": "日・週・月：輸送減少と代替供給が未確認のため市場影響は判断保留。USD/JPYその他通貨ペアは両国資料不足で判断保留。",
+  "invalidations": [
+    "実輸送が維持される",
+    "代替供給が制約を上回る"
+  ],
+  "review_after": null,
+  "missing_parts": [
+    "図、OFACリンク先、取得済み本文の残りの原文訳",
+    "全情報源の差分とメール経路ハッシュ照合",
+    "既存review_afterの確認",
+    "DB同期・PC通知・朝のまとめへの反映状況"
+  ],
+  "retry": "未取得部分と未確認情報源を次回再取得。新着なしと判断しない。"
+}
