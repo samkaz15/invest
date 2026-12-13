@@ -1,0 +1,46 @@
+{
+  "as_of": "2026-12-13T13:09:26+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "source": "米財務省 名目・実質利回り",
+      "urls": [
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_real_yield_curve"
+      ],
+      "period": "2026-12-11の観測値を取得試行",
+      "status": "日付は表示されたが利回りの数値行は返されず。CSVリンクを試行したが同じHTMLに戻り取得できず。名目・実質水準を判断できない。",
+      "retry": true
+    }
+  ],
+  "missing_sources": [
+    "TreasuryDirect入札・買戻し",
+    "FRB",
+    "NY連銀",
+    "ホワイトハウス",
+    "OFAC",
+    "EIA",
+    "FEC",
+    "CFIUS",
+    "財務省報道の差分"
+  ],
+  "facts": [
+    "財務省は名目CMT利回りをNY連銀が取得する気配値から推定し、実取引価格とは区別すると説明。"
+  ],
+  "reported": [],
+  "causal_channels": "金利データ・供給と需要・織り込みを取得できず金や為替への具体的方向は判断保留。",
+  "historical_comparisons": "今回未実施。史料3件は初期要約で、予測精度は未検証。",
+  "scenarios": "日・週・月および各通貨ペアは両側の資料不足で保留。",
+  "invalidations": [
+    "観測値の補完と政策・資金需給の変化によって判断を見直す"
+  ],
+  "review_after": null,
+  "missing_parts": [
+    "12月11日の名目・実質利回り数値と前日比較",
+    "個別入札・買戻し結果",
+    "未確認ソースの差分",
+    "履歴比較と期限到来レビュー",
+    "DB反映・朝のまとめ・PC通知の結果"
+  ],
+  "retry": "CSV又はXML、未確認資料を再取得。取得失敗を新着なしとしない。"
+}
