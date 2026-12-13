@@ -4,21 +4,45 @@ on:
   schedule:
     - cron: '3-58/5 * * * *'
   push:
-    branches: [main]
+    branches: [main, feat/discord-government-news]
     paths:
       - 'data/knowledge/us/**'
       - 'data/knowledge/jp/**'
+      - 'ops/discord_government_news.py'
+      - 'ops/tests/test_discord_government_news.py'
+      - '.github/workflows/discord_government_news.yml'
+  pull_request:
+    paths:
+      - 'ops/discord_government_news.py'
+      - 'ops/tests/test_discord_government_news.py'
+      - '.github/workflows/discord_government_news.yml'
 permissions:
-  contents: write
+  contents: read
 concurrency:
-  group: government-news-discord
+  group: government-news-discord-${{ github.ref }}
   cancel-in-progress: false
 jobs:
-  dispatch:
-    if: github.ref == 'refs/heads/main'
+  validate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Unit tests
+        run: python3 -m unittest discover -s ops/tests -p test_discord_government_news.py -v
+      - name: Validate real knowledge schema
+        run: python3 ops/discord_government_news.py --check
+  dispatch:
+    if: github.ref == 'refs/heads/main'
+    needs: validate
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Check state persistence permission
+        run: git push --dry-run origin HEAD:main
       - name: Dispatch
         env:
           DISCORD_TREASURY_WEBHOOK: ${{ secrets.DISCORD_TREASURY_WEBHOOK }}
