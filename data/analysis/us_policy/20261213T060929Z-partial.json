@@ -1,0 +1,49 @@
+{
+  "as_of": "2026-12-13T15:09:29+09:00",
+  "document_ids": [
+    "ustr-20261125-japan-section301-proposal-excerpt"
+  ],
+  "sources_checked": [
+    {
+      "source": "USTR通商政策の補助一次資料",
+      "url": "https://ustr.gov/sites/default/files/files/Press/Releases/Japan%20FRN.pdf",
+      "period": "2026-11-25掲載の未処理資料",
+      "status": "PDF全130ページ中、第1ページの要旨を確認し一部訳を保存。残りは未読・未訳。過去資料であり新着発表とは扱わない。"
+    }
+  ],
+  "missing_sources": [
+    "財務省",
+    "TreasuryDirect入札・買戻し",
+    "FRB",
+    "NY連銀",
+    "ホワイトハウス",
+    "OFAC",
+    "EIA",
+    "FEC",
+    "CFIUS"
+  ],
+  "facts": [
+    "USTRの通知は日本製品に追加関税を提案し意見募集を実施。提案は決定・発効ではない。"
+  ],
+  "reported": [
+    "日本の製造業に対するUSTRの判断は米政府の見解であり独立検証未了。"
+  ],
+  "causal_channels": "措置が確定して供給網・価格に波及すれば物価・景気・金利に影響し得るが、税率・対象・例外・最終状態は未確認。",
+  "historical_comparisons": "過去事例の初期構造比較未実施。３件は初期要約で精度未検証。",
+  "scenarios": "日・週・月のUSDJPY等は政策最終状態、両通貨資料と織り込み不足で判断保留。",
+  "invalidations": [
+    "措置が撤回される",
+    "適用範囲が縮小する",
+    "代替調達等が価格影響を相殺"
+  ],
+  "review_after": null,
+  "missing_parts": [
+    "PDF第2〜130ページと第1ページの残り、図表・脚注・視覚確認",
+    "追加関税の具体条件とその後の最終状態",
+    "指定10情報源の差分",
+    "メール経路の重複ハッシュ照合",
+    "期限到来レビュー",
+    "DB・朝まとめ・PC通知"
+  ],
+  "retry": "PDF残部と措置の最新状態、未取得ソースを再確認。"
+}
