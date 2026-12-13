@@ -1,0 +1,34 @@
+{
+  "id": "eia-weekly-supply-20261204-production-excerpt",
+  "source_url": "https://www.eia.gov/dnav/pet/pet_sum_sndw_dcus_nus_w.htm",
+  "title_ja": "米エネルギー情報局、12月4日週の原油生産推計を公表",
+  "title_en": "U.S. Weekly Supply Estimates — crude oil production",
+  "published_at": null,
+  "published_date": "2026-12-09（米国日付、公表時刻不明）",
+  "received_at": "2026-12-13T11:09:27+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "oil"
+  ],
+  "original_text": "Crude Oil Production — Domestic Production (Thousand Barrels per Day): 11/27/26: 14,088; 12/04/26: 14,215.",
+  "translation_ja": "原油生産・国内生産（日量千バレル）：2026年11月27日週は14,088、12月4日週は14,215。",
+  "facts_ja": [
+    "EIAの週間表では国内原油生産推計は前週日量1408万8000バレルから1421万5000バレル。",
+    "EIAの週報案内によると当該週の推計には日量10万バレル増の再基準化調整を含む。"
+  ],
+  "inference_ja": [
+    "増加分全体を実際の増産とみなせない。需給・市場の織り込み不足により原油や為替方向は判断保留。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "表全体の原文・訳、脚注と関連PDF・CSVは未収録。",
+    "再基準化の追加説明と公表時刻は未確認。",
+    "既存メール全件のURL・ハッシュ照合未実施。"
+  ],
+  "related_document_ids": [
+    "eia-wpsr-summary-week-ending-20261204"
+  ],
+  "notification_eligible": false,
+  "supersedes": null
+}
