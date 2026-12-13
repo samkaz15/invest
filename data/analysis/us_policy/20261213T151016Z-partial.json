@@ -1,0 +1,114 @@
+{
+  "as_of": "2026-12-14T00:10:16+09:00",
+  "document_ids": [],
+  "status": "partial",
+  "sources_checked": [
+    {
+      "id": "treasury_yield_supplement",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?page=12&type=daily_treasury_yield_curve",
+      "published_at": "2026-12-12T05:46:00+09:00",
+      "retrieved_at": "2026-12-14T00:10:16+09:00",
+      "scope": "公式検索に表示された表の12月10・11日行および公式本文の手法注記。動的ページを直接開いた結果は表データを表示せず。",
+      "status": "partial"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "period": "前回保存済み公表時刻から24時間重複させた範囲を特定できず。暫定確認対象: 2026-12-11T00:10:16+09:00〜2026-12-14T00:10:16+09:00",
+      "status": "coverage_unverified",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "前回保存済み公表時刻から24時間重複させた範囲を特定できず。暫定確認対象: 2026-12-11T00:10:16+09:00〜2026-12-14T00:10:16+09:00",
+      "status": "coverage_unverified",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "前回保存済み公表時刻から24時間重複させた範囲を特定できず。暫定確認対象: 2026-12-11T00:10:16+09:00〜2026-12-14T00:10:16+09:00",
+      "status": "coverage_unverified",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "period": "前回保存済み公表時刻から24時間重複させた範囲を特定できず。暫定確認対象: 2026-12-11T00:10:16+09:00〜2026-12-14T00:10:16+09:00",
+      "status": "coverage_unverified",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "前回保存済み公表時刻から24時間重複させた範囲を特定できず。暫定確認対象: 2026-12-11T00:10:16+09:00〜2026-12-14T00:10:16+09:00",
+      "status": "coverage_unverified",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "period": "前回保存済み公表時刻から24時間重複させた範囲を特定できず。暫定確認対象: 2026-12-11T00:10:16+09:00〜2026-12-14T00:10:16+09:00",
+      "status": "coverage_unverified",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "period": "前回保存済み公表時刻から24時間重複させた範囲を特定できず。暫定確認対象: 2026-12-11T00:10:16+09:00〜2026-12-14T00:10:16+09:00",
+      "status": "coverage_unverified",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "前回保存済み公表時刻から24時間重複させた範囲を特定できず。暫定確認対象: 2026-12-11T00:10:16+09:00〜2026-12-14T00:10:16+09:00",
+      "status": "coverage_unverified",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "period": "前回保存済み公表時刻から24時間重複させた範囲を特定できず。暫定確認対象: 2026-12-11T00:10:16+09:00〜2026-12-14T00:10:16+09:00",
+      "status": "coverage_unverified",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "period": "前回保存済み公表時刻から24時間重複させた範囲を特定できず。暫定確認対象: 2026-12-11T00:10:16+09:00〜2026-12-14T00:10:16+09:00",
+      "status": "coverage_unverified",
+      "retry": true
+    }
+  ],
+  "facts": [
+    {
+      "kind": "FACT",
+      "text": "米財務省表示の名目CMTは12月10日2年4.78%、10年4.93%、12月11日2年4.74%、10年4.88%。各々4bp、5bp低下。12月11日20年5.30%、30年5.26%。公表時刻は表のメタデータ。",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?page=12&type=daily_treasury_yield_curve"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 名目金利低下はその他の条件が一定なら資金調達費用に作用し得るが、期待インフレと実質金利の分解、変動の原因、特定投資家の売買は未確認。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "unavailable",
+      "reason": "史料と当初条件を今回十分照合できていない。値動きを過去事例から転写しない。"
+    }
+  ],
+  "scenarios": {
+    "days": "実質金利・通貨双方の情報不足により金および各通貨ペアの方向は保留。",
+    "weeks": "原油供給や制裁の実施が確認された場合、エネルギー価格から物価・成長・金利へ波及し得るが、各段階を確認する。",
+    "months": "物価・政策・資金需給が予想と異なれば経路は変わる。裏付け不足につき方向保留。"
+  },
+  "invalidations": [
+    "実質利回り、期待インフレ、日欧等の政策・金利、原油供給・在庫、入札結果を照合し、前提に反すれば仮説を見直す。"
+  ],
+  "review_after": null,
+  "review_status": "過去分の期限および必要データを確認できず未評価。再試行。",
+  "dedup_status": "既存knowledge全件・メール経路のURLと時刻・原文ハッシュの照合未完了。新規知識JSONは保存していない。",
+  "database_sync": "未確認",
+  "pc_notification": "未確認",
+  "retry": [
+    "指定10情報源の個別原文・表・PDF・欠損および前回記録との照合",
+    "CMT表の公式動的配信を直接取得し全体と公表メタデータを再確認",
+    "履歴ケースと期限到来レビューの確認",
+    "ADR-016/017に沿う原文・翻訳の知識保存と重複排除",
+    "GitHub US knowledge database syncの確認"
+  ]
+}
