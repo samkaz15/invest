@@ -1,0 +1,49 @@
+{
+  "id": "ustr-20261125-japan-section301-proposal-excerpt",
+  "source_url": "https://ustr.gov/sites/default/files/files/Press/Releases/Japan%20FRN.pdf",
+  "title_en": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Japan",
+  "title_ja": "米通商代表部、日本の製造業を対象とする追加関税を提案",
+  "published_at": null,
+  "published_date": "2026-11-25（USTR一覧の日付。時刻不明）",
+  "received_at": "2026-12-13T15:09:29+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "trade",
+    "tariffs",
+    "japan"
+  ],
+  "original_text": "As a result of these findings, the Trade Representative proposes that appropriate action includes additional duties on all products of Japan, except as provided in this notice (Notice). USTR seeks public comment on the proposed action in the investigation and will hold a public hearing in connection with the proposal.",
+  "translation_ja": "これらの判断を受け、通商代表は、本通知で定める例外を除く日本製品すべてに対する追加関税を、適切な措置に含めることを提案する。USTRは、この調査における提案措置について一般からの意見を求め、提案に関連する公聴会を開催する。",
+  "facts_ja": [
+    "USTRは日本の製造業に関する301条調査で追加関税を提案。提案であり確定・発効ではない。",
+    "USTR一覧の日付は2026年11月25日であり今回の新規発表ではない。",
+    "文書の第1ページは意見提出期限2027年1月5日、公聴会2027年1月25日午前10時と記載。時刻のタイムゾーンは当該ページでは未確認。"
+  ],
+  "inference_ja": [
+    "措置が確定し価格転嫁や供給網再編が生じれば物価・成長に影響し得るが、範囲や実施の有無、織り込みを確認する必要がある。"
+  ],
+  "pdf": {
+    "page_count": 130,
+    "pages": [
+      {
+        "page": 1,
+        "status": "partial",
+        "missing_parts": [
+          "要旨の一部のみ原文・訳を保存。視覚確認未実施。"
+        ]
+      }
+    ],
+    "missing_parts": [
+      "2〜130ページは原文・訳の保存、視覚確認、図表・脚注の検証未実施。"
+    ],
+    "original_pdf_saved": false
+  },
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "措置案の具体的な税率・対象と例外・最終状態は未検証。",
+    "メール経路を含む全レコードのURL・ハッシュ照合未完了。"
+  ],
+  "notification_eligible": false,
+  "supersedes": null
+}
