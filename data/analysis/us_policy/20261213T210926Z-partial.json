@@ -1,0 +1,143 @@
+{
+  "as_of": "2026-12-14T06:09:26+09:00",
+  "document_ids": [
+    "nyfed-20261214-20270114-treasury-planned-operations"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "scope": "入口を再取得。NY連銀月間予定の既存記録を参照。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "scope": "入口を再取得。NY連銀月間予定の既存記録を参照。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "scope": "入口を再取得。NY連銀月間予定の既存記録を参照。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "scope": "入口を再取得。NY連銀月間予定の既存記録を参照。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "scope": "入口を再取得。NY連銀月間予定の既存記録を参照。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "scope": "入口を再取得。NY連銀月間予定の既存記録を参照。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "scope": "入口を再取得。NY連銀月間予定の既存記録を参照。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "scope": "入口を再取得。NY連銀月間予定の既存記録を参照。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "scope": "入口を再取得。NY連銀月間予定の既存記録を参照。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "scope": "入口を再取得。NY連銀月間予定の既存記録を参照。"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "period": "情報源別最新保存時刻を特定できず。暫定12月11日06:09〜14日06:09 JST",
+      "missing": "個別本文・表・PDFと内容ハッシュの網羅的照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "情報源別最新保存時刻を特定できず。暫定12月11日06:09〜14日06:09 JST",
+      "missing": "個別本文・表・PDFと内容ハッシュの網羅的照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "情報源別最新保存時刻を特定できず。暫定12月11日06:09〜14日06:09 JST",
+      "missing": "個別本文・表・PDFと内容ハッシュの網羅的照合未完",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "period": "情報源別最新保存時刻を特定できず。暫定12月11日06:09〜14日06:09 JST",
+      "missing": "個別本文・表・PDFと内容ハッシュの網羅的照合未完",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "情報源別最新保存時刻を特定できず。暫定12月11日06:09〜14日06:09 JST",
+      "missing": "個別本文・表・PDFと内容ハッシュの網羅的照合未完",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "period": "情報源別最新保存時刻を特定できず。暫定12月11日06:09〜14日06:09 JST",
+      "missing": "個別本文・表・PDFと内容ハッシュの網羅的照合未完",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "period": "情報源別最新保存時刻を特定できず。暫定12月11日06:09〜14日06:09 JST",
+      "missing": "個別本文・表・PDFと内容ハッシュの網羅的照合未完",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "情報源別最新保存時刻を特定できず。暫定12月11日06:09〜14日06:09 JST",
+      "missing": "個別本文・表・PDFと内容ハッシュの網羅的照合未完",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "period": "情報源別最新保存時刻を特定できず。暫定12月11日06:09〜14日06:09 JST",
+      "missing": "個別本文・表・PDFと内容ハッシュの網羅的照合未完",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "period": "情報源別最新保存時刻を特定できず。暫定12月11日06:09〜14日06:09 JST",
+      "missing": "個別本文・表・PDFと内容ハッシュの網羅的照合未完",
+      "retry": true
+    }
+  ],
+  "facts": [
+    "既存記録のNY連銀買入れ予定は12月14日〜1月14日、再投資約124億ドル、準備管理約100億ドル。予定と実績は区別する。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "買入れの実行は民間の国債保有構成と準備預金に作用し得るが、発行・償還・資金需要も考慮する。"
+  ],
+  "historical_comparisons": [
+    "2020年FRBの資産購入には市場機能と流動性の共通点があるが政策条件は異なる。開始時の物価・実質金利・エネルギー構造の比較は未了。"
+  ],
+  "scenarios": {
+    "days": "金と通貨の方向は資料不足で保留",
+    "weeks": "実際の買入れと債券発行を確認",
+    "months": "インフレと資金需給、相手通貨の金利を確認"
+  },
+  "invalidations": [
+    "予定修正・未実施や国債需給・実質金利が前提に反する場合、仮説を見直す"
+  ],
+  "review_after": null,
+  "review_status": "期限到来の過去分析を網羅的に評価できず再試行",
+  "dedup": "既存NY連銀文書と一致。他の既存メール経路を含む全本文・日時・ハッシュ照合は未了",
+  "db_sync": "未確認",
+  "pc_notification": "未確認"
+}
