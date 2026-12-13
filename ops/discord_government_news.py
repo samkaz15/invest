@@ -111,8 +111,12 @@ def send(dest, data):
 def records():
     for region in ("us","jp"):
         for path in sorted((ROOT / "data/knowledge" / region).glob("*.json")):
-            doc = json.loads(path.read_text(encoding="utf-8"))
-            dest = route(doc, region)
+            try:
+                doc = json.loads(path.read_text(encoding="utf-8"))
+                dest = route(doc, region)
+            except Exception as exc:
+                print("Unreadable knowledge record:", path.name, type(exc).__name__)
+                raise
             if not dest or doc.get("notification_eligible") is not True:
                 continue
             yield doc, dest
@@ -123,12 +127,17 @@ def main(check=False):
     docs = list(records())
     if check:
         counts = dict.fromkeys(CHANNELS, 0)
+        invalid = 0
         for doc, dest in docs:
-            keys(doc, dest)
-            payload(doc, dest)
-            counts[dest] += 1
-        print("Validated eligible records by destination:", counts)
-        if not all(counts.values()):
+            try:
+                keys(doc, dest)
+                payload(doc, dest)
+                counts[dest] += 1
+            except Exception as exc:
+                print("Invalid eligible record:", dest, str(doc.get("id") or "missing-id")[:100], type(exc).__name__, "facts_type:", type(doc.get("facts_ja")).__name__)
+                invalid += 1
+        print("Validated eligible records by destination:", counts, "invalid:", invalid)
+        if invalid or not all(counts.values()):
             raise SystemExit(1)
         return
     for dest in CHANNELS:
