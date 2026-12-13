@@ -1,0 +1,34 @@
+{
+  "id": "treasury-20261208-sb0706-official-excerpt",
+  "source_url": "https://home.treasury.gov/news/press-releases/sb0706/",
+  "title_en": "Operation Economic Outcast Targets Major Oil Network",
+  "title_ja": "米財務省、イラン石油輸送網に制裁",
+  "published_at": null,
+  "published_date": "2026-12-08（米国日付、公表時刻不明）",
+  "received_at": "2026-12-13T09:09:26+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "sanctions",
+    "oil"
+  ],
+  "original_text": "In addition, Treasury today is identifying two vessels as blocked property for transporting Iranian petrochemicals or petroleum, demonstrating our resolve to disrupt any Iranian hydrocarbon sales wherever they occur.",
+  "translation_ja": "さらに財務省は本日、イラン産の石油化学製品または石油を輸送した船舶２隻を凍結対象財産として特定し、イランの炭化水素の販売をどこであっても阻止する決意を示した。",
+  "facts_ja": [
+    "財務省は2026年12月8日、石油輸送ネットワークへの制裁と、船舶2隻の凍結対象財産としての特定を発表した。",
+    "封鎖や輸送量に関する記載は米政府の主張であり独立検証していない。"
+  ],
+  "inference_ja": [
+    "輸送・決済の制約が実供給を減らし代替供給が不足する場合、原油価格や物価への上昇圧力となり得る。影響規模は未確認。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "本文の残りの原文・日本語訳は本レコードに未収録。対象者・船舶の図、リンク先OFAC詳細及び添付資料は未取得。",
+    "既存メール全文との正規化ハッシュ比較未実施。メール記事との関連は同一見出し、日付、冒頭の内容から確認。"
+  ],
+  "related_document_ids": [
+    "treasury-mail-20261208-economic-outcast-major-oil-network"
+  ],
+  "notification_eligible": false,
+  "supersedes": null
+}
