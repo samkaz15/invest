@@ -1,0 +1,58 @@
+{
+  "as_of": "2026-12-13T19:09:26+09:00",
+  "status": "partial",
+  "document_ids": [
+    "fed-fomc-20261209-statement"
+  ],
+  "sources_checked": [
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published_at": "2026-12-09T14:00:00-05:00",
+      "retrieved_at": "2026-12-13T19:09:26+09:00",
+      "coverage": "個別声明本文確認。最新保存済公表時刻以降の全期間・他資料は未確認。",
+      "dedup": "既存の同URLの日本語訳と主要内容一致。全文ハッシュ照合未実施。"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "FOMCは12月9日14時EST（日本時間10日4時）声明で目標レンジを0.25ポイント引き上げ4〜4.25%に決定。12対0で声明承認。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：利上げは資金調達条件を通じ需要や物価に影響し得るが、市場反応は事前織り込みや実質金利等次第。"
+  ],
+  "historical_comparisons": "履歴と当初条件の資料未確認で比較保留。",
+  "scenarios": {
+    "days": "市場の事前織り込みと反応を確認。",
+    "weeks": "物価・雇用・実質金利を確認。",
+    "months": "金融環境が需要と物価に及ぼす影響を検討。",
+    "pairs": "米国・相手国双方の比較材料不足につき通貨ペアと金の方向判断保留。"
+  },
+  "invalidations": [
+    "市場金利や景気の動きが仮説と逆の場合",
+    "決定事項に訂正があった場合"
+  ],
+  "review_after": null,
+  "missing_parts": [
+    "9情報源の個別資料と確認期間",
+    "声明のPDFと実施要領・見通しの全体確認",
+    "既存メール経路と原文ハッシュ照合",
+    "史料付き歴史比較と期限到来レビュー",
+    "DB同期・朝まとめ取込・PC通知"
+  ],
+  "retry": [
+    "上記の未取得資料と同期状態を再確認"
+  ],
+  "note": "過去の発表は新着扱いしない。取得失敗は新着なしではない。"
+}
