@@ -1,0 +1,57 @@
+{
+  "as_of": "2026-12-13T22:09:28+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions/20261209",
+      "published_date": "2026-12-09",
+      "published_at": null,
+      "retrieved_at": "2026-12-13T22:09:28+09:00",
+      "coverage": "12月9日付の個別制裁告知の分類を確認。リンク先図表は未確認。過去日付のため新着ではない。保存済み最新公表時刻からの全差分期間は未確定。",
+      "privacy": "掲載個人情報は保存しない。"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "OFACは12月9日付でテロ・麻薬対策の指定を公表。原油・国債・金市場に対する直接の影響は確認できていない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：制裁は対象取引に影響し得るが、この資料だけで金融市場全体の方向は判断できない。"
+  ],
+  "historical_comparisons": "史料と比較可能な当初条件の不足により保留。",
+  "scenarios": {
+    "days": "追加一次資料を確認。",
+    "weeks": "対象取引の実際の変化を確認。",
+    "months": "経済波及のデータがあれば検討。",
+    "pairs": "両通貨側の資料不足によりUSDJPY等および金の方向は判断保留。"
+  },
+  "invalidations": [
+    "追加資料が対象取引の範囲や実際の影響を変更する場合"
+  ],
+  "review_after": null,
+  "missing_parts": [
+    "告知の図表・関連資料",
+    "個人情報を除いた対象文書の保存可能性と既存データ・ハッシュ照合",
+    "残り9情報源の個別資料と確認期間",
+    "史料比較と期限到来レビュー",
+    "DB同期、朝のまとめへの取込、PC通知"
+  ],
+  "retry": [
+    "図表と関連一次資料を取得",
+    "重複・個人情報を確認",
+    "他情報源・過去レビューと同期状態を確認"
+  ]
+}
