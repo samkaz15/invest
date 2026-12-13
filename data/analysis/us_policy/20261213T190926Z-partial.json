@@ -1,0 +1,146 @@
+{
+  "as_of": "2026-12-14T04:09:26+09:00",
+  "document_ids": [
+    "nyfed-20261214-20270114-treasury-planned-operations"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "scope": "入口確認。NY連銀の月間国債予定表を個別確認。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "scope": "入口確認。NY連銀の月間国債予定表を個別確認。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "scope": "入口確認。NY連銀の月間国債予定表を個別確認。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "scope": "入口確認。NY連銀の月間国債予定表を個別確認。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "scope": "入口確認。NY連銀の月間国債予定表を個別確認。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "scope": "入口確認。NY連銀の月間国債予定表を個別確認。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "scope": "入口確認。NY連銀の月間国債予定表を個別確認。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "scope": "入口確認。NY連銀の月間国債予定表を個別確認。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "scope": "入口確認。NY連銀の月間国債予定表を個別確認。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "scope": "入口確認。NY連銀の月間国債予定表を個別確認。"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "period": "正確な前回保存起点は未確定。暫定2026-12-11T04:09:26+09:00〜2026-12-14T04:09:26+09:00",
+      "missing": "個別発表・表・PDFの全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "正確な前回保存起点は未確定。暫定2026-12-11T04:09:26+09:00〜2026-12-14T04:09:26+09:00",
+      "missing": "個別発表・表・PDFの全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "正確な前回保存起点は未確定。暫定2026-12-11T04:09:26+09:00〜2026-12-14T04:09:26+09:00",
+      "missing": "個別発表・表・PDFの全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "period": "正確な前回保存起点は未確定。暫定2026-12-11T04:09:26+09:00〜2026-12-14T04:09:26+09:00",
+      "missing": "個別発表・表・PDFの全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "正確な前回保存起点は未確定。暫定2026-12-11T04:09:26+09:00〜2026-12-14T04:09:26+09:00",
+      "missing": "個別発表・表・PDFの全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "period": "正確な前回保存起点は未確定。暫定2026-12-11T04:09:26+09:00〜2026-12-14T04:09:26+09:00",
+      "missing": "個別発表・表・PDFの全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "period": "正確な前回保存起点は未確定。暫定2026-12-11T04:09:26+09:00〜2026-12-14T04:09:26+09:00",
+      "missing": "個別発表・表・PDFの全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "正確な前回保存起点は未確定。暫定2026-12-11T04:09:26+09:00〜2026-12-14T04:09:26+09:00",
+      "missing": "個別発表・表・PDFの全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "period": "正確な前回保存起点は未確定。暫定2026-12-11T04:09:26+09:00〜2026-12-14T04:09:26+09:00",
+      "missing": "個別発表・表・PDFの全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "period": "正確な前回保存起点は未確定。暫定2026-12-11T04:09:26+09:00〜2026-12-14T04:09:26+09:00",
+      "missing": "個別発表・表・PDFの全件照合未完",
+      "retry": true
+    }
+  ],
+  "facts": [
+    {
+      "text": "NY連銀は2026年12月14日〜2027年1月14日について、再投資目的約124億ドルと準備管理目的約100億ドルの米国債買入れを予定。前期間の予定は約140億ドルと準備管理ゼロ。実績ではない。",
+      "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "国債の買入れが実施されれば保有構成・準備預金に作用し得るが、財務省発行・償還、資金需要、既存の織り込みが不明で金利の方向は決められない。"
+  ],
+  "historical_comparisons": [
+    "2020年FRBの国債・MBS保有増方針は流動性・市場機能の観点に共通点があるが、政策目的・金額・市場環境が異なり、当初のインフレ・実質金利・エネルギー構造の照合は未了。"
+  ],
+  "scenarios": {
+    "days": "実績や日米双方の金利を確認するまで方向保留",
+    "weeks": "予定と実際の買入れを照合",
+    "months": "インフレ・資金需給・相手通貨側の政策を確認"
+  },
+  "invalidations": [
+    "予定が修正・未実施、発行・償還や準備預金変化が仮説と異なる場合は再評価"
+  ],
+  "review_after": null,
+  "review_status": "期限到来済みの過去分析の全件照合と事後レビュー未完",
+  "dedup": "同一URLと対象期間の既存記録あり。予定表の残り、脚注と全文ハッシュ照合未完。",
+  "database_sync": "未確認",
+  "pc_notification": "未確認"
+}
