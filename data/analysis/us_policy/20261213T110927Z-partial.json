@@ -1,0 +1,64 @@
+{
+  "as_of": "2026-12-13T20:09:27+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_rates",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026",
+      "retrieved_at": "2026-12-13T20:09:27+09:00",
+      "coverage": "12月11日の表示日付とCMT算出説明は読めたが、動的な数値表は読み取れなかった。公表時刻・保存済み最新時刻からの差分期間不明。",
+      "status": "partial"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "retrieved_at": "2026-12-13T20:09:27+09:00",
+      "coverage": "一覧ページの動的結果表を取得できず、個別発表未確認。",
+      "status": "partial"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "財務省はCMTを二次市場の参考買値から補間したパー利回りと説明している。実取引価格そのものではない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：名目・実質金利の変化は資金調達と金保有の機会費用に関係し得るが、今回の数値は未取得。"
+  ],
+  "historical_comparisons": "当初条件の資料不足により保留。",
+  "scenarios": {
+    "days": "実際のCMTデータ取得まで判断保留。",
+    "weeks": "名目・実質金利と財務省・FRB取引を照合。",
+    "months": "金利と物価・景気の推移を確認。",
+    "pairs": "相手国側を含む資料不足によりUSDJPY等および金の方向を判断保留。"
+  },
+  "invalidations": [
+    "金利・市場観測が仮説と一致しない場合",
+    "公表値の改定"
+  ],
+  "review_after": null,
+  "missing_parts": [
+    "財務省名目・実質金利表の値",
+    "財務省買戻しの個別結果",
+    "残る9情報源の個別一次資料および各確認期間",
+    "史料付き比較と期限到来レビュー",
+    "原文ハッシュと既存記録の照合",
+    "PostgreSQL同期・朝まとめ・PC通知"
+  ],
+  "retry": [
+    "財務省データフィードまたは個別買戻し資料を再取得",
+    "残る情報源と重複照合",
+    "履歴と同期状態を確認"
+  ]
+}
