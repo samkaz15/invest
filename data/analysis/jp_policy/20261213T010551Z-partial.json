@@ -1,0 +1,29 @@
+{
+  "run_at_jst": "2026-12-13T10:05:51+09:00",
+  "status": "partial",
+  "source_checks": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "日次オペ・国債補完供給のXLSXを開こうとしたが取得不可。データは未読。",
+      "retry_urls": [
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261211.xlsx",
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+      ]
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261208.htm",
+      "result": "12月8日公表、第467回流動性供給入札の予定。12月15日入札、予定額5000億円程度。既存記録との個別照合未完了、今回の新着と断定せず。発行予定で入札結果ではない。"
+    }
+  ],
+  "missing_parts": [
+    "日銀XLSX2件の全表",
+    "日銀講演・会見・会合資料の差分",
+    "財務省発行・入札・買戻し全件の差分",
+    "12月8日予定の既存記録との個別照合",
+    "各資料の再配布条件の詳細"
+  ],
+  "notification_new_records": 0,
+  "note": "未確認を新着なしと扱わない。原文の全文複製なし。Mac通知は実機未確認。",
+  "retry": "失敗URLと未確認資料の再取得、重複照合",
+  "inference": "将来の供給計画が実現し需要が一定なら国債需給に影響しうるが、実際の落札や他の需給要因は未確認で金利・金・ドル円の方向は保留。"
+}
