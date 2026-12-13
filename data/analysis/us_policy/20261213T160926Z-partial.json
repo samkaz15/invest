@@ -1,0 +1,112 @@
+{
+  "as_of": "2026-12-14T01:09:26+09:00",
+  "document_ids": [],
+  "status": "partial",
+  "sources_checked": [
+    {
+      "id": "nyfed_srp_supplement",
+      "url": "https://www.newyorkfed.org/markets/standing-repo-counterparties",
+      "publication_date": "2026-12-11",
+      "publication_time": "不明",
+      "retrieved_at": "2026-12-14T01:09:26+09:00",
+      "scope": "公式ページの対象先追加欄と資格説明、更新後一覧を確認"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "period": "直近記録の各情報源別最新公表時刻を特定できず。暫定確認対象12月11日01:09〜14日01:09 JST",
+      "status": "本文・表・PDFの網羅性未確認",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "直近記録の各情報源別最新公表時刻を特定できず。暫定確認対象12月11日01:09〜14日01:09 JST",
+      "status": "本文・表・PDFの網羅性未確認",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "直近記録の各情報源別最新公表時刻を特定できず。暫定確認対象12月11日01:09〜14日01:09 JST",
+      "status": "本文・表・PDFの網羅性未確認",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "period": "直近記録の各情報源別最新公表時刻を特定できず。暫定確認対象12月11日01:09〜14日01:09 JST",
+      "status": "本文・表・PDFの網羅性未確認",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "直近記録の各情報源別最新公表時刻を特定できず。暫定確認対象12月11日01:09〜14日01:09 JST",
+      "status": "本文・表・PDFの網羅性未確認",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "period": "直近記録の各情報源別最新公表時刻を特定できず。暫定確認対象12月11日01:09〜14日01:09 JST",
+      "status": "本文・表・PDFの網羅性未確認",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "period": "直近記録の各情報源別最新公表時刻を特定できず。暫定確認対象12月11日01:09〜14日01:09 JST",
+      "status": "本文・表・PDFの網羅性未確認",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "直近記録の各情報源別最新公表時刻を特定できず。暫定確認対象12月11日01:09〜14日01:09 JST",
+      "status": "本文・表・PDFの網羅性未確認",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "period": "直近記録の各情報源別最新公表時刻を特定できず。暫定確認対象12月11日01:09〜14日01:09 JST",
+      "status": "本文・表・PDFの網羅性未確認",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "period": "直近記録の各情報源別最新公表時刻を特定できず。暫定確認対象12月11日01:09〜14日01:09 JST",
+      "status": "本文・表・PDFの網羅性未確認",
+      "retry": true
+    }
+  ],
+  "facts": [
+    {
+      "text": "NY連銀はDNB Bank ASAニューヨーク支店を常設レポ取引先一覧に12月11日付で追加。参加資格の掲載であり実際の取引や国債購入を示さない。",
+      "url": "https://www.newyorkfed.org/markets/standing-repo-counterparties"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 参加可能先拡大は対象機関の流動性アクセスに関わり得るが、利用額や相場影響は未確認。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "unavailable",
+      "reason": "史料と当初条件の照合未完了"
+    }
+  ],
+  "scenarios": {
+    "days": "両通貨側・実質金利の不足につき方向保留",
+    "weeks": "利用額と短期金融市場の逼迫を確認",
+    "months": "実際の流動性と政策条件を継続確認"
+  },
+  "invalidations": [
+    "レポ実績・資金需給が想定と異なれば仮説を見直す"
+  ],
+  "review_after": null,
+  "review_status": "過去分の期限・データ未確認",
+  "dedup": "既存メール経路・知識全件照合未完了。知識JSON未保存",
+  "db_sync": "未確認",
+  "pc_notification": "未確認",
+  "retry": [
+    "指定10情報源の各本文、表、PDFと既存記録の照合",
+    "NY連銀資料のADR-016/017準拠の保存と翻訳",
+    "史料と期限到来レビュー",
+    "DB同期と朝のまとめへの提供確認"
+  ]
+}
