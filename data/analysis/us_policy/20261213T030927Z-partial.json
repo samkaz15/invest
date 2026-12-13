@@ -1,0 +1,53 @@
+{
+  "as_of": "2026-12-13T12:09:27+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "source": "TreasuryDirect入札",
+      "period": "2026-12-08〜2026-12-11を検索",
+      "status": "個別入札結果PDFは確認できず。検索に出たJune 11 2026入札のPDFは12月10日償還であり、12月の入札結果ではない。",
+      "retry": true
+    },
+    {
+      "source": "財務省Fiscal Data",
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query",
+      "period": "2026-12-08〜2026-12-11",
+      "status": "APIアクセス不可。データ・表未取得。",
+      "retry": true
+    },
+    {
+      "source": "財務省暫定入札予定",
+      "url": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+      "period": "2026年12月予定の検索抜粋",
+      "status": "PDF本文・全ページ未確認。予定は実施結果でない。",
+      "retry": true
+    }
+  ],
+  "missing_sources": [
+    "TreasuryDirect買戻し",
+    "FRB",
+    "NY連銀",
+    "ホワイトハウス",
+    "OFAC",
+    "EIA",
+    "FEC",
+    "CFIUS",
+    "財務省報道の差分"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": "実際の発行額・償還・買入れ及び投資家需要が不足し資金需給や金利への方向は保留。",
+  "historical_comparisons": "ケース比較未実施。史料3件は初期要約で予測精度は未検証。",
+  "scenarios": "日・週・月と各通貨ペアは両通貨の一次資料不足で判断保留。",
+  "invalidations": [
+    "実際の入札規模・参加需要・決済後資金が仮定と異なる場合"
+  ],
+  "review_after": null,
+  "missing_parts": [
+    "入札結果の個別本文・表・PDF",
+    "全ソースの差分・既存記録との照合",
+    "歴史比較と期限到来レビュー",
+    "DB同期、朝のまとめ、PC通知の確認"
+  ],
+  "retry": "API、個別入札結果と未確認情報源を再取得。取得失敗を新着なしとしない。"
+}
