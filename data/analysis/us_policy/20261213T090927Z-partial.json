@@ -1,0 +1,59 @@
+{
+  "as_of": "2026-12-13T18:09:27+09:00",
+  "status": "partial",
+  "document_ids": [
+    "eia-wpsr-summary-week-ending-20261204"
+  ],
+  "sources_checked": [
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_a_EPC0_SAX_mbbl_w.htm",
+      "published_date": "2026-12-09",
+      "published_at": null,
+      "retrieved_at": "2026-12-13T18:09:27+09:00",
+      "coverage": "12月4日週と11月27日週の商業原油在庫表を確認。既存最新記録からの全差分期間は未確認。"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "EIA公表表で米国商業原油在庫は12月4日週4億2455万5000バレル、11月27日週4億2219万4000バレル。差236万1000バレル。既存週報の丸めた240万バレル増と整合する。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：在庫増は対象週の供給と需要の差を示すが、単独では原油価格や期待インフレ、実質金利、金・為替の方向を決めない。"
+  ],
+  "historical_comparisons": "当初条件の確認不足で保留。履歴3件は初期要約で予測検証済みではない。",
+  "scenarios": {
+    "days": "価格と市場予想の確認まで保留。",
+    "weeks": "輸入・生産・需要を継続照合。",
+    "months": "供給制約が続く場合は物価と金利への波及を検討。",
+    "pairs": "相手国側や実質金利資料不足につき通貨ペアと金の方向判断保留。"
+  },
+  "invalidations": [
+    "修正された在庫統計",
+    "供給・需要や市場織り込みが仮説に反する場合"
+  ],
+  "review_after": null,
+  "missing_parts": [
+    "詳細表の全項目・定義リンク・PDF全ページ",
+    "残る9情報源の個別資料と確認期間",
+    "履歴ケースの詳細・期限到来レビュー",
+    "対象データの全既存記録とハッシュによる重複照合",
+    "DB・朝まとめ・PC通知の状態"
+  ],
+  "retry": [
+    "未取得のEIA資料と残りの情報源を確認",
+    "重複照合と期限到来レビュー",
+    "同期状態の確認"
+  ]
+}
