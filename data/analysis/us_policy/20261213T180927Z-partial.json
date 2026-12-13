@@ -1,0 +1,159 @@
+{
+  "as_of": "2026-12-14T03:09:27+09:00",
+  "document_ids": [
+    "whitehouse-20261211-douglas-port-permit-excerpt"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2026-12-14T03:09:27+09:00",
+      "scope": "入口確認。個別文書はホワイトハウスの許可を確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2026-12-14T03:09:27+09:00",
+      "scope": "入口確認。個別文書はホワイトハウスの許可を確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2026-12-14T03:09:27+09:00",
+      "scope": "入口確認。個別文書はホワイトハウスの許可を確認"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2026-12-14T03:09:27+09:00",
+      "scope": "入口確認。個別文書はホワイトハウスの許可を確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2026-12-14T03:09:27+09:00",
+      "scope": "入口確認。個別文書はホワイトハウスの許可を確認"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2026-12-14T03:09:27+09:00",
+      "scope": "入口確認。個別文書はホワイトハウスの許可を確認"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2026-12-14T03:09:27+09:00",
+      "scope": "入口確認。個別文書はホワイトハウスの許可を確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2026-12-14T03:09:27+09:00",
+      "scope": "入口確認。個別文書はホワイトハウスの許可を確認"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2026-12-14T03:09:27+09:00",
+      "scope": "入口確認。個別文書はホワイトハウスの許可を確認"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2026-12-14T03:09:27+09:00",
+      "scope": "入口確認。個別文書はホワイトハウスの許可を確認"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "period": "最新保存済み公表時刻の正確な起点未特定。暫定2026-12-11T03:09:27+09:00〜2026-12-14T03:09:27+09:00",
+      "missing": "個別本文・表・PDFの全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "最新保存済み公表時刻の正確な起点未特定。暫定2026-12-11T03:09:27+09:00〜2026-12-14T03:09:27+09:00",
+      "missing": "個別本文・表・PDFの全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "最新保存済み公表時刻の正確な起点未特定。暫定2026-12-11T03:09:27+09:00〜2026-12-14T03:09:27+09:00",
+      "missing": "個別本文・表・PDFの全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "period": "最新保存済み公表時刻の正確な起点未特定。暫定2026-12-11T03:09:27+09:00〜2026-12-14T03:09:27+09:00",
+      "missing": "個別本文・表・PDFの全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "最新保存済み公表時刻の正確な起点未特定。暫定2026-12-11T03:09:27+09:00〜2026-12-14T03:09:27+09:00",
+      "missing": "個別本文・表・PDFの全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "period": "最新保存済み公表時刻の正確な起点未特定。暫定2026-12-11T03:09:27+09:00〜2026-12-14T03:09:27+09:00",
+      "missing": "個別本文・表・PDFの全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "period": "最新保存済み公表時刻の正確な起点未特定。暫定2026-12-11T03:09:27+09:00〜2026-12-14T03:09:27+09:00",
+      "missing": "個別本文・表・PDFの全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "最新保存済み公表時刻の正確な起点未特定。暫定2026-12-11T03:09:27+09:00〜2026-12-14T03:09:27+09:00",
+      "missing": "個別本文・表・PDFの全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "period": "最新保存済み公表時刻の正確な起点未特定。暫定2026-12-11T03:09:27+09:00〜2026-12-14T03:09:27+09:00",
+      "missing": "個別本文・表・PDFの全件照合未完",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "period": "最新保存済み公表時刻の正確な起点未特定。暫定2026-12-11T03:09:27+09:00〜2026-12-14T03:09:27+09:00",
+      "missing": "個別本文・表・PDFの全件照合未完",
+      "retry": true
+    }
+  ],
+  "facts": [
+    {
+      "text": "ホワイトハウスは12月11日付で米墨ダグラス商用陸上入国港の建設・維持・運営を条件付き許可。第8条は着工前に米墨間外交文書交換の完了通知を要求、第12条は5年以内未着工なら許可が失効すると定める。",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "輸送施設完成と処理能力増加が確認されれば輸送コストや供給能力に影響し得るが、着工・完成・量的影響は未確認。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "partial",
+      "text": "2020年FRB流動性供給の初期事例と今回の国境施設の行政許可は政策手段も即時性も異なる。現状の初期インフレ・実質金利・エネルギー構造の照合は未完。1973年と2007年事例は事後史料であり、当時の利用可能情報と区別。"
+    }
+  ],
+  "scenarios": {
+    "days": "政策金利・実質金利・日米双方の資料が不十分で方向保留",
+    "weeks": "外交文書交換と着工実績を確認",
+    "months": "完成時期と物流能力を確認"
+  },
+  "invalidations": [
+    "外交文書未完了、着工未確認、輸送能力改善がない場合は波及仮説を再評価"
+  ],
+  "review_after": null,
+  "review_status": "過去分析の期限到来分未評価",
+  "dedup": "同じURL・日付の既存抜粋を確認。1〜13条の全訳補完は未保存、全文ハッシュ照合未完",
+  "database_sync": "未確認",
+  "pc_notification": "未確認"
+}
