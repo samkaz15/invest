@@ -1,0 +1,57 @@
+{
+  "as_of": "2026-12-13T23:09:28+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "retrieved_at": "2026-12-13T23:09:28+09:00",
+      "coverage": "トップページと掲載された年次報告の財務省発表を確認。発表は2026年8月7日付で最新72時間の発表ではない。全差分・最新保存時刻からの確認期間は未確定。",
+      "individual_url": "https://home.treasury.gov/news/press-releases/sb0599",
+      "published_at": null,
+      "published_date": "2026-08-07"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results"
+  ],
+  "facts": [
+    "財務省の8月7日発表は2025年のCFIUS年次報告において対象取引に関する届出・申告の合計347件と記載。2025年対象の統計で、現在の新規投資額を示さない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：対米投資審査の条件は投資の時期や資本配分に影響し得るが、この件数のみから投資額・為替への影響を推定できない。"
+  ],
+  "historical_comparisons": "当時の条件とケース未確認のため保留。",
+  "scenarios": {
+    "days": "新規の公式発表を確認。",
+    "weeks": "審査政策と実際の対米投資資料を照合。",
+    "months": "資本フローと経済への影響を評価。",
+    "pairs": "通貨双方の資料不足につきUSDJPY等と金の方向判断を保留。"
+  },
+  "invalidations": [
+    "後続発表・改定で件数や解釈が変化した場合"
+  ],
+  "review_after": null,
+  "missing_parts": [
+    "年次報告PDFの全ページと表・脚注",
+    "CFIUS全差分、残る9情報源と各確認期間",
+    "既存URL・原文ハッシュ照合",
+    "歴史比較と期限到来レビュー",
+    "DB同期、朝まとめへの取込、PC通知"
+  ],
+  "retry": [
+    "CFIUS年次報告PDFを取得し既存記録と照合",
+    "残りの指定情報源とレビューを確認",
+    "同期と朝まとめの状態を確認"
+  ]
+}
