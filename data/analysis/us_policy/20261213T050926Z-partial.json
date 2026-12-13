@@ -1,0 +1,50 @@
+{
+  "as_of": "2026-12-13T14:09:26+09:00",
+  "document_ids": [
+    "ustr-20261211-mexico-section301-determination-excerpt"
+  ],
+  "sources_checked": [
+    {
+      "source": "USTR（優先する通商政策の追加資料）",
+      "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/Structural%20Excess%20Capacity%20and%20Production%20301%20Mexico%20FRN%20%28121126%29.pdf",
+      "period": "2026-12-11判断通知",
+      "status": "全16ページの抽出テキスト閲覧。視覚確認未実施。原文と訳は要旨のみ保存。",
+      "retry": true
+    }
+  ],
+  "missing_sources": [
+    "財務省報道",
+    "TreasuryDirect入札・買戻し",
+    "FRB",
+    "NY連銀",
+    "ホワイトハウス",
+    "OFAC",
+    "EIA",
+    "FEC",
+    "CFIUS"
+  ],
+  "facts": [
+    "USTRはメキシコの製造業の構造的過剰生産に関する政策が米国通商を阻害すると認定。措置の有無は後続手続で判断。"
+  ],
+  "reported": [
+    "メキシコ政府は米墨の供給網統合と市場原理を主張し、USTRはこれを退けた。双方の主張は独立検証未了。"
+  ],
+  "causal_channels": "追加措置が実施され価格転嫁・供給網再編が生じればコスト・物価・景気に影響し、その結果として政策や資金需給に波及し得る。追加措置自体は未決。",
+  "historical_comparisons": "史料ケースと初期物価・金利・流動性・エネルギー構造の比較未実施。3件は初期要約、精度未検証。",
+  "scenarios": "日・週・月のUSD/MXN・USD/JPYは相手国資料と実際の措置、織り込みが不足し保留。",
+  "invalidations": [
+    "追加措置が採られない",
+    "適用範囲が限定的",
+    "企業の代替調達が価格への影響を相殺"
+  ],
+  "review_after": null,
+  "missing_parts": [
+    "PDF16ページの視覚確認、2〜16ページの原文・訳",
+    "関連する詳細報告の本文と表",
+    "10指定情報源の差分",
+    "既存メール全件の重複照合",
+    "過去review_afterの確認",
+    "DB・朝のまとめ・PC通知結果"
+  ],
+  "retry": "PDF未翻訳と未確認情報源を再取得。"
+}
