@@ -1,0 +1,146 @@
+{
+  "as_of": "2026-12-14T07:09:26+09:00",
+  "document_ids": [
+    "nyfed-20261214-20270114-treasury-planned-operations"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "scope": "入口確認。NY連銀の月間予定表も確認。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "scope": "入口確認。NY連銀の月間予定表も確認。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "scope": "入口確認。NY連銀の月間予定表も確認。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "scope": "入口確認。NY連銀の月間予定表も確認。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "scope": "入口確認。NY連銀の月間予定表も確認。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "scope": "入口確認。NY連銀の月間予定表も確認。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "scope": "入口確認。NY連銀の月間予定表も確認。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "scope": "入口確認。NY連銀の月間予定表も確認。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "scope": "入口確認。NY連銀の月間予定表も確認。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "scope": "入口確認。NY連銀の月間予定表も確認。"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "period": "各情報源の最新保存時刻からの正確な24時間重複起点未特定。暫定12月11日07:09〜14日07:09 JST",
+      "missing": "個別本文・表・PDFの網羅と重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "各情報源の最新保存時刻からの正確な24時間重複起点未特定。暫定12月11日07:09〜14日07:09 JST",
+      "missing": "個別本文・表・PDFの網羅と重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "各情報源の最新保存時刻からの正確な24時間重複起点未特定。暫定12月11日07:09〜14日07:09 JST",
+      "missing": "個別本文・表・PDFの網羅と重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "period": "各情報源の最新保存時刻からの正確な24時間重複起点未特定。暫定12月11日07:09〜14日07:09 JST",
+      "missing": "個別本文・表・PDFの網羅と重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "各情報源の最新保存時刻からの正確な24時間重複起点未特定。暫定12月11日07:09〜14日07:09 JST",
+      "missing": "個別本文・表・PDFの網羅と重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "period": "各情報源の最新保存時刻からの正確な24時間重複起点未特定。暫定12月11日07:09〜14日07:09 JST",
+      "missing": "個別本文・表・PDFの網羅と重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "period": "各情報源の最新保存時刻からの正確な24時間重複起点未特定。暫定12月11日07:09〜14日07:09 JST",
+      "missing": "個別本文・表・PDFの網羅と重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "各情報源の最新保存時刻からの正確な24時間重複起点未特定。暫定12月11日07:09〜14日07:09 JST",
+      "missing": "個別本文・表・PDFの網羅と重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "period": "各情報源の最新保存時刻からの正確な24時間重複起点未特定。暫定12月11日07:09〜14日07:09 JST",
+      "missing": "個別本文・表・PDFの網羅と重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "period": "各情報源の最新保存時刻からの正確な24時間重複起点未特定。暫定12月11日07:09〜14日07:09 JST",
+      "missing": "個別本文・表・PDFの網羅と重複照合未完",
+      "retry": true
+    }
+  ],
+  "facts": [
+    {
+      "text": "NY連銀の12月14日〜1月14日予定は再投資約124億ドルと準備管理目的約100億ドル。実約定ではない。",
+      "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "実行された場合、保有構成や準備預金に影響し得るが発行・償還、資金需要も必要。"
+  ],
+  "historical_comparisons": [
+    "2020年FRB資産購入と市場機能・流動性の観点で参照できるが規模や初期条件は異なる。インフレ・実質金利・エネルギー構造の詳細比較は未完。"
+  ],
+  "scenarios": {
+    "days": "通貨双方と実質金利の資料不足で金・為替方向保留",
+    "weeks": "買入れ実績、発行と準備預金を確認",
+    "months": "物価・政策・原油需給の推移を確認"
+  },
+  "invalidations": [
+    "予定修正・未実施、供給や資金需要が前提に反する場合は仮説を見直す"
+  ],
+  "review_after": null,
+  "review_status": "期限到来分の網羅と時系列評価未完",
+  "dedup": "NY連銀予定は既存URL・期間の記録あり。全本文・日時・ハッシュの照合は未完",
+  "database_sync": "未確認",
+  "pc_notification": "未確認"
+}
