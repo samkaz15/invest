@@ -1,0 +1,59 @@
+{
+  "as_of": "2026-12-13T10:09:26+09:00",
+  "document_ids": [
+    "treasury-fsoc-20261210-meeting-readout-excerpt-time-correction",
+    "treasury-fsoc-final-guidance-20261210-mail"
+  ],
+  "sources_checked": [
+    {
+      "source": "財務省FSOC",
+      "url": "https://home.treasury.gov/system/files/261/FSOC_20261210_Readout.pdf",
+      "period": "2026-12-10会合の個別PDF",
+      "status": "テキスト2ページ相当を取得。視覚確認未実施。既存のPDF抜粋記録とメール件名を確認。全文ハッシュ・公表時刻照合未了。"
+    },
+    {
+      "source": "財務省FSOC",
+      "url": "https://home.treasury.gov/news/press-releases/sb0710/",
+      "period": "2026-12-10発表の個別本文",
+      "status": "本文取得。ガイダンス本文と年次報告PDF未取得。既存メールと関連するため新たな通知対象を作成せず。"
+    },
+    {
+      "source": "TreasuryDirect買戻し",
+      "url": "https://treasurydirect.gov/auctions/buy-backs/",
+      "period": "2026年12月の差分未確認",
+      "status": "一覧の表見出しのみ表示、データ行が取得できず。個別取引結果未取得。"
+    }
+  ],
+  "missing_sources": [
+    "TreasuryDirect個別入札",
+    "FRB",
+    "NY連銀",
+    "ホワイトハウス",
+    "OFAC",
+    "EIA",
+    "FEC",
+    "CFIUS",
+    "財務省その他"
+  ],
+  "facts": [
+    "FSOCは12月10日の公開会合でノンバンク金融会社指定の最終指針と2026年年次報告を全会一致で承認し、2023年の分析枠組みを撤回した。",
+    "最終指針の発効は官報掲載30日後と財務省が説明。官報公表日と実際の発効日は未確認。",
+    "FSOC会合では米国債市場の動向と中央清算導入について報告を受けた。"
+  ],
+  "reported": [],
+  "causal_channels": "金融規制と市場清算が資金仲介や市場流動性に影響する可能性はあるが、効果や時期は未検証。",
+  "historical_comparisons": "本実行では史料ケースの構造比較を未実施。歴史３件は初期要約で精度検証済みではない。",
+  "scenarios": "日・週・月のUSDJPY等の方向は両通貨資料・市場実施データ不足で保留。",
+  "invalidations": [
+    "実施条件や市場参加者の対応により想定した流動性変化が現れない場合"
+  ],
+  "review_after": null,
+  "missing_parts": [
+    "PDF各ページの視覚確認、原文と訳文の完全収録",
+    "年次報告・指針本文と表・脚注",
+    "期限到来レビュー",
+    "未確認情報源の期間別差分",
+    "DB、朝のまとめ、PC通知の状態"
+  ],
+  "retry": "個別買戻しデータ、PDF視覚確認、未確認情報源と既存記録の完全照合を再試行。"
+}
