@@ -1,0 +1,48 @@
+{
+  "as_of": "2026-12-13T11:09:27+09:00",
+  "document_ids": [
+    "eia-weekly-supply-20261204-production-excerpt",
+    "eia-wpsr-summary-week-ending-20261204"
+  ],
+  "sources_checked": [
+    {
+      "source": "EIA",
+      "url": "https://www.eia.gov/dnav/pet/pet_sum_sndw_dcus_nus_w.htm",
+      "period": "11月27日及び12月4日週の生産表。12月9日公表分。直近差分の網羅確認未了",
+      "status": "日付と単位付き生産欄および週報の再基準化注記を確認。表全体・PDFは未収録。"
+    }
+  ],
+  "missing_sources": [
+    "米財務省",
+    "TreasuryDirect入札",
+    "TreasuryDirect買戻し",
+    "FRB",
+    "NY連銀",
+    "ホワイトハウス",
+    "OFAC",
+    "FEC",
+    "CFIUS"
+  ],
+  "facts": [
+    "週間推計の国内原油生産は11月27日週1408万8000から12月4日週1421万5000バレル／日。",
+    "EIAによれば後者には日量10万バレル増の再基準化調整が含まれる。"
+  ],
+  "reported": [],
+  "causal_channels": "供給増は他条件一定なら需給緩和・原油価格とインフレへの下押しを通じ金利に影響し得る。ただし推計改定、需要、輸入、織り込みを分ける必要がある。",
+  "historical_comparisons": "史料ケースとの初期物価・金利・流動性・エネルギー構造比較は未実施。歴史3件は初期要約。",
+  "scenarios": "日・週・月、USDJPY等は両通貨の資料や需給・価格の同時確認が不足し判断保留。",
+  "invalidations": [
+    "需要増や輸入減が生産増を相殺",
+    "推計の改定",
+    "市場が既に織り込み済み"
+  ],
+  "review_after": null,
+  "missing_parts": [
+    "その他９情報源の差分",
+    "表全体・脚注・PDF",
+    "メール全件の重複ハッシュ",
+    "過去レビュー",
+    "DB同期・朝まとめ・PC通知"
+  ],
+  "retry": "未確認資料と期限到来分を再確認。"
+}
