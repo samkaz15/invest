@@ -1,0 +1,40 @@
+name: Discord connection test
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/discord_connection_test.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        channel: [TREASURY, BONDS, FRB, BOJ]
+    env:
+      WEBHOOK: ${{ secrets[format('DISCORD_{0}_WEBHOOK', matrix.channel)] }}
+      CHANNEL: ${{ matrix.channel }}
+    steps:
+      - name: Send clearly labeled test
+        run: |
+          python3 - <<'PY'
+          import os, json, re, urllib.request
+          url = os.environ["WEBHOOK"]
+          if not re.fullmatch(r"https://discord\.com/api/webhooks/[0-9]+/[A-Za-z0-9._-]+", url):
+              raise SystemExit("Missing or invalid webhook")
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, *args, **kwargs):
+                  return None
+          labels = {"TREASURY":"米国財務省","BONDS":"米国債","FRB":"FRB","BOJ":"日本銀行"}
+          body = {"allowed_mentions":{"parse":[]},"embeds":[{"title":"接続確認｜テスト配信","description":"① "+labels[os.environ["CHANNEL"]]+"の接続確認\n② 日本語3行表示の確認\n③ ニュースではありません","footer":{"text":"The Trade Club | TEST MESSAGE"}}]}
+          try:
+              req = urllib.request.Request(url+"?wait=true", data=json.dumps(body,ensure_ascii=False).encode(),headers={"Content-Type":"application/json","User-Agent":"MIOS/1.0"},method="POST")
+              with urllib.request.build_opener(NoRedirect).open(req,timeout=20) as res:
+                  assert res.status == 200 and json.load(res).get("id")
+          except Exception as e:
+              raise SystemExit("Delivery failed: "+type(e).__name__) from None
+          print("Discord acknowledged:",os.environ["CHANNEL"])
+          PY
