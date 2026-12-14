@@ -1,0 +1,40 @@
+{
+  "id": "ofac-20261214-sakhalin-civil-nuclear-sdn-email",
+  "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4364c7b",
+  "title_en": "OFAC SDN List Update: Issuance of Amended Russia-related General Licenses and Frequently Asked Questions; Publication of OFAC/OFSI Joint Blog Post",
+  "title_ja": "OFAC、サハリン2と民生用原子力の一般許可・FAQを更新",
+  "published_at": null,
+  "received_at": "2026-12-15T00:59:28+09:00",
+  "topics": [
+    "sanctions",
+    "oil",
+    "other_us"
+  ],
+  "original_text": "Update to OFAC's list of Specially Designated Nationals (SDN) and Blocked Persons\n\nThe United States Department of the Treasury's Office of Foreign Assets Control (OFAC) published a featured story describing its continued partnership with the United Kingdom's Office of Financial Sanctions Implementation (OFSI).\n\nAdditionally, OFAC is issuing Russia-related General License 55G, \"Authorizing Certain Services Related to Sakhalin-2;\" and Russia-related General License 115E, \"Authorizing Certain Transactions Related to Civil Nuclear Energy.\"\n\nLastly, OFAC is issuing amended Frequently Asked Questions 967, 978, 999, 1011, 1117, 1182, 1203, and 1216.\n\nThe SDN list has recently been updated. Please visit this page to access the latest version of the SDN list. Check this page periodically as it may also be updated if a new list-related format or product is offered.\n\nPlease visit this link for more information on today's update.",
+  "translation_ja": "OFACの特別指定国民（SDN）・資産凍結対象者リストの更新\n\n米財務省外国資産管理局（OFAC）は、英国金融制裁実施局（OFSI）との継続的な連携について紹介する記事を公表した。\n\nまたOFACは、ロシア関連一般許可55G「サハリン2に関連する特定のサービスを許可する」、およびロシア関連一般許可115E「民生用原子力に関連する特定の取引を許可する」を発行する。\n\n最後にOFACは、改訂されたFAQ 967、978、999、1011、1117、1182、1203、1216を公表する。\n\nSDNリストは最近更新された。最新版は制裁リストサービスのページを参照。新たなリスト関連の形式や製品が提供された場合にも更新され得るため、定期的に確認されたい。\n\n本日の更新の詳細はOFACの更新ページを参照。",
+  "facts_ja": [
+    "OFAC配信メール本文による。公式リンク先の許可条件・改訂内容・発効時刻は未確認。",
+    "受信日時は2026年12月15日00:59:28 JST。公表時刻不明。"
+  ],
+  "inference_ja": [
+    "サハリン2に関する許可はエネルギー供給に関連し得るが、許可本文の条件を取得できず、市場影響は判断保留。"
+  ],
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "リンク先の55G・115E PDF全ページ、FAQ各項目、共同記事および更新ページは取得失敗。PDFのページ数、原文、訳文、図表、脚注、視覚確認、再配布権・プライバシーは未確認。次回再試行。",
+    "既存レコードの全文・公表時刻・内容ハッシュの全件照合は未完。",
+    "朝6時まとめへの提供とPostgreSQL反映は未確認。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米財務省、サハリン２関連サービスの一般許可と民生用原子力の許可を改定したと発表。",
+  "linked_documents": [
+    "https://ofac.treasury.gov/recent-actions/20261214",
+    "https://ofac.treasury.gov/media/937416/download?inline",
+    "https://ofac.treasury.gov/media/937411/download?inline",
+    "https://ofac.treasury.gov/faqs/updated/2026-12-14",
+    "https://home.treasury.gov/news/featured-stories/ofac-ofsi-joint-blog-post"
+  ],
+  "pdf_archive_status": "未取得のため保存なし",
+  "dedup_status": "937416のGitHub検索は一致なし。ただし検索のみで全件照合完了とはいえない。"
+}
