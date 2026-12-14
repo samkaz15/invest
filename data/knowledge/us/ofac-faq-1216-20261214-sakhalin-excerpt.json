@@ -1,0 +1,30 @@
+{
+  "id": "ofac-faq-1216-20261214-sakhalin-excerpt",
+  "source_url": "https://ofac.treasury.gov/faqs/1216",
+  "title_en": "What action has Treasury taken with regard to the provision of petroleum services to Russia?",
+  "title_ja": "OFAC、サハリン2の一部石油サービス許可延長を説明",
+  "published_at": null,
+  "published_date": "2026-12-14",
+  "received_at": "2026-12-15T06:09:28+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "sanctions",
+    "oil"
+  ],
+  "original_text": "Additionally, on December 14, 2026, OFAC issued GL 55G, which extends authorizations for certain activities related to the Sakhalin-2 project that would otherwise be prohibited by the Petroleum Services Determination until June 18, 2027.",
+  "translation_ja": "さらに、2026年12月14日、OFACは一般許可55Gを発行し、石油サービス禁止措置によって他の場合は禁止されるサハリン2事業に関連する一定の活動に対する許可を2027年6月18日まで延長した。",
+  "facts_ja": [
+    "FAQは2026年12月14日更新と表示するが更新時刻は不明。対象範囲・例外は許可条文を参照。"
+  ],
+  "inference_ja": [
+    "一定の石油サービスの継続に関わり得るが、実際の供給量・市場価格への影響は未確認。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "FAQ全体の残余段落は今回の保存で未訳。関連するFAQ・許可文書の全条項、PDFページごとの視覚確認は未完。",
+    "既存文書全件のURL・公表時刻・原文ハッシュ照合は未完。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米財務省、サハリン２関連の一定の石油サービス許可を２０２７年６月１８日まで延長。"
+}
