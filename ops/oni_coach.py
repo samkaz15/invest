@@ -39,26 +39,31 @@ def review(m,paper):
     r=request("https://api.anthropic.com/v1/messages",body,{"x-api-key":os.environ["ANTHROPIC_API_KEY"],"anthropic-version":"2023-06-01","Content-Type":"application/json"})
     return json.loads("".join(x["text"] for x in r["content"] if x["type"]=="text")).get("approved") is True
 
-def main():
+def main(check=False):
     now=datetime.now(JST)
     hours=[7,11,15,19,23]
     hour=max((h for h in hours if h<=now.hour),default=-1)
-    if hour<0 or now.hour-hour>=2:
+    if check:
+        hour=7
+    if hour<0 or (not check and now.hour-hour>=2):
         print("Outside delivery window");return
     slot=now.strftime("%Y-%m-%d")+"-"+str(hour)
     path=STORE/(slot+".json")
-    if path.exists():return
+    if path.exists() and not check:return
     history=[json.loads(p.read_text()) for p in sorted(STORE.glob("*.json"))]
     used={x.get("doi") for x in history}
     idx=(now.toordinal()*5+hours.index(hour))%len(CFG["queries"])
     papers=search(CFG["queries"][idx])
-    for p in papers:
+    for p in papers[:8]:
         if p["doi"] in used:continue
         try:
             m=generate(p,history)
             if not review(m,p):continue
         except (ValueError,KeyError):continue
-        m.update(doi=p["doi"],authors=p["authorString"],year=p["pubYear"],title=p["title"],abstract=p["abstractText"],retrieved_at=now.isoformat())
+        m.update(doi=p["doi"],authors=p["authorString"],year=p["pubYear"],title=p["title"],abstract_sha256=hashlib.sha256(p["abstractText"].encode()).hexdigest(),retrieved_at=now.isoformat())
+        if check:
+            print("Live literature and AI review passed; explanation length:",len(m["explanation"]))
+            return
         url=os.environ["DISCORD_REVENGE_WEBHOOK"]
         if not re.fullmatch(r"https://discord\.com/api/webhooks/[0-9]+/[A-Za-z0-9._-]+",url):raise ValueError("invalid webhook")
         source="https://doi.org/"+urllib.parse.quote(p["doi"],safe="/")
@@ -69,6 +74,6 @@ def main():
         print("Delivery acknowledged",slot);return
     raise ValueError("No verified new message")
 if __name__=="__main__":
-    try:main()
+    try:main(check="--check" in sys.argv)
     except Exception as e:
         print("Oni coach failed:",type(e).__name__);sys.exit(1)
