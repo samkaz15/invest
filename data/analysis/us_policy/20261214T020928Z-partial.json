@@ -1,0 +1,184 @@
+{
+  "as_of": "2026-12-14T11:09:28+09:00",
+  "status": "partial_retry_required",
+  "document_ids": [
+    "nyfed-20261214-20270114-treasury-planned-operations"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "period": "暫定2026-12-11 11:09〜12-14 11:09 JST。前回10:09の未確認分も継続。源別最新保存時刻不明のため24時間重複の起点未確定",
+      "scope": "個別発表・PDF未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "period": "暫定2026-12-11 11:09〜12-14 11:09 JST。前回10:09の未確認分も継続。源別最新保存時刻不明のため24時間重複の起点未確定",
+      "scope": "動的入札結果表未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "period": "暫定2026-12-11 11:09〜12-14 11:09 JST。前回10:09の未確認分も継続。源別最新保存時刻不明のため24時間重複の起点未確定",
+      "scope": "動的買戻し結果表未取得"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "period": "暫定2026-12-11 11:09〜12-14 11:09 JST。前回10:09の未確認分も継続。源別最新保存時刻不明のため24時間重複の起点未確定",
+      "scope": "個別声明・議事要旨差分未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "period": "暫定2026-12-11 11:09〜12-14 11:09 JST。前回10:09の未確認分も継続。源別最新保存時刻不明のため24時間重複の起点未確定",
+      "scope": "月間予定以外の個別日程・実績未取得"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "period": "暫定2026-12-11 11:09〜12-14 11:09 JST。前回10:09の未確認分も継続。源別最新保存時刻不明のため24時間重複の起点未確定",
+      "scope": "Douglas許可の本文を確認、関連申請書・既存メール照合は未完"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period": "暫定2026-12-11 11:09〜12-14 11:09 JST。前回10:09の未確認分も継続。源別最新保存時刻不明のため24時間重複の起点未確定",
+      "scope": "個別許可・制裁文書未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "period": "暫定2026-12-11 11:09〜12-14 11:09 JST。前回10:09の未確認分も継続。源別最新保存時刻不明のため24時間重複の起点未確定",
+      "scope": "在庫・生産・輸出入表未取得"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "period": "暫定2026-12-11 11:09〜12-14 11:09 JST。前回10:09の未確認分も継続。源別最新保存時刻不明のため24時間重複の起点未確定",
+      "scope": "州別集計・認証未確認"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "period": "暫定2026-12-11 11:09〜12-14 11:09 JST。前回10:09の未確認分も継続。源別最新保存時刻不明のため24時間重複の起点未確定",
+      "scope": "個別規制・政策発表未確認"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "period": "暫定2026-12-11 11:09〜12-14 11:09 JST。前回10:09の未確認分も継続。源別最新保存時刻不明のため24時間重複の起点未確定",
+      "missing": "個別発表・PDF未確認。関連PDFのページ・既存メール経路を含む重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "暫定2026-12-11 11:09〜12-14 11:09 JST。前回10:09の未確認分も継続。源別最新保存時刻不明のため24時間重複の起点未確定",
+      "missing": "動的入札結果表未取得。関連PDFのページ・既存メール経路を含む重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "暫定2026-12-11 11:09〜12-14 11:09 JST。前回10:09の未確認分も継続。源別最新保存時刻不明のため24時間重複の起点未確定",
+      "missing": "動的買戻し結果表未取得。関連PDFのページ・既存メール経路を含む重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "period": "暫定2026-12-11 11:09〜12-14 11:09 JST。前回10:09の未確認分も継続。源別最新保存時刻不明のため24時間重複の起点未確定",
+      "missing": "個別声明・議事要旨差分未確認。関連PDFのページ・既存メール経路を含む重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "暫定2026-12-11 11:09〜12-14 11:09 JST。前回10:09の未確認分も継続。源別最新保存時刻不明のため24時間重複の起点未確定",
+      "missing": "月間予定以外の個別日程・実績未取得。関連PDFのページ・既存メール経路を含む重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "period": "暫定2026-12-11 11:09〜12-14 11:09 JST。前回10:09の未確認分も継続。源別最新保存時刻不明のため24時間重複の起点未確定",
+      "missing": "Douglas許可の本文を確認、関連申請書・既存メール照合は未完。関連PDFのページ・既存メール経路を含む重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "period": "暫定2026-12-11 11:09〜12-14 11:09 JST。前回10:09の未確認分も継続。源別最新保存時刻不明のため24時間重複の起点未確定",
+      "missing": "個別許可・制裁文書未確認。関連PDFのページ・既存メール経路を含む重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "暫定2026-12-11 11:09〜12-14 11:09 JST。前回10:09の未確認分も継続。源別最新保存時刻不明のため24時間重複の起点未確定",
+      "missing": "在庫・生産・輸出入表未取得。関連PDFのページ・既存メール経路を含む重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "period": "暫定2026-12-11 11:09〜12-14 11:09 JST。前回10:09の未確認分も継続。源別最新保存時刻不明のため24時間重複の起点未確定",
+      "missing": "州別集計・認証未確認。関連PDFのページ・既存メール経路を含む重複照合未完",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "period": "暫定2026-12-11 11:09〜12-14 11:09 JST。前回10:09の未確認分も継続。源別最新保存時刻不明のため24時間重複の起点未確定",
+      "missing": "個別規制・政策発表未確認。関連PDFのページ・既存メール経路を含む重複照合未完",
+      "retry": true
+    }
+  ],
+  "facts": [
+    {
+      "text": "ホワイトハウスの12月11日付Douglas商用国境施設許可は、着工前に国務省がメキシコ政府との外交公文交換を完了した旨を許可先に通知することを条件としている（第8条）。許可は施設完成や通関量増加を示さない。",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/",
+      "published_at": null,
+      "published_date": "2026-12-11（米国日付、時刻不明）",
+      "retrieved_at": "2026-12-14T11:09:28+09:00",
+      "translation_ja": "許可先は、国務省からメキシコ政府との外交公文交換完了の通知があるまで建設を開始してはならない。",
+      "translation_scope": "第8条の冒頭のみ。全条と関連申請書の訳は未完",
+      "dedup": "個別知識ファイル・メール経路照合未完、追加を保留し再試行"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "工事の条件達成、完成と交通量増加が実現すれば物流制約・供給費用へ影響し得る。現時点で時間や物価への影響は未確認。",
+    "既存NY連銀買入れ予定は実行次第で国債需給・準備預金へ作用し得るが、財務省発行・買戻しと区別する。"
+  ],
+  "historical_comparisons": [
+    "2020年FRB買入れは国債需給・流動性への作用という共通点を持つ一方、市場機能回復と今回の再投資・準備管理は目的が異なる。初期のインフレ・実質金利・流動性・エネルギー構造の一次データ対比は未完。1973・2007・2020年の3件は初期要約で精度未検証。後年解説は当時の情報に混ぜない。"
+  ],
+  "scenarios": {
+    "days": "実際のオペと入札を確認",
+    "weeks": "発行・償還・物価と需要を確認",
+    "months": "国境施設の条件履行・進捗と米国および相手国の物価・実質金利を確認"
+  },
+  "currency_pairs": {
+    "USD/JPY": "双方の十分な資料不足で判断保留",
+    "EUR/USD": "判断保留",
+    "USD/CHF": "判断保留",
+    "USD/CAD": "判断保留",
+    "AUD/USD": "判断保留"
+  },
+  "invalidations": [
+    "建設の遅延・中止または交通量・費用効果が確認できない場合",
+    "予定買入れの変更や不実施、発行・需要変化"
+  ],
+  "review_after": null,
+  "review_status": "期限到来分の網羅的確認未完、再試行",
+  "database_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_digest_delivery": "未確認",
+  "retry_queue": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ]
+}
