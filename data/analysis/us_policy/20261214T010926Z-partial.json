@@ -1,0 +1,189 @@
+{
+  "as_of": "2026-12-14T10:09:26+09:00",
+  "status": "partial_retry_required",
+  "document_ids": [
+    "nyfed-20261214-20270114-treasury-planned-operations"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "period": "2026-12-11 10:09〜12月14日10:09 JST（暫定72時間。前回09:09 JSTの欠損を引継ぎ。各源の保存済公表時刻と24時間重複の起点未確定）",
+      "scope": "入口一覧の一部のみ。個別発表とPDF未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "period": "2026-12-11 10:09〜12月14日10:09 JST（暫定72時間。前回09:09 JSTの欠損を引継ぎ。各源の保存済公表時刻と24時間重複の起点未確定）",
+      "scope": "入口、動的入札結果の個別表未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "period": "2026-12-11 10:09〜12月14日10:09 JST（暫定72時間。前回09:09 JSTの欠損を引継ぎ。各源の保存済公表時刻と24時間重複の起点未確定）",
+      "scope": "入口、動的買戻し表は空表示で結果未取得"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "period": "2026-12-11 10:09〜12月14日10:09 JST（暫定72時間。前回09:09 JSTの欠損を引継ぎ。各源の保存済公表時刻と24時間重複の起点未確定）",
+      "scope": "入口カレンダーのみ、声明等の個別差分未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "period": "2026-12-11 10:09〜12月14日10:09 JST（暫定72時間。前回09:09 JSTの欠損を引継ぎ。各源の保存済公表時刻と24時間重複の起点未確定）",
+      "scope": "入口と月間予定表、個別約定・全日程未取得"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "period": "2026-12-11 10:09〜12月14日10:09 JST（暫定72時間。前回09:09 JSTの欠損を引継ぎ。各源の保存済公表時刻と24時間重複の起点未確定）",
+      "scope": "一覧と12月11日NSPM-19、Douglas通関施設許可本文の一部を確認。全条・添付および重複照合未完"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period": "2026-12-11 10:09〜12月14日10:09 JST（暫定72時間。前回09:09 JSTの欠損を引継ぎ。各源の保存済公表時刻と24時間重複の起点未確定）",
+      "scope": "入口一覧、個別許可・制裁の本文と発効日未照合"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "period": "2026-12-11 10:09〜12月14日10:09 JST（暫定72時間。前回09:09 JSTの欠損を引継ぎ。各源の保存済公表時刻と24時間重複の起点未確定）",
+      "scope": "入口、週次在庫・生産・輸出入表未取得"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "period": "2026-12-11 10:09〜12月14日10:09 JST（暫定72時間。前回09:09 JSTの欠損を引継ぎ。各源の保存済公表時刻と24時間重複の起点未確定）",
+      "scope": "入口、州別認証・個別結果未取得"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "period": "2026-12-11 10:09〜12月14日10:09 JST（暫定72時間。前回09:09 JSTの欠損を引継ぎ。各源の保存済公表時刻と24時間重複の起点未確定）",
+      "scope": "入口のみ、個別発表・規制未確認"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "period": "2026-12-11 10:09〜12月14日10:09 JST（暫定72時間。前回09:09 JSTの欠損を引継ぎ。各源の保存済公表時刻と24時間重複の起点未確定）",
+      "missing": "入口一覧の一部のみ。個別発表とPDF未確認。未確認PDFページ、既存メールのURL・公表時刻・原文ハッシュ照合",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "2026-12-11 10:09〜12月14日10:09 JST（暫定72時間。前回09:09 JSTの欠損を引継ぎ。各源の保存済公表時刻と24時間重複の起点未確定）",
+      "missing": "入口、動的入札結果の個別表未取得。未確認PDFページ、既存メールのURL・公表時刻・原文ハッシュ照合",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "2026-12-11 10:09〜12月14日10:09 JST（暫定72時間。前回09:09 JSTの欠損を引継ぎ。各源の保存済公表時刻と24時間重複の起点未確定）",
+      "missing": "入口、動的買戻し表は空表示で結果未取得。未確認PDFページ、既存メールのURL・公表時刻・原文ハッシュ照合",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "period": "2026-12-11 10:09〜12月14日10:09 JST（暫定72時間。前回09:09 JSTの欠損を引継ぎ。各源の保存済公表時刻と24時間重複の起点未確定）",
+      "missing": "入口カレンダーのみ、声明等の個別差分未確認。未確認PDFページ、既存メールのURL・公表時刻・原文ハッシュ照合",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "2026-12-11 10:09〜12月14日10:09 JST（暫定72時間。前回09:09 JSTの欠損を引継ぎ。各源の保存済公表時刻と24時間重複の起点未確定）",
+      "missing": "入口と月間予定表、個別約定・全日程未取得。未確認PDFページ、既存メールのURL・公表時刻・原文ハッシュ照合",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "period": "2026-12-11 10:09〜12月14日10:09 JST（暫定72時間。前回09:09 JSTの欠損を引継ぎ。各源の保存済公表時刻と24時間重複の起点未確定）",
+      "missing": "一覧と12月11日NSPM-19、Douglas通関施設許可本文の一部を確認。全条・添付および重複照合未完。未確認PDFページ、既存メールのURL・公表時刻・原文ハッシュ照合",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "period": "2026-12-11 10:09〜12月14日10:09 JST（暫定72時間。前回09:09 JSTの欠損を引継ぎ。各源の保存済公表時刻と24時間重複の起点未確定）",
+      "missing": "入口一覧、個別許可・制裁の本文と発効日未照合。未確認PDFページ、既存メールのURL・公表時刻・原文ハッシュ照合",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "2026-12-11 10:09〜12月14日10:09 JST（暫定72時間。前回09:09 JSTの欠損を引継ぎ。各源の保存済公表時刻と24時間重複の起点未確定）",
+      "missing": "入口、週次在庫・生産・輸出入表未取得。未確認PDFページ、既存メールのURL・公表時刻・原文ハッシュ照合",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "period": "2026-12-11 10:09〜12月14日10:09 JST（暫定72時間。前回09:09 JSTの欠損を引継ぎ。各源の保存済公表時刻と24時間重複の起点未確定）",
+      "missing": "入口、州別認証・個別結果未取得。未確認PDFページ、既存メールのURL・公表時刻・原文ハッシュ照合",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "period": "2026-12-11 10:09〜12月14日10:09 JST（暫定72時間。前回09:09 JSTの欠損を引継ぎ。各源の保存済公表時刻と24時間重複の起点未確定）",
+      "missing": "入口のみ、個別発表・規制未確認。未確認PDFページ、既存メールのURL・公表時刻・原文ハッシュ照合",
+      "retry": true
+    }
+  ],
+  "facts": [
+    {
+      "text": "NY連銀の12月14日〜翌1月14日の予定は再投資約124億ドル、準備管理約100億ドル。既存記録にあり、実績や財務省買戻しではない。",
+      "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "published_at": null,
+      "retrieved_at": "2026-12-14T10:09:26+09:00"
+    },
+    {
+      "text": "ホワイトハウスの12月11日付許可は、Douglas商用国境施設についてGSAの建設・維持・運営を条件付きで認める。完成や実際の通商増加を意味しない。",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/",
+      "published_at": null,
+      "publication_date_us": "2026-12-11",
+      "retrieved_at": "2026-12-14T10:09:26+09:00",
+      "translation_scope": "部分のみ。全条および関連申請書未翻訳",
+      "dedup": "既存経路との照合未完のため個別レコード保存保留、再試行"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "施設が完成し通関能力が拡大する場合、物流制約緩和を通じ供給費用・物価に作用し得るが、建設時期、利用、代替経路、需要が未確認で効果は判定できない。",
+    "国債購入の実施は民間保有と銀行準備を通じ流動性に影響し得るが、発行・償還・需要の同時確認が必要。"
+  ],
+  "historical_comparisons": [
+    "2020年FRB購入との共通点は国債需給への購入主体の関与、相違点は市場機能回復と再投資・準備管理という目的。各時点のインフレ・金利・流動性・エネルギー構造の一次データ比較は未完で結論保留。1973年、2007年を含む歴史3件は初期要約で精度検証なし。当時の事実と後年解説を区別する。"
+  ],
+  "scenarios": {
+    "days": "オペ実績と入札を確認、相手国資料不足で方向保留",
+    "weeks": "発行・償還・投資需要と物価動向を条件として再評価",
+    "months": "施設整備進捗と供給費用、実質金利・エネルギー構造を確認"
+  },
+  "currency_pairs": {
+    "USD/JPY": "判断保留",
+    "EUR/USD": "判断保留",
+    "USD/CHF": "判断保留",
+    "USD/CAD": "判断保留",
+    "AUD/USD": "判断保留"
+  },
+  "invalidations": [
+    "予定額の修正・未実施、発行や民間需要の変化",
+    "施設整備が中止・遅延、あるいは交通量や費用の変化が確認できない場合"
+  ],
+  "review_after": null,
+  "review_status": "期限到来分の網羅確認未完、再試行",
+  "database_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_digest_delivery": "未確認",
+  "retry_queue": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ]
+}
