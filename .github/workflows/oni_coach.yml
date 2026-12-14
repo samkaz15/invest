@@ -1,0 +1,56 @@
+name: Oni Coach
+on:
+  push:
+    branches: [feat/oni-coach, main]
+    paths:
+      - 'ops/oni_coach.py'
+      - 'config/oni_coach.json'
+      - '.github/workflows/oni_coach.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '0 2,6,10,14,22 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: oni-coach-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m py_compile ops/oni_coach.py
+      - name: Live research and generation check
+        if: github.event_name == 'push'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 ops/oni_coach.py --check
+  publish:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'push'
+    needs: validate
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Generate and publish
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DISCORD_REVENGE_WEBHOOK: ${{ secrets.DISCORD_REVENGE_WEBHOOK }}
+        run: python3 ops/oni_coach.py
+      - name: Persist history
+        if: always()
+        run: |
+          if [ -d data/oni_coach/messages ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/oni_coach/messages
+            if ! git diff --cached --quiet; then
+              git commit -m "Record Oni Coach publication"
+              git pull --rebase origin main
+              git push origin HEAD:main
+            fi
+          fi
