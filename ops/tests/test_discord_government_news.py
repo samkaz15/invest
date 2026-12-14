@@ -44,6 +44,14 @@ class DispatchTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             bot.payload(doc(facts_ja=[]), "FRB")
 
+    def test_boj_legacy_schema(self):
+        data = doc(url="https://www.boj.or.jp/a", facts_ja=None,
+                   facts=["公表した", "定義", "集計方法"],
+                   published_at=None, published_date_jst="2026-12-10")
+        embed = bot.payload(data, "BOJ")["embeds"][0]
+        self.assertEqual(len(embed["description"].splitlines()), 3)
+        self.assertIn("2026-12-10", embed["footer"]["text"])
+
     def test_duplicate_public_release(self):
         a = doc()
         b = doc(id="email-copy", url="https://www.federalreserve.gov/news/a.htm?utm_source=email", original_text="Original  facts.", published_at="2026-12-09T19:00:00Z")
