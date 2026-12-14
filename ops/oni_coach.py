@@ -1,4 +1,4 @@
-import os, json, re, hashlib, sys, urllib.request, urllib.parse
+import os, json, re, hashlib, sys, urllib.request, urllib.parse, urllib.error
 from pathlib import Path
 from datetime import datetime, timezone, timedelta
 from difflib import SequenceMatcher
@@ -8,12 +8,17 @@ STORE=ROOT/"data/oni_coach/messages"
 JST=timezone(timedelta(hours=9))
 
 def request(url, body=None, headers=None):
-    req=urllib.request.Request(url,data=None if body is None else json.dumps(body,ensure_ascii=False).encode(),headers=headers or {})
-    with urllib.request.urlopen(req,timeout=40) as r:
-        return json.load(r)
+    req=urllib.request.Request(url,data=None if body is None else json.dumps(body,ensure_ascii=False).encode(),headers=headers or {"User-Agent":"OniCoach/1.0","Accept":"application/json"})
+    try:
+        with urllib.request.urlopen(req,timeout=40) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        host=urllib.parse.urlsplit(url).hostname
+        print("API HTTP status:",host,e.code)
+        raise
 
 def search(query):
-    url="https://www.ebi.ac.uk/europepmc/webservices/rest/search?"+urllib.parse.urlencode({"query":query+" AND HAS_ABSTRACT:Y","format":"json","resultType":"core","pageSize":30})
+    url="https://www.ebi.ac.uk/europepmc/webservices/rest/search?"+urllib.parse.urlencode({"query":"("+query+") AND HAS_ABSTRACT:Y","format":"json","resultType":"core","pageSize":30})
     return [x for x in request(url)["resultList"]["result"] if x.get("abstractText") and x.get("doi") and x.get("authorString") and x.get("pubYear") and x.get("title") and not x.get("isRetracted")=="Y"]
 
 def validate(m, history):
