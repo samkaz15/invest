@@ -59,7 +59,7 @@ def keys(doc, dest):
     # Repeated updates with unknown publication time retain the observation day.
     t = stamp(doc.get("published_at"))
     received = stamp(doc.get("received_at") or doc.get("retrieved_at"))
-    event = t.astimezone(timezone.utc).isoformat() if t else str(doc.get("published_date") or (received.astimezone(JST).date() if received else "unknown"))
+    event = t.astimezone(timezone.utc).isoformat() if t else str((doc.get("published_date_jst") or doc.get("published_date")) or (received.astimezone(JST).date() if received else "unknown"))
     original = doc.get("original_text")
     if isinstance(original, str) and original.strip():
         out.add(digest("source|" + canonical_url(doc) + "|" + event + "|" + re.sub(r"\s+", " ", original).strip()))
@@ -67,6 +67,8 @@ def keys(doc, dest):
 
 def payload(doc, dest):
     facts = doc.get("facts_ja")
+    if facts is None and dest == "BOJ":
+        facts = doc.get("facts")
     if isinstance(facts, str):
         facts = facts.splitlines()
     if not isinstance(facts, list):
@@ -82,7 +84,7 @@ def payload(doc, dest):
     else:
         note = ""
     t = stamp(doc.get("published_at"))
-    published = t.astimezone(JST).strftime("%Y-%m-%d %H:%M JST") if t else (str(doc.get("published_date")) + "（時刻不明）" if doc.get("published_date") else "不明")
+    published = t.astimezone(JST).strftime("%Y-%m-%d %H:%M JST") if t else (str((doc.get("published_date_jst") or doc.get("published_date"))) + "（時刻不明）" if (doc.get("published_date_jst") or doc.get("published_date")) else "不明")
     return {"allowed_mentions":{"parse":[]},"embeds":[{"title":str(doc.get("title_ja") or "公式発表")[:256],"url":canonical_url(doc),"description":"\n".join("・"+(x if len(x)<=500 else x[:499]+"…") for x in lines),"footer":{"text":LABELS[dest]+" | FACT | 発表: "+published+" | 証拠ID: "+doc["id"][:100]+note}}]}
 
 def save(seen):
