@@ -15,6 +15,14 @@ def request(url, body=None, headers=None):
     except urllib.error.HTTPError as e:
         host=urllib.parse.urlsplit(url).hostname
         print("API HTTP status:",host,e.code)
+        if host == "api.anthropic.com":
+            try:
+                err=json.loads(e.read()).get("error", {})
+                msg=str(err.get("message","")).lower()
+                reason=next((v for v in ("credit balance","model","billing","max_tokens","invalid request") if v in msg),"other")
+                print("Anthropic error category:",err.get("type"),reason)
+            except (ValueError,AttributeError):
+                pass
         raise
 
 def search(query):
