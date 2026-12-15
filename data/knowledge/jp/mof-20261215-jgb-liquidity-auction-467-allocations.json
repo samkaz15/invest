@@ -1,0 +1,25 @@
+{
+  "id": "mof-20261215-jgb-liquidity-auction-467-allocations",
+  "title_ja": "財務省、第467回流動性供給入札の追加発行銘柄を公表",
+  "summary_ja": "財務省は第467回流動性供給入札の銘柄別発行額を公表し、30年債第27回は1595億円でした。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261215a.htm",
+  "published_date": "2026-12-15",
+  "published_at": null,
+  "published_time_note": "公表時刻不明 JST",
+  "retrieved_at": "2026-12-15T18:06:06+09:00",
+  "notification_eligible": true,
+  "facts_ja": [
+    "財務省は銘柄別発行額の表を公表。額面ベースで30年債第27回1595億円、20年債第159回878億円、30年債第24回596億円。",
+    "第467回の別の入札結果資料は募入決定額4990億円、発行日12月16日としている。今回の銘柄表は入札時点の公表であり、12月16日の決済完了は未確認。"
+  ],
+  "inference_ja": "銘柄別の追加発行はそれぞれの需給に関係し得るが、需要・日米の実質金利が不足しており金利・金・ドル円の方向は保留。",
+  "content_scope": "公式HTML表の独自要約。財務省の利用規約は特記のない情報に原則PDL1.0を適用、個別制約を確認できないため全文は複製しない。",
+  "rights_url": "https://www.mof.go.jp/about_mof/notice/index.html",
+  "missing_parts": [
+    "正確な公表時刻",
+    "実際の発行・決済完了",
+    "既存JSON全件との照合（GitHub検索の索引網羅性未確認）"
+  ],
+  "dedup_status": "公式URLで検索し一致なし。既存の入札結果とは別の銘柄別資料。",
+  "supersedes": null
+}
