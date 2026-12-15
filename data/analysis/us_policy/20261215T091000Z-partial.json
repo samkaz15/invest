@@ -1,0 +1,91 @@
+{
+  "as_of": "2026-12-15T18:10:00+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "coverage": "入口取得。前回の最終保存公表時刻・全個別資料と期間の照合は未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口取得。前回の最終保存公表時刻・全個別資料と期間の照合は未完"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "coverage": "入口取得。前回の最終保存公表時刻・全個別資料と期間の照合は未完"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "入口取得。前回の最終保存公表時刻・全個別資料と期間の照合は未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "入口取得。前回の最終保存公表時刻・全個別資料と期間の照合は未完"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "入口取得。前回の最終保存公表時刻・全個別資料と期間の照合は未完"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "入口取得。前回の最終保存公表時刻・全個別資料と期間の照合は未完"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "入口取得。前回の最終保存公表時刻・全個別資料と期間の照合は未完"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "coverage": "入口取得。前回の最終保存公表時刻・全個別資料と期間の照合は未完"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "coverage": "入口取得。前回の最終保存公表時刻・全個別資料と期間の照合は未完"
+    }
+  ],
+  "missing_sources": [
+    "入札・買戻し表の結果行",
+    "全件重複照合",
+    "OFAC許可PDFの全文訳と視覚確認",
+    "EIA表全行とPDF・完全翻訳",
+    "歴史比較・期限到来レビュー",
+    "DB同期と朝まとめ"
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "release_date": "2026-12-09",
+      "reference_date": "2026-12-04",
+      "published_at": null,
+      "retrieved_at": "2026-12-15T18:10:00+09:00",
+      "description": "商業原油在庫は4億2460万バレル、前週比240万バレル増。12月9日公表済みの過去資料。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "在庫増が持続し供給超過を示す場合、原油価格・物価に下押し要因となり得るが需要・市場予想は未確認。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "相手国を含む最新の金利と需給不足で方向保留。"
+    }
+  ],
+  "invalidations": [
+    "予想との差、在庫増の持続性、原油供給・需要の変化"
+  ],
+  "review_after": null,
+  "retry": "10情報源の個別資料、重複照合、PDF、歴史とレビューを再取得"
+}
