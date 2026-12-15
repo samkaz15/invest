@@ -1,0 +1,33 @@
+{
+  "id": "ofac-cyber-designations-20261215-mail",
+  "source_url": "https://ofac.treasury.gov/recent-actions/20261215",
+  "title_en": "OFAC SDN List Update: Cyber-related Designations",
+  "title_ja": "OFACのSDNリスト更新：サイバー関連指定",
+  "published_at": null,
+  "received_at": "2026-12-16T02:07:13+09:00",
+  "topics": [
+    "sanctions",
+    "other_us"
+  ],
+  "original_text": "Update to OFAC's list of Specially Designated Nationals (SDN) and Blocked Persons\n\nThe SDN list has recently been updated. Please visit this page to access the latest version of the SDN list. Check this page periodically as it may also be updated if a new list-related format or product is offered.\n\nPlease visit this link for more information on today's update.",
+  "translation_ja": "OFACの特別指定国民・資産凍結対象者（SDN）リストの更新\n\nSDNリストが最近更新されました。最新版は制裁リストサービスのページから確認できます。新しいリスト形式や関連製品が提供された場合にも更新されることがあるため、このページを定期的に確認してください。\n\n本日の更新に関する詳細は、出典の公式ページを参照してください。",
+  "facts_ja": [
+    "財務省配信メールはSDNリスト更新を告知した。公表時刻は不明。",
+    "公式一覧は2026年12月15日のサイバー関連指定を掲載している。",
+    "個別指定の本文・一覧の再取得と、金、原油、関税、米国債への間接関連の確認は未完了。"
+  ],
+  "inference_ja": [],
+  "content_scope": "full_translation",
+  "translation_status": "partial",
+  "missing_parts": [
+    "個別の公式指定ページは取得に失敗したため、本文、添付文書・PDFの有無、表・脚注および市場関連性は再確認が必要。メールの管理用フッターと個人化情報は保存対象外。"
+  ],
+  "notification_eligible": false,
+  "retry_urls": [
+    "https://ofac.treasury.gov/recent-actions/20261215"
+  ],
+  "source_document_type": "email",
+  "link_page_status": "retry_required",
+  "email_translation_status": "complete",
+  "pdf_status": "リンク先未取得のため有無不明"
+}
