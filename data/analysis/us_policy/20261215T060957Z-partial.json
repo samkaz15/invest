@@ -1,0 +1,87 @@
+{
+  "as_of": "2026-12-15T15:09:57+09:00",
+  "document_ids": [],
+  "status": "partial",
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "coverage": "入口取得。最新保存公表時刻が未確定で期間および個別資料の網羅を検証できていない。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口取得。最新保存公表時刻が未確定で期間および個別資料の網羅を検証できていない。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "coverage": "入口取得。最新保存公表時刻が未確定で期間および個別資料の網羅を検証できていない。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "入口取得。最新保存公表時刻が未確定で期間および個別資料の網羅を検証できていない。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "入口取得。最新保存公表時刻が未確定で期間および個別資料の網羅を検証できていない。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "入口取得。最新保存公表時刻が未確定で期間および個別資料の網羅を検証できていない。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "入口取得。最新保存公表時刻が未確定で期間および個別資料の網羅を検証できていない。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "入口取得。最新保存公表時刻が未確定で期間および個別資料の網羅を検証できていない。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "coverage": "入口取得。最新保存公表時刻が未確定で期間および個別資料の網羅を検証できていない。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "coverage": "入口取得。最新保存公表時刻が未確定で期間および個別資料の網羅を検証できていない。"
+    }
+  ],
+  "missing_sources": [
+    "全10情報源の個別資料の網羅的取得と期間確定",
+    "入札・買戻しの表（動的表示で行が取得できない）",
+    "55G・115Eの完全翻訳とPDF視覚確認、既存メールレコード全件照合",
+    "歴史ケースとの比較・review_after到来分",
+    "DB同期と朝まとめへの反映"
+  ],
+  "facts": [
+    {
+      "source": "https://ofac.treasury.gov/media/937416/download?inline=",
+      "date": "2026-12-14",
+      "text": "55Gは2026年12月14日付で55Fを置き換える。許可と例外の範囲に注意。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "許可された関連取引が維持されればサハリン2の物流条件を支え得るが、実際の供給量は未検証。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "相手国を含む金利・需給が不足し方向は保留。"
+    }
+  ],
+  "invalidations": [
+    "物流途絶、許可条件の変更、代替供給や需要変化"
+  ],
+  "review_after": null,
+  "retry": "既存メール経路とURL・時刻・ハッシュを照合し、PDFページの取得・翻訳・視覚確認、各資料の本文と表を再試行。"
+}
