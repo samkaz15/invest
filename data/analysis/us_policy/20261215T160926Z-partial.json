@@ -1,0 +1,49 @@
+{
+  "as_of": "2026-12-15T16:09:26Z",
+  "status": "partial",
+  "document_ids": [
+    "ofac-gl55g-20261214-sakhalin-pdf",
+    "eia-weekly-supply-20261204-production-excerpt",
+    "eia-wpsr-summary-week-ending-20261204"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "買戻しXML取得失敗",
+    "入札とNY連銀実績",
+    "EIA全文翻訳とPDF",
+    "24時間重複範囲",
+    "事後レビュー",
+    "DB同期"
+  ],
+  "facts": [
+    "OFAC一般許可55G、EIA12月4日週需給は既存記録と重複"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "需給・物価・金利への影響は他条件次第"
+  ],
+  "historical_comparisons": [
+    "初期条件の比較資料不足"
+  ],
+  "scenarios": [
+    "通貨ペア・金の方向は保留"
+  ],
+  "invalidations": [
+    "後続の需給と金利資料"
+  ],
+  "review_after": null,
+  "retry": [
+    "未取得資料・DB同期"
+  ]
+}
