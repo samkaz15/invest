@@ -1,0 +1,48 @@
+{
+  "as_of": "2026-12-15T12:09:26Z",
+  "status": "partial",
+  "document_ids": [
+    "ofac-gl55g-20261214-sakhalin-pdf",
+    "ofac-20261214-sakhalin-civil-nuclear-sdn-email",
+    "nyfed-20261214-20270114-treasury-planned-operations"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "個別発表および入札買戻し表",
+    "PDF原本ハッシュと安全性",
+    "状態別24時間重複期間",
+    "事後レビュー",
+    "DB同期"
+  ],
+  "facts": [
+    "55Gの原文・訳文は既存レコードに保存済み。PDFバイナリ未保存。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "許可対象取引の供給への影響は生産物流等次第"
+  ],
+  "historical_comparisons": [
+    "比較に必要な初期条件データ不足"
+  ],
+  "scenarios": [
+    "通貨両側の資料不足につき判断保留"
+  ],
+  "invalidations": [
+    "供給・物流実績、許可内容変更"
+  ],
+  "review_after": null,
+  "retry": [
+    "不足情報源、PDFバイナリ、DB同期確認、過去レビュー"
+  ]
+}
