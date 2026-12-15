@@ -1,0 +1,77 @@
+{
+  "as_of": "2026-12-15T11:09:26Z",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions/20261214",
+      "status": "individual_text_and_pdf_text_partial",
+      "publication_date": "2026-12-14",
+      "publication_time": null
+    },
+    {
+      "id": "treasury_news",
+      "status": "listing_only"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "listing_only"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "fetch_error"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "listing_only"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "listing_only"
+    },
+    {
+      "id": "white_house",
+      "status": "listing_only"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "listing_only"
+    },
+    {
+      "id": "fec_results",
+      "status": "listing_only"
+    },
+    {
+      "id": "cfius",
+      "status": "listing_only"
+    }
+  ],
+  "missing_sources": [
+    "入札・買戻し・オペの個別表",
+    "OFAC PDF画像照合・全訳・メール重複照合",
+    "FEC州認証",
+    "他情報源の本文",
+    "review_after評価"
+  ],
+  "facts": [
+    "OFAC 55Gは一定のサハリン2関連取引を条件付きで2027年6月18日00:01米東部夏時間まで認める。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "対象取引の制約緩和が実供給に及ぶかは物流と生産等次第"
+  ],
+  "historical_comparisons": [
+    "1973供給制約・2020市場機能の初期要約に限る。構造比較データ不足。"
+  ],
+  "scenarios": [
+    "全通貨ペアは両側資料不足で方向保留"
+  ],
+  "invalidations": [
+    "輸送量、生産、許可変更"
+  ],
+  "review_after": null,
+  "retry": [
+    "上記欠損すべて"
+  ]
+}
