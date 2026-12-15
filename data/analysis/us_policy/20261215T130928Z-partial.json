@@ -1,0 +1,48 @@
+{
+  "as_of": "2026-12-15T13:09:28Z",
+  "status": "partial",
+  "document_ids": [
+    "nyfed-20261214-20270114-treasury-planned-operations",
+    "ofac-gl55g-20261214-sakhalin-pdf"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "個別入札・買戻し表",
+    "NY連銀日別実績及び前期間XLSX",
+    "選挙州認証",
+    "各情報源の重複24時間確認",
+    "過去レビュー",
+    "DB同期"
+  ],
+  "facts": [
+    "NY連銀の対象月買入れ計画は既存記録と重複、実績ではない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "買入れによる債券需給と準備預金への影響は実施や他の要因次第"
+  ],
+  "historical_comparisons": [
+    "初期条件の比較データ不足"
+  ],
+  "scenarios": [
+    "通貨ペアは両側資料不足で判断保留"
+  ],
+  "invalidations": [
+    "実施結果、発行・償還、資金需要"
+  ],
+  "review_after": null,
+  "retry": [
+    "未取得資料とDB同期"
+  ]
+}
