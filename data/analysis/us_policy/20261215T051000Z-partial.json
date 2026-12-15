@@ -1,0 +1,54 @@
+{
+  "as_of": "2026-12-15T14:10:00+09:00",
+  "document_ids": [],
+  "status": "partial",
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "treasury_buybacks:取得エラー",
+    "treasury_auctions:表未取得",
+    "ofac:FAQ全件・PDF視覚確認未了",
+    "other sources:個別資料と対象期間の完全照合未了"
+  ],
+  "facts": [
+    {
+      "source_url": "https://ofac.treasury.gov/recent-actions/20261214",
+      "published_at": null,
+      "published_date": "2026-12-14",
+      "retrieved_at": "2026-12-15T14:10:00+09:00",
+      "text": "OFACはロシア関連一般許可55G、115EおよびFAQ改訂を公表。55G本文は日本向けサハリン2副産物の原油海上輸送に関する一部サービス等を条件付きで2027年6月18日米東部夏時間午前0時01分まで認める。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "許可対象の取引が維持される場合、供給途絶の程度に関係し得るが、実際の輸送量や市場反応は未確認。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "米日両側の供給・金利情報が不足し方向は保留。"
+    }
+  ],
+  "invalidations": [
+    "許可対象の限定、物流停止や輸送量の変化、代替供給を確認する。"
+  ],
+  "review_after": null,
+  "retry": [
+    "既存知識の完全な重複照合",
+    "55G/115EのPDF全ページ視覚確認・訳文と既存文書の照合",
+    "10情報源の対象期間を確定し個別資料を取得",
+    "歴史ケース・期限到来レビュー",
+    "PostgreSQL同期状態"
+  ],
+  "notes": "検索インデックスで55Gの一致なしだが全件網羅性未確認。重複を避け新規knowledge JSONは保留。"
+}
