@@ -1,0 +1,25 @@
+{
+  "id": "mof-20261215-jgb-liquidity-auction-467-result",
+  "title_ja": "財務省、第467回流動性供給入札の結果を公表",
+  "summary_ja": "財務省の第467回流動性供給入札は、応募額1兆6403億円に対し4990億円の募入を決定しました。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261215.htm",
+  "published_at": null,
+  "published_date": "2026-12-15",
+  "published_time_note": "公表時刻不明（JST）",
+  "retrieved_at": "2026-12-15T13:06:20+09:00",
+  "notification_eligible": true,
+  "facts_ja": [
+    "応募額は額面1兆6403億円、募入決定額は額面4990億円。",
+    "募入最大利回格差は+0.007％、同格差に係る案分比率は65.8986％、募入平均利回格差は+0.003％。",
+    "発行日は2026年12月16日。これは入札の募入決定であり、発行や市場での実売買の完了を意味しない。"
+  ],
+  "inference_ja": "発行が実行されれば対象銘柄の供給に関係するが、需要や他の取引の情報が不足し、金利・金・ドル円の方向は判断できない。",
+  "content_scope": "財務省公式HTMLの本文と表に基づく要約。原文再配布権の個別確認は未了のため全文複製しない。",
+  "missing_parts": [
+    "正確な公表時刻",
+    "銘柄別の追加発行結果および実際の発行完了",
+    "既存JSON全件との照合（検索索引の網羅性未確認）"
+  ],
+  "dedup_status": "結果URLと第467回入札結果をGitHubで検索し一致なし。既存の入札通知とは別の結果資料。検索索引の網羅性は未確認。",
+  "supersedes": null
+}
