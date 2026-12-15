@@ -1,0 +1,32 @@
+{
+  "id": "treasury-20261215-long-term-rates-update-email",
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_long_term_rate&field_tdr_date_value=2026",
+  "title_en": "U.S. Department of the Treasury Daily Treasury Long-Term Rates Update",
+  "title_ja": "米財務省、日次長期金利の更新を通知",
+  "published_at": null,
+  "received_at": "2026-12-16T05:55:34+09:00",
+  "topics": [
+    "treasuries",
+    "monetary_policy"
+  ],
+  "original_text": "You are subscribed to Daily Treasury Long-Term Rates for U.S. Department of the Treasury. This information has recently been updated, and is now available.",
+  "translation_ja": "米財務省の日次長期金利情報が更新され、利用できるようになりました。",
+  "facts_ja": [
+    "メールは金利の値や対象日、公表時刻を示していない。リンク先の動的な金利表は取得できていない。"
+  ],
+  "inference_ja": [
+    "名目金利は国債評価や通貨・金に関係し得るが、数値不足により方向は判断保留。"
+  ],
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "notification_eligible": true,
+  "summary_ja_40": "米財務省が長期金利のデータ更新を通知したが、最新の金利数値は確認できていません。",
+  "missing_parts": [
+    "リンク先の金利表と各行、数値、表の公表時刻は取得できず再試行する。",
+    "リンク先の独立文書の表・脚注は未保存。",
+    "URL・内容ハッシュによる全レコード横断の重複照合は未完了。"
+  ],
+  "retry_urls": [
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_long_term_rate&field_tdr_date_value=2026"
+  ]
+}
