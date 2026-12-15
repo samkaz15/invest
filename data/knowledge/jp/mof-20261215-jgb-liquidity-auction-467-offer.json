@@ -1,0 +1,24 @@
+{
+  "id": "mof-20261215-jgb-liquidity-auction-467-offer",
+  "title_ja": "財務省、流動性供給第467回の入札実施を通知",
+  "summary_ja": "財務省は第467回流動性供給入札を通知し、発行予定額を額面約5000億円としました。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261215.htm",
+  "facts_ja": [
+    "12月15日付で入札参加者に実施を通知。発行予定総額は額面約5000億円、発行日12月16日。",
+    "対象は10年債第365〜383回、20年債第132〜162回、30年債第6〜27回。希望利回格差入札で申込締切は12月15日11:50 JST。"
+  ],
+  "inference_ja": "追加発行が行われれば対象年限の需給に影響し得るが、落札額や利回りは未確認で市場方向は保留。",
+  "published_at": null,
+  "published_date": "2026-12-15",
+  "published_time_note": "時刻不明 JST",
+  "retrieved_at": "2026-12-15T11:06:18+09:00",
+  "notification_eligible": true,
+  "content_scope": "公式HTML本文・表を参照した独自要約。原文再配布権未確認のため全文複製しない。",
+  "missing_parts": [
+    "公表時刻",
+    "既存レコード全件のURL・時刻・内容照合（検索索引の網羅性未確認）",
+    "入札結果・実発行"
+  ],
+  "dedup_status": "公式URLで既存文書を検索し一致なし。検索索引の網羅性未確認。",
+  "supersedes": null
+}
