@@ -1,0 +1,49 @@
+{
+  "as_of": "2026-12-15T15:09:29Z",
+  "status": "partial",
+  "document_ids": [
+    "eia-weekly-supply-20261204-production-excerpt",
+    "eia-wpsr-summary-week-ending-20261204"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "買戻しXML取得失敗",
+    "個別入札・NY連銀実績",
+    "EIA全表翻訳とPDF",
+    "24時間重複範囲",
+    "到来済レビュー",
+    "DB同期"
+  ],
+  "facts": [
+    "EIA週次表の対象週は12月4日、生産・要約は既存記録。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "需給と物価、金利への影響は他の条件次第"
+  ],
+  "historical_comparisons": [
+    "初期条件比較資料不足"
+  ],
+  "scenarios": [
+    "通貨両側不足のため方向保留"
+  ],
+  "invalidations": [
+    "後続需給、日米金利、金融政策"
+  ],
+  "review_after": null,
+  "retry": [
+    "全未取得資料",
+    "DB同期確認"
+  ]
+}
