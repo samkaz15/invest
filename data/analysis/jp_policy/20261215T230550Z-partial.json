@@ -1,0 +1,25 @@
+{
+  "id": "20261215T230550Z-partial",
+  "run_at": "2026-12-16T08:05:50+09:00",
+  "status": "partial",
+  "checked": [
+    {
+      "source": "財務省",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261215.htm",
+      "finding": "第467回流動性供給入札の通知は既存の mof-20261215-jgb-liquidity-auction-467-offer.json に該当。発行予定額5000億円程度、発行日12月16日。入札通知であり実売買の確認ではない。公表時刻不明。"
+    }
+  ],
+  "missing_parts": [
+    "既存ファイルの全内容とURL・時刻・ハッシュの網羅照合は未完了。",
+    "日銀の講演・会見・決定会合・個別オペ、財務省の入札・買戻しの差分網羅確認は未完了。",
+    "日銀の12月15日国債補完供給売却銘柄XLSXの本文・表は未取得。",
+    "再配布条件の確認未了。"
+  ],
+  "retry": [
+    "既存記録と公式資料をURL・公表時刻・内容で照合する。",
+    "日銀売却銘柄XLSXおよび個別オペ資料を取得する。",
+    "財務省・日銀の未確認資料と欠損を再確認する。"
+  ],
+  "notification_eligible": false,
+  "mac_notification_status": "実機未確認"
+}
