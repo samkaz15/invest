@@ -1,0 +1,33 @@
+{
+  "id": "treasury-sb0711-20261215-email-partial",
+  "source_url": "https://home.treasury.gov/news/press-releases/sb0711/",
+  "title_en": "Treasury Targets Enablers of Human Trafficking and Scam Compounds",
+  "title_ja": "米財務省、詐欺施設の運営支援者を制裁対象に指定",
+  "published_at": null,
+  "received_at": "2026-12-16T05:23:24+09:00",
+  "received_at_kind": "email_received",
+  "topics": [
+    "sanctions",
+    "other_us"
+  ],
+  "original_text": "Today, the U.S. Department of the Treasury’s Office of Foreign Assets Control (OFAC) sanctioned six entities and two individuals as part of Treasury’s efforts to combat scam compounds that defraud Americans. The designated persons include a Laos-based telecommunications company that provides internet infrastructure directly supporting scam operations, and five security companies that provide services to scam compounds in Cambodia. OFAC also designated two leaders of those security companies.",
+  "translation_ja": "米財務省外国資産管理局（OFAC）は、米国人をだます詐欺施設への対策の一環として、６法人と２個人を制裁対象に指定した。指定対象には、詐欺の活動を直接支えるインターネット基盤を提供するラオス拠点の通信会社と、カンボジアの詐欺施設にサービスを提供する警備会社５社が含まれる。OFACは警備会社の幹部２人も指定した。",
+  "facts_ja": [
+    "財務省が６法人と２個人を制裁対象に指定したと発表。",
+    "詐欺活動への関与は財務省の説明。原油・金・関税・米国債への直接関係は確認できない。"
+  ],
+  "inference_ja": [],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "メール本文の残りの段落・脚注と関連リンク先PDFは未保存・未翻訳。個人情報を含む部分は除外し再検討する。",
+    "リンク先のOFAC指定表には個人情報が含まれるため全文を保存していない。"
+  ],
+  "notification_eligible": false,
+  "source_document_type": "email",
+  "retry_urls": [
+    "https://home.treasury.gov/news/press-releases/sb0711/",
+    "https://ofac.treasury.gov/recent-actions/20261215"
+  ],
+  "publication_date_source": "2026-12-15（時刻不明）"
+}
