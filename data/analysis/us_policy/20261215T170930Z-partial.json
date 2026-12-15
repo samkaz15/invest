@@ -1,0 +1,47 @@
+{
+  "as_of": "2026-12-15T17:09:30Z",
+  "status": "partial",
+  "document_ids": [
+    "white-house-20261215-international-route-declaration"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "各源24時間重複期間",
+    "入札買戻し実績",
+    "関連文書・図表",
+    "OFAC関連資料",
+    "review_after",
+    "DB同期"
+  ],
+  "facts": [
+    "共同宣言には主権尊重・貿易促進等と各政府の署名側が記載される。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "交通経路が実施・利用されれば貿易費用・投資に影響し得る"
+  ],
+  "historical_comparisons": [
+    "当初条件の比較資料不足"
+  ],
+  "scenarios": [
+    "通貨両側の情報不足で方向保留"
+  ],
+  "invalidations": [
+    "開通の実現、輸送量、各国の政策"
+  ],
+  "review_after": null,
+  "retry": [
+    "欠損各項目と重複全件ハッシュ照合"
+  ]
+}
