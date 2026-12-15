@@ -1,0 +1,30 @@
+{
+  "id": "white-house-20261215-international-route-declaration",
+  "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/",
+  "title_en": "The Trump Route for International Peace and Prosperity Accords Declaration",
+  "title_ja": "南コーカサスと中央アジアを結ぶ経路に関する共同宣言",
+  "published_at": null,
+  "published_date": "2026-12-15",
+  "received_at": "2026-12-16T02:09:30+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "investment_policy",
+    "other_us"
+  ],
+  "original_text": "We, the undersigned, recognize the importance of building lasting peace, cooperation, and prosperity across the South Caucasus and Central Asia, and between Asia and Europe.\n\nWe honor the courage of Armenia and Azerbaijan in choosing peace, which has made this moment possible.\nWe respect the sovereignty, independence, territorial integrity, and internationally recognized borders of each of our nations, and we commit to resolve our differences peacefully.\n\nWe believe that investment, trade, and shared prosperity are the strongest foundations of peace and normalization between neighbors.\nWe recognize that chokepoints endanger the world economy. This unique moment reopens a route between Asia and Europe that has been closed for decades. We welcome the Trump Route for International Peace and Prosperity (hereafter, “the Trump Route”), open to all who respect the sovereignty and laws of the states through which it passes.\nWe commit to work with our best efforts to make the most of the Trump Route, and to share best practices so that it transforms our region and improves the lives of its people.\n\nWe encourage exchanges between our peoples in business, education, and culture to deepen understanding and friendship.\n\nWe welcome other nations that share these principles to join the Trump Route Accords.\n\nWe pursue a vision of a region joined by open roads, where neighbors become partners and prosperity reaches all its peoples.\nSigned at Doral, Florida on December 15, 2026.\nFor the Government of the United States of America; For the Government of the Republic of Azerbaijan; For the Government of the Republic of Armenia; For the Government of the Republic of Kazakhstan; For the Government of the Republic of Uzbekistan; For the Government of the Republic of Türkiye.",
+  "translation_ja": "署名者は、南コーカサスと中央アジア全域、ならびにアジアと欧州の間で、永続的な平和、協力、繁栄を築くことの重要性を認識する。\n\nこの機会を可能にした、平和を選ぶアルメニアとアゼルバイジャンの勇気をたたえる。各国の主権、独立、領土保全と国際的に認められた国境を尊重し、相違を平和的に解決することを約束する。\n\n投資、貿易、共有される繁栄は、隣国間の平和と関係正常化の最も強固な基盤であると考える。交通上の隘路が世界経済を危険にさらすことを認識する。この機会によって数十年閉ざされていたアジアと欧州の間の経路が再び開かれる。通過する国々の主権と法を尊重するすべての者に開かれた「国際平和と繁栄のためのトランプ・ルート」を歓迎する。\n\n同経路を最大限に活用し、地域を変え、人々の生活を改善できるよう最善を尽くして取り組み、優れた実践を共有することを約束する。相互理解と友好を深めるため、ビジネス、教育、文化における人々の交流を奨励する。\n\nこれらの原則を共有する他国が協定に参加することを歓迎する。開かれた道路で結ばれ、隣国が協力相手となり、繁栄がすべての人に届く地域を目指す。\n\n2026年12月15日、フロリダ州ドラルで署名。米国、アゼルバイジャン、アルメニア、カザフスタン、ウズベキスタン、トルコ各政府を代表して。",
+  "facts_ja": [
+    "ホワイトハウスは2026年12月15日付で南コーカサス・中央アジアの交通と投資・貿易に関する宣言を公表。公表時刻不明。",
+    "声明は米国とアゼルバイジャン、アルメニア、カザフスタン、ウズベキスタン、トルコの政府を署名側に記載。"
+  ],
+  "inference_ja": [
+    "物流経路が実際に整備され利用が拡大すれば通商コストや投資に影響し得るが、実施時期・規模は本文で特定できず影響は未検証。"
+  ],
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "署名側各国の独立した確認、経路の実際の稼働状況、他の合意文書や図表は未取得。",
+    "公表時刻と、メール経路を含む全件原文ハッシュ照合は未確認。"
+  ],
+  "notification_eligible": false
+}
