@@ -1,0 +1,24 @@
+{
+  "id": "mof-20261215-jgb-liquidity-auction-468-schedule",
+  "title_ja": "財務省、流動性供給第468回の発行予定を公表",
+  "summary_ja": "財務省は12月22日予定の第468回流動性供給入札を額面約2500億円と公表しました。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261215.htm",
+  "facts_ja": [
+    "12月15日付で12月22日の入札・12月23日発行を予定し、発行予定額は額面約2500億円。",
+    "対象は20年債第163〜197回、30年債第28〜91回、40年債第1〜18回。"
+  ],
+  "inference_ja": "追加発行が実施されれば対象銘柄の需給に作用し得るが、予定であり落札や売買を示さない。",
+  "published_at": null,
+  "published_date": "2026-12-15",
+  "published_time_note": "時刻不明 JST",
+  "retrieved_at": "2026-12-15T11:06:18+09:00",
+  "notification_eligible": true,
+  "content_scope": "公式HTML本文・表を参照した独自要約。原文再配布権未確認のため全文複製しない。",
+  "missing_parts": [
+    "公表時刻",
+    "既存レコード全件のURL・時刻・内容照合（検索索引の網羅性未確認）",
+    "入札結果・実発行"
+  ],
+  "dedup_status": "公式URLで既存文書を検索し一致なし。検索索引の網羅性未確認。",
+  "supersedes": null
+}
