@@ -1,0 +1,113 @@
+{
+  "as_of": "2026-12-15T10:09:27Z",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "status": "landing_page_only",
+      "checked_at": "2026-12-15T10:09:27Z",
+      "coverage": "差分期間未確定、個別資料・表の確認未完了"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "status": "landing_page_only",
+      "checked_at": "2026-12-15T10:09:27Z",
+      "coverage": "差分期間未確定、個別資料・表の確認未完了"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "status": "landing_page_only",
+      "checked_at": "2026-12-15T10:09:27Z",
+      "coverage": "差分期間未確定、個別資料・表の確認未完了"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "status": "landing_page_only",
+      "checked_at": "2026-12-15T10:09:27Z",
+      "coverage": "差分期間未確定、個別資料・表の確認未完了"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "status": "landing_page_only",
+      "checked_at": "2026-12-15T10:09:27Z",
+      "coverage": "差分期間未確定、個別資料・表の確認未完了"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "status": "landing_page_only",
+      "checked_at": "2026-12-15T10:09:27Z",
+      "coverage": "差分期間未確定、個別資料・表の確認未完了"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "status": "landing_page_only",
+      "checked_at": "2026-12-15T10:09:27Z",
+      "coverage": "差分期間未確定、個別資料・表の確認未完了"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "status": "landing_page_only",
+      "checked_at": "2026-12-15T10:09:27Z",
+      "coverage": "差分期間未確定、個別資料・表の確認未完了"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "status": "landing_page_only",
+      "checked_at": "2026-12-15T10:09:27Z",
+      "coverage": "差分期間未確定、個別資料・表の確認未完了"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "status": "landing_page_only",
+      "checked_at": "2026-12-15T10:09:27Z",
+      "coverage": "差分期間未確定、個別資料・表の確認未完了"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "limitations": [
+    "前回保存済み公表時刻とメール経路との照合は未完了。",
+    "個別資料、表、PDF、歴史事例本文および期限到来レビューは未確認。情報源一覧ページを開いただけで新着なしとは判断できない。",
+    "PostgreSQL同期とPC通知は未確認。"
+  ],
+  "retry": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ]
+}
