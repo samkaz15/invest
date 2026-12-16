@@ -1,0 +1,40 @@
+{
+  "id": "20261216T070619Z-partial",
+  "executed_at": "2026-12-16T16:06:19+09:00",
+  "status": "partial",
+  "coverage": "前回15:06 JST以降の差分を確認。前回までの欠損を含め完全な連続期間は確認できない。",
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261216.xlsx",
+      "result": "日銀12月16日のオペXLSXを再取得したが検索ツールでアクセス不可。表・落札・約定は未読。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "入札一覧を確認。第1426回結果は既存レコードのURLを照合し重複保存せず。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/koen_2026/index.htm",
+      "result": "一覧を開いたが個別本文の新着確認は未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/index.htm",
+      "result": "一覧を開いたが個別PDFの新着確認は未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+      "result": "一覧を開いたが個別PDFの新着確認は未完。"
+    }
+  ],
+  "new_records": [],
+  "missing_parts": [
+    "XLSX全表・具体的な購入売却結果未取得。",
+    "個別資料の全本文、PDF・図表および117件の既存記録本文の網羅的な照合は未完。",
+    "再配布条件の個別確認は未完。全文複製は行っていない。",
+    "Mac通知は実機未確認。"
+  ],
+  "retry": [
+    "日銀オペXLSXの取得・内容確認",
+    "会見・講演・会合の個別資料と全既存文書の照合"
+  ],
+  "mac_notification": "実機未確認"
+}
