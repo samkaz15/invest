@@ -1,0 +1,37 @@
+{
+  "id": "20261216T010551Z-partial",
+  "run_at": "2026-12-16T10:05:51+09:00",
+  "status": "partial",
+  "checked": [
+    {
+      "source": "財務省国債入札カレンダー",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "observation": "12月16日の1年物国庫短期証券第1426回は入札予定として表示。詳細な入札通知や結果はこの確認では未取得。予定と結果を区別する。",
+      "published_at": null
+    },
+    {
+      "source": "財務省貿易統計",
+      "url": "https://www.customs.go.jp/toukei/info/",
+      "observation": "11月分の次回公表予定日は12月16日と表示されるが月次速報の本文・表を確認できず。",
+      "published_at": null
+    },
+    {
+      "source": "日本銀行オペ一覧",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "observation": "12月16日の掲載を取得した一覧上では確認できなかった。個別オペ結果全件の確認ではない。",
+      "published_at": null
+    }
+  ],
+  "missing_parts": [
+    "日銀の個別売買オペと補完供給XLSXの表、財務省の個別入札結果・買戻しは未取得。",
+    "財務省の11月貿易統計速報の本文と表を再取得できず。",
+    "既存レコード全件のURL・公表時刻・本文照合、対象の再配布条件の確認は未完了。"
+  ],
+  "retry": [
+    "12月16日の第1426回の入札通知・結果を一次資料で確認する。",
+    "日銀の個別オペと売却銘柄XLSXを取得する。",
+    "貿易統計の更新を再確認する。"
+  ],
+  "mac_notification_status": "実機未確認",
+  "notification_eligible": false
+}
