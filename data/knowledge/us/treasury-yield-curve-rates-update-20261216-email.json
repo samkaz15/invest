@@ -1,0 +1,27 @@
+{
+  "id": "treasury-yield-curve-rates-update-20261216-email",
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+  "title_en": "U.S. Department of the Treasury Daily Treasury Yield Curve Rates Update",
+  "title_ja": "米財務省の国債利回り曲線更新通知",
+  "published_at": null,
+  "received_at": "2026-12-17T06:56:45+09:00",
+  "topics": [
+    "treasuries"
+  ],
+  "original_text": "You are subscribed to Daily Treasury Yield Curve Rates for U.S. Department of the Treasury. This information has recently been updated, and is now available.\n\nhttps://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+  "translation_ja": "米財務省の国債利回り曲線に関する更新情報です。この情報は最近更新され、利用できるようになりました。\n\n公式資料：https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+  "facts_ja": [
+    "財務省メールは表の更新を通知。公表時刻不明。",
+    "リンク先は取得を試みたが、該当利回り数値と表を取得できなかった。メール本文にも利回り数値は含まれない。"
+  ],
+  "inference_ja": [],
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "リンク先の対象日の数値、表、脚注の取得と既存全レコードとのURL・日時・ハッシュ照合は未完。",
+    "公開情報の資料公表時刻は未確認。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米財務省は国債利回り曲線の表を更新したと通知したが、今回利回り数値は未取得です。",
+  "supersedes": null
+}
