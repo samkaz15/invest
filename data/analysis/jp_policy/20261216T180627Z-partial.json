@@ -1,0 +1,43 @@
+{
+  "id": "20261216T180627Z-partial",
+  "executed_at": "2026-12-17T03:06:27+09:00",
+  "status": "partial",
+  "coverage": "前回2026-12-17 02:06:14 JST以降の差分を探索。個別資料の全期間網羅は未確認。",
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261216.xlsx",
+      "result": "12月16日オペ結果XLSXを再取得したがアクセス不可。個別表・実売買・金額は未確認。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261216.htm",
+      "result": "第1426回結果は検索結果の本文と表を確認。直接取得はエラー。既存mof-20261216-tbill-1426-auction-resultとのURL及び日付を照合し重複保存なし。本文ハッシュの全記録照合は未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/calendar",
+      "result": "予定一覧を確認。12月17・18日の決定会合と18日の結果・会見は予定であり、決定内容ではない。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "result": "講演・会見の検索一覧を確認。個別本文・PDF及び全期間は未確認。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "result": "国債新着一覧を確認。買戻しを含む個別資料・期間全体は未確認。"
+    }
+  ],
+  "new_records": [],
+  "inference": "【推論】名目利回りは需給の手掛かりの一つだが、期待インフレを差し引いた実質金利や金・ドル円の方向を単独では決定できない。",
+  "missing_parts": [
+    "12月16日日銀オペXLSXと表、実売買",
+    "財務省個別結果ページの直接取得",
+    "講演・会見・会合・買戻しの全対象資料とPDF",
+    "全既存文書の公開時刻・原文ハッシュ照合",
+    "再配布条件の詳細確認。全文複製なし"
+  ],
+  "retry": [
+    "日銀XLSX",
+    "財務省個別ページ",
+    "対象資料の本文・表・PDFと重複照合"
+  ],
+  "mac_notification": "実機未確認。GitHub保存と通知成功は別。"
+}
