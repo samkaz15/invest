@@ -1,0 +1,28 @@
+{
+  "id": "treasury-20261216-bessent-healey-readout-mail",
+  "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/43696a8",
+  "title_en": "READOUT: Secretary Bessent’s Meeting with UK Chancellor of the Exchequer John Healey",
+  "title_ja": "米英財務トップが英国の長期構想と欧州債券市場を協議",
+  "published_at": null,
+  "published_date": "2026-12-16",
+  "published_time_note": "公表時刻不明",
+  "received_at": "2026-12-16T22:45:15+09:00",
+  "topics": [
+    "other_us"
+  ],
+  "original_text": "DORAL – Yesterday, Secretary of the Treasury Scott Bessent met with UK Chancellor of the Exchequer John Healey to discuss shared economic priorities. Secretary Bessent expressed support for the UK’s efforts to strengthen its long-term economic outlook, and the two discussed the financing and potential market implications of Prime Minister Andy Burnham’s forthcoming 10-year vision, as well as recent developments in European bond markets.\n\nSecretary Bessent and Chancellor Healey discussed the UK’s upcoming G20 presidency and the importance of coordination ahead of the United States’ 2027 G7 presidency, including the importance of keeping G20 Finance Track discussions focused on financial-sector issues and pursuing broader cooperation in the G7.",
+  "translation_ja": "ドーラル発――前日、スコット・ベッセント米財務長官はジョン・ヒーリー英国財務相と会談し、共通の経済上の優先課題について協議した。ベッセント長官は、英国の長期的な経済見通しを強化する取り組みへの支持を表明した。両者は、アンディ・バーナム首相が近く示す10年構想の資金調達と市場への影響の可能性、ならびに最近の欧州債券市場の動向について話し合った。\n\nベッセント長官とヒーリー財務相は、英国が次に務めるG20議長国の役割と、米国が議長国を務める2027年のG7に先立つ協調の重要性を協議した。これには、G20財務トラックの議論を金融部門の課題に集中させること、およびG7でより幅広い協力を追求することの重要性が含まれた。",
+  "facts_ja": [
+    "米財務省メールは、米英財務トップが英国の長期構想の資金調達や欧州債券市場、G20・G7協力を議論したと報告。",
+    "公式公開ページは取得できず、本文は受信メールで確認。会談参加者の肩書きは同メールに基づき独立検証していない。"
+  ],
+  "inference_ja": [],
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "公式公開ページと発表時刻を取得できていない。",
+    "既存一覧で同名の11月資料を確認したが別日付。全原文の内容ハッシュ照合未完。"
+  ],
+  "notification_eligible": false,
+  "supersedes": null
+}
