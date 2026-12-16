@@ -1,0 +1,46 @@
+{
+  "id": "20261216T040652Z-partial",
+  "executed_at": "2026-12-16T13:06:52+09:00",
+  "status": "partial",
+  "scope": "既存記録との差分。前回確認終了時刻と全件照合は未確認。",
+  "sources": [
+    {
+      "name": "財務省 12月入札カレンダー・第1426回結果",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "結果本文と表を取得",
+      "result": "入札結果1件を新規保存。直前の発行予定・入札通知は既存記録。",
+      "record": "data/knowledge/jp/mof-20261216-tbill-1426-auction-result.json"
+    },
+    {
+      "name": "日銀 オペレーション",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "status": "部分取得",
+      "missing": "12月16日の日次オファー・落札結果XLSXへのアクセスが失敗。具体的取引・金額は未読、再試行。",
+      "retry_url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261216.xlsx"
+    },
+    {
+      "name": "日銀 講演・挨拶",
+      "url": "https://www.boj.or.jp/about/press/koen_2026/index.htm",
+      "status": "一覧を確認、掲載された直近開催日は11月30日。掲載日による差分は未確定。"
+    },
+    {
+      "name": "日銀 決定事項等",
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+      "status": "一覧を確認、先頭掲載日は11月30日。個別会見・主な意見・議事要旨の網羅確認は未完。"
+    }
+  ],
+  "missing_parts": [
+    "財務省・日銀資料の全対象と既存レコードの完全照合は未完。",
+    "財務省結果の公表時刻不明、払込実績未確認。",
+    "日銀のXLSX未取得、総裁会見・会合資料・買戻し関連の網羅的確認は未完。",
+    "再配布条件の詳細は未確認。取得文書の全文複製なし。"
+  ],
+  "retry": [
+    "日銀12月16日オペXLSXの取得と内容照合",
+    "日銀会見・会合と財務省国債・買戻し対象資料の差分確認",
+    "全既存記録の公開URL・公表時刻・内容による重複照合"
+  ],
+  "github_knowledge_commit": "b14871aef797fecb20149300c047cc4381986777",
+  "mac_notification": "実機未確認",
+  "automation": "既存自動化は変更していない"
+}
