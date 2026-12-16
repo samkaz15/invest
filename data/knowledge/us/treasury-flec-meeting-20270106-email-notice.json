@@ -1,0 +1,28 @@
+{
+  "id": "treasury-flec-meeting-20270106-email-notice",
+  "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/436aac5",
+  "title_en": "Financial Literacy and Education Commission Public Meeting – January 6, 2027",
+  "title_ja": "米金融リテラシー教育委員会の公開会合のお知らせ",
+  "published_at": null,
+  "received_at": "2026-12-17T05:33:13+09:00",
+  "topics": [
+    "other_us"
+  ],
+  "original_text": "FINANCIAL LITERACY AND EDUCATION COMMISSION PUBLIC MEETING – JANUARY 6, 2027\n\nThe next public meeting of the Financial Literacy and Education Commission (FLEC) will be held at 1:00 p.m. Eastern Time on January 6, 2027.\n\nThe public is invited to watch and listen to the meeting via the Treasury Webcast link. You do not need to register to view the webcast.\n\nIf you require a reasonable accommodation or communication access services such as Communication Access Real-Time Translation (CART) or sign language interpreters, please contact [email address omitted].",
+  "translation_ja": "金融リテラシー教育委員会（FLEC）の次回公開会合は、2027年1月6日午後1時（米国東部時間、日本時間1月7日午前3時）に開催されます。\n\n一般の方は財務省のウェブ配信リンクから会合を視聴できます。視聴のための登録は不要です。\n\n合理的配慮や、リアルタイム文字通訳（CART）、手話通訳などのコミュニケーション支援を必要とする方は、指定された窓口に連絡してください。窓口のメールアドレスは保存しません。",
+  "facts_ja": [
+    "会合は2027年1月6日13時米東部標準時（2027年1月7日03時JST）開催予定。公開配信の視聴登録は不要。",
+    "受信は2026年12月17日05時33分13秒JST。メール送信時刻は受信時刻として代用しない。",
+    "金、関税、原油、米国債に関係する具体的内容はメール本文に見当たらない。"
+  ],
+  "inference_ja": [],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "個人情報等の混入防止のため連絡先メールアドレスおよび配信・購読フッターを省略。",
+    "公開配信アーカイブURLの本文取得失敗。会合の議題・配信内容は未取得。"
+  ],
+  "notification_eligible": false,
+  "supersedes": null,
+  "related_primary_url": "https://home.treasury.gov/policy-issues/consumer-policy/financial-literacy-and-education-commission"
+}
