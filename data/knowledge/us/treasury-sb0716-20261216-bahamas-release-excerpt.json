@@ -1,0 +1,28 @@
+{
+  "id": "treasury-sb0716-20261216-bahamas-release-excerpt",
+  "source_url": "https://home.treasury.gov/news/press-releases/sb0716/",
+  "title_en": "Treasury Sanctions Corruption-Fueled Bahamian Drug Trafficking Network Threatening the United States",
+  "title_ja": "米財務省、バハマ拠点の麻薬密輸網に制裁",
+  "published_at": null,
+  "published_date": "2026-12-16",
+  "received_at": "2026-12-17T01:19:00+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "sanctions",
+    "other_us"
+  ],
+  "original_text": "Today, the Department of the Treasury’s Office of Foreign Assets Control (OFAC) sanctioned 17 individuals and six entities comprising a Bahamas-based drug trafficking network responsible for flooding the United States with cocaine from Colombia and Venezuela. OFAC also identified one luxury aircraft procured by the network.",
+  "translation_ja": "米財務省外国資産管理局（OFAC）は、コロンビアやベネズエラから米国へのコカイン流入に関与したとするバハマ拠点の麻薬密輸網について、17人と6団体を制裁対象に指定した。また同ネットワークが調達した高級航空機1機を特定した。",
+  "facts_ja": [
+    "密輸の説明は政府の主張であり独立検証していない。"
+  ],
+  "inference_ja": [],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "公式本文の冒頭以外は未翻訳、対象者の個人情報等を除く作業が必要。",
+    "関連地図・図表PDF2点の全ページ確認・訳・原本の安全性検査未完。",
+    "公表時刻と既存全件のURL・時刻・ハッシュ照合は未完。"
+  ],
+  "notification_eligible": false
+}
