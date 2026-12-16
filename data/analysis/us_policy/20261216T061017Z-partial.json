@@ -1,0 +1,106 @@
+{
+  "as_of": "2026-12-16T15:10:17+09:00",
+  "status": "partial",
+  "document_ids": [
+    "treasury-sb0712-20261215-tic-oct-excerpt",
+    "ofac-gl55g-20261214-sakhalin-pdf",
+    "nyfed-20261214-20270114-treasury-planned-operations"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases/sb0712",
+      "scope": "既存部分記録と公開URL照合。10月TIC発表日12月15日、時刻不明。表・脚注全文未確認。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/media/937416/download?inline",
+      "scope": "既存55Gレコードを確認。発行12月14日、時刻不明。PDF原本保存・プライバシー確認は既存記録で未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "scope": "既存の買入予定レコード確認。約定実績ではない。"
+    },
+    {
+      "id": "treasury_auctions",
+      "scope": "入口取得のみ。個別入札・表未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "scope": "入口取得のみ。動的結果表未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "scope": "入口取得のみ。個別資料未確認"
+    },
+    {
+      "id": "white_house",
+      "scope": "入口取得のみ。個別新規資料未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "scope": "入口取得のみ。個別データ表未確認"
+    },
+    {
+      "id": "fec_results",
+      "scope": "入口取得のみ。州認証未確認"
+    },
+    {
+      "id": "cfius",
+      "scope": "入口取得のみ。個別資料未確認"
+    }
+  ],
+  "missing_sources": [
+    "各ソースの最後の保存公表時刻と24時間重複範囲は未確定。検索上の欠損を新着なしと扱わない。",
+    "既存749ファイル名を確認し関連3件の本文を確認。全記録のURL・時刻・ハッシュ照合は未完。",
+    "入札、買戻し、オペ実績、国別両側市場データ、過去分析のreview_afterは未取得。",
+    "DBワークフロー実行履歴の確認が接続側URL制限により失敗。DB反映未確認。",
+    "TIC表・脚注全体、55G PDF安全検査・原本取得と日本語訳補完は未完。"
+  ],
+  "facts": [
+    "既存TIC抜粋：2026年10月外国居住者の米長期証券純売却291億ドル、国庫短期証券保有94億ドル増。国別保有の保管地には限界がある。",
+    "既存55G：サハリン2副産物の日本向け原油海上輸送等に条件付き許可、期限2027年6月18日00:01米東部夏時間。",
+    "NY連銀の2026年12月14日〜2027年1月14日予定は再投資124億ドル、準備管理100億ドル。財務省買戻しや実際の約定ではない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 対象のサービス継続が実供給を支えれば供給制約が緩和し得るが、量や代替供給は未確認。"
+  ],
+  "historical_comparisons": [
+    {
+      "case": "oil-shock-1973-1974",
+      "common": "石油の供給制約を検討する点",
+      "difference": "1973年の禁輸・減産と今回の限定的な許可は同一ではない。初期の実質金利、物価、輸出入構造および市場織り込みは比較資料不足。後年史は当時の情報にしない。"
+    },
+    {
+      "case": "fed-response-2020-03-15",
+      "common": "市場の国債購入を扱う点",
+      "difference": "2020年の危機時措置と現在の事前予定は目的・金融環境が異なり、当初物価と実質金利・流動性は未照合。"
+    },
+    {
+      "case": "great-recession-2007-2009",
+      "common": "金融市場と資金需要が債券需給に影響する点",
+      "difference": "当時の信用危機と現状を同一視できず、金融・財政余地も未照合。後年史は当時の情報として使わない。"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "pair": "USD/JPY、EUR/USD等",
+      "status": "両側資料と市場織り込みが不足し判断保留。"
+    }
+  ],
+  "invalidations": [
+    "供給・輸送の実績低下や代替供給減、実質金利と資金需給の変化が確認されれば仮説を見直す。"
+  ],
+  "review_after": null,
+  "retry": [
+    "対象10源の個別発表・表・PDFと24時間重複を確認",
+    "TIC補完は既存記録を残して新ID+supersedes",
+    "55GのPDF安全確認・原本とDB同期確認",
+    "既存分析のreview_after確認"
+  ],
+  "pc_notification": "実機未確認",
+  "morning_digest": "読める報告はGitHubに保存。別の朝まとめへの実際の連携は未確認。"
+}
