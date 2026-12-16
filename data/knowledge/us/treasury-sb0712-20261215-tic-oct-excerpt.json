@@ -1,0 +1,27 @@
+{
+  "id": "treasury-sb0712-20261215-tic-oct-excerpt",
+  "source_url": "https://home.treasury.gov/news/press-releases/sb0712/",
+  "title_en": "Treasury International Capital Data for October",
+  "title_ja": "米国の10月対米証券投資：長期証券は純売却",
+  "published_at": null,
+  "published_date": "2026-12-15",
+  "received_at": "2026-12-16T11:09:26+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "treasuries"
+  ],
+  "original_text": "Foreign residents decreased their holdings of long-term U.S. securities in October; their net sales were $29.1 billion. Net sales by private foreign investors were $28.9 billion, and net sales by foreign official institutions were $0.1 billion.\n\nForeign residents increased their holdings of U.S. Treasury bills by $9.4 billion.",
+  "translation_ja": "10月、海外居住者は米国の長期証券保有を減らし、純売却額は291億ドルだった。海外民間投資家の純売却は289億ドル、海外公的機関の純売却は1億ドルだった。\n\n海外居住者の米国庫短期証券の保有は94億ドル増加した。",
+  "facts_ja": [
+    "長期証券全体の純売却額には米国債以外を含む。",
+    "保管地と最終所有者は一致しない場合がある。"
+  ],
+  "inference_ja": [],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "発表の残りの本文、全表、脚注と関連PDFの取得・翻訳が未完了。",
+    "メール経路を含む全既存原文のURL・時刻・ハッシュ照合は未完了。"
+  ],
+  "notification_eligible": false
+}
