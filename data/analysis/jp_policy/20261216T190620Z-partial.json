@@ -1,0 +1,43 @@
+{
+  "id": "20261216T190620Z-partial",
+  "executed_at": "2026-12-17T04:06:20+09:00",
+  "status": "partial",
+  "coverage": "前回03:06:27 JST以降の差分を確認。対象期間全体と全個別文書は未確認。",
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261216.xlsx",
+      "result": "12月16日オペ結果XLSXは取得エラー。オファー・落札表、売買実績は未確認。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261216.htm",
+      "result": "個別入札結果ページは直接取得エラー。既存mof-20261216-tbill-1426-auction-resultがある。今回の本文再取得・全記録のハッシュ照合は未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmsche_minu/",
+      "result": "会合一覧を確認。12月17・18日の会合は予定であり、決定内容は未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "result": "講演・会見一覧を確認。個別資料と全期間は未確認。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "result": "国債新着一覧を確認。個別入札・買戻しと全期間は未確認。"
+    }
+  ],
+  "new_records": [],
+  "inference": "【推論】名目金利だけでは期待インフレを差し引く実質金利や金・ドル円の方向を判断できない。",
+  "missing_parts": [
+    "日銀オペXLSX本文・表・実売買",
+    "財務省入札結果の直接取得",
+    "対象期間の個別本文・図表・PDFの網羅",
+    "既存全記録のURL・時刻・ハッシュ照合",
+    "原文再配布条件の詳細確認。原文全文は複製していない。"
+  ],
+  "retry": [
+    "12月16日日銀オペXLSX",
+    "財務省個別結果",
+    "未確認文書と重複照合"
+  ],
+  "mac_notification": "実機未確認。GitHub保存と通知は別。"
+}
