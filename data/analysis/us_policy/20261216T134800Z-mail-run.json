@@ -1,0 +1,20 @@
+{
+  "id": "20261216T134800Z-mail-run",
+  "as_of": "2026-12-16T22:48:00+09:00",
+  "document": "treasury-20261216-bessent-healey-readout-mail",
+  "github_json": "saved",
+  "github_translation": "saved",
+  "db_sync": "対象コミットのUS knowledge database sync run 49811719164 は確認時待機中。PostgreSQLへの反映未確認。前回run 49807944150は失敗。",
+  "missing_parts": [
+    "公式公開ページ・公表時刻の取得",
+    "DB同期結果の再確認",
+    "過去の同送信元の未処理メールの網羅照合"
+  ],
+  "retry": [
+    "公開ページを再取得",
+    "DB同期の結果を確認",
+    "未処理メールを照合"
+  ],
+  "mac_notification": "実機未確認",
+  "morning_summary": "知識JSONは保存済み、朝のまとめへの取り込み未確認"
+}
