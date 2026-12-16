@@ -1,0 +1,35 @@
+{
+  "id": "20261216T120615Z-partial",
+  "executed_at": "2026-12-16T21:06:15+09:00",
+  "status": "partial",
+  "coverage": "前回20:06 JST以降の差分探索と未確認事項の再試行。未確認期間があり網羅未達。",
+  "findings": [
+    "前回まで未解決だった財務省第467回流動性供給入札結果は既存 data/knowledge/jp/mof-20261215-jgb-liquidity-auction-467-result.json と公式URL、公表日、主要な募入額・応募額が一致。重複登録しない。公表時刻は双方不明。",
+    "既存記録は通知対象として保存されているがMacへの通知成功は実機未確認。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261215.htm",
+      "status": "本文・表と既存JSON照合済み、同一資料"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/202612.html",
+      "status": "12月16日一覧を確認、個別資料の全件確認未完"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261216.xlsx",
+      "status": "再取得失敗。本文・表未読"
+    }
+  ],
+  "missing_parts": [
+    "日銀12月16日オペXLSX本文と表",
+    "対象期間の会合・講演・会見・国債入札買戻し全資料の網羅",
+    "公表時刻、Mac実機通知"
+  ],
+  "new_records": [],
+  "retry": [
+    "日銀オペXLSX取得と表の検証",
+    "会合・会見・講演と財務省国債資料の残りの確認"
+  ],
+  "mac_notification": "実機未確認"
+}
