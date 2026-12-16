@@ -1,0 +1,21 @@
+{
+  "id": "20261216T133015Z-mail-run",
+  "as_of": "2026-12-16T22:30:15+09:00",
+  "processed_document": "treasury-20261216-bessent-macron-readout-mail",
+  "github_json": "saved commit 50e4c88ea83d70f3ad733f63fc6db9d06d4e4610",
+  "github_japanese_markdown": "saved commit 1a028c691be735ac0be4e1d4607ee27c8be199ea",
+  "db_sync": "US knowledge database sync run 49807944150 failed; importer raised AttributeError NoneType has no attribute replace; PostgreSQL reflection unconfirmed",
+  "artifacts_workflow": "run 49807944203 failed on pre-existing immutable conflict docs/translations/us/bls-20261113-oct-ppi-addendum-04fbfa15.ja.md; this message translation was saved directly",
+  "missing_parts": [
+    "財務省の公開一次ページ・公表時刻の再取得",
+    "過去の同じ送信元メールの未処理分の照合",
+    "DB同期失敗の解消と反映確認"
+  ],
+  "retry": [
+    "公開一次ページを再探索",
+    "未処理分の照合",
+    "DB同期のエラー再確認"
+  ],
+  "mac_notification": "実機未確認",
+  "morning_summary": "この記録と知識JSONが提供可能。朝のまとめへの実際の取り込みは未確認"
+}
