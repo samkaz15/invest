@@ -1,0 +1,68 @@
+{
+  "as_of": "2026-12-16T14:09:44+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases/sb0712",
+      "coverage": "12月15日発表のTIC本文および表の一部を確認。全表脚注・別リンク未確認。公表時刻不明。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/faqs/1216",
+      "coverage": "12月14日改訂FAQ全文および55GのPDFテキストを確認。PDF図表・全ページの視覚確認未実施。公表時刻不明。"
+    }
+  ],
+  "missing_sources": [
+    "財務省入札・買戻し、FRB、NY連銀、ホワイトハウス、EIA、FEC、CFIUSは本実行で未確認",
+    "既存メール経路とのURL・発表時刻・内容ハッシュによる網羅照合未完。検索が0件でも重複不存在を示さない",
+    "10源ごとの前回最終公表時刻と24時間重複期間未確定",
+    "全PDFページの目視確認と再配布・プライバシー確認未完",
+    "史料付き歴史3ケース未読、事後レビュー未実施",
+    "DB同期、朝6時まとめへの連携、実機PC通知未確認"
+  ],
+  "facts": [
+    {
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0712",
+      "label": "FACT",
+      "published_date": "2026-12-15",
+      "published_at": null,
+      "retrieved_at": "2026-12-16T14:09:44+09:00",
+      "summary_ja": "10月TIC全体は191億ドルの純流入。外国居住者の米長期証券は291億ドルの純売却、米短期国債保有は94億ドル増。保管地と真の保有者の国が異なる場合がある。"
+    },
+    {
+      "source_url": "https://ofac.treasury.gov/media/937416/download?inline=",
+      "label": "FACT",
+      "published_date": "2026-12-14",
+      "published_at": null,
+      "retrieved_at": "2026-12-16T14:09:44+09:00",
+      "summary_ja": "一般許可55Gは、サハリン2関連の指定された取引を2027年6月18日午前0時01分米東部夏時間まで条件付きで認める。副産物原油の海上輸送は日本向け輸入に限定。禁止の例外と55Fの置換あり。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 石油関連サービス許可が供給・輸送の継続に寄与する場合、供給制約を緩和し得るが、実際の供給量と市場の織り込みは未確認。",
+    "INFERENCE: 証券売買の方向は債券需給の一要素だが、実質金利・為替・金の方向は他の資金需給にも依存する。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "相手国側の実測資料・市場織り込みが不十分のためUSD/JPY等の方向は保留。"
+    }
+  ],
+  "invalidations": [
+    "供給・輸送量の低下や他地域からの供給減少が判明した場合、供給制約緩和の仮説を再評価。"
+  ],
+  "review_after": null,
+  "retry": [
+    "既存記録を全件照合してから一次文書をADR-016/017形式で保存し全文訳とPDFページ欠損を記録",
+    "残る8情報源と財務省データ全表・脚注を確認",
+    "歴史3件・期限到来レビューの確認"
+  ],
+  "notes": [
+    "原文翻訳とknowledgeへの保存は未完。個別文書の新規保存は未実施。",
+    "報告に記載した事実は政府発表に帰属し、独立検証された戦況を意味しない。"
+  ]
+}
