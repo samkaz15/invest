@@ -1,0 +1,120 @@
+{
+  "as_of": "2026-12-16T01:09:30Z",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    "treasury_auctions",
+    "nyfed_operations",
+    "ofac"
+  ],
+  "source_coverage": [
+    {
+      "id": "treasury_news",
+      "window": "2026-12-15T00:09:26Z/2026-12-16T01:09:30Z",
+      "status": "partial",
+      "missing": "TIC公開ページ取得失敗、本文・表・脚注を再取得"
+    },
+    {
+      "id": "treasury_auctions",
+      "window": "2026-12-15T00:09:26Z/2026-12-16T01:09:30Z",
+      "status": "partial",
+      "missing": "入札結果の個別表未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "window": "2026-12-15T00:09:26Z/2026-12-16T01:09:30Z",
+      "status": "partial",
+      "missing": "買戻し個別結果未取得"
+    },
+    {
+      "id": "fed_fomc",
+      "window": "2026-12-15T00:09:26Z/2026-12-16T01:09:30Z",
+      "status": "partial",
+      "missing": "個別声明未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "window": "2026-12-15T00:09:26Z/2026-12-16T01:09:30Z",
+      "status": "partial",
+      "missing": "予定表PDF・取引結果未取得、公表日時と既存記録の完全照合未完"
+    },
+    {
+      "id": "white_house",
+      "window": "2026-12-15T00:09:26Z/2026-12-16T01:09:30Z",
+      "status": "partial",
+      "missing": "個別文書未確認"
+    },
+    {
+      "id": "ofac",
+      "window": "2026-12-15T00:09:26Z/2026-12-16T01:09:30Z",
+      "status": "partial",
+      "missing": "12月14日関連許可の個別PDF・全文訳未取得"
+    },
+    {
+      "id": "eia_petroleum",
+      "window": "2026-12-15T00:09:26Z/2026-12-16T01:09:30Z",
+      "status": "partial",
+      "missing": "需給表・脚注未確認"
+    },
+    {
+      "id": "fec_results",
+      "window": "2026-12-15T00:09:26Z/2026-12-16T01:09:30Z",
+      "status": "partial",
+      "missing": "州の認証未確認"
+    },
+    {
+      "id": "cfius",
+      "window": "2026-12-15T00:09:26Z/2026-12-16T01:09:30Z",
+      "status": "partial",
+      "missing": "個別政策未確認"
+    }
+  ],
+  "missing_sources": [
+    "TIC公開ページ取得失敗、本文・表・脚注を再取得",
+    "入札結果の個別表未取得",
+    "買戻し個別結果未取得",
+    "個別声明未確認",
+    "予定表PDF・取引結果未取得、公表日時と既存記録の完全照合未完",
+    "個別文書未確認",
+    "12月14日関連許可の個別PDF・全文訳未取得",
+    "需給表・脚注未確認",
+    "州の認証未確認",
+    "個別政策未確認"
+  ],
+  "facts": [
+    "NY連銀の運用一覧は2026年12月14日から2027年1月14日までの期間に再投資購入約124億ドルと準備管理購入約100億ドルを計画と記載。掲載日時不明。予定であり約定実績ではない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "実施されれば市場の国債保有・準備供給に影響し得るが、他の満期・財務省資金収支等も重要。"
+  ],
+  "historical_comparisons": [
+    "2020年FRB資産購入は市場機能維持目的。今回は準備管理・再投資の予定で規模と目的が異なる。初期インフレ、実質金利、流動性、エネルギー構造は比較未了。"
+  ],
+  "scenarios": [
+    "日・週・月のUSD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDはいずれも両通貨側の資料不足で方向判断保留。"
+  ],
+  "invalidations": [
+    "実施額が予定と異なる、他の資金需給や金利変動が支配的となる場合"
+  ],
+  "review_after": null,
+  "retry": [
+    "TIC公開ページ取得失敗、本文・表・脚注を再取得",
+    "入札結果の個別表未取得",
+    "買戻し個別結果未取得",
+    "個別声明未確認",
+    "予定表PDF・取引結果未取得、公表日時と既存記録の完全照合未完",
+    "個別文書未確認",
+    "12月14日関連許可の個別PDF・全文訳未取得",
+    "需給表・脚注未確認",
+    "州の認証未確認",
+    "個別政策未確認",
+    "既存レコードのURL・発表時刻・本文ハッシュを網羅照合",
+    "過去レビュー、DB同期失敗原因と再試行"
+  ],
+  "db_sync": "49677275235 failure; PostgreSQL反映未確認",
+  "pc_notification": "実機未確認",
+  "urls": [
+    "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details"
+  ]
+}
