@@ -1,0 +1,39 @@
+{
+  "id": "20261216T050606Z-partial",
+  "executed_at": "2026-12-16T14:06:06+09:00",
+  "status": "partial",
+  "scope": "前回13:06:52 JST以降の差分確認を試行。検索結果や一覧は更新時差があり、全資料・全既存記録の照合は未完。",
+  "sources": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "12月16日の国庫短期証券第1426回入札結果へのリンクを確認。該当文書は既存 record mof-20261216-tbill-1426-auction-result とURL一致、重複保存せず。買入消却カレンダーも確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261216.xlsx",
+      "result": "再取得失敗。オファーと結果の表は未読、再試行対象。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/index.htm",
+      "result": "会見一覧の最新掲載日は12月1日。個別PDFは今回未読。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/koen_2026/index.htm",
+      "result": "一覧上12月の開催項目は確認できず。掲載日の全照合は未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+      "result": "一覧上12月の掲載項目は確認できず。関連資料全体の確認は未完。"
+    }
+  ],
+  "new_records": [],
+  "missing_parts": [
+    "日銀12月16日オペXLSXのすべての表と取引結果は未取得。",
+    "全既存JSONとのURL・時刻・内容照合および会合議事要旨等の網羅確認は未完。",
+    "公表時刻が不明な資料がある。実機のMac通知は未確認。"
+  ],
+  "retry": [
+    "日銀オペXLSXを再取得してオファー・落札を区別する",
+    "会合議事要旨と既存全資料を照合する"
+  ],
+  "mac_notification": "実機未確認"
+}
