@@ -1,0 +1,31 @@
+{
+  "id": "mof-20261216-nov-trade-provisional-summary",
+  "title_ja": "日本の11月貿易統計速報：貿易赤字1兆2166億円",
+  "summary_ja": "財務省の11月貿易統計速報では、輸出は前年比11.5％増、輸入は27.5％増で、貿易収支は1兆2166億円の赤字でした。",
+  "source_url": "https://www.customs.go.jp/toukei/shinbun/trade-st/gaiyo2026_11.pdf",
+  "published_at": null,
+  "published_date": "2026-12-16",
+  "published_time_note": "公表時刻不明（JST）",
+  "retrieved_at": "2026-12-16T11:06:20+09:00",
+  "notification_eligible": true,
+  "topics": [
+    "trade",
+    "energy",
+    "fx"
+  ],
+  "facts_ja": [
+    "11月の輸出額10兆8296億円（前年同月比11.5％増）、輸入額12兆462億円（同27.5％増）、貿易赤字1兆2166億円。速報値。",
+    "輸出数量指数は前年同月比1.3％減、輸入数量指数は同4.2％増。",
+    "財務省は輸入増加の要因として原粗油、液化天然ガス等を挙げた。"
+  ],
+  "inference_ja": [
+    "エネルギー輸入額の増加が持続すれば企業や家計の費用と物価に影響し得る。数量・価格・為替の寄与や米国側の条件が未確認のためドル円や金の方向は保留。"
+  ],
+  "source_scope": "5ページ概要PDFの総額・本文を一部確認。要約のみ保存。",
+  "missing_parts": [
+    "概要PDFの全ページの図表・視覚確認は未完了。",
+    "別紙本表・脚注・季節調整値の詳細は未確認。",
+    "公表時刻、既存全記録のURLと内容の完全照合、再配布条件は未確認。"
+  ],
+  "supersedes": null
+}
