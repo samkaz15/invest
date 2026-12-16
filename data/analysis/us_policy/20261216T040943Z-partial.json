@@ -1,0 +1,108 @@
+{
+  "as_of": "2026-12-16T13:09:43+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2026-12-16T13:09:43+09:00",
+      "coverage": "入口確認のみ。最終保存済み公表時刻と24時間重複範囲を特定できず、対象期間・個別資料の網羅性未確認。",
+      "missing": "本文・表・PDFの網羅的取得、既存文書との照合が必要"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2026-12-16T13:09:43+09:00",
+      "coverage": "入口確認のみ。最終保存済み公表時刻と24時間重複範囲を特定できず、対象期間・個別資料の網羅性未確認。",
+      "missing": "本文・表・PDFの網羅的取得、既存文書との照合が必要"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2026-12-16T13:09:43+09:00",
+      "coverage": "入口確認のみ。最終保存済み公表時刻と24時間重複範囲を特定できず、対象期間・個別資料の網羅性未確認。",
+      "missing": "本文・表・PDFの網羅的取得、既存文書との照合が必要"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2026-12-16T13:09:43+09:00",
+      "coverage": "入口確認のみ。最終保存済み公表時刻と24時間重複範囲を特定できず、対象期間・個別資料の網羅性未確認。",
+      "missing": "本文・表・PDFの網羅的取得、既存文書との照合が必要"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2026-12-16T13:09:43+09:00",
+      "coverage": "入口確認のみ。最終保存済み公表時刻と24時間重複範囲を特定できず、対象期間・個別資料の網羅性未確認。",
+      "missing": "本文・表・PDFの網羅的取得、既存文書との照合が必要"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2026-12-16T13:09:43+09:00",
+      "coverage": "入口確認のみ。最終保存済み公表時刻と24時間重複範囲を特定できず、対象期間・個別資料の網羅性未確認。",
+      "missing": "本文・表・PDFの網羅的取得、既存文書との照合が必要"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2026-12-16T13:09:43+09:00",
+      "coverage": "入口確認のみ。最終保存済み公表時刻と24時間重複範囲を特定できず、対象期間・個別資料の網羅性未確認。",
+      "missing": "本文・表・PDFの網羅的取得、既存文書との照合が必要"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2026-12-16T13:09:43+09:00",
+      "coverage": "入口確認のみ。最終保存済み公表時刻と24時間重複範囲を特定できず、対象期間・個別資料の網羅性未確認。",
+      "missing": "本文・表・PDFの網羅的取得、既存文書との照合が必要"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2026-12-16T13:09:43+09:00",
+      "coverage": "入口確認のみ。最終保存済み公表時刻と24時間重複範囲を特定できず、対象期間・個別資料の網羅性未確認。",
+      "missing": "本文・表・PDFの網羅的取得、既存文書との照合が必要"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2026-12-16T13:09:43+09:00",
+      "coverage": "入口確認のみ。最終保存済み公表時刻と24時間重複範囲を特定できず、対象期間・個別資料の網羅性未確認。",
+      "missing": "本文・表・PDFの網羅的取得、既存文書との照合が必要"
+    }
+  ],
+  "missing_sources": [
+    "財務省入札・買戻し動的テーブルの実データ",
+    "OFAC 12月14日ロシア関連改訂許可本文・FAQ",
+    "財務省12月15日TIC公表本文・表",
+    "全10情報源の個別文書・表、差分期間、過去分析レビュー",
+    "既存メール経路と公開URL・公表時刻・ハッシュの全件照合",
+    "史料付き歴史3件の確認",
+    "DB同期および朝のまとめへの連携状況"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "days/weeks/months",
+      "assessment": "日米その他通貨双方の裏付け不足につき判断保留"
+    }
+  ],
+  "invalidations": [],
+  "review_after": null,
+  "retry": [
+    "未取得の一次資料本文・表・PDFを取得しADR-016/017に基づき保存",
+    "既存文書・過去分析と照合し到来レビューを追記",
+    "朝のまとめへの連携とDB同期を確認"
+  ],
+  "notes": [
+    "入口のみの確認を新着なしと扱わない。",
+    "GitHubへの分析と報告以外のknowledge新規保存なし。",
+    "Mac通知実機未確認。"
+  ]
+}
