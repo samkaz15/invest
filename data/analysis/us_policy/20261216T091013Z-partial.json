@@ -1,0 +1,112 @@
+{
+  "id": "20261216T091013Z-partial",
+  "created_at": "2026-12-16T09:10:13Z",
+  "created_at_jst": "2026-12-16T18:10:13+09:00",
+  "status": "partial",
+  "previous_analysis": "data/analysis/us_policy/20261216T080947Z-partial.json",
+  "requested_window": "前回実行に24時間重複を設け2026-12-15T17:09:47+09:00以降。全期間の網羅は未達。",
+  "sources": [
+    {
+      "id": "treasury_news",
+      "status": "未確認",
+      "requested_from_jst": "2026-12-15T17:09:47+09:00",
+      "requested_to_jst": "2026-12-16T18:10:13+09:00",
+      "verified_complete_period": null,
+      "missing": "個別公表・全期間未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "入口確認",
+      "requested_from_jst": "2026-12-15T17:09:47+09:00",
+      "requested_to_jst": "2026-12-16T18:10:13+09:00",
+      "verified_complete_period": null,
+      "missing": "入札結果表が動的表示で取得できず、個別入札本文未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "入口確認",
+      "requested_from_jst": "2026-12-15T17:09:47+09:00",
+      "requested_to_jst": "2026-12-16T18:10:13+09:00",
+      "verified_complete_period": null,
+      "missing": "買戻し結果表・個別オペ未取得"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "入口確認",
+      "requested_from_jst": "2026-12-15T17:09:47+09:00",
+      "requested_to_jst": "2026-12-16T18:10:13+09:00",
+      "verified_complete_period": null,
+      "missing": "個別声明、実施要領、議事要旨・表未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "未確認",
+      "requested_from_jst": "2026-12-15T17:09:47+09:00",
+      "requested_to_jst": "2026-12-16T18:10:13+09:00",
+      "verified_complete_period": null,
+      "missing": "個別売買結果・表未確認"
+    },
+    {
+      "id": "white_house",
+      "status": "入口確認",
+      "requested_from_jst": "2026-12-15T17:09:47+09:00",
+      "requested_to_jst": "2026-12-16T18:10:13+09:00",
+      "verified_complete_period": null,
+      "missing": "個別大統領令・覚書の本文と発効日未確認"
+    },
+    {
+      "id": "ofac",
+      "status": "検索のみ",
+      "requested_from_jst": "2026-12-15T17:09:47+09:00",
+      "requested_to_jst": "2026-12-16T18:10:13+09:00",
+      "verified_complete_period": null,
+      "missing": "個別制裁・許可原文および別紙未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "検索および既存記録照合",
+      "requested_from_jst": "2026-12-15T17:09:47+09:00",
+      "requested_to_jst": "2026-12-16T18:10:13+09:00",
+      "verified_complete_period": null,
+      "missing": "前回保存済み12月4日週の要約のみ参照。詳細表・新公表未確認"
+    },
+    {
+      "id": "fec_results",
+      "status": "入口確認",
+      "requested_from_jst": "2026-12-15T17:09:47+09:00",
+      "requested_to_jst": "2026-12-16T18:10:13+09:00",
+      "verified_complete_period": null,
+      "missing": "州別速報・認証の個別資料未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "入口取得状態不明",
+      "requested_from_jst": "2026-12-15T17:09:47+09:00",
+      "requested_to_jst": "2026-12-16T18:10:13+09:00",
+      "verified_complete_period": null,
+      "missing": "個別文書・規則本文未確認"
+    }
+  ],
+  "observations": [
+    "既存EIA記録では2026-12-04終了週の米原油在庫は4億2460万バレル、前週比240万バレル増。公表時刻は未確認。対象週と公表日を区別する。",
+    "既存のNY連銀予定オペ記録は実際の買入れ結果ではない。財務省買戻しとFRBの購入は異なる。"
+  ],
+  "inference": "供給が需要を上回り在庫増が続く場合、原油価格の上昇圧力を抑える可能性がある。ただし単週の在庫と不足資料から価格方向は判断できない。",
+  "scenarios": {
+    "days": "新規の実買入れ・入札・在庫結果待ち。条件付き推論にとどめる。",
+    "weeks": "在庫増が継続しかつ需要が弱ければエネルギー物価上昇圧力は緩和し得る。逆に在庫減または供給途絶で反証。",
+    "months": "供給・需要と金融政策の実績が必要。価格や金利の方向は判断保留。",
+    "fx": "米国・相手通貨双方の最新一次資料が不足し、USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDはいずれも判断保留。"
+  },
+  "history": "既存の1973年、2007–09年、2020年の3件は初期要約であり、各時点のインフレ、金利、流動性、エネルギー構造と本日時点の比較には不足がある。過去の変動を現在へ転写しない。",
+  "retry": [
+    "10情報源すべてについて期間を遡り個別本文・表・PDFを取得し再照合",
+    "未読PDFの原文・翻訳・ページ欠損を記録",
+    "過去のreview_after到来分を特定し事後レビュー",
+    "前回のEIA詳細表と発表時刻を取得"
+  ],
+  "database_sync": "未確認",
+  "morning_summary_integration": "未確認",
+  "mac_notification": "実機未確認",
+  "new_knowledge_records": "作成なし。確認不足であり新着なしを意味しない。"
+}
