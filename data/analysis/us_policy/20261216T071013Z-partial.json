@@ -1,0 +1,96 @@
+{
+  "as_of": "2026-12-16T16:10:13+09:00",
+  "status": "partial",
+  "document_ids": [
+    "eia-wpsr-summary-week-ending-20261204",
+    "treasury-sb0712-20261215-tic-oct-excerpt",
+    "ofac-gl55g-20261214-sakhalin-pdf"
+  ],
+  "sources_checked": [
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "公式週間サマリー本文を取得。対象週12月4日、既存文書名を確認。公表日時・既存全文ハッシュの照合未完。",
+      "facts": "商業用原油在庫は前週比240万バレル増の4億2460万バレル。対象週12月4日。"
+    },
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases/sb0712",
+      "coverage": "12月15日付TIC公式本文・表に再アクセス。全表・脚注と既存文書の補完未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口のみ。個別結果未取得。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "coverage": "入口のみ。動的結果表未取得。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "入口のみ。個別声明未取得。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "入口のみ。個別取引結果未取得。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "入口のみ。個別新着未確認。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "入口のみ。既存55G全ページ・個別新着は今回未検証。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "coverage": "入口のみ。州認証未確認。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "coverage": "入口のみ。個別発表未確認。"
+    }
+  ],
+  "missing_sources": [
+    "全情報源の最新保存公表時刻から24時間の重複照合と個別表の網羅確認は未完。",
+    "EIA文書の既存レコードの本文・時刻・内容ハッシュ照合は未完。",
+    "財務省TIC全表・翻訳、OFAC PDF原本の安全検査と保存、入札・買戻し・FRB購入の実績未取得。",
+    "歴史の当初実質金利、物価、流動性、米エネルギー構造および両通貨の資料不足。",
+    "期限到来分析の事後レビュー未実施。",
+    "DB反映・朝のまとめへの連携・実機通知は未確認。"
+  ],
+  "facts": [
+    "EIA公式サマリーでは12月4日終了週の商業用原油在庫は前週比240万バレル増。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 在庫増は他の需要・供給条件が等しければ需給緩和と整合するが、価格反応や寄与要因は未検証。"
+  ],
+  "historical_comparisons": [
+    "1973年の石油供給制約と在庫変動を同一視しない。初期3件は未検証の要約であり価格反応は未評価。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "pairs": "USD/JPY、EUR/USD等",
+      "status": "両側の金利・景気資料が不足し判断保留"
+    }
+  ],
+  "invalidations": [
+    "在庫増が一過性で、生産・輸入減や需要増によって反転した場合は需給緩和の仮説を見直す。"
+  ],
+  "review_after": null,
+  "retry": [
+    "EIA原文と既存文書・公表日時・ハッシュを照合",
+    "10情報源の個別資料・表を取得",
+    "DB同期・過去の期限到来レビューを確認"
+  ]
+}
