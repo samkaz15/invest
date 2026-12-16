@@ -1,0 +1,51 @@
+{
+  "id": "20261216T111020Z-partial",
+  "as_of": "2026-12-16T20:10:20+09:00",
+  "status": "partial",
+  "requested_coverage": "前回19:09 JST以前に24時間重複して探索。各情報源について完全に確認できた期間は未確定。",
+  "document_ids": [
+    "nyfed-20261214-20270114-treasury-planned-operations"
+  ],
+  "sources_checked": [
+    "財務省発表: 入口のみ、個別新規本文は未確認",
+    "国債入札: 入口のみ、個別結果・表未取得",
+    "財務省買戻し: 入口取得エラー、個別結果未取得",
+    "FOMC: 予定一覧のみ、声明・実施要領未確認",
+    "NY連銀: 個別のオペ運営表を確認、期間中の実績表は未取得",
+    "ホワイトハウス: 入口のみ、個別命令・発効日未確認",
+    "OFAC: 入口のみ、対象期間の個別制裁未確認",
+    "EIA: 入口のみ、最新在庫表・詳細PDF未取得",
+    "FEC: 入口のみ、州の認証未確認",
+    "CFIUS: 入口のみ、個別政策・規則未確認"
+  ],
+  "missing_sources": [
+    "国債入札、財務省買戻し、NY連銀の個別実績・表",
+    "各資料の全期間、PDF・脚注、公式URLと既存メール記録の全件重複照合",
+    "歴史ケースの当時の実質金利・流動性・エネルギー構造と直近データ",
+    "到来したreview_afterの一覧と実績時系列"
+  ],
+  "facts": [
+    "NY連銀のオペ運営表は2026年12月14日から2027年1月14日の期間に再投資買入れ約124億ドル、準備管理買入れ約100億ドルを予定と記載。実際の買入れ結果ではない。公表時刻不明、取得は2026年12月16日20:10 JST。https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details"
+  ],
+  "reported": [],
+  "causal_channels": "【推論】買入れが実施され他の条件が一定なら市場で民間が保有する国債の供給と準備需給に影響する可能性がある。市場の織り込みや発行増、準備需要が同時に変化すれば方向は不定。",
+  "historical_comparisons": "1973年、2007–09年、2020年の既存3事例は初期要約。共通点と相違点の十分な比較に必要な当時のインフレ、実質金利、流動性、エネルギー構造は今回未確認。",
+  "scenarios": {
+    "day": "予定ではなく各オペの実買入れ結果と入札を確認",
+    "week": "買入れ実績と発行・償還を併せ需給を確認",
+    "month": "準備需要・インフレとFRB政策の実績を確認",
+    "fx": "USD/JPY EUR/USD USD/CHF USD/CAD AUD/USDはいずれも両側の資料不足で判断保留"
+  },
+  "invalidations": [
+    "実買入れの減額または不実施",
+    "国債のネット供給増や準備需要増",
+    "織り込みとの差がない場合"
+  ],
+  "review_after": null,
+  "review_status": "未確認・再試行",
+  "new_documents": [],
+  "db_sync": "未確認",
+  "morning_summary": "取込未確認",
+  "pc_notification": "実機未確認",
+  "retry": "取得不能の買戻し、個別売買・入札、PDF、既存記録全件照合と到来済みレビュー"
+}
