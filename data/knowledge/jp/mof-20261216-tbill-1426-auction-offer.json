@@ -1,0 +1,29 @@
+{
+  "id": "mof-20261216-tbill-1426-auction-offer",
+  "title_ja": "国庫短期証券第1426回の入札を通知、発行予定額1兆7000億円",
+  "summary_ja": "財務省は国庫短期証券第1426回の入札を通知し、発行予定額を1兆7000億円程度としました。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261216.htm",
+  "published_at": null,
+  "published_date": "2026-12-16",
+  "published_time_note": "公表時刻不明（JST）",
+  "retrieved_at": "2026-12-16T12:06:19+09:00",
+  "notification_eligible": true,
+  "topics": [
+    "treasuries",
+    "auction"
+  ],
+  "facts_ja": [
+    "財務省は価格競争入札と第Ⅰ非価格競争入札の実施を通知。発行予定額は額面1兆7000億円程度。",
+    "発行日・払込期日は2026年12月21日、償還期限は2027年12月20日。入札申込締切は12月16日11時30分。",
+    "これは入札通知であり、落札額や発行実績ではない。"
+  ],
+  "inference_ja": [
+    "短期国債の供給と入札需要は短期金利や市場の資金需給に影響し得るが、結果と他の資金需給は未確認。"
+  ],
+  "source_scope": "財務省HTMLの入札条件を確認し要約。全文複製なし。",
+  "missing_parts": [
+    "落札結果と払込実績は未確認。",
+    "既存記録の全URL・時刻・本文の網羅照合および再配布条件は未完。"
+  ],
+  "supersedes": null
+}
