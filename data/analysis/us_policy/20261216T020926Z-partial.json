@@ -1,0 +1,123 @@
+{
+  "as_of": "2026-12-16T02:09:26Z",
+  "status": "partial",
+  "document_ids": [
+    "treasury-sb0712-20261215-tic-oct-excerpt",
+    "nyfed-20261214-20270114-treasury-planned-operations"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_buybacks",
+    "nyfed_operations",
+    "ofac"
+  ],
+  "source_coverage": [
+    {
+      "id": "treasury_news",
+      "window": "2026-12-15T01:09:30Z/2026-12-16T02:09:26Z",
+      "status": "partial",
+      "missing": "TIC本文の残部・全表・脚注と関連PDF未取得"
+    },
+    {
+      "id": "treasury_auctions",
+      "window": "2026-12-15T01:09:30Z/2026-12-16T02:09:26Z",
+      "status": "partial",
+      "missing": "個別入札結果表未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "window": "2026-12-15T01:09:30Z/2026-12-16T02:09:26Z",
+      "status": "partial",
+      "missing": "買戻しページ取得失敗"
+    },
+    {
+      "id": "fed_fomc",
+      "window": "2026-12-15T01:09:30Z/2026-12-16T02:09:26Z",
+      "status": "partial",
+      "missing": "声明差分未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "window": "2026-12-15T01:09:30Z/2026-12-16T02:09:26Z",
+      "status": "partial",
+      "missing": "運用計画は既存記録あり、結果表未確認"
+    },
+    {
+      "id": "white_house",
+      "window": "2026-12-15T01:09:30Z/2026-12-16T02:09:26Z",
+      "status": "partial",
+      "missing": "個別政策未確認"
+    },
+    {
+      "id": "ofac",
+      "window": "2026-12-15T01:09:30Z/2026-12-16T02:09:26Z",
+      "status": "partial",
+      "missing": "14日許可のPDF・全文訳未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "window": "2026-12-15T01:09:30Z/2026-12-16T02:09:26Z",
+      "status": "partial",
+      "missing": "週間需給表未確認"
+    },
+    {
+      "id": "fec_results",
+      "window": "2026-12-15T01:09:30Z/2026-12-16T02:09:26Z",
+      "status": "partial",
+      "missing": "州の認証未確認"
+    },
+    {
+      "id": "cfius",
+      "window": "2026-12-15T01:09:30Z/2026-12-16T02:09:26Z",
+      "status": "partial",
+      "missing": "個別政策未確認"
+    }
+  ],
+  "missing_sources": [
+    "TIC本文の残部・全表・脚注と関連PDF未取得",
+    "個別入札結果表未確認",
+    "買戻しページ取得失敗",
+    "声明差分未確認",
+    "運用計画は既存記録あり、結果表未確認",
+    "個別政策未確認",
+    "14日許可のPDF・全文訳未確認",
+    "週間需給表未確認",
+    "州の認証未確認",
+    "個別政策未確認"
+  ],
+  "facts": [
+    "財務省の10月TICは長期米国証券が海外居住者によって291億ドル純売却、米国庫短期証券の保有は94億ドル増加と記載。長期証券は国債以外を含む。",
+    "NY連銀の購入予定は既存レコードあり、再保存せず。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "他の需要が補わなければ、国債の売りは需給や金利に影響し得る。ただし証券全体の数字だけでは国債単独の現在の反応は判断できない。"
+  ],
+  "historical_comparisons": [
+    "2020年FRB購入は市場機能への政策措置、TICは海外保有者の過去の資金移動。インフレ、実質金利、流動性、エネルギー構造の初期比較は未完。"
+  ],
+  "scenarios": [
+    "日・週・月のUSD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは通貨双方の資料不足により保留。"
+  ],
+  "invalidations": [
+    "別の主体の購入増、発行額変更、統計改定"
+  ],
+  "review_after": null,
+  "retry": [
+    "TIC本文の残部・全表・脚注と関連PDF未取得",
+    "個別入札結果表未確認",
+    "買戻しページ取得失敗",
+    "声明差分未確認",
+    "運用計画は既存記録あり、結果表未確認",
+    "個別政策未確認",
+    "14日許可のPDF・全文訳未確認",
+    "週間需給表未確認",
+    "州の認証未確認",
+    "個別政策未確認",
+    "既存メール経路とのURL・時刻・ハッシュ完全照合",
+    "到来済みreview_after",
+    "DB同期失敗原因の確認"
+  ],
+  "db_sync": "先行run 49677275235は失敗、今回の反映未確認",
+  "pc_notification": "未確認"
+}
