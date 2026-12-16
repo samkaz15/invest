@@ -1,0 +1,50 @@
+{
+  "id": "20261216T120959Z-partial",
+  "as_of": "2026-12-16T21:09:59+09:00",
+  "status": "partial",
+  "coverage": "前回20:10 JSTから24時間重複を設け対象を探索。各情報源の完全確認期間は未確定。",
+  "document_ids": [
+    "nyfed-20261214-20270114-treasury-planned-operations"
+  ],
+  "sources_checked": [
+    "財務省ニュース：一覧のみ、個別新規本文未確認",
+    "TreasuryDirect入札：入口取得、結果表・個別PDF未取得",
+    "財務省買戻し：入口取得、個別結果と表未取得",
+    "FOMC：会合一覧のみ、声明・見通し未確認",
+    "NY連銀：運営表で予定を再確認、実取引・結果表未取得",
+    "ホワイトハウス：入口のみ、個別文書と発効日未確認",
+    "OFAC：入口のみ、個別措置と対象詳細未確認",
+    "EIA：入口のみ、詳細表・新規週次値未確認",
+    "FEC：入口のみ、州認証未取得",
+    "CFIUS：入口のみ、個別規則未確認"
+  ],
+  "missing_sources": [
+    "個別入札・買戻し・FRB実績",
+    "各原文、図表、PDF全頁及び対象期間の網羅",
+    "公表時刻、メール経路を含む全レコードとの内容ハッシュ照合",
+    "過去review_after到来分の判定と市場実績"
+  ],
+  "facts": [
+    "NY連銀の2026年12月14日〜2027年1月14日の予定は再投資買入れ約124億ドル、準備管理買入れ約100億ドル。実績ではない。発表時刻不明。https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details"
+  ],
+  "reported": [],
+  "historical_comparisons": "2020年3月15日の当時のFRB声明は政策金利0〜0.25％と国債・MBSの保有増を表明。共通点は中銀の資産購入、相違点は当時の市場機能対応と今回の再投資・準備管理という目的。現在と当時の実質金利、インフレ、流動性、エネルギー構造は未比較。1973年・2007–09年の資料は後年解説で当時の情報とは区別し、比較は保留。",
+  "causal_channels": "【推論】FRBが買入れを実施し他条件が一定なら民間保有国債の供給や準備需給に影響し得るが、既存の織込み、発行・償還や準備需要も作用する。金価格は実質金利とドルなど複数要因に左右される。",
+  "scenarios": {
+    "day": "入札とFRB実買入れを確認",
+    "week": "発行・償還と買入れ実績を照合",
+    "month": "インフレ・資金需給・金融政策の実績を確認",
+    "fx": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDはいずれも両側の一次資料不足により判断保留"
+  },
+  "invalidations": [
+    "実買入れ不実施・減額",
+    "供給増や準備需要増による相殺",
+    "織込み済み"
+  ],
+  "review_after": null,
+  "review_status": "一覧未取得、未評価",
+  "retry": "国債入札PDF・買戻し・実取引と残りの一次資料、既存メール経路照合、事後レビュー",
+  "db_sync": "未確認",
+  "morning_summary": "取り込み未確認",
+  "pc_notification": "実機未確認"
+}
