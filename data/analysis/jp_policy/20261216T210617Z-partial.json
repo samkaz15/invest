@@ -1,0 +1,49 @@
+{
+  "id": "20261216T210617Z-partial",
+  "executed_at": "2026-12-17T06:06:17+09:00",
+  "status": "partial",
+  "coverage": "前回2026-12-17 05:06:15 JSTから今回06:06:17 JSTの差分を探索。全期間・個別文書の網羅と過去漏れは未確認。",
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "result": "日銀オペ一覧で12月16日のXLSXを確認。リンク先取得失敗、個別オファー・落札・売買表は未取得。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "result": "講演・会見一覧を閲覧。期間中全個別原稿・PDFは未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+      "result": "金融政策決定事項一覧を閲覧。期間中の全個別本文・PDFは未確認。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/202612.html",
+      "result": "財務省新着一覧を閲覧。国債の個別発行・入札・買戻し全件は未確認。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261216.htm",
+      "result": "本文・表を確認。既存mof-20261216-tbill-1426-auction-resultとURL、公表日と主要な数値は一致。公表時刻不明。平均利回り1.6999％は名目の募入決定であり払込実績ではない。取得06:06 JST。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261216.htm",
+      "result": "個別の入札実施通知の本文・表を確認。12月16日付、発行予定額1兆7000億円程度。既存全記録との照合未完のため新規登録保留。"
+    }
+  ],
+  "new_records": [],
+  "reason": "既存の入札結果は重複。入札実施通知は既存全件との照合が未完。情報源の取得不備を新着なしとは扱わない。",
+  "rights": "財務省サイト利用条件を参照し、原文全文を再配布せず要約とURLを使用。日銀資料の個別再配布条件は未確認。",
+  "inference": "名目入札利回りだけでは実質金利や金・ドル円への方向は判断できない。",
+  "missing_parts": [
+    "12月16日日銀オペXLSX本文と実売買表",
+    "講演・会見・政策会合の全個別資料とPDFページ",
+    "財務省買戻しや入札などの全個別資料",
+    "既存全記録のURL・時刻・内容ハッシュ照合",
+    "実際の払込と公表時刻"
+  ],
+  "retry": [
+    "日銀オペXLSX",
+    "入札実施通知の重複照合",
+    "未確認文書とPDFの取得"
+  ],
+  "mac_notification": "実機未確認。GitHub保存と通知成功は別。"
+}
