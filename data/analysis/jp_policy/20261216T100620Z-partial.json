@@ -1,0 +1,38 @@
+{
+  "id": "20261216T100620Z-partial",
+  "executed_at": "2026-12-16T19:06:20+09:00",
+  "status": "partial",
+  "coverage": "前回18:06 JST以降を探索、過去の未確認分を再試行。完全な期間網羅は未確認。",
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "result": "12月16日のオファー・落札結果XLSXの掲載を確認。個別表と約定は未取得。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261215.htm",
+      "result": "12月15日付流動性供給第467回入札の結果本文と表を確認。応募額1兆6403億円、募入決定額4990億円、発行日は12月16日。公表時刻不明。既存JSON全件との重複照合が未完のため新規登録保留。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261215.htm",
+      "result": "同入札の発行予定額は5000億円程度。入札結果と区別。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/abouthp.htm",
+      "result": "日銀は公式ページへのリンクを認める旨を記載。再配布条件の詳細は未確認、全文転載なし。"
+    }
+  ],
+  "inference": "追加発行は対象銘柄の流通量や需給に影響し得るが、単一の入札結果から金利やドル円の方向は断定できない。",
+  "new_records": [],
+  "missing_parts": [
+    "既存JPレコード全件とのURL・公表時刻・内容照合未完",
+    "日銀12月16日オペXLSX本文と表未取得",
+    "決定会合・講演・会見および財務省の全資料とPDFの網羅未完",
+    "新規性未確認のため第467回入札結果の通知文書は未保存"
+  ],
+  "retry": [
+    "第467回入札結果の既存記録との照合と必要なJSON保存",
+    "日銀オペXLSX表の取得",
+    "講演・会見・会合と国債情報の差分確認"
+  ],
+  "mac_notification": "実機未確認"
+}
