@@ -1,0 +1,25 @@
+{
+  "id": "ofac-20261216-counter-narcotics-sdn-email",
+  "source_url": "https://ofac.treasury.gov/recent-actions/20261216",
+  "title_en": "OFAC SDN List Update: Counter Narcotics Designations; Counter Narcotics and North Korea Designations Removals",
+  "title_ja": "OFAC、麻薬関連の指定と麻薬・北朝鮮関連の指定解除を通知",
+  "published_at": null,
+  "received_at": "2026-12-16T23:34:27+09:00",
+  "topics": [
+    "sanctions",
+    "other_us"
+  ],
+  "original_text": "Update to OFAC's list of Specially Designated Nationals (SDN) and Blocked Persons\n\nThe SDN list has recently been updated. Please visit this page to access the latest version of the SDN list. Check this page periodically as it may also be updated if a new list-related format or product is offered.\n\nPlease visit this link for more information on today's update.",
+  "translation_ja": "OFACの特別指定国民（SDN）・資産凍結対象者リストの更新\n\nSDNリストが最近更新されました。最新のリストは該当ページをご覧ください。リストに関連する新しい形式や情報が提供された場合にも更新されるため、定期的にご確認ください。\n\n本日の更新について詳しくは、案内先をご覧ください。",
+  "facts_ja": [
+    "メール件名は麻薬関連の指定、麻薬関連および北朝鮮関連の指定解除を示す。公式個別資料は取得できず、内容や市場関連性は未確認。"
+  ],
+  "inference_ja": [],
+  "content_scope": "full_translation",
+  "translation_status": "partial",
+  "missing_parts": [
+    "公開一次資料 https://ofac.treasury.gov/recent-actions/20261216 が取得エラー。対象、根拠、金・原油等との関連性および添付資料は未確認。再試行する。",
+    "発表時刻不明。既存レコードとの全件URL・公表時刻・原文ハッシュ照合は未完。"
+  ],
+  "notification_eligible": false
+}
