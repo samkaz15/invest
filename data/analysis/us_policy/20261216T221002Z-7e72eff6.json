@@ -1,0 +1,105 @@
+{
+  "id": "20261216T221002Z-7e72eff6",
+  "as_of": "2026-12-17T07:10:02+09:00",
+  "status": "partial",
+  "requested_coverage": "前回06:10:05 JST以降と24時間重複の探索。全期間の取得は未完。",
+  "document_ids": [
+    "eia-wpsr-summary-20261211-20261216",
+    "treasury-real-yield-curve-rates-update-20261216-email",
+    "treasury-bill-rates-update-20261216-email",
+    "treasury-long-rates-update-20261216-email",
+    "treasury-real-long-rates-update-20261216-email",
+    "treasury-yield-curve-rates-update-20261216-email"
+  ],
+  "sources_checked": [
+    {
+      "source": "財務省ニュース",
+      "coverage": "指定入口を確認。前回06:10:05 JST以降と24時間重複の全件は未確認。",
+      "missing": "TIC本文一部と5件の更新通知を確認。TIC全訳・PDF全ページ、金利表数値、既存全記録照合は未完。"
+    },
+    {
+      "source": "財務省入札",
+      "coverage": "指定入口を確認。前回06:10:05 JST以降と24時間重複の全件は未確認。",
+      "missing": "個別本文・表・脚注・PDFと対象期間全体は未完。"
+    },
+    {
+      "source": "財務省買戻し",
+      "coverage": "指定入口を確認。前回06:10:05 JST以降と24時間重複の全件は未確認。",
+      "missing": "個別本文・表・脚注・PDFと対象期間全体は未完。"
+    },
+    {
+      "source": "FOMC",
+      "coverage": "指定入口を確認。前回06:10:05 JST以降と24時間重複の全件は未確認。",
+      "missing": "個別本文・表・脚注・PDFと対象期間全体は未完。"
+    },
+    {
+      "source": "NY連銀",
+      "coverage": "指定入口を確認。前回06:10:05 JST以降と24時間重複の全件は未確認。",
+      "missing": "個別売買結果の表は未取得。"
+    },
+    {
+      "source": "ホワイトハウス",
+      "coverage": "指定入口を確認。前回06:10:05 JST以降と24時間重複の全件は未確認。",
+      "missing": "個別本文・表・脚注・PDFと対象期間全体は未完。"
+    },
+    {
+      "source": "OFAC",
+      "coverage": "指定入口を確認。前回06:10:05 JST以降と24時間重複の全件は未確認。",
+      "missing": "個別本文・表・脚注・PDFと対象期間全体は未完。"
+    },
+    {
+      "source": "EIA",
+      "coverage": "指定入口を確認。前回06:10:05 JST以降と24時間重複の全件は未確認。",
+      "missing": "12月11日終了週の概要を確認。全表・PDF未完。"
+    },
+    {
+      "source": "FEC",
+      "coverage": "指定入口を確認。前回06:10:05 JST以降と24時間重複の全件は未確認。",
+      "missing": "個別本文・表・脚注・PDFと対象期間全体は未完。"
+    },
+    {
+      "source": "CFIUS",
+      "coverage": "指定入口を確認。前回06:10:05 JST以降と24時間重複の全件は未確認。",
+      "missing": "個別本文・表・脚注・PDFと対象期間全体は未完。"
+    }
+  ],
+  "missing_sources": [
+    "国債入札・買戻し・NY連銀実売買の個別表",
+    "5金利表の数値・脚注、TIC PDF・全訳",
+    "OFAC資料全体、州選挙認証、CFIUS個別資料",
+    "既存記録とのURL・日時・内容ハッシュ全件照合",
+    "史料を使った全ケース比較と期限到来レビュー"
+  ],
+  "facts": [
+    "【既存EIA概要】12月11日終了週の米商業用原油在庫は前週比210万バレル減の4億2250万バレル。12月16日公表、時刻不明、12月17日01:09:58 JST取得。https://ir.eia.gov/wpsr/summary.txt",
+    "【既公表資料】財務省10月TICは外国居住者の長期米国証券の純売却291億ドル、Tビル保有の94億ドル増。米国12月15日付、時刻不明、今回07:10 JST取得。https://home.treasury.gov/news/press-releases/sb0712",
+    "【既存メール】12月17日06:55〜06:56 JST受信の5件は国債金利等の更新を通知。メールに数値はなく、リンク先の表も未取得。",
+    "US knowledge database sync run 523とUS mail Japanese artifacts run 371はfailure。原因は未確認。"
+  ],
+  "reported": [],
+  "causal_channels": "推論：国債への需要減が継続し他主体の需要が補わない場合、需給を通じ名目金利へ上昇圧力が生じ得る。TICは過去月の集計で保管地と真の所有者は異なる。在庫減も輸出入・生産・季節性を照合する必要がある。",
+  "historical_comparisons": "1973年、2007–09年、2020年は初期要約。後年の回顧を当時の情報と混同しない。インフレ・実質金利・流動性・エネルギー構造の一次史料比較は未完。予測精度未検証。",
+  "scenarios": {
+    "days": "入札・買戻し・FRB売買と市場予想の照合待ち。",
+    "weeks": "海外純売却が続き代替需要が不足すれば需給に圧力、代替需要増なら緩和し得る。",
+    "months": "物価・実質金利・国債供給と原油・資金需給を照合。",
+    "fx": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは両側の一次資料不足により判断保留。金も実質金利とドルの確認待ち。"
+  },
+  "invalidations": [
+    "海外純売却の反転",
+    "他主体の需要が供給を吸収",
+    "在庫減が季節要因で反転"
+  ],
+  "review_after": null,
+  "review_status": "期限到来分の特定と事後検証未完",
+  "retry": [
+    "金利表、TIC PDF・訳・重複照合",
+    "国債入札・買戻し・FRB個別結果",
+    "10情報源の欠損期間",
+    "DB同期と翻訳アーティファクトの失敗原因",
+    "過去レビュー"
+  ],
+  "db_sync": "直近メール保存に伴うrun 523 failure。原因・DB反映未確認。",
+  "morning_summary": "取込未確認",
+  "pc_notification": "実機未確認"
+}
