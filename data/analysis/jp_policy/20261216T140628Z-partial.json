@@ -1,0 +1,44 @@
+{
+  "id": "20261216T140628Z-partial",
+  "executed_at": "2026-12-16T23:06:28+09:00",
+  "status": "partial",
+  "coverage": "前回22:06 JST以降を探索、以前の欠損を再試行。全期間の網羅未確認。",
+  "sources": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261216.htm",
+      "result": "第1426回の本文・表を確認。既存のmof-20261216-tbill-1426-auction-resultとURL、公表日、平均利回り1.6999％が一致。公表時刻不明。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261216.xlsx",
+      "result": "リンクから再取得を試みたがアクセス不可。オファー・落札結果の表と約定は未読。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/202612.html",
+      "result": "一覧確認、個別資料全件は未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/koen_2026/index.htm",
+      "result": "一覧確認、個別資料の網羅未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/index.htm",
+      "result": "一覧確認、PDF本文の網羅未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "result": "一覧確認、個別PDFの網羅未確認。"
+    }
+  ],
+  "new_records": [],
+  "inference": "入札の名目利回りだけでは実質金利や金・ドル円の方向は判断できない。",
+  "missing_parts": [
+    "日銀オペXLSXの本文・表と実売買",
+    "全対象資料の本文・PDFの期間網羅",
+    "正確な公表時刻と全文再配布権の詳細。全文複製なし。"
+  ],
+  "retry": [
+    "日銀オペXLSXと表の取得",
+    "未確認の決定会合、講演、会見、国債入札と買戻しの照合"
+  ],
+  "mac_notification": "実機未確認"
+}
