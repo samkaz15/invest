@@ -1,0 +1,52 @@
+{
+  "id": "20261216T100956Z-partial",
+  "as_of": "2026-12-16T19:09:56+09:00",
+  "status": "partial",
+  "document_ids": [
+    "treasury-sb0712-20261215-tic-oct-excerpt",
+    "eia-wpsr-summary-week-ending-20261204"
+  ],
+  "requested_coverage": "2026-12-15 18:10 JSTから2026-12-16 19:09 JSTに24時間の重複を加える。いずれの情報源も対象期間の網羅は未確認。",
+  "sources_checked": [
+    "treasury_news: 入口とTIC本文・表の一部を確認。既存抜粋に一致、脚注・関連PDF未確認",
+    "treasury_auctions: 入口のみ、個別入札結果未取得",
+    "treasury_buybacks: 入口のみ、個別結果未取得",
+    "fed_fomc: 会合一覧のみ、個別声明・資料未取得",
+    "nyfed_operations: 入口のみ、実購入・売却結果表未取得",
+    "white_house: 入口のみ、個別命令本文未確認",
+    "ofac: 12月15日サイバー制裁本文確認、個人情報は記録せず。関連性と他の制裁資料は未確認",
+    "eia_petroleum: 12月4日週の週次表の一部を取得、他の表・脚注・PDF未完",
+    "fec_results: 案内ページのみ、州別結果・認証未取得",
+    "cfius: 入口のみ、個別資料未取得"
+  ],
+  "missing_sources": [
+    "全資料の期間網羅、個別入札・買戻し・NY連銀実績",
+    "TIC原文・表・脚注の完全翻訳とPDF",
+    "EIA全詳細表・脚注・PDF",
+    "公式資料の全既存メール記録とのURL・時間・ハッシュ照合",
+    "過去review_afterの到来分の一覧と事後評価"
+  ],
+  "facts": [
+    "米財務省12月15日公表、10月の海外居住者による米長期証券純売却291億ドル、米国庫短期証券保有は94億ドル増。既存の抜粋記録と照合。公表時刻不明。https://home.treasury.gov/news/press-releases/sb0712/",
+    "EIA表の12月4日終了週、商業原油在庫424,555千バレル、前週422,194千バレル。国内原油生産推計14,215千バレル／日。週次推計に再ベンチマーク調整が含まれる。https://www.eia.gov/dnav/pet/pet_sum_sndw_dcus_nus_w.htm"
+  ],
+  "reported": [],
+  "causal_channels": "在庫増が供給余剰の持続を示し需要が弱ければ原油・物価の上昇圧力が緩和し得る。供給途絶や需要回復は反証。TICの長期証券には株式等を含み国債売買全体と同一ではない。",
+  "historical_comparisons": "既存の1973、2007–09、2020の3事例は初期要約。各時点と現在のインフレ・実質金利・流動性・財政・エネルギー構造と織り込みを今回十分比較できず、判断保留。後年の説明を当時の知識として扱わない。",
+  "scenarios": {
+    "days": "実取引、供給途絶、最新在庫を待つ",
+    "weeks": "在庫増と需要低迷が続けばエネルギー物価圧力を抑え得る",
+    "months": "生産・需要・政策金利の実績を確認",
+    "pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは両側の最新情報不足で保留"
+  },
+  "invalidations": [
+    "在庫減、供給途絶、需要回復",
+    "TICが示す対象外の資金フロー"
+  ],
+  "review_after": null,
+  "review_status": "既存の到来分は一覧未取得のため未評価",
+  "database_sync": "未確認",
+  "morning_summary": "取り込み未確認",
+  "pc_notification": "実機未確認",
+  "retry": "情報源全件の個別本文・表・PDF、重複照合、到来済みレビューを再取得。"
+}
