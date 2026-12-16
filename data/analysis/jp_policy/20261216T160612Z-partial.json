@@ -1,0 +1,41 @@
+{
+  "id": "20261216T160612Z-partial",
+  "executed_at": "2026-12-17T01:06:12+09:00",
+  "status": "partial",
+  "coverage": "前回2026-12-17 00:06:35 JST以降の差分を探索。対象期間全件は未確認。",
+  "sources": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261216.htm",
+      "result": "12月16日第1426回短期国債入札の本文と表を再確認。既存mof-20261216-tbill-1426-auction-resultがあり新規複製せず。公表時刻不明。全記録の内容ハッシュ照合は未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261216.xlsx",
+      "result": "12月16日オペ結果XLSXを再取得したがアクセス不可。表・実際の買入売却・金額は未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmsche_minu/",
+      "result": "日銀の会合一覧を確認。12月17・18日会合は開催予定であり、結果欄に決定文書は示されていない。決定内容を推測しない。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "result": "講演・会見一覧の検索結果を確認。対象期間の全本文やPDFを確認できていない。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "result": "国債情報の検索結果を確認。買戻しを含む個別資料と対象期間全体は未確認。"
+    }
+  ],
+  "new_records": [],
+  "inference": "【推論】名目入札利回りのみから、期待インフレを差し引いた実質金利やドル円・金の方向は判断できない。",
+  "missing_parts": [
+    "日銀オペXLSXの本文・表・実売買",
+    "講演・会見・決定会合・買戻しの全資料、PDF、対象期間全体",
+    "既存文書の全URL・公表時刻・内容ハッシュ照合",
+    "原文の再配布条件の詳細。原文全文は複製していない。"
+  ],
+  "retry": [
+    "日銀12月16日オペXLSXと表",
+    "日銀・財務省の未取得文書と既存記録の照合"
+  ],
+  "mac_notification": "実機未確認。GitHub保存は通知成功を意味しない。"
+}
