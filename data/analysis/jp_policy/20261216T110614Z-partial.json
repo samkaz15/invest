@@ -1,0 +1,41 @@
+{
+  "id": "20261216T110614Z-partial",
+  "executed_at": "2026-12-16T20:06:14+09:00",
+  "status": "partial",
+  "coverage": "前回19:06 JST以降を探索し未確認分を再試行。過去の未確認期間を含め網羅は未達。",
+  "sources": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261215.htm",
+      "result": "第467回流動性供給入札結果のページ取得。前回記録済みの調査対象、公表時刻不明。既存知識文書との全件照合未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261216.xlsx",
+      "result": "再取得を試みたが検索取得ツールでアクセスできず、オファー・落札表は未読。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/koen_2026/index.htm",
+      "result": "一覧取得、個別本文と全期間照合未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/index.htm",
+      "result": "一覧で最新掲載日12月1日を確認、PDF個別頁と全期間照合未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "result": "一覧取得、個別資料・添付PDF未確認。"
+    }
+  ],
+  "missing_parts": [
+    "既存知識ディレクトリの一覧取得に失敗しURL・公表時刻・内容の全件重複照合不可。",
+    "12月16日の日銀オペXLSX本文・表未取得。",
+    "全ての講演・会見・会合・財務省国債資料の期間網羅未確認。",
+    "再配布条件の詳細は未確認。全文複製なし。"
+  ],
+  "new_records": [],
+  "retry": [
+    "第467回入札結果と既存記録を照合し必要に応じJSON保存",
+    "日銀オペXLSXの取得と表の確認",
+    "会合・講演・会見と財務省の未確認資料を確認"
+  ],
+  "mac_notification": "実機未確認"
+}
