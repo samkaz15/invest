@@ -1,0 +1,49 @@
+{
+  "id": "20261216T200615Z-partial",
+  "executed_at": "2026-12-17T05:06:15+09:00",
+  "status": "partial",
+  "coverage": "前回04:06:20 JSTから今回05:06:15 JSTまでの差分を探索。前回からの対象期間全体や過去の取得漏れは未確認。",
+  "sources": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261216.htm",
+      "result": "本文・表を今回確認。既存mof-20261216-tbill-1426-auction-resultとURL、日付、主な数値が一致。平均利回り1.6999％は名目の入札結果であり払込実績ではない。発表時刻不明。既存全件の照合・ハッシュ照合は未完。取得2026-12-17 05:06 JST。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261216.htm",
+      "result": "入札実施通知本文を確認。第1426回の発行予定額は額面1兆7000億円程度。発表は12月16日、時刻不明。既存全件との重複照合未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "result": "12月16日オペXLSXへのリンクを確認。表の中身・実売買は未取得。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "result": "講演・会見一覧を検索で確認。全期間の個別本文・PDFは未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+      "result": "決定事項一覧を検索で確認。全期間の個別本文・PDFは未確認。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/202612.html",
+      "result": "財務省12月新着一覧と12月16日掲載項目を確認。全件の個別資料は未確認。"
+    }
+  ],
+  "new_records": [],
+  "reason": "既存入札結果と重複する文書は追加せず、入札実施通知は既存全件との照合未完のため新規登録保留。新着なしとは判断しない。",
+  "rights": "財務省の利用規約ページを確認。特記のない情報には原則公共データ利用規約第1.0版を適用と記載。全文は複製せず要約と公式URLを記録。",
+  "inference": "名目入札利回りだけから実質金利、金、ドル円の方向は判断できない。",
+  "missing_parts": [
+    "日銀オペXLSXの表・売買実績",
+    "会見・講演・政策会合の個別資料とPDFページの網羅",
+    "財務省買戻しなど個別資料の網羅",
+    "既存全記録のURL・公表時刻・内容ハッシュ照合",
+    "入札結果の正確な公表時刻と実際の払込"
+  ],
+  "retry": [
+    "12月16日日銀オペXLSX",
+    "入札実施通知および他の未確認資料の重複照合",
+    "対象期間の個別資料・PDF"
+  ],
+  "mac_notification": "実機未確認。GitHub保存と通知は別。"
+}
