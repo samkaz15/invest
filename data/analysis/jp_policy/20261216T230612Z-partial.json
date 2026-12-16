@@ -1,0 +1,49 @@
+{
+  "id": "20261216T230612Z-partial",
+  "executed_at": "2026-12-17T08:06:12+09:00",
+  "status": "partial",
+  "coverage": "前回07:06:27 JSTから08:06:12 JSTの差分を探索。期間全体と過去漏れは未確認。",
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "result": "日銀オペ一覧を確認。12月16日のXLSX再取得は失敗し、個別オファー・落札・実売買表は未取得。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "result": "講演・会見一覧を確認。個別資料・PDFの全期間は未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+      "result": "決定事項一覧を確認。個別資料・PDFの全期間は未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmsche_minu/",
+      "result": "12月17・18日会合は予定表に掲載。決定結果は未確認。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/202612.html",
+      "result": "新着一覧を確認。国債発行・入札・買戻しの個別文書を網羅できていない。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261210.htm",
+      "result": "既公表の12月10日付予定を再確認。20年国債198回の再開債、17日入札予定、発行予定額7000億円程度。発表時刻不明、取得08:06 JST。入札結果・払込ではない。"
+    }
+  ],
+  "new_records": [],
+  "reason": "予定は既公表。既存全件との照合と対象期間の網羅が未完。取得失敗を新着なしと同一視しない。",
+  "rights": "財務省の利用規約は前回確認済み、全文の複製はしていない。日銀の個別資料の再配布条件は未確認。",
+  "inference": "名目利回りや予定だけから実質金利、金、ドル円の方向を断定できない。",
+  "missing_parts": [
+    "日銀オペXLSXの数値・表・実売買",
+    "講演・会見・政策会合の個別本文・PDF",
+    "財務省買戻し・入札の個別資料と期間全体",
+    "既存全記録との公開URL・時刻・内容ハッシュ照合",
+    "資料の正確な公表時刻"
+  ],
+  "retry": [
+    "12月16日日銀オペXLSX",
+    "全期間の個別資料・PDF",
+    "既存文書との重複照合"
+  ],
+  "mac_notification": "実機未確認。GitHub保存と通知成功は別。"
+}
