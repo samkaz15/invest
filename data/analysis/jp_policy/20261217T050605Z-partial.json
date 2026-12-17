@@ -1,0 +1,39 @@
+{
+  "id": "20261217T050605Z-partial",
+  "executed_at": "2026-12-17T14:06:05+09:00",
+  "status": "partial",
+  "coverage": "前回13:06:07から14:06:05 JSTまでの日銀・財務省の入口と既存履歴を確認。個別資料の網羅は未完。",
+  "new_records": [],
+  "sources": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "第II非価格競争入札結果のリンクは確認時点で未掲載。価格競争と第Iの結果は前回保存済み。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261216.xlsx",
+      "result": "取得エラー。日銀オペの実売買と表は未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "result": "一覧を確認。個別講演・会見PDFの全件照合は未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+      "result": "政策決定資料一覧を確認。個別資料の全件照合は未完。"
+    }
+  ],
+  "missing_parts": [
+    "日銀オペXLSX・売買表",
+    "第II非価格競争入札結果",
+    "個別講演・会見・政策PDF",
+    "既存全記録との重複照合"
+  ],
+  "retry": [
+    "日銀XLSX再取得",
+    "第II入札結果の公表後確認",
+    "個別資料と既存記録を照合"
+  ],
+  "inference": "未確認の入札結果・日銀実売買から金利や為替の方向を判断しない。",
+  "mac_notification": "実機未確認",
+  "note": "取得失敗を新着なしと同一視しない。"
+}
