@@ -1,0 +1,29 @@
+{
+  "id": "mof-20261217-securities-flows-week-20261212",
+  "title_ja": "対内外証券投資の週間動向（12月6日〜12日）",
+  "summary_ja": "非居住者は日本の中長期債を7280億円買い越し、居住者も海外中長期債を買い越した。",
+  "source_url": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
+  "published_at": null,
+  "published_date": "2026-12-17",
+  "published_time_note": "公表時刻は資料中で確認できず",
+  "retrieved_at": "2026-12-17T12:06:06+09:00",
+  "notification_eligible": true,
+  "facts_ja": [
+    "指定報告機関ベース。12月6〜12日、非居住者の日本の中長期債は7280億円の取得超、11週連続。",
+    "居住者の外国中長期債は6115億円の取得超、3週ぶり。",
+    "対内短期債は816億円の処分超。",
+    "速報値であり全取引を網羅せず、国債だけの金額ではない。"
+  ],
+  "inference_ja": "推論：取得超が債券需給を支える可能性はあるが、対象は中長期債全般であり、金利・ドル円・金の方向はこの資料だけでは判断できない。",
+  "pdf": {
+    "page_count": 2,
+    "visual_review_complete": true,
+    "missing_parts": []
+  },
+  "rights": "再配布条件は確認未了につき原文全文を複製せず要約と公式URLを記録。週次URLは更新され得る。",
+  "dedup_note": "URL・数値で既存記録を検索し一致なし。検索インデックスの網羅性は未検証。",
+  "missing_parts": [
+    "正確な発表時刻",
+    "既存全レコードの完全な照合"
+  ]
+}
