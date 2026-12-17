@@ -1,0 +1,20 @@
+{
+  "id": "mof-20261217-2y-auction-schedule",
+  "title_ja": "2年利付国債1月債の発行予定額",
+  "summary_ja": "財務省は2年国債1月債を12月24日に入札予定、発行予定額は2兆8000億円程度。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261217.htm",
+  "published_at": null,
+  "published_date": "2026-12-17",
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-17T11:06:04+09:00",
+  "notification_eligible": true,
+  "facts_ja": [
+    "入札予定日12月24日、発行予定日2027年1月4日、償還予定日2029年1月1日。",
+    "発行予定額は2兆8000億円程度。予定であり入札結果ではない。"
+  ],
+  "inference_ja": "国債の供給予定は需給に影響し得るが、需要や他の要因もあり金利・金・ドル円の方向は断定できない。",
+  "missing_parts": [],
+  "content_scope": "公式文書の要約",
+  "rights": "原文全文は複製せず出典と要約を記録",
+  "dedup_note": "公開URL・日付を検索、該当結果なし。検索網羅性は未検証。"
+}
