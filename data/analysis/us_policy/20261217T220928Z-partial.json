@@ -1,0 +1,41 @@
+{
+  "as_of": "2026-12-18T07:09:28+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_16/download/summary.txt",
+      "coverage": "12月11日終了週の概要本文と在庫表を確認。元PDF全ページ未確認"
+    }
+  ],
+  "missing_sources": [
+    "財務省公表・入札・買戻し、FRB、NY連銀、ホワイトハウス、OFAC、FEC、CFIUSの今回の差分未確認",
+    "EIA CSV取得失敗、PDF未取得",
+    "既存メール経路との照合未完了",
+    "歴史ケース・事後レビュー未確認"
+  ],
+  "facts": [
+    "EIA週報の12月11日終了週の米商業原油在庫は4億2250万バレル、前週比210万バレル減。12月16日公表、時刻不明。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "原油在庫減少は供給・需要の差を示すが輸入と製油稼働等の寄与を分解せず価格方向は判断できない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "情報不足で判断保留",
+    "weeks": "情報不足で判断保留",
+    "months": "情報不足で判断保留",
+    "currencies": "両通貨の金利と景気の資料不足で判断保留"
+  },
+  "invalidations": [
+    "輸入・生産・需要のデータおよび他国側の資料を確認"
+  ],
+  "review_after": null,
+  "retry": [
+    "EIA週報の詳細表・PDF",
+    "未確認情報源と既存記録の照合",
+    "履歴事例・事後レビュー",
+    "朝のまとめとDB同期の状態"
+  ]
+}
