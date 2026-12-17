@@ -1,0 +1,38 @@
+{
+  "id": "20261217T070616Z-partial",
+  "executed_at": "2026-12-17T16:06:16+09:00",
+  "status": "partial",
+  "coverage": "前回15:06:06〜16:06:16 JSTの差分を探索。個別資料・既存記録の網羅照合は未完。",
+  "new_records": [
+    "mof-20261217-20y-198-noncompetitive-ii"
+  ],
+  "sources": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261217a.htm",
+      "result": "20年国債第198回の第II非価格競争入札について応募なしと確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261216.xlsx",
+      "result": "取得エラー。日銀オペの実売買は未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "result": "講演・会見一覧を確認。個別PDF全件の照合は未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+      "result": "決定事項一覧を確認。個別資料全件の照合は未完。"
+    }
+  ],
+  "missing_parts": [
+    "日銀オペXLSXの表・実売買",
+    "講演・会見・政策資料PDF全件",
+    "既存レコードとの完全な重複照合",
+    "第II入札結果の正確な公表時刻"
+  ],
+  "retry": [
+    "日銀オペXLSX",
+    "個別資料と既存記録の照合"
+  ],
+  "mac_notification": "実機未確認。GitHub保存を通知成功と混同しない。"
+}
