@@ -1,0 +1,57 @@
+{
+  "id": "treasury-buyback-20261216-results",
+  "source_url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/BBR_20261216184000.pdf",
+  "title_en": "Treasury Debt Buyback Operation Results",
+  "title_ja": "米財務省、12月16日の国債買戻し結果を公表",
+  "published_at": null,
+  "received_at": "2026-12-17T09:10:11+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "treasuries"
+  ],
+  "original_text": "TREASURY DEBT BUYBACK OPERATION RESULTS\nOperation Date: December 16, 2026\nSettlement Date: December 17, 2026\nTotal Par Amount Offered: $28,855,000,000\nTotal Par Amount Accepted: $12,500,000,000\nNumber of Issues Eligible: 35\nNumber of Issues Accepted: 12",
+  "translation_ja": "米財務省の国債買戻し結果。実施日2026年12月16日、決済日12月17日。提示総額は額面288億5500万ドル、受入総額は額面125億ドル。対象35銘柄のうち12銘柄を受け入れた。銘柄別表と脚注は全体を翻訳していない。",
+  "facts_ja": [
+    "12月16日実施分の提示額は額面288億5500万ドル、受入額は125億ドル。",
+    "35対象銘柄のうち12銘柄を受入れ。決済日は12月17日。",
+    "公表時刻不明。財務省の買戻しでありFRBのSOMA購入ではない。"
+  ],
+  "inference_ja": [
+    "実際の決済が完了すれば対象国債の市場残存額と政府預金に影響し得るが、他の財政・資金フローも確認する必要がある。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "銘柄別全表・脚注のページ単位の原文と日本語訳、全ページの視覚確認は未完。",
+    "PDF原本のバイナリ取得、SHA256・メタデータ/個人情報と再配布の確認が未完のためGitHub保存なし。",
+    "既存全レコードのURL・公表時刻・ハッシュ照合は未完。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "財務省は国債買戻しで額面125億ドルを受け入れ、提示額は288億5500万ドル。",
+  "supersedes": null,
+  "pdf": {
+    "source_url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/BBR_20261216184000.pdf",
+    "sha256": null,
+    "page_count": 2,
+    "ocr_used": false,
+    "visual_review_complete": false,
+    "privacy_review_complete": false,
+    "source_saved": false,
+    "pages": [
+      {
+        "page": 1,
+        "original_text": "TREASURY DEBT BUYBACK OPERATION RESULTS\nOperation Date: December 16, 2026\nSettlement Date: December 17, 2026\nTotal Par Amount Offered: $28,855,000,000\nTotal Par Amount Accepted: $12,500,000,000\nNumber of Issues Eligible: 35\nNumber of Issues Accepted: 12",
+        "extraction_status": "partial",
+        "translation_ja": "米財務省の国債買戻し結果。実施日2026年12月16日、決済日12月17日。提示総額は額面288億5500万ドル、受入総額は額面125億ドル。対象35銘柄のうち12銘柄を受け入れた。銘柄別表と脚注は全体を翻訳していない。",
+        "translation_status": "partial"
+      },
+      {
+        "page": 2,
+        "original_text": "",
+        "extraction_status": "partial_untranscribed",
+        "translation_ja": "",
+        "translation_status": "pending"
+      }
+    ]
+  }
+}
