@@ -1,0 +1,40 @@
+{
+  "id": "20261217T011032Z-partial",
+  "executed_at": "2026-12-17T10:10:32+09:00",
+  "coverage": "前回10:06:29から10:10:32 JST、入口を再確認。個別資料と既存知識全件の差分照合未完。",
+  "status": "partial",
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261216.xlsx",
+      "result": "再取得失敗。オペの個別数値、表、売買実績は未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "result": "講演・会見一覧を再取得。個別資料・PDFの網羅は未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+      "result": "政策決定事項の一覧を再取得。個別資料網羅は未完。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "入札予定一覧を再取得。個別発行・結果・買戻し資料の網羅確認は未完。"
+    }
+  ],
+  "new_records": [],
+  "missing_parts": [
+    "日銀12月16日オペXLSXの表および実売買",
+    "対象期間の個別本文・PDF・図表",
+    "財務省の個別入札・買戻し文書",
+    "既存知識とのURL・公表時刻・内容の全件照合"
+  ],
+  "retry": [
+    "日銀XLSX再取得",
+    "個別一次資料・PDFと既存記録を照合",
+    "12月17日入札結果の公表後確認"
+  ],
+  "rights": "原文全文を複製せず、個別資料の再配布条件は未確認。",
+  "inference": "未確認の入札結果や実売買から市場方向は判断しない。",
+  "mac_notification": "実機未確認",
+  "note": "取得失敗を新着なしと扱わない。"
+}
