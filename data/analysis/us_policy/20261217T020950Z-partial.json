@@ -1,0 +1,91 @@
+{
+  "id": "20261217T020950Z-partial",
+  "as_of": "2026-12-17T11:09:50+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "url": "https://home.treasury.gov/news/press-releases",
+      "coverage": "前回10:09:40 JST以降の入口確認。24時間重複期間の個別資料網羅は未完。",
+      "missing": "個別資料・表の全件と発表時刻未確認"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "前回10:09:40 JST以降の入口確認。24時間重複期間の個別資料網羅は未完。",
+      "missing": "個別資料・表の全件と発表時刻未確認"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "coverage": "前回10:09:40 JST以降の入口確認。24時間重複期間の個別資料網羅は未完。",
+      "missing": "買戻し詳細ページの再取得でアクセスエラー"
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "前回10:09:40 JST以降の入口確認。24時間重複期間の個別資料網羅は未完。",
+      "missing": "個別資料・表の全件と発表時刻未確認"
+    },
+    {
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "前回10:09:40 JST以降の入口確認。24時間重複期間の個別資料網羅は未完。",
+      "missing": "個別資料・表の全件と発表時刻未確認"
+    },
+    {
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "前回10:09:40 JST以降の入口確認。24時間重複期間の個別資料網羅は未完。",
+      "missing": "個別資料・表の全件と発表時刻未確認"
+    },
+    {
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "前回10:09:40 JST以降の入口確認。24時間重複期間の個別資料網羅は未完。",
+      "missing": "個別資料・表の全件と発表時刻未確認"
+    },
+    {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "前回10:09:40 JST以降の入口確認。24時間重複期間の個別資料網羅は未完。",
+      "missing": "個別資料・表の全件と発表時刻未確認"
+    },
+    {
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "coverage": "前回10:09:40 JST以降の入口確認。24時間重複期間の個別資料網羅は未完。",
+      "missing": "個別資料・表の全件と発表時刻未確認"
+    },
+    {
+      "url": "https://www.cfius.gov/",
+      "coverage": "前回10:09:40 JST以降の入口確認。24時間重複期間の個別資料網羅は未完。",
+      "missing": "個別資料・表の全件と発表時刻未確認"
+    }
+  ],
+  "missing_sources": [
+    "EIA一次要約の取得ツール出力は書換要約と表示され原文完全性未確認、全表・脚注未確認",
+    "既存メール経路とのURL・公表時刻・原文ハッシュ照合",
+    "史料付き歴史ケースと期限到来レビュー",
+    "為替の両側の資料",
+    "PostgreSQL同期と朝のまとめへの提供確認"
+  ],
+  "facts": [
+    {
+      "source": "https://www.eia.gov/petroleum/supply/weekly/",
+      "published": "2026-12-16 時刻不明",
+      "retrieved_at": "2026-12-17T11:09:50+09:00",
+      "description": "取得ツールが返した要約によれば12月11日終了週の商業原油在庫は210万バレル減の4億2250万バレル。一次表の一部を確認。公表本文の完全な原文取得は未確認。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：供給・需要変化が持続して原油価格へ波及する場合、物価と金利見通しに影響し得る。単週の在庫から方向は断定できない。"
+  ],
+  "historical_comparisons": "資料不足で保留",
+  "scenarios": "日・週・月の通貨ペア判断は両側資料不足で保留",
+  "invalidations": [
+    "在庫の反転、需要低下、供給増なら需給逼迫仮説を再評価"
+  ],
+  "review_after": null,
+  "retry": [
+    "EIA本文・表・脚注と重複照合",
+    "財務省買戻しページ",
+    "史料・事後レビュー"
+  ],
+  "database_sync": "未確認",
+  "mac_notification": "実機未確認",
+  "morning_summary": "提供未確認"
+}
