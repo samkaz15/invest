@@ -1,0 +1,58 @@
+{
+  "as_of": "2026-12-18T06:09:27+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "All 10 source histories and individual releases not comprehensively checked; 24-hour overlap and previous saved records not established",
+    "EIA numerical tables and PDF",
+    "Auction and buyback individual results",
+    "Federal Reserve operation transactions",
+    "State certified election results",
+    "Historical cases and due reviews",
+    "Other currency data"
+  ],
+  "facts": [
+    {
+      "source": "https://ofac.treasury.gov/recent-actions/20261217",
+      "description": "2026-12-17にOFACがベネズエラ関連の個人1名の指定解除を公表。公表時刻不明。原油政策全般の解除とは確認できない。",
+      "retrieved_at": "2026-12-18T06:09:27+09:00"
+    },
+    {
+      "source": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_16/wpsr_2026_12_16.php",
+      "description": "EIA週報は2026-12-11終了週を対象とし12月16日発表。数値表は未取得。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "制裁対象変更は条件次第で取引制約に影響するが、今回の個別解除から原油供給変化を推定できない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "情報不足で判断保留",
+    "weeks": "情報不足で判断保留",
+    "months": "情報不足で判断保留",
+    "currency_pairs": "両通貨の情報不足のため判断保留"
+  },
+  "invalidations": [
+    "対象取引や供給に関する追加の一次資料の確認"
+  ],
+  "review_after": null,
+  "status": "partial",
+  "retry": [
+    "全10情報源の個別資料と表、PDF",
+    "既存レコードとのURL・公表時刻・ハッシュの照合",
+    "史料付きケースと期限到来レビュー",
+    "DB同期と朝のまとめ経路の確認"
+  ]
+}
