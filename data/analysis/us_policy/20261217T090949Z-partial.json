@@ -1,0 +1,98 @@
+{
+  "id": "20261217T090949Z-partial",
+  "as_of": "2026-12-17T18:09:49+09:00",
+  "status": "partial",
+  "document_ids": [
+    "treasury-buyback-20261216-results"
+  ],
+  "sources_checked": [
+    {
+      "url": "https://home.treasury.gov/news/press-releases",
+      "coverage": "入口のみ。個別発表本文と表は未確認",
+      "period": "前回2026-12-17T17:10:25+09:00以降の確認。24時間重複期間の全件照合は未完"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口のみ。動的な入札表と個別結果は未確認",
+      "period": "前回2026-12-17T17:10:25+09:00以降の確認。24時間重複期間の全件照合は未完"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "coverage": "入口のみ。12月16日買戻し結果PDFの再取得に失敗",
+      "period": "前回2026-12-17T17:10:25+09:00以降の確認。24時間重複期間の全件照合は未完"
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "会合一覧のみ。個別声明・議事要旨の差分は未確認",
+      "period": "前回2026-12-17T17:10:25+09:00以降の確認。24時間重複期間の全件照合は未完"
+    },
+    {
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "入口のみ。個別売買結果は未取得",
+      "period": "前回2026-12-17T17:10:25+09:00以降の確認。24時間重複期間の全件照合は未完"
+    },
+    {
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "一覧のみ。個別文書の差分は未確認",
+      "period": "前回2026-12-17T17:10:25+09:00以降の確認。24時間重複期間の全件照合は未完"
+    },
+    {
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "12月15日・16日の個別更新を閲覧。付属図と他の差分は未確認",
+      "period": "前回2026-12-17T17:10:25+09:00以降の確認。24時間重複期間の全件照合は未完"
+    },
+    {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "入口は取得。前回取得した12月16日要約と表PDFの今回再取得に失敗",
+      "period": "前回2026-12-17T17:10:25+09:00以降の確認。24時間重複期間の全件照合は未完"
+    },
+    {
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "coverage": "入口のみ。州別の認証結果は未確認",
+      "period": "前回2026-12-17T17:10:25+09:00以降の確認。24時間重複期間の全件照合は未完"
+    },
+    {
+      "url": "https://www.cfius.gov/",
+      "coverage": "入口のみ。個別政策の差分は未確認",
+      "period": "前回2026-12-17T17:10:25+09:00以降の確認。24時間重複期間の全件照合は未完"
+    }
+  ],
+  "facts": [
+    {
+      "detail": "前回の記録は12月16日公表のEIA要約を取得・翻訳している。今回同要約および9ページ表PDFの再取得に失敗。",
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_16/download/summary.txt"
+    },
+    {
+      "detail": "既存記録は12月16日財務省買戻し受入額125億ドルとする。今回PDFの再取得に失敗。",
+      "source_url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/BBR_20261216184000.pdf"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：原油の持続的供給不足は在庫・燃料価格・インフレを通じ金利や資金需給に影響し得る。単週統計だけで相場方向は定まらない。"
+  ],
+  "historical_comparisons": "原史料と現在の初期条件の照合が未完につき比較保留。",
+  "scenarios": "日・週・月およびUSD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは相手通貨側資料と織り込みが不足し判断保留。",
+  "invalidations": [
+    "供給増・需要減・輸出入変化または統計改定で再評価。"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "前回保存済みEIA要約の原文再取得",
+    "EIA表PDF全9ページの原文・訳文・視覚確認",
+    "買戻しPDFと銘柄別表",
+    "10情報源の個別資料と24時間重複期間の網羅",
+    "既存メール経路との重複照合",
+    "史料ケースと期限到来レビュー",
+    "ADR準拠の新規資料JSON・日本語訳",
+    "DB同期・朝まとめ提供・PC通知の確認"
+  ],
+  "retry": [
+    "EIA要約・PDFと買戻しPDFの再取得",
+    "個別一次資料の本文・表と既存レコードの照合",
+    "史料ケースおよび期限到来レビュー"
+  ],
+  "database_sync": "未確認",
+  "pc_notification": "実機未確認",
+  "morning_summary": "提供未確認"
+}
