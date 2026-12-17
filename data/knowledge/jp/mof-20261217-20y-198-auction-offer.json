@@ -1,0 +1,21 @@
+{
+  "id": "mof-20261217-20y-198-auction-offer",
+  "title_ja": "20年利付国債第198回の入札発行",
+  "summary_ja": "財務省は20年国債第198回の価格競争入札を通知、予定額は7000億円程度。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261217.htm",
+  "published_at": null,
+  "published_date": "2026-12-17",
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-17T11:06:04+09:00",
+  "notification_eligible": true,
+  "facts_ja": [
+    "表面利率は年3.8％、発行予定額は7000億円程度。",
+    "申込締切は12月17日11時50分、発行日は12月18日、償還期限は2046年9月20日。",
+    "入札の通知であり、落札結果や実売買ではない。"
+  ],
+  "inference_ja": "国債の供給予定は需給に影響し得るが、需要や他の要因もあり金利・金・ドル円の方向は断定できない。",
+  "missing_parts": [],
+  "content_scope": "公式文書の要約",
+  "rights": "原文全文は複製せず出典と要約を記録",
+  "dedup_note": "公開URL・日付を検索、該当結果なし。検索網羅性は未検証。"
+}
