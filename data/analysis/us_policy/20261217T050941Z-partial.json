@@ -1,0 +1,83 @@
+{
+  "id": "20261217T050941Z-partial",
+  "as_of": "2026-12-17T14:09:41+09:00",
+  "status": "partial",
+  "document_ids": [
+    "treasury-buyback-20261216-results"
+  ],
+  "sources_checked": [
+    {
+      "url": "https://home.treasury.gov/news/press-releases",
+      "coverage": "前回13:09:37から14:09:41 JSTの入口確認。24時間重複期間・個別資料は未網羅。"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "前回13:09:37から14:09:41 JSTの入口確認。24時間重複期間・個別資料は未網羅。"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "coverage": "前回13:09:37から14:09:41 JSTの入口確認。24時間重複期間・個別資料は未網羅。"
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "前回13:09:37から14:09:41 JSTの入口確認。24時間重複期間・個別資料は未網羅。"
+    },
+    {
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "前回13:09:37から14:09:41 JSTの入口確認。24時間重複期間・個別資料は未網羅。"
+    },
+    {
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "前回13:09:37から14:09:41 JSTの入口確認。24時間重複期間・個別資料は未網羅。"
+    },
+    {
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "前回13:09:37から14:09:41 JSTの入口確認。24時間重複期間・個別資料は未網羅。"
+    },
+    {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "前回13:09:37から14:09:41 JSTの入口確認。24時間重複期間・個別資料は未網羅。"
+    },
+    {
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "coverage": "前回13:09:37から14:09:41 JSTの入口確認。24時間重複期間・個別資料は未網羅。"
+    },
+    {
+      "url": "https://www.cfius.gov/",
+      "coverage": "前回13:09:37から14:09:41 JSTの入口確認。24時間重複期間・個別資料は未網羅。"
+    }
+  ],
+  "facts": [
+    {
+      "document_id": "treasury-buyback-20261216-results",
+      "description": "既存記録に12月16日の買戻し受入額125億ドルと記載。原本PDFの今回取得は失敗。公表時刻不明。FRB購入とは区別。",
+      "source": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/BBR_20261216184000.pdf"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：買戻し決済は市場残存額と政府預金に影響し得るが、他の財政フローと資金需給によって効果は異なる。"
+  ],
+  "missing_sources": [
+    "買戻しPDFと銘柄表・脚注・2ページ目",
+    "指定情報源の個別資料・表の網羅",
+    "メールとの重複完全照合",
+    "史料ケースとレビュー到来分",
+    "通貨両側の情報",
+    "DB同期と朝のまとめへの提供"
+  ],
+  "historical_comparisons": "当時の史料および現状の背景資料を十分取得できず判断保留。",
+  "scenarios": "日・週・月の通貨ペアは両側の資料不足で保留。",
+  "invalidations": [
+    "決済が未成立、金額変更、他の財政フローによる相殺を確認すれば推論を再評価。"
+  ],
+  "review_after": null,
+  "retry": [
+    "買戻しPDF",
+    "未取得の個別資料と重複照合",
+    "史料・レビュー対象"
+  ],
+  "database_sync": "未確認",
+  "pc_notification": "実機未確認",
+  "morning_summary": "提供未確認"
+}
