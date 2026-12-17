@@ -1,0 +1,123 @@
+{
+  "id": "20261217T101005Z-partial",
+  "as_of": "2026-12-17T19:10:05+09:00",
+  "status": "partial",
+  "document_ids": [
+    "eia-wpsr-summary-20261211-20261216",
+    "treasury-buyback-20261216-results"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "coverage": "一覧取得。個別記事・24時間重複の網羅未完。",
+      "period": "前回2026-12-17T18:09:49+09:00以降を中心に確認。24時間重複分は未網羅。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口取得。動的な個別入札表未取得。",
+      "period": "前回2026-12-17T18:09:49+09:00以降を中心に確認。24時間重複分は未網羅。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "coverage": "入口取得。12月16日買戻しPDF再取得失敗。",
+      "period": "前回2026-12-17T18:09:49+09:00以降を中心に確認。24時間重複分は未網羅。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "会合一覧取得。個別声明の差分確認未完。",
+      "period": "前回2026-12-17T18:09:49+09:00以降を中心に確認。24時間重複分は未網羅。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "入口取得。個別国債売買表未取得。",
+      "period": "前回2026-12-17T18:09:49+09:00以降を中心に確認。24時間重複分は未網羅。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "一覧取得。個別文書の差分確認未完。",
+      "period": "前回2026-12-17T18:09:49+09:00以降を中心に確認。24時間重複分は未網羅。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "一覧取得。制裁関連の個別本文と図表全件照合未完。",
+      "period": "前回2026-12-17T18:09:49+09:00以降を中心に確認。24時間重複分は未網羅。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "週報アーカイブと要約全文、9頁表PDFの抽出冒頭を確認。全ページ・図表の視覚確認と翻訳未完。",
+      "period": "前回2026-12-17T18:09:49+09:00以降を中心に確認。24時間重複分は未網羅。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "coverage": "入口取得。州の認証資料未照合。",
+      "period": "前回2026-12-17T18:09:49+09:00以降を中心に確認。24時間重複分は未網羅。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "coverage": "入口取得。個別投資審査政策の差分未確認。",
+      "period": "前回2026-12-17T18:09:49+09:00以降を中心に確認。24時間重複分は未網羅。"
+    }
+  ],
+  "facts": [
+    {
+      "document_id": "eia-wpsr-summary-20261211-20261216",
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_16/download/summary.txt",
+      "published_at": null,
+      "published_date": "2026-12-16",
+      "retrieved_at": "2026-12-17T19:10:05+09:00",
+      "detail": "既存記録の原文・日本語訳は今回取得したアーカイブ要約と一致。商業原油在庫は前週比210万バレル減の4億2250万バレル。対象は12月11日終了週。"
+    },
+    {
+      "document_id": "treasury-buyback-20261216-results",
+      "detail": "既存記録は買戻し受入額125億ドルとする。原本PDFの再取得に失敗。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：供給減が持続し需要が相殺しなければ、在庫・エネルギー価格・インフレを通じて実質金利や資金需給に影響し得る。単週在庫のみでは価格方向を判断できない。"
+  ],
+  "historical_comparisons": [
+    {
+      "case_id": "oil-shock-1973-1974",
+      "comparison": "後年のFRB史による供給制約と物価の関係は比較視点となるが、今回の在庫減は禁輸・減産とは確認できず、当時と現在のインフレ・実質金利・ドル流動性・輸出入構造・政策余地の実測を照合できていない。後年の解説を当時の情報に使わない。",
+      "source_url": "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74"
+    },
+    {
+      "case_id": "fed-response-2020-03-15",
+      "comparison": "当時の政策実施要領は資産購入と市場機能を扱う。今回取得した石油在庫統計と政策対応の性質は異なり、同一の市場反応を仮定しない。",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a1.htm"
+    }
+  ],
+  "scenarios": "日・週・月の方向とUSD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは両側の金利・景気・織り込み不足で判断保留。",
+  "invalidations": [
+    "供給増、需要減、輸出入や備蓄放出の変動、統計の改定を確認して仮説を再評価。"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "買戻しPDF・銘柄別表",
+    "EIA表PDF全9ページの視覚確認・ページ単位翻訳",
+    "情報源別の24時間重複期間と個別発表の網羅",
+    "履歴到来レビューの全件確認",
+    "両通貨の資料・初期条件",
+    "DB同期・朝まとめ・PC通知"
+  ],
+  "retry": [
+    "買戻しPDFを再取得",
+    "EIA表PDFの全ページ確認と翻訳",
+    "個別発表と既存記録を照合",
+    "期限到来済みレビューの検証"
+  ],
+  "database_sync": "未確認",
+  "pc_notification": "実機未確認",
+  "morning_summary": "提供未確認"
+}
