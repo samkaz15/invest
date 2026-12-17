@@ -1,0 +1,100 @@
+{
+  "as_of": "2026-12-17T16:09:50Z",
+  "document_ids": [
+    "eia-wpsr-summary-20261211-20261216",
+    "treasury-buyback-20261216-results"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period": "前回以降を中心、網羅未確認",
+      "scope": "入口のみ、EIA概要と買戻しPDFを追加確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "前回以降を中心、網羅未確認",
+      "scope": "入口のみ、EIA概要と買戻しPDFを追加確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "前回以降を中心、網羅未確認",
+      "scope": "入口のみ、EIA概要と買戻しPDFを追加確認"
+    },
+    {
+      "id": "fed_fomc",
+      "period": "前回以降を中心、網羅未確認",
+      "scope": "入口のみ、EIA概要と買戻しPDFを追加確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "前回以降を中心、網羅未確認",
+      "scope": "入口のみ、EIA概要と買戻しPDFを追加確認"
+    },
+    {
+      "id": "white_house",
+      "period": "前回以降を中心、網羅未確認",
+      "scope": "入口のみ、EIA概要と買戻しPDFを追加確認"
+    },
+    {
+      "id": "ofac",
+      "period": "前回以降を中心、網羅未確認",
+      "scope": "入口のみ、EIA概要と買戻しPDFを追加確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "前回以降を中心、網羅未確認",
+      "scope": "入口のみ、EIA概要と買戻しPDFを追加確認"
+    },
+    {
+      "id": "fec_results",
+      "period": "前回以降を中心、網羅未確認",
+      "scope": "入口のみ、EIA概要と買戻しPDFを追加確認"
+    },
+    {
+      "id": "cfius",
+      "period": "前回以降を中心、網羅未確認",
+      "scope": "入口のみ、EIA概要と買戻しPDFを追加確認"
+    }
+  ],
+  "missing_sources": [
+    "全情報源の個別発表と対象期間全体",
+    "財務省買戻しPDF本文・表・脚注・全ページ視覚確認",
+    "EIA週報の全表とPDF",
+    "既存レコード全件のURL・時刻・ハッシュ照合",
+    "通貨ペア双方の金利・景気",
+    "過去分析のreview_after確認と時系列評価"
+  ],
+  "facts": [
+    {
+      "source_url": "https://ir.eia.gov/wpsr/summary.txt",
+      "fact": "12月11日終了週の商業用原油在庫は前週比210万バレル減、ガソリン在庫は310万バレル増。発表時刻不明。",
+      "retrieved_at": "2026-12-18T01:09:50+09:00"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "仮説：原油供給減が持続し需要が一定なら価格と物価を押し上げ得るが、需要や在庫・市場織込み次第で相殺され得る。"
+  ],
+  "historical_comparisons": [
+    "1973年の供給制約と2007–09年需要・信用収縮、2020年市場流動性・FRB緩和を参照。今回の価格・金融条件や当時のvintage不足で比較未完。"
+  ],
+  "scenarios": {
+    "daily": "原油需給の予想との差が判明すれば市場は反応し得る",
+    "weekly": "供給・需要と製品在庫の持続を確認",
+    "monthly": "物価・成長と金融政策の反応を確認",
+    "pairs": "USD/JPY、EUR/USD等は両側のデータ不足につき判断保留"
+  },
+  "invalidations": [
+    "供給減が実際にはなく需要も弱ければ供給逼迫仮説は弱まる"
+  ],
+  "review_after": null,
+  "status": "partial",
+  "retry": [
+    "全情報源の個別発表と対象期間全体",
+    "財務省買戻しPDF本文・表・脚注・全ページ視覚確認",
+    "EIA週報の全表とPDF",
+    "既存レコード全件のURL・時刻・ハッシュ照合",
+    "通貨ペア双方の金利・景気",
+    "過去分析のreview_after確認と時系列評価"
+  ]
+}
