@@ -1,0 +1,33 @@
+{
+  "id": "ofac-20261217-venezuela-removal-mail-partial",
+  "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/436cddc",
+  "official_source_url": "https://ofac.treasury.gov/recent-actions/20261217",
+  "title_en": "OFAC SDN List Update: Venezuela-related Designation Removal",
+  "title_ja": "米財務省、ベネズエラ関連の制裁指定解除をメールで通知",
+  "published_at": null,
+  "published_date": "2026-12-17",
+  "published_time_note": "公式文書の公表時刻不明",
+  "received_at": "2026-12-18T05:06:01+09:00",
+  "topics": [
+    "sanctions",
+    "oil"
+  ],
+  "original_text": "Subject: OFAC SDN List Update: Venezuela-related Designation Removal\nUpdate to OFAC's list of Specially Designated Nationals (SDN) and Blocked Persons\nThe SDN list has recently been updated. Please visit this page to access the latest version of the SDN list. Check this page periodically as it may also be updated if a new list-related format or product is offered.\nPlease visit this link for more information on today's update.",
+  "translation_ja": "件名：OFACのSDNリスト更新：ベネズエラ関連の指定解除\nOFACの特別指定国民（SDN）・資産凍結対象者リストの更新\nSDNリストが最近更新されました。最新のSDNリストは該当ページで確認してください。新しいリスト関連の形式や提供物が出る場合にも更新されることがあるため、定期的に確認してください。\n本日の更新について詳しくは、案内先の公式ページをご覧ください。",
+  "facts_ja": [
+    "財務省のメール件名はベネズエラ関連の指定解除と記載。本文はSDNリスト更新を通知する。",
+    "リンク先の個別公式資料は取得できず、解除対象や適用範囲、原油取引との具体的関連は未確認。"
+  ],
+  "inference_ja": [
+    "ベネズエラ関連の指定変更が原油供給・取引に関係する場合には影響し得るが、対象が未確認のため具体的影響は判断保留。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "メールの配送・購読管理・広告・個人化情報を除外。本文の市場情報部分は翻訳。",
+    "公式資料 https://ofac.treasury.gov/recent-actions/20261217 は取得失敗。対象、内容、PDFの有無、発表時刻は未確認。再試行。",
+    "既存記録全件のURL・発表時刻・内容ハッシュ照合は未完。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米財務省がベネズエラ関連指定解除を通知、対象の詳細は公式資料未取得のため未確認。"
+}
