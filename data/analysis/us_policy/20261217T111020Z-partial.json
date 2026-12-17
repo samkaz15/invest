@@ -1,0 +1,114 @@
+{
+  "id": "20261217T111020Z-partial",
+  "as_of": "2026-12-17T20:10:20+09:00",
+  "status": "partial",
+  "document_ids": [
+    "treasury-20261216-bessent-healey-official-supplement",
+    "treasury-20261216-bessent-macron-official-supplement"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "coverage": "米英・米仏会談概要2件を個別本文で確認、公式URLを既存メールと照合。その他個別発表未網羅。",
+      "period": "前回19:10:05 JST以降を中心に確認。24時間重複期間の全件確認は未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入札結果入口のみ、個別表未取得。",
+      "period": "前回19:10:05 JST以降を中心に確認。24時間重複期間の全件確認は未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "coverage": "入口確認。12月16日買戻しPDF取得失敗。",
+      "period": "前回19:10:05 JST以降を中心に確認。24時間重複期間の全件確認は未完。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "会合一覧のみ、個別声明差分未網羅。",
+      "period": "前回19:10:05 JST以降を中心に確認。24時間重複期間の全件確認は未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "入口のみ、個別売買表未取得。",
+      "period": "前回19:10:05 JST以降を中心に確認。24時間重複期間の全件確認は未完。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "一覧のみ、個別文書差分未確認。",
+      "period": "前回19:10:05 JST以降を中心に確認。24時間重複期間の全件確認は未完。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "一覧のみ、制裁の個別資料・図表は未網羅。",
+      "period": "前回19:10:05 JST以降を中心に確認。24時間重複期間の全件確認は未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "週報アーカイブを確認。PDF全ページの視覚確認・翻訳は未了。",
+      "period": "前回19:10:05 JST以降を中心に確認。24時間重複期間の全件確認は未完。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "coverage": "選挙入口のみ、州の認証未照合。",
+      "period": "前回19:10:05 JST以降を中心に確認。24時間重複期間の全件確認は未完。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "coverage": "入口のみ、個別投資政策未確認。",
+      "period": "前回19:10:05 JST以降を中心に確認。24時間重複期間の全件確認は未完。"
+    }
+  ],
+  "facts": [
+    {
+      "document_id": "treasury-20261216-bessent-healey-official-supplement",
+      "detail": "米財務省によれば米英財務トップは英国長期構想の資金調達と欧州債券市場、G20・G7協力を協議。政府発表であり他当事者の独立確認は未実施。",
+      "published_at": null,
+      "retrieved_at": "2026-12-17T20:10:00+09:00"
+    },
+    {
+      "document_id": "treasury-20261216-bessent-macron-official-supplement",
+      "detail": "米財務省によれば米財務長官と仏大統領は産業の過剰生産能力、デジタル税、ウクライナ復興への民間投資を協議。発表は政府の説明。",
+      "published_at": null,
+      "retrieved_at": "2026-12-17T20:10:00+09:00"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：補助金・通商政策の変更が実際に生じれば供給網と生産費用、物価・景気、金融政策を経て資金需要に影響し得る。協議発表だけでは政策変更は確認できない。"
+  ],
+  "historical_comparisons": "1973年石油危機と2020年FRB対応の比較は前回記録を参照。今回はインフレ・実質金利・流動性・エネルギー構造の実測が不足し追加の歴史比較を保留。後年の史料を当時の情報と扱わない。",
+  "scenarios": "日・週・月とUSD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDの方向は双方の金利・景気・織り込み不足で保留。",
+  "invalidations": [
+    "正式な政策文書、各国の金融・財政条件、貿易量等で検証。"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "買戻しPDF・銘柄別表",
+    "EIA PDF全9ページの視覚確認と翻訳",
+    "個別資料・24時間重複期間の網羅",
+    "発表正確時刻",
+    "関連添付の有無",
+    "過去review_after到来分の確認",
+    "通貨両側の資料",
+    "朝まとめ提供・PC実機通知"
+  ],
+  "retry": [
+    "買戻しPDFとEIA PDFを再取得",
+    "個別資料の差分と関連添付を照合",
+    "期限到来レビューを確認",
+    "DB syncの完了結果を確認"
+  ],
+  "database_sync": "保存済み2件の同期ワークフローは実行中または待機中。PostgreSQL反映未確認。",
+  "pc_notification": "実機未確認",
+  "morning_summary": "提供未確認"
+}
