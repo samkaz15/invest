@@ -1,0 +1,32 @@
+{
+  "id": "treasury-real-long-rates-update-20261217-email",
+  "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/436d1f3",
+  "official_source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_long_term&field_tdr_date_value=2026",
+  "title_en": "U.S. Department of the Treasury Daily Treasury Real Long-Term Rates Update",
+  "title_ja": "米財務省、長期実質金利の更新を通知",
+  "published_at": null,
+  "published_time_note": "利率表の公表時刻不明",
+  "received_at": "2026-12-18T05:56:05+09:00",
+  "topics": [
+    "treasuries",
+    "gold"
+  ],
+  "original_text": "You are subscribed to Daily Treasury Real Long-Term Rates for U.S. Department of the Treasury. This information has recently been updated, and is now available.",
+  "translation_ja": "米財務省の長期実質金利の日次情報の配信を受けています。この情報は最近更新され、利用できるようになりました。",
+  "facts_ja": [
+    "財務省のメールは長期実質金利の日次情報の更新を通知。",
+    "公式ページの利率表は読み込まれず、12月17日の数値や公表時刻は未確認。"
+  ],
+  "inference_ja": [
+    "名目・実質金利は金や為替の分析材料だが、実数値が未取得のため変化や価格の方向は判断保留。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "メールの実質本文は翻訳済み。購読管理・個人情報を除外。",
+    "公式ページは開いたが利率表が表示されず、数値・列・脚注・公表時刻は未取得。再試行対象。",
+    "既存全記録のURL・公表時刻・内容ハッシュによる網羅的照合は未完。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米財務省が日次の長期実質金利表の更新を通知、数値と公表時刻は未確認のままである。"
+}
