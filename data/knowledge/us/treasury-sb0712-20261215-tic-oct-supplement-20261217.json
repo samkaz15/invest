@@ -1,0 +1,31 @@
+{
+  "id": "treasury-sb0712-20261215-tic-oct-supplement-20261217",
+  "supersedes": "treasury-sb0712-20261215-tic-oct-excerpt",
+  "source_url": "https://home.treasury.gov/news/press-releases/sb0712/",
+  "title_en": "Treasury International Capital Data for October",
+  "title_ja": "米財務省2026年10月の対米証券投資統計：本文補足",
+  "published_at": null,
+  "published_date": "2026-12-15",
+  "received_at": "2026-12-17T22:10:23+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "treasuries"
+  ],
+  "original_text": "The sum total in October of all net foreign acquisitions of long-term securities, short-term U.S. securities, and banking flows was a net TIC inflow of $19.1 billion. Of this, net foreign private inflows were $38.6 billion, and net foreign official outflows were $19.5 billion.\nForeign residents decreased their holdings of long-term U.S. securities in October; their net sales were $29.1 billion. Net sales by private foreign investors were $28.9 billion, and net sales by foreign official institutions were $0.1 billion.\nU.S. residents decreased their holdings of long-term foreign securities, with net sales of $15.4 billion.\nAfter including adjustments, such as estimated foreign portfolio acquisitions of U.S. stocks through stock swaps, overall net foreign sales of long-term securities are estimated to have been $13.7 billion in October.\nForeign residents increased their holdings of U.S. Treasury bills by $9.4 billion. Foreign resident holdings of all dollar-denominated short-term U.S. securities and other custody liabilities increased by $39.5 billion.\nBanks’ own net dollar-denominated liabilities to foreign residents decreased by $6.8 billion.\nTable excerpt, billions of dollars: October 2026 foreign private net Treasury bonds and notes -20.3; foreign official net Treasury bonds and notes -2.5.",
+  "translation_ja": "10月の海外による長期証券と米短期証券の純取得及び銀行資金フローを合計したTIC純流入額は191億ドルだった。このうち海外民間部門の純流入は386億ドル、海外公的部門の純流出は195億ドルだった。\n海外居住者は米長期証券の保有を減らし、純売却は291億ドルだった。海外民間投資家の純売却は289億ドル、海外公的機関は1億ドルだった。\n米国居住者は海外長期証券の保有を減らし、純売却は154億ドルだった。\n株式交換による海外の米株取得の推計などの調整を含めると、長期証券全体の海外による純売却は10月に137億ドルと推計された。\n海外居住者の米国庫短期証券の保有は94億ドル増加し、米ドル建て短期証券及びその他の保管債務全体は395億ドル増加した。\n銀行自身の海外居住者に対するドル建て純債務は68億ドル減少した。\n表の抜粋：2026年10月の海外民間部門による米国債券・中期債の純取得はマイナス203億ドル、海外公的部門はマイナス25億ドル。",
+  "facts_ja": [
+    "対象は2026年10月、米財務省の公表日は12月15日。正確な公表時刻は不明。",
+    "長期証券全体には国債以外も含まれる。民間・公的の国債取引は表で別に記載されている。",
+    "国別の最終所有者は保管地と一致せず、保有データは完全に帰属を示さない。"
+  ],
+  "inference_ja": [
+    "推論：海外投資家の国債取引は需給の一材料だが、国内投資家の需要や発行・評価額変動等も影響するため、これだけで金利やドル円の方向を確定できない。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "原文ページの冒頭・About TIC Dataの全文、表全行・脚注、リンク先詳細資料の取得と翻訳は未完。",
+    "発表時刻、既存全記録の原文ハッシュ照合は未確認。"
+  ],
+  "notification_eligible": false
+}
