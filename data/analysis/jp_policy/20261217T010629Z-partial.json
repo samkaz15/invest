@@ -1,0 +1,50 @@
+{
+  "id": "20261217T010629Z-partial",
+  "executed_at": "2026-12-17T10:06:29+09:00",
+  "status": "partial",
+  "coverage": "前回09:06:19から今回10:06:29 JSTまでの差分を探索。過去の未取得分も再試行。全資料と既存記録の網羅照合は未完。",
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "result": "オペ一覧を確認。12月16日のXLSXの取得に失敗し、オファー・落札・実売買の表は未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "result": "最新の講演・会見一覧を確認。対象期間の個別本文・PDFの網羅確認は未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/",
+      "result": "政策決定資料一覧を確認。個別文書の網羅確認は未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/calendar",
+      "result": "12月17・18日の会合の決定内容は18日に公表予定。決定内容は未確認。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "12月17日の3か月国庫短期証券と20年国債の入札予定を確認。今回確認時点の一覧では結果へのリンクなし。発行・入札結果と実売買は区別する。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/weekly_schedule/",
+      "result": "17日の国庫短期証券および20年国債の入札結果の公表予定はそれぞれ12:30、12:35 JST。予定であり結果ではない。"
+    }
+  ],
+  "new_records": [],
+  "reason": "確認可能な情報では新規通知対象を確定できない。資料取得失敗と照合未完を新着なしとは扱わない。",
+  "missing_parts": [
+    "日銀2026年12月16日オペXLSXの本文・表・実売買",
+    "講演・記者会見・金融政策会合に関する個別資料とPDFの網羅確認",
+    "財務省の発行・入札・買戻し個別資料の網羅確認",
+    "既存知識レコード全体の公開URL・公表時刻・内容の照合",
+    "個別資料の公表時刻"
+  ],
+  "retry": [
+    "日銀オペXLSXを再取得",
+    "個別資料とPDFの取得、既存記録との照合",
+    "12月17日入札の公表後の結果確認"
+  ],
+  "rights": "日本語一次資料の全文は複製していない。個別資料の再配布条件の確認は未完。",
+  "inference": "入札予定や名目金利だけでは実質金利・金・ドル円の方向は判断できない。",
+  "mac_notification": "実機で未確認。GitHubへの保存とMac通知成功は別。",
+  "other_workflows": "米国業務・Gmail webhook・朝のまとめの設定は変更していない。"
+}
