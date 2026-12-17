@@ -1,0 +1,37 @@
+{
+  "id": "20261217T030606Z-partial",
+  "executed_at": "2026-12-17T12:06:06+09:00",
+  "status": "partial",
+  "coverage": "前回11:06:04 JSTからの差分及び未取得資料を確認。個別資料の全件照合は未完。",
+  "new_records": [
+    "mof-20261217-securities-flows-week-20261212"
+  ],
+  "sources": [
+    {
+      "url": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
+      "result": "12月17日公表・12月6日〜12日分。PDF 2ページを目視確認、指定報告機関ベース。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "12月17日入札の結果は確認時点で一覧にリンクなし。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261216.xlsx",
+      "result": "再取得失敗。実売買・表は未確認。"
+    }
+  ],
+  "missing_parts": [
+    "オペXLSXの表と実売買",
+    "入札結果",
+    "講演・会見・政策個別PDF全件",
+    "既存記録の完全な重複照合",
+    "証券投資資料の公表時刻と再配布条件"
+  ],
+  "retry": [
+    "日銀オペXLSX",
+    "入札結果公表後",
+    "既存記録照合と個別資料取得"
+  ],
+  "mac_notification": "実機未確認",
+  "note": "取得失敗は新着なしとは扱わない。"
+}
