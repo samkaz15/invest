@@ -1,0 +1,83 @@
+{
+  "id": "20261217T010940Z-partial",
+  "as_of": "2026-12-17T10:09:40+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "url": "https://home.treasury.gov/news/press-releases",
+      "coverage": "入口確認、過去24時間重複期間の個別資料網羅は未完"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口確認、過去24時間重複期間の個別資料網羅は未完"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "coverage": "入口確認、過去24時間重複期間の個別資料網羅は未完"
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "入口確認、過去24時間重複期間の個別資料網羅は未完"
+    },
+    {
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "入口確認、過去24時間重複期間の個別資料網羅は未完"
+    },
+    {
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "入口確認、過去24時間重複期間の個別資料網羅は未完"
+    },
+    {
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "入口確認、過去24時間重複期間の個別資料網羅は未完"
+    },
+    {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "入口確認、過去24時間重複期間の個別資料網羅は未完"
+    },
+    {
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "coverage": "入口確認、過去24時間重複期間の個別資料網羅は未完"
+    },
+    {
+      "url": "https://www.cfius.gov/",
+      "coverage": "入口確認、過去24時間重複期間の個別資料網羅は未完"
+    }
+  ],
+  "missing_sources": [
+    "既存メール記録との完全なURL・公表時刻・ハッシュ照合",
+    "入札・買戻し・NY連銀オペの個別表",
+    "EIA週報全表・脚注・公表時刻",
+    "史料付き歴史ケースと期限到来レビュー",
+    "為替両側の資料",
+    "DB同期結果",
+    "朝のまとめへの提供確認"
+  ],
+  "facts": [
+    {
+      "source": "https://ir.eia.gov/wpsr/summary.txt",
+      "publication": "2026-12-16（時刻不明）",
+      "retrieved_at": "2026-12-17T10:09:40+09:00",
+      "fact": "12月11日終了週の米商業原油在庫は前週比210万バレル減の4億2250万バレル、ガソリン在庫は310万バレル増。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：供給・需要の変化が持続し原油価格へ波及すれば、物価と金融政策の見通しに影響し得る。単週統計だけで価格方向は断定できない。"
+  ],
+  "historical_comparisons": "史料未取得のため保留。",
+  "scenarios": "日・週・月の通貨ペア別判断は相手国の資料不足のため保留。",
+  "invalidations": [
+    "在庫減少が反転する、需要が弱まる、供給が増える場合は需給逼迫の仮説を再評価。"
+  ],
+  "review_after": null,
+  "retry": [
+    "EIA全文と表・既存記録の照合",
+    "買戻し・入札表",
+    "歴史ケースと期限到来レビュー"
+  ],
+  "github_sync": "分析と報告を順次保存。知識JSONは重複未確認のため未保存。",
+  "database_sync": "未確認",
+  "pc_notification": "実機未確認"
+}
