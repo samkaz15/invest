@@ -1,0 +1,85 @@
+{
+  "id": "20261217T030937Z-partial",
+  "as_of": "2026-12-17T12:09:37+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "url": "https://home.treasury.gov/news/press-releases",
+      "period": "2026-12-17 11:09:50〜12:09:37 JSTを対象に入口確認、24時間重複分の網羅は未確認",
+      "missing": "個別資料と表の全件未確認"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "period": "2026-12-17 11:09:50〜12:09:37 JSTを対象に入口確認、24時間重複分の網羅は未確認",
+      "missing": "個別資料と表の全件未確認"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "period": "2026-12-17 11:09:50〜12:09:37 JSTを対象に入口確認、24時間重複分の網羅は未確認",
+      "missing": "表本体の行が取得できず"
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "period": "2026-12-17 11:09:50〜12:09:37 JSTを対象に入口確認、24時間重複分の網羅は未確認",
+      "missing": "個別資料と表の全件未確認"
+    },
+    {
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "period": "2026-12-17 11:09:50〜12:09:37 JSTを対象に入口確認、24時間重複分の網羅は未確認",
+      "missing": "個別資料と表の全件未確認"
+    },
+    {
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "period": "2026-12-17 11:09:50〜12:09:37 JSTを対象に入口確認、24時間重複分の網羅は未確認",
+      "missing": "個別資料と表の全件未確認"
+    },
+    {
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period": "2026-12-17 11:09:50〜12:09:37 JSTを対象に入口確認、24時間重複分の網羅は未確認",
+      "missing": "個別資料と表の全件未確認"
+    },
+    {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "period": "2026-12-17 11:09:50〜12:09:37 JSTを対象に入口確認、24時間重複分の網羅は未確認",
+      "missing": "12月16日週報の原文全体・脚注・時刻未確認"
+    },
+    {
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "period": "2026-12-17 11:09:50〜12:09:37 JSTを対象に入口確認、24時間重複分の網羅は未確認",
+      "missing": "個別資料と表の全件未確認"
+    },
+    {
+      "url": "https://www.cfius.gov/",
+      "period": "2026-12-17 11:09:50〜12:09:37 JSTを対象に入口確認、24時間重複分の網羅は未確認",
+      "missing": "個別資料と表の全件未確認"
+    }
+  ],
+  "missing_sources": [
+    "財務省入札・買戻し・ニューヨーク連銀の個別表",
+    "EIA原文全体・全表・脚注",
+    "既存メール記録とURL・時刻・ハッシュの完全照合",
+    "過去ケース・レビュー対象の取得",
+    "相手国通貨の根拠",
+    "DB同期と朝まとめ提供確認"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [
+    "新規入力の完全性が未確認につき方向を判断しない。"
+  ],
+  "historical_comparisons": "史料と当初の背景データを取得できず保留",
+  "scenarios": "日・週・月とも相手通貨の資料不足につき判断保留",
+  "invalidations": [
+    "資料・取引結果・供給需要の追加取得後に仮説を再評価"
+  ],
+  "review_after": null,
+  "retry": [
+    "国債買戻しの操作別表を取得",
+    "EIA全文・表と既存レコードの照合",
+    "史料ケースとレビュー期日を調査"
+  ],
+  "database_sync": "未確認",
+  "pc_notification": "実機未確認",
+  "morning_summary": "提供未確認"
+}
