@@ -1,0 +1,23 @@
+{
+  "id": "mof-20261217-20y-198-noncompetitive-ii",
+  "title_ja": "20年利付国債第198回の第II非価格競争入札結果",
+  "summary_ja": "財務省によると20年国債第198回の第II非価格競争入札に応募はなかった。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261217a.htm",
+  "published_at": null,
+  "published_date": "2026-12-17",
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-17T16:06:16+09:00",
+  "notification_eligible": true,
+  "facts_ja": [
+    "12月17日の20年利付国債第198回の第II非価格競争入札に応募はなかった。",
+    "同日実施の価格競争入札・第I非価格競争入札とは別の結果。"
+  ],
+  "inference_ja": "推論：第II入札の応募がないことは同方式による追加供給がないことを意味するが、単独では市場全体の需要や金利・為替の方向は判断できない。",
+  "content_scope": "公式文書の要約",
+  "missing_parts": [
+    "正確な公表時刻",
+    "既存レコード全体の照合"
+  ],
+  "rights": "原文全文を複製せず要約と公式URLを記録。",
+  "dedup_note": "URLで検索し一致なし、検索網羅性は未確認。"
+}
