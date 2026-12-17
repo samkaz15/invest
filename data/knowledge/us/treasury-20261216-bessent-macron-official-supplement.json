@@ -1,0 +1,27 @@
+{
+  "id": "treasury-20261216-bessent-macron-official-supplement",
+  "source_url": "https://home.treasury.gov/news/press-releases/sb0714/",
+  "title_en": "READOUT: Secretary Bessent’s Meeting with French President Emmanuel Macron",
+  "title_ja": "米財務長官と仏大統領が経済安全保障・デジタル税を協議",
+  "published_at": null,
+  "published_date": "2026-12-16",
+  "published_time_note": "公表時刻不明、JST換算不可",
+  "received_at": "2026-12-17T20:10:00+09:00",
+  "topics": [
+    "other_us"
+  ],
+  "original_text": "DORAL – Yesterday, Secretary of the Treasury Scott Bessent met with French President Emmanuel Macron to discuss shared economic and national security priorities. Secretary Bessent emphasized the need for a coordinated response to industrial overcapacity driven by state subsidies and other non-market policies. They also discussed U.S. G7 priorities and opportunities for the United States, France, and other partners to work together on economic security.\n\nSecretary Bessent reiterated U.S. opposition to the proposed EU-wide digital services tax and raised concerns about France’s digital services tax and tax enforcement practices affecting U.S. firms. He also reaffirmed the United States’ commitment to supporting Ukraine toward a negotiated settlement and durable peace, including through efforts to mobilize private investment for Ukraine’s recovery.",
+  "translation_ja": "ドーラル発――前日、スコット・ベッセント米財務長官はフランスのエマニュエル・マクロン大統領と会談し、経済と国家安全保障に関する共通の優先課題を協議した。ベッセント長官は、政府補助金やその他の非市場的政策に起因する産業の過剰生産能力に対し、協調して対応する必要性を強調した。両者はまた、米国のG7における優先課題と、米国、フランスおよび他のパートナーが経済安全保障で協力する機会について協議した。\n\nベッセント長官は、EU全域を対象とするデジタルサービス税の提案に米国が反対する立場を改めて示し、フランスのデジタルサービス税および米国企業に影響を及ぼす税務執行慣行への懸念を提起した。また、ウクライナの復興のために民間投資を動員する取り組みを含め、交渉による解決と永続的な平和に向けたウクライナ支援への米国の関与を再確認した。",
+  "facts_ja": [
+    "財務省の公式公開ページを取得し、既存メール本文と照合。発表時刻は不明。"
+  ],
+  "inference_ja": [],
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "正確な公表時刻は不明。関連添付の有無の完全な確認は未了。"
+  ],
+  "notification_eligible": false,
+  "supersedes": "treasury-20261216-bessent-macron-readout-mail",
+  "received_at_kind": "web_retrieved"
+}
