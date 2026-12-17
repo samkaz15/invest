@@ -1,0 +1,109 @@
+{
+  "id": "20261217T121050Z-partial",
+  "as_of": "2026-12-17T21:10:50+09:00",
+  "status": "partial",
+  "document_ids": [
+    "eia-wpsr-summary-20261211-20261216",
+    "treasury-20261216-bessent-healey-official-supplement",
+    "treasury-20261216-bessent-macron-official-supplement"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "coverage": "一覧のみ。個別発表全件の差分未照合。",
+      "period": "前回20:10:20 JST以降を中心に確認。24時間重複期間は未網羅。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口のみ。個別入札表未取得。",
+      "period": "前回20:10:20 JST以降を中心に確認。24時間重複期間は未網羅。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "coverage": "入口のみ。買戻しPDFの再取得失敗。",
+      "period": "前回20:10:20 JST以降を中心に確認。24時間重複期間は未網羅。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "会合一覧のみ。個別資料の差分未完。",
+      "period": "前回20:10:20 JST以降を中心に確認。24時間重複期間は未網羅。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "入口のみ。売買の個別表未取得。",
+      "period": "前回20:10:20 JST以降を中心に確認。24時間重複期間は未網羅。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "一覧のみ。大統領文書の個別差分未完。",
+      "period": "前回20:10:20 JST以降を中心に確認。24時間重複期間は未網羅。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "一覧および12月16日の個別更新を確認。個人情報と添付図表は未保存。",
+      "period": "前回20:10:20 JST以降を中心に確認。24時間重複期間は未網羅。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "週次ページ入口のみ。詳細表PDFの全ページ確認未了。",
+      "period": "前回20:10:20 JST以降を中心に確認。24時間重複期間は未網羅。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "coverage": "入口のみ。州の認証資料未照合。",
+      "period": "前回20:10:20 JST以降を中心に確認。24時間重複期間は未網羅。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "coverage": "入口のみ。個別投資政策未照合。",
+      "period": "前回20:10:20 JST以降を中心に確認。24時間重複期間は未網羅。"
+    }
+  ],
+  "facts": [
+    {
+      "detail": "前回追加した二つの会談文書の同期は失敗。ジョブのログはレコード読込時にNoneの値にreplaceを呼び出したAttributeErrorを示す。対象ファイル名はログに表示されていない。",
+      "source_url": "https://github.com/samkaz15/invest/actions/runs/50039139083"
+    },
+    {
+      "document_id": "eia-wpsr-summary-20261211-20261216",
+      "detail": "既存記録は12月11日終了週のEIA要約原文と訳を保存済み。PDF全ページの確認と訳は未了。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：実際に通商政策や原油供給が変化し続ければ、生産費・物価・景気を通じ金融政策や資金需給に影響し得る。単なる会談や一週の在庫だけでは方向を判定できない。"
+  ],
+  "historical_comparisons": "1973年原油危機は後年のFRB史を基にした初期要約で、当時と現在の物価・金利・流動性・エネルギー構造の実測比較は未完。後年の解説を当時の情報として扱わない。",
+  "scenarios": "日・週・月のUSD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは双方の金利・景気・織り込み不足で判断保留。",
+  "invalidations": [
+    "政策文書、原油供給・需要、統計改定と各国の金融・財政資料で仮説を見直す。"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "買戻しPDF銘柄別表",
+    "EIA PDF全9頁の視覚確認と翻訳",
+    "24時間重複期間と個別資料の網羅",
+    "期限到来レビューの確認",
+    "同期失敗を引き起こしたファイルの特定",
+    "PostgreSQL反映・朝まとめ・PC通知"
+  ],
+  "retry": [
+    "買戻しPDF・EIA PDFの再取得",
+    "期限到来レビューの確認",
+    "受信時刻が空のレコードの特定と契約に沿う同期修復",
+    "同期完了結果と朝まとめ提供の確認"
+  ],
+  "database_sync": "失敗。読込中にNone.replaceによるAttributeError。ログから対象ファイルは不明。",
+  "pc_notification": "実機未確認",
+  "morning_summary": "提供未確認"
+}
