@@ -1,0 +1,86 @@
+{
+  "as_of": "2026-12-17T15:09:43Z",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "coverage": "入口確認のみ。差分期間と個別資料の網羅未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "coverage": "入口確認のみ。差分期間と個別資料の網羅未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "coverage": "入口確認のみ。差分期間と個別資料の網羅未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "coverage": "入口確認のみ。差分期間と個別資料の網羅未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "coverage": "入口確認のみ。差分期間と個別資料の網羅未確認"
+    },
+    {
+      "id": "white_house",
+      "coverage": "入口確認のみ。差分期間と個別資料の網羅未確認"
+    },
+    {
+      "id": "ofac",
+      "coverage": "入口確認のみ。差分期間と個別資料の網羅未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "coverage": "入口確認のみ。差分期間と個別資料の網羅未確認"
+    },
+    {
+      "id": "fec_results",
+      "coverage": "入口確認のみ。差分期間と個別資料の網羅未確認"
+    },
+    {
+      "id": "cfius",
+      "coverage": "入口確認のみ。差分期間と個別資料の網羅未確認"
+    }
+  ],
+  "missing_sources": [
+    "全10情報源の個別発表・表・PDFの網羅確認",
+    "既存メール経路とのURL・時刻・ハッシュ全件照合",
+    "EIA表の全行・PDFの本文とページ別翻訳",
+    "比較対象通貨の両側の金利・景気",
+    "review_after到来分と事後検証データ",
+    "PostgreSQL同期および朝のまとめへの引渡しの確認"
+  ],
+  "facts": [
+    {
+      "description": "EIA週報アーカイブは2026年12月11日終了週、12月16日発行と記載。公表時刻不明。",
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_16/wpsr_2026_12_16.php"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "仮説：供給不足が生じれば石油価格、物価と景気、金融政策に波及しうるが、今回の表の確認不足により実際の変化は判断保留。"
+  ],
+  "historical_comparisons": [
+    "1973年供給ショック、2007–09年需要・信用収縮、2020年FRB緩和の初期史料要約を読んだが、当時と現在のインフレ・実質金利・流動性・エネルギー構造が不足し比較保留。後年の史料を当時情報としない。"
+  ],
+  "scenarios": {
+    "days": "判断保留",
+    "weeks": "判断保留",
+    "months": "判断保留",
+    "currency_pairs": "両側の情報不足で判断保留"
+  },
+  "invalidations": [
+    "供給・在庫・需要および金利等の一次資料を取得し仮説を検証"
+  ],
+  "review_after": null,
+  "status": "partial",
+  "retry": [
+    "全10情報源の個別発表・表・PDFの網羅確認",
+    "既存メール経路とのURL・時刻・ハッシュ全件照合",
+    "EIA表の全行・PDFの本文とページ別翻訳",
+    "比較対象通貨の両側の金利・景気",
+    "review_after到来分と事後検証データ",
+    "PostgreSQL同期および朝のまとめへの引渡しの確認"
+  ]
+}
