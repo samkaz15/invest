@@ -1,0 +1,52 @@
+{
+  "as_of": "2026-12-18T08:09:26+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "status": "説明文取得、個別取引結果表未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/buy-backs/",
+      "status": "アクセス失敗"
+    }
+  ],
+  "missing_sources": [
+    "財務省公表・国債入札、FOMC、ホワイトハウス、OFAC、EIA、FEC、CFIUSは今回未確認",
+    "NY連銀個別取引結果表",
+    "米財務省買戻し個別結果",
+    "既存知識の網羅的照合、最新公表時刻",
+    "歴史比較・期限到来レビュー",
+    "相手通貨の金利・景気",
+    "EIA先週報告のPDFとCSV"
+  ],
+  "facts": [
+    {
+      "fact": "NY連銀はFOMCの指令実施に必要な範囲で国債を売買する権限を持ち、結果には小規模訓練を含む。",
+      "source_url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "購入は市場にある対象債と資金供給に影響し得るが、今回の個別実行額は未検証。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "保留",
+    "weeks": "保留",
+    "months": "保留",
+    "pairs": "両通貨データ不足により保留"
+  },
+  "invalidations": [
+    "個別オペ結果と金利・需給資料の確認"
+  ],
+  "review_after": null,
+  "retry": [
+    "買い戻しページとNY連銀結果",
+    "10情報源の差分と既存資料照合",
+    "EIA PDF・CSV",
+    "歴史比較・事後レビュー"
+  ]
+}
