@@ -1,0 +1,24 @@
+{
+  "id": "mof-20261217-tbill-1427-auction-result",
+  "title_ja": "国庫短期証券第1427回の入札結果",
+  "summary_ja": "国庫短期証券第1427回の平均落札利回りは1.4357％となった。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261217.htm",
+  "facts_ja": [
+    "価格競争入札の応募額は10兆6416億円、募入決定額は2兆3977億7000万円。",
+    "平均落札利回り1.4357％、最高利回り1.4507％。",
+    "第I非価格競争入札の募入決定額は7022億円。"
+  ],
+  "published_at": null,
+  "published_date": "2026-12-17",
+  "published_time_note": "正確な公表時刻不明",
+  "retrieved_at": "2026-12-17T13:06:07+09:00",
+  "notification_eligible": true,
+  "inference_ja": "入札結果は需給判断の材料だが、市場予想や他の要因が不明なため、金利・金・ドル円の方向は断定できない。",
+  "content_scope": "公式本文・表の要約",
+  "missing_parts": [
+    "正確な公表時刻",
+    "既存レコード全体の重複照合"
+  ],
+  "rights": "原文全文を複製せず要約と公式URLを記録。",
+  "dedup_note": "URL・利回りで検索し一致なし、検索網羅性は未検証。"
+}
