@@ -1,0 +1,107 @@
+{
+  "id": "20261217T131023Z-partial",
+  "as_of": "2026-12-17T22:10:23+09:00",
+  "status": "partial",
+  "document_ids": [
+    "treasury-sb0712-20261215-tic-oct-supplement-20261217"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "coverage": "10月TIC本文と表の一部を取得。その他発表の網羅未完。",
+      "period": "前回21:10:50 JST以降を中心に確認。24時間重複期間は未網羅。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口のみ、個別入札表未取得。",
+      "period": "前回21:10:50 JST以降を中心に確認。24時間重複期間は未網羅。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "coverage": "入口確認、買戻しPDF再取得失敗。",
+      "period": "前回21:10:50 JST以降を中心に確認。24時間重複期間は未網羅。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "会合一覧、個別資料の差分未網羅。",
+      "period": "前回21:10:50 JST以降を中心に確認。24時間重複期間は未網羅。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "入口のみ、個別売買結果未取得。",
+      "period": "前回21:10:50 JST以降を中心に確認。24時間重複期間は未網羅。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "入口のみ、個別政策の差分未完。",
+      "period": "前回21:10:50 JST以降を中心に確認。24時間重複期間は未網羅。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "入口と12月16日の個別措置を確認、添付図表未確認。",
+      "period": "前回21:10:50 JST以降を中心に確認。24時間重複期間は未網羅。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "入口と週報アーカイブ確認、PDF全ページ視覚確認・翻訳未完。",
+      "period": "前回21:10:50 JST以降を中心に確認。24時間重複期間は未網羅。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "coverage": "入口のみ、州の認証未照合。",
+      "period": "前回21:10:50 JST以降を中心に確認。24時間重複期間は未網羅。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "coverage": "入口のみ、個別政策未確認。",
+      "period": "前回21:10:50 JST以降を中心に確認。24時間重複期間は未網羅。"
+    }
+  ],
+  "facts": [
+    {
+      "document_id": "treasury-sb0712-20261215-tic-oct-supplement-20261217",
+      "detail": "米財務省10月TICは米長期証券全体の海外純売却291億ドル、短期証券保有94億ドル増。表の民間国債・中期債純売却203億ドル、公的部門25億ドル。公表時刻不明。",
+      "published_at": null,
+      "retrieved_at": "2026-12-17T22:10:23+09:00",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0712/"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：海外の国債純売却は国債需給の一材料だが、国内需要や発行、償還などで相殺され得る。長期証券全体は国債のみを意味しない。"
+  ],
+  "historical_comparisons": "初期3件のうち1973年石油危機と2020年FRB対応を前回比較済み。当時と現在の物価・実質金利・流動性・エネルギー構造の数値比較は未完。後年の史料を当時の情報としない。",
+  "scenarios": "日・週・月、USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDの方向は各通貨の経済・金利と市場織り込み不足で判断保留。",
+  "invalidations": [
+    "次のTIC、国内部門の保有と取引、発行・償還、ドル資金需給を確認。保管地と最終保有国の違いにも注意。"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "TICの全文・全表・脚注・リンク先資料",
+    "財務省買戻しPDF",
+    "EIAの表PDF全9ページの視覚確認と訳",
+    "10情報源の24時間重複分の網羅",
+    "過去review_after到来分",
+    "為替両側資料",
+    "DB同期と朝まとめ提供、PC通知"
+  ],
+  "retry": [
+    "TIC全文・表・脚注を取得し新IDで補完",
+    "買戻しPDFとEIA表を再取得",
+    "過去分析のレビュー",
+    "同期失敗の原因レコードを特定"
+  ],
+  "database_sync": "今回JSONの同期は実行中。前回同期は日時検証で失敗し、原因レコードは未特定。",
+  "pc_notification": "実機未確認",
+  "morning_summary": "提供未確認"
+}
