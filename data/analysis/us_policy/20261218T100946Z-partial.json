@@ -1,0 +1,46 @@
+{
+  "as_of": "2026-12-18T19:09:46+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口のみ、結果個別PDF未取得、期間網羅不明"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "会合一覧のみ、個別資料・差分未照合"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "直近一覧、12月17日通知は前回既存履歴"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "入口一覧のみ、個別資料未取得"
+    }
+  ],
+  "missing_sources": [
+    "財務省ニュース・買戻し、NY連銀、EIA、FEC、CFIUSの今回差分",
+    "10情報源の24時間重複期間、個別PDF・表、既存メールの完全照合",
+    "過去review_after対象と相手国の金融・景気資料"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [
+    "個別資料と市場織り込みの不足により今回の新たな因果判定を保留"
+  ],
+  "historical_comparisons": [
+    "前回分析を参照、当初のインフレ・金利・流動性・エネルギーの比較未完了"
+  ],
+  "scenarios": [
+    "日・週・月、USD/JPY等の通貨ペアの方向は一次資料不足のため判断保留"
+  ],
+  "invalidations": [
+    "公式結果表と対象国双方の同時点資料を取得した後に再評価"
+  ],
+  "review_after": null
+}
