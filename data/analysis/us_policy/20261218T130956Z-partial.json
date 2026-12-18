@@ -1,0 +1,50 @@
+{
+  "as_of": "2026-12-18T22:09:56+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "coverage": "入口確認、個別本文未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "coverage": "入口確認、当日の表未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "coverage": "入口確認、動的結果表未取得"
+    },
+    {
+      "id": "eia_petroleum",
+      "coverage": "入口確認。12月16日公表12月11日週報の本文・表は前回履歴参照"
+    },
+    {
+      "id": "ofac",
+      "coverage": "入口確認、12月17日付の先頭通知は前回調査"
+    },
+    {
+      "id": "white_house",
+      "coverage": "大統領発表一覧確認、個別本文未確認"
+    }
+  ],
+  "missing_sources": [
+    "今回の財務省入札、FRB、FEC、CFIUSの確認、全10情報源の個別本文・表・指定重複期間",
+    "前回OFAC55Gの全文訳・原本安全確認・既存メールとの重複照合",
+    "過去review_after対象一覧、通貨ペアの双方の同時点資料"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [
+    "国債買戻しとFRBオペは異なる主体のため、個別結果を取得後に資金需給を検討する"
+  ],
+  "historical_comparisons": [
+    "当初物価・実質金利・流動性・エネルギー構造の比較は未完了"
+  ],
+  "scenarios": [
+    "日・週・月の金と通貨ペアは同時点資料不足により判断保留"
+  ],
+  "invalidations": [
+    "個別売買結果、決済、双方の政策や市場織り込みを確認"
+  ],
+  "review_after": null
+}
