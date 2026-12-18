@@ -1,0 +1,87 @@
+{
+  "as_of": "2026-12-18T14:10:00+09:00",
+  "document_ids": [
+    "eia-wpsr-summary-20261211-20261216"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "coverage": "入口"
+    },
+    {
+      "id": "treasury_auctions",
+      "coverage": "入口。動的な結果表未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "coverage": "入口。動的な結果表未取得"
+    },
+    {
+      "id": "fed_fomc",
+      "coverage": "入口のみ"
+    },
+    {
+      "id": "nyfed_operations",
+      "coverage": "入口。結果表未表示、検索スニペットは本文の代用にしない"
+    },
+    {
+      "id": "white_house",
+      "coverage": "入口"
+    },
+    {
+      "id": "ofac",
+      "coverage": "入口"
+    },
+    {
+      "id": "eia_petroleum",
+      "coverage": "個別の米週間需給表を一部確認"
+    },
+    {
+      "id": "fec_results",
+      "coverage": "入口のみ"
+    },
+    {
+      "id": "cfius",
+      "coverage": "入口のみ"
+    }
+  ],
+  "missing_sources": [
+    "10情報源とも既存の最新公表時刻を起点とした24時間重複の完全照合は未完了",
+    "EIA需給表の残余・脚注・PDFの全訳、NY連銀の実際の国債売買結果、入札・買戻し結果",
+    "review_after対象一覧",
+    "同時点の通貨双方の経済資料",
+    "PostgreSQL同期",
+    "朝まとめ取込"
+  ],
+  "facts": [
+    {
+      "evidence_id": "eia-wpsr-summary-20261211-20261216",
+      "url": "https://www.eia.gov/dnav/pet/pet_sum_sndw_dcus_nus_w.htm",
+      "text": "12月11日週の国内原油生産推計は日量1420万2000バレル、前週1421万5000バレル。原油輸入は日量550万バレル、前週644万4000バレル。公表12月16日、時刻不明。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE：生産・輸入・輸出・精製処理の変化が在庫に影響し、持続する原油価格の変化は物価・景気と政策金利に伝播し得る。単週データだけで市場方向は特定できない。"
+  ],
+  "historical_comparisons": [
+    {
+      "case": "oil-shock-1973-1974",
+      "common": "エネルギー供給と物価の関連",
+      "difference": "当時は禁輸・減産。今回の輸入減少は供給障害を証明しない",
+      "missing": "両時点の初期インフレ・実質金利・流動性・純輸入構造の比較値未取得。後年史料。"
+    }
+  ],
+  "scenarios": {
+    "days": "持続性不明、価格方向保留",
+    "weeks": "輸入・生産・在庫と市場予想を確認",
+    "months": "供給の持続とインフレ・景気及び金利を確認",
+    "fx": "USD/JPY、EUR/USD等は双方の金利・景気資料不足で保留"
+  },
+  "invalidations": [
+    "輸入反発、生産増、需要減、データ改定"
+  ],
+  "review_after": "2026-12-19T14:10:00+09:00",
+  "review_status": "既存対象一覧未確認につき未評価",
+  "status": "partial"
+}
