@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-12-18T20:10:06+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions/20261214",
+      "period": "12月14日付個別通知とGL55Gの2ページを確認、発表時刻不明"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "入口を確認、動的取引結果は未取得"
+    },
+    {
+      "id": "treasury_news",
+      "period": "入口のみ"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "入口のみ"
+    }
+  ],
+  "missing_sources": [
+    "既存メール経路とのGL55Gの重複完全照合、原本PDFのメタデータ検査及び完全訳の保存",
+    "その他6情報源の今回確認、過去review_afterの対象、対比する日米実質金利等"
+  ],
+  "facts": [
+    "OFACは12月14日、サハリン2関連の一般許可55Gを発行し55Fに代えた。一定の日本向け原油海上輸送関連取引等を2027年6月18日米東部夏時間0時01分まで条件付き許可。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "許可が日本向け原油供給の継続に資する可能性があるが、実際の供給量や影響は未確認。"
+  ],
+  "historical_comparisons": [
+    "過去事例との構造比較と当初インフレ、実質金利、流動性、エネルギー構造は未完了"
+  ],
+  "scenarios": [
+    "日・週・月及び各通貨ペアについて両側資料が不足し方向判断保留"
+  ],
+  "invalidations": [
+    "許可の変更、実際の供給途絶、需要変化や他の規制を確認"
+  ],
+  "review_after": null
+}
