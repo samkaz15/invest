@@ -1,0 +1,23 @@
+{
+  "id": "boj-20261218-policy-decision-timestamp-correction",
+  "title_ja": "日銀決定文の公表時刻を訂正",
+  "summary_ja": "12月18日の金融市場調節方針の変更は午前11時53分に公表された。",
+  "notification_eligible": true,
+  "source_url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+  "source": "日本銀行",
+  "published_at": "2026-12-18T11:53:00+09:00",
+  "retrieved_at": "2026-12-18T21:06:08+09:00",
+  "supersedes": "boj-20261218-policy-decision",
+  "facts_ja": [
+    "12月18日の金融市場調節方針の変更の公表時刻は11時53分。PDFは別紙・参考を含む全5ページ。",
+    "政策委員会は無担保コール翌日物を1.5％程度に誘導する方針を7対2で決定し、12月21日から適用する。"
+  ],
+  "inference_ja": [
+    "公表時刻は市場反応の前後関係の照合に利用できるが、単独で相場変動の原因は特定できない。"
+  ],
+  "missing_parts": [
+    "PDF参考ページを画像で確認。残るページの画像・図表の視覚確認は未実施。"
+  ],
+  "rights": "日銀利用条件を確認し要約と公式URLのみ保存。",
+  "dedup_note": "前記録の公表時刻不明および4ページという記述を訂正。"
+}
