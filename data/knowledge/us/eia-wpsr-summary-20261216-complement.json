@@ -1,0 +1,27 @@
+{
+  "id": "eia-wpsr-summary-20261216-complement",
+  "supersedes": "eia-wpsr-summary-20261216-partial",
+  "source_url": "https://www.eia.gov/petroleum/supply/weekly/",
+  "title_en": "Weekly Petroleum Status Report Summary",
+  "title_ja": "米週間石油供給報告概要（12月11日終了週）",
+  "published_at": null,
+  "publication_date": "2026-12-16",
+  "received_at": "2026-12-19T07:10:00+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "oil"
+  ],
+  "original_text": "For the week ending December 11, 2026, U.S. refineries processed 17.2 million barrels per day (b/d), down 272,000 b/d from the previous week, at 96.9% capacity utilization. Gasoline output averaged 9.3 million b/d, and distillate production increased to 5.5 million b/d.\n\nCrude oil imports decreased 944,000 b/d to 5.5 million b/d, and the four-week average of 6.0 million b/d is 6.4% below the year-ago level. Gasoline imports averaged 327,000 b/d; distillate imports averaged 159,000 b/d.\nCommercial crude oil inventories (excluding the Strategic Petroleum Reserve) decreased 2.1 million barrels to 422.5 million barrels, 1% below the five-year average. Gasoline inventories increased 3.1 million barrels, 2% above the five-year average. Distillate inventories increased 0.6 million barrels, 5% below the five-year average. Propane/propylene inventories decreased 3.2 million barrels, 9% above the five-year average.\nTotal commercial petroleum inventories decreased by 0.9 million barrels for the week.\n\nOver the past four weeks, total product supplied averaged 20.6 million b/d, up 0.4% year over year. The four-week average for gasoline product supplied decreased 0.6% year over year to 8.6 million b/d, while the four-week average for distillate product supplied increased 2.0% to 3.8 million b/d. The four-week average for jet fuel product supplied decreased 1.9% year over year.",
+  "translation_ja": "2026年12月11日終了週、米製油所の原油処理量は日量1720万バレルで、前週比27万2000バレル減、設備稼働率は96.9％だった。ガソリン生産量は日量平均930万バレル、留出油生産量は日量550万バレルに増加した。\n\n原油輸入は日量94万4000バレル減の550万バレルで、4週間平均は600万バレルと前年同期を6.4％下回った。ガソリン輸入は日量平均32万7000バレル、留出油輸入は15万9000バレルだった。\n\n商業用原油在庫（戦略石油備蓄を除く）は210万バレル減の4億2250万バレルで、5年平均を1％下回った。ガソリン在庫は310万バレル増え5年平均を2％上回った。留出油在庫は60万バレル増え5年平均を5％下回った。プロパン・プロピレン在庫は320万バレル減り5年平均を9％上回った。商業用石油在庫全体は週間で90万バレル減少した。\n\n過去4週間の石油製品供給量は日量平均2060万バレルで前年同期比0.4％増だった。ガソリンは日量平均860万バレルと同0.6％減、留出油は日量380万バレルと同2.0％増、ジェット燃料は同1.9％減だった。",
+  "facts_ja": [
+    "12月11日終了週。12月16日公表。最新の発表とは限らない。"
+  ],
+  "inference_ja": [],
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "概要テキスト以外の全表・脚注・PDF未取得、未翻訳。",
+    "既存メール経路を含む全件重複照合未完了。"
+  ],
+  "notification_eligible": false
+}
