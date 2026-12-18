@@ -1,0 +1,35 @@
+{
+  "id": "ofac-mail-20261218-sdn-iran-ii-russia-131m",
+  "source_url": "https://ofac.treasury.gov/recent-actions/20261218",
+  "title_en": "OFAC SDN List Update; Iran and Russia General Licenses",
+  "title_ja": "OFAC、イラン・ロシア関連の一般許可と制裁リストを更新",
+  "published_at": null,
+  "published_time_note": "公表時刻不明。メール受信時刻は公表時刻ではない。",
+  "received_at": "2026-12-19T02:04:13+09:00",
+  "topics": [
+    "sanctions",
+    "oil"
+  ],
+  "original_text": "Update to OFAC's list of Specially Designated Nationals (SDN) and Blocked Persons; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions\n\nThe United States Department of the Treasury's Office of Foreign Assets Control (OFAC) is issuing Iran-related General License II, \"Authorizing the Wind Down of Transactions Involving U M Khona and Co.\"\n\nOFAC also is issuing Russia-related General License 131M, \"Authorizing Certain Transactions for the Negotiation of and Entry Into Contingent Contracts for the Sale of Lukoil International GmbH and Related Maintenance Activities.\" Additionally, OFAC is issuing updated Russia-related Frequently Asked Questions, FAQs 1224 and 1225.\n\nLastly, the SDN list has recently been updated. Please visit this page to access the latest version of the SDN list. Check this page periodically as it may also be updated if a new list-related format or product is offered.\n\nPlease visit this link for more information on today's update.",
+  "translation_ja": "OFACの特別指定国民（SDN）・資産凍結対象者リストの更新、イラン関連の一般許可と改訂されたロシア関連一般許可、およびよくある質問の発行\n\n米財務省外国資産管理局（OFAC）は、イラン関連一般許可II「U M Khona and Co.に関係する取引の終了に向けた処理を認める許可」を発行する。\n\nOFACはまた、ロシア関連一般許可131M「Lukoil International GmbHの売却に向けた条件付き契約の交渉・締結、および関連する維持活動のための一定の取引を認める許可」を発行する。加えて、ロシア関連のよくある質問1224および1225の更新版を発行する。\n\nSDNリストも最近更新された。最新のリストは制裁リストサービスのページを参照し、新しい形式や提供物が追加される場合もあるため定期的に確認するよう案内している。\n\n本日の更新の詳細はOFACの公表ページを参照。",
+  "facts_ja": [
+    "財務省メールはイラン関連一般許可IIとロシア関連一般許可131Mの発行、FAQ1224・1225の更新、SDNリスト更新を伝えた。",
+    "131Mの対象はルクオイル国際事業の条件付き売却契約の交渉・締結と関連維持活動に関する一定取引。詳細な条件は一次資料未取得。"
+  ],
+  "inference_ja": [
+    "石油関連企業の売却交渉に関連するため原油供給や資産処分への間接的な影響を検討する対象だが、実際の売却・供給量・価格方向は未確認。"
+  ],
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "一般許可II、131MのPDF、FAQおよびOFAC更新ページはいずれも取得失敗。条件・発効時刻・PDFページ数・表・脚注は未確認。各公開URLを再試行する。",
+    "公式URL・公表時刻・内容ハッシュの既存記録全件照合は未完了。"
+  ],
+  "public_links": [
+    "https://ofac.treasury.gov/media/937431/download",
+    "https://ofac.treasury.gov/media/937436/download",
+    "https://ofac.treasury.gov/faqs/updated/2026-12-18"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米財務省はロシア関連の一般許可を改訂し、ルクオイル売却交渉に関する取引を扱った。"
+}
