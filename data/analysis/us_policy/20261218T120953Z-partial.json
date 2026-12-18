@@ -1,0 +1,48 @@
+{
+  "as_of": "2026-12-18T21:09:53+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "12月16日公表・12月11日週の要約全文と集計表の一部。公表時刻未確認。前回既存EIA記録との照合未完了"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions/20261214",
+      "coverage": "12月14日通知と55G本文を再確認、既存メール記録との完全照合未完了"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "入口のみ、動的結果表未取得"
+    },
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "coverage": "入口のみ"
+    }
+  ],
+  "missing_sources": [
+    "財務省入札・買戻し、FRB、ホワイトハウス、FEC、CFIUSの今回差分と10情報源の全期間",
+    "EIA集計表の残部、55Gの全文訳・PDF保存、同一URLの既存メール全件照合",
+    "過去review_afterおよび歴史初期条件の詳細"
+  ],
+  "facts": [
+    "EIA 12月11日週の米商業原油在庫は前週比210万バレル減、4億2250万バレル。対象はSPRを除く。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "在庫減は需給逼迫を示す可能性があるが、季節性・生産・輸出入・需要や織り込みも必要で価格方向は特定できない。"
+  ],
+  "historical_comparisons": [
+    "歴史3事例の初期インフレ・実質金利・流動性・エネルギー構造の比較は未完了"
+  ],
+  "scenarios": [
+    "日・週・月の金及び通貨ペア方向は双方の資料不足で判断保留"
+  ],
+  "invalidations": [
+    "原油在庫や輸出入の後続訂正、需要・供給増減"
+  ],
+  "review_after": null
+}
