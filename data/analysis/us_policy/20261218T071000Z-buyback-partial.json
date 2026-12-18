@@ -1,0 +1,54 @@
+{
+  "as_of": "2026-12-18T16:10:00+09:00",
+  "document_ids": [
+    "treasury-buyback-result-20261217-5y7y"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_buybacks",
+      "coverage": "12月17日の個別結果PDF 1ページ、集計部分を確認。表の列対応・全文訳未完了。公表時刻不明。"
+    },
+    {
+      "id": "nyfed_operations",
+      "coverage": "動的結果は開いたページでは表示されず未確認。"
+    }
+  ],
+  "missing_sources": [
+    "財務省報道・入札、FRB、ホワイトハウス、OFAC、EIA、FEC、CFIUSの今回の全件差分未確認",
+    "買戻し結果の各銘柄表と脚注の全文訳・視覚確認",
+    "最新保存時刻から24時間の完全な重複照合",
+    "review_after到来分一覧",
+    "DB同期結果と朝まとめ取り込み"
+  ],
+  "facts": [
+    {
+      "evidence_id": "treasury-buyback-result-20261217-5y7y",
+      "text": "財務省の12月17日買戻しで、応募額面48億9300万ドル、受入額面8億9700万ドル。25銘柄中11銘柄を受け入れ、12月18日決済。公表時刻不明。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE：対象銘柄の額面が決済・償却されれば流通需給に作用し得るが、発行と投資家需要も左右する。財務省の債務管理とFRB自身の買入は別。"
+  ],
+  "historical_comparisons": [
+    {
+      "case": "fed-response-2020-03-15",
+      "common": "国債市場機能への配慮",
+      "difference": "2020年のFRB資産買入と財務省の買戻しは主体、目的、準備預金への経路が異なる",
+      "missing": "当初物価・実質金利・資金流動性・エネルギー構造の定量的同時比較未取得"
+    }
+  ],
+  "scenarios": {
+    "days": "決済と対象銘柄の結果を確認",
+    "weeks": "発行・償還との純供給と市場予想を確認",
+    "months": "流動性・財政・政策を検証",
+    "fx": "双方の資料不足でUSD/JPY、EUR/USD等の方向保留"
+  },
+  "invalidations": [
+    "実績訂正や決済不成立",
+    "他の発行・需要変動が影響を相殺"
+  ],
+  "review_after": "2026-12-19T16:10:00+09:00",
+  "review_status": "一覧未取得のため過去分未評価",
+  "status": "partial"
+}
