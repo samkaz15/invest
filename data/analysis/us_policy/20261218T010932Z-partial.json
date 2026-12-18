@@ -1,0 +1,55 @@
+{
+  "as_of": "2026-12-18T10:09:32+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_buybacks",
+      "status": "入口取得・結果行未表示、予定XML取得失敗",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口取得、API取得失敗",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities"
+    },
+    {
+      "id": "treasury_news",
+      "status": "10月TIC本文再取得、表の全翻訳・重複照合未完了",
+      "url": "https://home.treasury.gov/news/press-releases/sb0712/"
+    }
+  ],
+  "missing_sources": [
+    "他7指定情報源の今回の差分",
+    "買戻し・NY連銀個別結果",
+    "TIC全表とリンク先",
+    "歴史事例とreview_after",
+    "既存文書の全件重複照合"
+  ],
+  "facts": [
+    {
+      "description": "財務省買戻しの結果ページは取得できたが、個別結果行が表示されなかった。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "中央銀行の国債購入と財務省買戻しは主体・目的が異なり個別結果確認なしに取引額を推定しない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "判断保留",
+    "weeks": "判断保留",
+    "months": "判断保留",
+    "currency_pairs": "米国と相手国の根拠不足で判断保留"
+  },
+  "invalidations": [
+    "個別取引結果・各国金利・実質金利・景気指標の確認"
+  ],
+  "review_after": null,
+  "retry": [
+    "NY連銀APIと財務省XML・結果表",
+    "TIC資料の全表翻訳・重複照合",
+    "指定10情報源差分",
+    "歴史と事後レビュー",
+    "DB・朝まとめへの反映確認"
+  ]
+}
