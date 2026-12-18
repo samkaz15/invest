@@ -1,0 +1,61 @@
+{
+  "as_of": "2026-12-19T06:10:00+09:00",
+  "status": "partial",
+  "document_ids": [
+    "eia-wpsr-summary-20261216-partial"
+  ],
+  "sources_checked": [
+    {
+      "source": "EIA",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "12月16日公表概要の一部と表の一部を確認。全体・PDF未完了"
+    },
+    {
+      "source": "OFAC",
+      "url": "https://ofac.treasury.gov/recent-actions/20261218",
+      "coverage": "今回再取得失敗"
+    },
+    {
+      "source": "TreasuryDirect",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口のみ"
+    },
+    {
+      "source": "NY連銀",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "入口のみ"
+    }
+  ],
+  "missing_sources": [
+    "財務省ニュース、買戻し、FRB、ホワイトハウス、FEC、CFIUSは今回未再確認",
+    "全10情報源の個別資料・表・PDF網羅、最新保存時刻と期間別差分・メール経路との包括照合",
+    "史料ケース及びreview_after到来分の確認",
+    "DB同期・PC通知"
+  ],
+  "facts": [
+    {
+      "document_id": "eia-wpsr-summary-20261216-partial",
+      "description": "12月11日週の商業用原油在庫は210万バレル減、ガソリンは310万バレル増。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "原油在庫減が継続的な供給不足を伴う場合、エネルギー価格から物価・景気・金利に波及し得る。製品在庫増や需要低迷は反対方向の要因。市場反応は未確認。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "未評価",
+      "reason": "ケースと当時の構造・数値を確認できていない"
+    }
+  ],
+  "scenarios": {
+    "days": "金利・通貨双方の根拠不足のため保留",
+    "weeks": "供給不足の持続と需要低下を比較",
+    "months": "生産・在庫・物価の継続性を確認"
+  },
+  "invalidations": [
+    "在庫減が供給制約でなく需要変動や一時要因と確認",
+    "製品在庫の増加が続き供給逼迫を裏付けない"
+  ],
+  "review_after": null
+}
