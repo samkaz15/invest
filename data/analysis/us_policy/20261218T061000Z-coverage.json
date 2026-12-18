@@ -1,0 +1,86 @@
+{
+  "as_of": "2026-12-18T15:10:00+09:00",
+  "document_ids": [
+    "eia-wpsr-summary-20261211-20261216"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "coverage": "入口のみ、差分期間の網羅未完了"
+    },
+    {
+      "id": "treasury_auctions",
+      "coverage": "入口のみ、差分期間の網羅未完了"
+    },
+    {
+      "id": "treasury_buybacks",
+      "coverage": "入口および2026年11月公表の暫定予定表を確認。12月17日の実結果未取得。"
+    },
+    {
+      "id": "fed_fomc",
+      "coverage": "入口のみ、差分期間の網羅未完了"
+    },
+    {
+      "id": "nyfed_operations",
+      "coverage": "入口表示のみ。動的な結果表は開いたページで未表示。"
+    },
+    {
+      "id": "white_house",
+      "coverage": "入口のみ、差分期間の網羅未完了"
+    },
+    {
+      "id": "ofac",
+      "coverage": "入口のみ、差分期間の網羅未完了"
+    },
+    {
+      "id": "eia_petroleum",
+      "coverage": "入口のみ、差分期間の網羅未完了"
+    },
+    {
+      "id": "fec_results",
+      "coverage": "入口のみ、差分期間の網羅未完了"
+    },
+    {
+      "id": "cfius",
+      "coverage": "入口のみ、差分期間の網羅未完了"
+    }
+  ],
+  "missing_sources": [
+    "全10情報源の最新記録起点からの24時間重複照合",
+    "米財務省買戻し実結果、NY連銀国債購入動的表、入札結果",
+    "EIA週報PDF全訳",
+    "事後レビュー対象一覧",
+    "PostgreSQL同期・朝まとめ取込"
+  ],
+  "facts": [
+    {
+      "url": "https://home.treasury.gov/system/files/221/Tentative-Buyback-Schedule.pdf",
+      "text": "2026年11月4日付暫定予定表に12月17日実施予定の流動性支援買戻しを記載。対象5年～7年、上限40億ドル、決済予定12月18日。実績を示すものではない。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE：財務省買戻しが実施されれば対象銘柄の流通残高や市場流動性に作用し得る。予定と結果は区別し、価格方向は未判断。"
+  ],
+  "historical_comparisons": [
+    {
+      "case": "fed-response-2020-03-15",
+      "similarity": "国債市場機能を支える取引",
+      "difference": "2020年の中央銀行による資産購入と今回の財務省による債務管理上の買戻し予定は主体と目的が異なる",
+      "missing": "初期物価・実質金利・流動性・エネルギー構造の同時点比較値"
+    }
+  ],
+  "scenarios": {
+    "days": "実施結果の確認待ち",
+    "weeks": "発行・償還と買戻しの純供給を確認",
+    "months": "財政・金融・物価の変化を確認",
+    "fx": "各通貨の両側の資料不足につき判断保留"
+  },
+  "invalidations": [
+    "公式結果が未実施・減額・変更を示す場合",
+    "他の発行増加や資金需給が影響を相殺する場合"
+  ],
+  "review_after": "2026-12-19T15:10:00+09:00",
+  "review_status": "過去の到来分は一覧未取得のため未評価",
+  "status": "partial"
+}
