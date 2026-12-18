@@ -1,0 +1,27 @@
+{
+  "id": "boj-20261218-complementary-deposit-amendment",
+  "title_ja": "日銀、補完当座預金制度の基本要領改正を決定",
+  "summary_ja": "日銀は補完当座預金制度の適用利率に関する要領改正を決め、12月21日から実施する。",
+  "notification_eligible": true,
+  "source": "日本銀行",
+  "source_url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
+  "document_type": "金融政策決定会合に伴う制度改正",
+  "published_date": "2026-12-18",
+  "published_at": null,
+  "published_time_note": "公表時刻不明（日本時間）",
+  "retrieved_at": "2026-12-19T01:06:00+09:00",
+  "facts_ja": [
+    "日銀は12月17・18日の金融政策決定会合で市場調節方針の変更に伴う補完当座預金制度基本要領の改正を決定した。",
+    "改正は12月21日から実施される。",
+    "別紙は適用利率の改正を示す。取得テキストでは新旧数値が混在し、削除線を判別できない。"
+  ],
+  "inferences_ja": [
+    "当座預金付利は短期名目金利の形成に関係し得るが、実質金利や為替の方向はこの文書のみでは判断できない。"
+  ],
+  "missing_parts": [
+    "PDF 2ページ目の削除線・改正前後の正確な表示は視覚確認できておらず再確認する。"
+  ],
+  "content_scope": "公式PDFの要約。原文全文は複製しない。",
+  "copyright_note": "日銀の利用条件に従い出所を示して要約。https://www.boj.or.jp/about/copyright.htm",
+  "dedup_note": "日本knowledgeのファイル一覧と既存政策説明資料を確認。別文書として記録。全文横断のURL照合は未完了。"
+}
