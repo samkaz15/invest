@@ -1,0 +1,97 @@
+{
+  "as_of": "2026-12-18T12:10:09+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2026-12-18T12:10:09+09:00",
+      "coverage": "入口確認のみ。2026-12-17以降の網羅・差分照合未完了",
+      "missing": "個別資料・表の網羅的確認未完了"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2026-12-18T12:10:09+09:00",
+      "coverage": "入口確認のみ。2026-12-17以降の網羅・差分照合未完了",
+      "missing": "個別資料・表の網羅的確認未完了"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2026-12-18T12:10:09+09:00",
+      "coverage": "入口確認のみ。2026-12-17以降の網羅・差分照合未完了",
+      "missing": "個別資料・表の網羅的確認未完了"
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2026-12-18T12:10:09+09:00",
+      "coverage": "入口確認のみ。2026-12-17以降の網羅・差分照合未完了",
+      "missing": "個別資料・表の網羅的確認未完了"
+    },
+    {
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2026-12-18T12:10:09+09:00",
+      "coverage": "入口確認のみ。2026-12-17以降の網羅・差分照合未完了",
+      "missing": "個別資料・表の網羅的確認未完了"
+    },
+    {
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2026-12-18T12:10:09+09:00",
+      "coverage": "入口確認のみ。2026-12-17以降の網羅・差分照合未完了",
+      "missing": "個別資料・表の網羅的確認未完了"
+    },
+    {
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2026-12-18T12:10:09+09:00",
+      "coverage": "入口確認のみ。2026-12-17以降の網羅・差分照合未完了",
+      "missing": "個別資料・表の網羅的確認未完了"
+    },
+    {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2026-12-18T12:10:09+09:00",
+      "coverage": "入口確認のみ。2026-12-17以降の網羅・差分照合未完了",
+      "missing": "個別資料・表の網羅的確認未完了"
+    },
+    {
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2026-12-18T12:10:09+09:00",
+      "coverage": "入口確認のみ。2026-12-17以降の網羅・差分照合未完了",
+      "missing": "個別資料・表の網羅的確認未完了"
+    },
+    {
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2026-12-18T12:10:09+09:00",
+      "coverage": "入口確認のみ。2026-12-17以降の網羅・差分照合未完了",
+      "missing": "個別資料・表の網羅的確認未完了"
+    }
+  ],
+  "missing_sources": [
+    "既存文書の最新公表時刻とメール経路の完全照合",
+    "入札・買戻し結果の動的表",
+    "EIA表CSV取得失敗",
+    "歴史ケース3件と事後レビュー対象の一覧",
+    "DB同期状態",
+    "個別一次資料の翻訳・保存"
+  ],
+  "facts": [
+    "財務省は2026年10月のTIC総流入を191億ドルと公表、12月15日付。海外長期米国証券の純売却額は291億ドル。",
+    "EIAの12月16日公表週報は12月11日終了週のデータ。",
+    "OFACは12月17日付でベネズエラ関連の指定解除を公表。石油供給への直接の影響は未確認。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：債券需要が持続的に減少し他条件が同じなら、需給を通じ利回りの上昇圧力になり得る。TICの長期証券全体の純売却は国債だけの売却や現在の需給を示さない。"
+  ],
+  "historical_comparisons": [
+    "史料付きケース未取得のため比較保留。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "相手国側の金利・景気と米国市場価格の同時点データ未取得につきUSD/JPY等の方向判断保留"
+    }
+  ],
+  "invalidations": [
+    "資金流入の継続や投資家別の反対方向の取引、需給変化の市場への織込みを確認する。"
+  ],
+  "review_after": "2026-12-19T12:10:09+09:00",
+  "status": "partial"
+}
