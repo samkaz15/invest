@@ -1,0 +1,97 @@
+{
+  "as_of": "2026-12-18T13:10:00+09:00",
+  "document_ids": [
+    "eia-wpsr-summary-20261211-20261216"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "coverage": "入口、前回TIC本文と一部表。差分全件未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "coverage": "入口のみ。動的結果未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "coverage": "入口のみ。動的結果未取得"
+    },
+    {
+      "id": "fed_fomc",
+      "coverage": "入口のみ"
+    },
+    {
+      "id": "nyfed_operations",
+      "coverage": "入口と12月2日発表の少額証券貸出訓練延期声明。実績未確認"
+    },
+    {
+      "id": "white_house",
+      "coverage": "入口のみ、宣言全文訳・差分未完了"
+    },
+    {
+      "id": "ofac",
+      "coverage": "入口のみ、12月17日の解除は前回確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "coverage": "12月16日公表の商業原油在庫表と脚注を取得"
+    },
+    {
+      "id": "fec_results",
+      "coverage": "入口のみ、州認証未確認"
+    },
+    {
+      "id": "cfius",
+      "coverage": "入口のみ"
+    }
+  ],
+  "missing_sources": [
+    "各情報源の最新保存時刻と24時間重複期間、全件照合",
+    "入札・買戻し・FRB売買の実績",
+    "EIA週報PDF・全表・全文訳",
+    "事後レビュー候補の一覧",
+    "PostgreSQL同期",
+    "朝まとめへの取込確認"
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_a_EPC0_SAX_mbbl_w.htm",
+      "text": "12月11日週の米商業原油在庫は422481千バレル、12月4日週は424555千バレル。12月16日公表、公表時刻不明。既存の週報要約と整合。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE：原油の供給・輸入と精製処理・需要の差は在庫変化に現れ、持続すればエネルギー価格、物価と金利見通しに影響し得る。単週在庫だけで価格方向は決められない。"
+  ],
+  "historical_comparisons": [
+    {
+      "case": "oil-shock-1973-1974",
+      "similarity": "供給制約は物価と成長の両面に影響し得る",
+      "difference": "1973年の禁輸・減産と在庫減少は異なる。今回の供給障害は未確認",
+      "missing": "当時と現在のインフレ、実質金利、流動性、エネルギー輸出入の定量比較未取得。史料は後年解説。"
+    },
+    {
+      "case": "fed-response-2020-03-15",
+      "similarity": "流動性と政策対応が市場に影響し得る",
+      "difference": "2020年は危機対応の利下げと資産購入。今回の在庫表は政策決定ではない"
+    },
+    {
+      "case": "great-recession-2007-2009",
+      "similarity": "需要変動が商品需要に波及し得る",
+      "difference": "2007年の住宅・信用危機の事例であり、今回の在庫変化から同様の危機は導けない。後年史料。"
+    }
+  ],
+  "scenarios": {
+    "days": "需給と織り込み未取得で方向判断保留",
+    "weeks": "輸入・生産・製油所稼働を確認",
+    "months": "需給継続性と物価・政策を検証",
+    "fx": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは両側の資料不足で保留"
+  },
+  "invalidations": [
+    "後続週の在庫増、輸入・生産増、需要鈍化または資料改定"
+  ],
+  "review_after": "2026-12-19T13:10:00+09:00",
+  "review_status": "候補一覧未取得につき過去分未評価",
+  "status": "partial"
+}
