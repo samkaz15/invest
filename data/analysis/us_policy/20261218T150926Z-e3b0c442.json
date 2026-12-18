@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-12-19T00:09:26+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "eia_petroleum: 週報ページ取得失敗",
+    "10情報源すべて: 個別資料・表および対象期間の完全性未確認",
+    "既存記録の完全な重複照合、歴史比較、期限到来レビュー未完了"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "status": "判断保留",
+      "reason": "両通貨側資料不足"
+    }
+  ],
+  "invalidations": [],
+  "review_after": null,
+  "status": "partial"
+}
