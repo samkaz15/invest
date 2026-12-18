@@ -1,0 +1,52 @@
+{
+  "as_of": "2026-12-19T03:09:26+09:00",
+  "document_ids": [
+    "eia-20261216-weekly-petroleum-summary-20261211",
+    "ofac-mail-20261218-sdn-iran-ii-russia-131m"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "全10情報源の対象期間・個別文書完全照合",
+    "OFAC一般許可II・131M、FAQ、更新ページ",
+    "EIA詳細表・PDF全ページ",
+    "過去分析の事後レビュー",
+    "DB同期は日時null処理で失敗"
+  ],
+  "facts": [
+    "EIA:12月11日終了週の米商業原油在庫は前週比210万バレル減。",
+    "OFACメールは一般許可とFAQ更新を伝達、条件本文は未取得。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "原油供給制約と需要維持が継続する場合に物価圧力が生じ得るが、市場織り込みと他要因を確認する。"
+  ],
+  "historical_comparisons": [
+    {
+      "case_id": "oil-shock-1973-1974",
+      "difference": "当時は禁輸・減産、今回確認したのは週間在庫とメール",
+      "limitations": "vintageと市場時系列未取得、後年解説"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "通貨ペアは両側資料不足につき判断保留"
+    }
+  ],
+  "invalidations": [
+    "需要減・代替供給が供給制約を相殺する場合"
+  ],
+  "review_after": null,
+  "status": "partial"
+}
