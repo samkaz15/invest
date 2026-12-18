@@ -1,0 +1,47 @@
+{
+  "id": "treasury-buyback-result-20261217-5y7y",
+  "source_url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/BBR_20261217184000.pdf",
+  "title_en": "Treasury Debt Buyback Operation Results",
+  "title_ja": "米財務省、12月17日の国債買戻し結果を公表",
+  "published_at": null,
+  "published_date": "2026-12-17",
+  "published_time_note": "結果公表時刻不明",
+  "received_at": "2026-12-18T16:10:00+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "treasuries"
+  ],
+  "original_text": "TREASURY DEBT BUYBACK OPERATION — RESULTS. Operation Date: December 17, 2026; Settlement Date: December 18, 2026; Total Par Amount Offered: $4,893,000,000; Total Par Amount Accepted: $897,000,000; Number of Issues Eligible: 25; Number of Issues Accepted: 11; Maximum Par Amount to be Redeemed: $4,000,000,000.",
+  "translation_ja": "米財務省国債買戻し結果。実施日2026年12月17日、決済日12月18日、応募額面総額48億9300万ドル、受入額面総額8億9700万ドル、対象25銘柄、受入11銘柄、買戻し上限額面40億ドル。",
+  "facts_ja": [
+    "財務省の買戻しであり、FRB自身の国債購入ではない。公表時刻は不明。"
+  ],
+  "inference_ja": [
+    "発行・償還とその他の資金需要も需給を左右するため、金利・為替の方向は断定できない。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "1ページの全文表の各銘柄・価格と脚注は未翻訳。PDFの抽出が列順であり視覚照合未完了。",
+    "PDF原本のバイナリ・メタデータの個人情報確認と再配布確認が未完のため原本は保存していない。",
+    "既存レコードの完全照合および公表時刻は未確認。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "財務省の国債買戻しは応募48億9300万ドルに対し8億9700万ドルを受け入れた",
+  "pdf": {
+    "sha256": null,
+    "page_count": 1,
+    "ocr_used": false,
+    "visual_review_complete": false,
+    "privacy_review_complete": false,
+    "pages": [
+      {
+        "page": 1,
+        "original_text": "TREASURY DEBT BUYBACK OPERATION — RESULTS. Total Par Amount Offered: $4,893,000,000; Total Par Amount Accepted: $897,000,000.",
+        "extraction_status": "partial",
+        "translation_ja": "国債買戻し結果。応募額面総額48億9300万ドル、受入額面総額8億9700万ドル。",
+        "translation_status": "partial"
+      }
+    ]
+  }
+}
