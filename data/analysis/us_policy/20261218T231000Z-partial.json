@@ -1,0 +1,63 @@
+{
+  "id": "20261218T231000Z-partial",
+  "created_at": "2026-12-19T08:10:00+09:00",
+  "status": "partial",
+  "previous_report": "docs/reports/us_policy/20261218T221000Z-partial.md",
+  "scope": "24時間重複を含む差分は未完了。対象期間は情報源別に未確定。",
+  "sources": {
+    "treasury_news": "not_checked",
+    "treasury_auctions": "not_checked",
+    "treasury_buybacks": "fetch_error; configured canonical URL retry",
+    "fed_fomc": "index_only",
+    "nyfed_operations": "not_checked",
+    "white_house": "index_only",
+    "ofac": "two PDFs text extracted; completeness and visual review pending",
+    "eia_petroleum": "not_checked_this_run",
+    "fec_results": "not_checked",
+    "cfius": "not_checked"
+  },
+  "primary_documents": [
+    {
+      "url": "https://ofac.treasury.gov/media/937436/download?inline=",
+      "publication_date": "2026-12-18",
+      "publication_time": "unknown",
+      "pages": 2,
+      "translation_status": "partial",
+      "missing_parts": [
+        "full Japanese translation",
+        "visual verification of both pages",
+        "source PDF safety verification",
+        "content hash",
+        "dedup against full email route"
+      ],
+      "summary": "131M permits contingent-contract negotiation through 2027-01-23 00:01 EST and maintenance or wind down through 2027-03-20 00:01 EDT, subject to stated limitations; contract performance requires separate OFAC authorization."
+    },
+    {
+      "url": "https://ofac.treasury.gov/media/937431/download?inline=",
+      "publication_date": "2026-12-18",
+      "publication_time": "unknown",
+      "pages": 1,
+      "translation_status": "partial",
+      "missing_parts": [
+        "full Japanese translation",
+        "visual verification",
+        "source PDF safety verification",
+        "content hash",
+        "dedup against full email route"
+      ]
+    }
+  ],
+  "judgment": "Conditional transmission from oil supply to prices, activity and interest rates; actual supply and bilateral currency evidence insufficient; all pair and day/week/month direction withheld.",
+  "history_comparison": "not performed; three seed cases are not comprehensive or validated",
+  "review_after": "not checked",
+  "knowledge_save": "not performed; reliable dedup and full format pending",
+  "database_sync": "not checked",
+  "pc_notification": "not checked",
+  "retry": [
+    "10 source coverage with overlap",
+    "dedup official URLs and content against email route",
+    "full translations and visual PDF review",
+    "historical comparison and reviews",
+    "database synchronization verification"
+  ]
+}
