@@ -1,0 +1,71 @@
+{
+  "as_of": "2026-12-18T17:10:00+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions/20261217",
+      "coverage": "12月17日個別通知本文を確認、公表時刻不明、原油・金との関連は本文に記載なし"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/BBR_20261217184000.pdf",
+      "coverage": "前回既存レポート参照、今回全文再確認せず"
+    },
+    {
+      "id": "treasury_news",
+      "coverage": "入口確認、個別差分未完了"
+    },
+    {
+      "id": "treasury_auctions",
+      "coverage": "入口確認、個別結果未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "coverage": "個別資料未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "coverage": "個別結果表未確認"
+    },
+    {
+      "id": "white_house",
+      "coverage": "個別資料未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "coverage": "12月16日週報の一覧を確認、今回表の個別照合未完了"
+    },
+    {
+      "id": "fec_results",
+      "coverage": "州認証確認未完了"
+    },
+    {
+      "id": "cfius",
+      "coverage": "個別資料確認未完了"
+    }
+  ],
+  "missing_sources": [
+    "10情報源の前回からの完全な差分と期間、個別PDF・表、既存メール経路との完全照合",
+    "OFAC対象個人に関わる情報の取扱いと市場関連性の確認",
+    "事後レビュー対象一覧、各通貨両側の最新資料"
+  ],
+  "facts": [
+    "OFACは2026年12月17日付でベネズエラ関連の個人1人をSDNリストから削除した。発表時刻不明。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "制裁変更が取引可能性と供給に波及する可能性は一般論としてあるが、本通知は原油供給との関連を示していない。"
+  ],
+  "historical_comparisons": [
+    "既存の2020年市場機能支援との比較は前回の限定的な分析を参照。今回初期条件の追加検証未実施。"
+  ],
+  "scenarios": [
+    "日・週・月とも当該解除のエネルギー需給への影響は資料不足で判断保留。USD/JPYを含む通貨ペアも両側の同時点資料不足で判断保留。"
+  ],
+  "invalidations": [
+    "エネルギー関連の対象取引や供給量に対する一次資料の追加確認"
+  ],
+  "review_after": null,
+  "system_status": "前回GitHub保存済み買戻し記録のDB同期失敗、今回復旧未確認。Mac通知と朝まとめへの取込未確認。"
+}
