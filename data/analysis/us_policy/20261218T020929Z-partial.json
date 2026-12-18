@@ -1,0 +1,57 @@
+{
+  "as_of": "2026-12-18T11:09:29+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_buybacks",
+      "url": "https://home.treasury.gov/system/files/221/Tentative-Buyback-Schedule.pdf",
+      "status": "11月4日公表の1ページ予定表を取得・視覚確認。12月16日・17日の予定行を確認、実績未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口取得、個別実績表未取得"
+    },
+    {
+      "id": "ofac",
+      "status": "12月17日の個別指定解除本文を確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "入口取得、今回詳細未取得"
+    }
+  ],
+  "missing_sources": [
+    "入札・FOMC・ホワイトハウス・FEC・CFIUS・財務省ニュースの今回差分",
+    "買戻し実績・NY連銀実績",
+    "予定表全訳・重複照合",
+    "史料付き歴史ケース・期限到来レビュー",
+    "その他通貨の金利・景気"
+  ],
+  "facts": [
+    {
+      "source_url": "https://home.treasury.gov/system/files/221/Tentative-Buyback-Schedule.pdf",
+      "description": "11月4日公表の暫定計画では12月17日に5〜7年物の流動性支援買戻し上限40億ドル、12月16日に1か月〜2年物の資金管理買戻し上限125億ドル。予定であり実績ではない。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "国債買戻しは対象銘柄の流動性と需給に作用し得るが、実績や代替調達が不明で金利方向は不明。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "判断保留",
+    "weeks": "判断保留",
+    "months": "判断保留",
+    "pairs": "両通貨のデータ不足で保留"
+  },
+  "invalidations": [
+    "確定結果、財源、対象銘柄、米日金利と物価を確認"
+  ],
+  "review_after": null,
+  "retry": [
+    "買戻し個別結果",
+    "予定表全訳・既存文書照合",
+    "残る情報源・歴史事例",
+    "DB及び朝まとめ反映確認"
+  ]
+}
