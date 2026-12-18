@@ -1,0 +1,98 @@
+{
+  "as_of": "2026-12-19T05:10:00+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "url": "https://home.treasury.gov/news/press-releases",
+      "coverage": "入口を取得。個別文書の網羅的照合、対象期間の確認は未完了。",
+      "checked_at": "2026-12-19T05:10:00+09:00"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口を取得。個別文書の網羅的照合、対象期間の確認は未完了。",
+      "checked_at": "2026-12-19T05:10:00+09:00"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "coverage": "入口を取得。個別文書の網羅的照合、対象期間の確認は未完了。",
+      "checked_at": "2026-12-19T05:10:00+09:00"
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "入口を取得。個別文書の網羅的照合、対象期間の確認は未完了。",
+      "checked_at": "2026-12-19T05:10:00+09:00"
+    },
+    {
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "入口を取得。個別文書の網羅的照合、対象期間の確認は未完了。",
+      "checked_at": "2026-12-19T05:10:00+09:00"
+    },
+    {
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "coverage": "入口を取得。個別文書の網羅的照合、対象期間の確認は未完了。",
+      "checked_at": "2026-12-19T05:10:00+09:00"
+    },
+    {
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "入口を取得。個別文書の網羅的照合、対象期間の確認は未完了。",
+      "checked_at": "2026-12-19T05:10:00+09:00"
+    },
+    {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "入口を取得。個別文書の網羅的照合、対象期間の確認は未完了。",
+      "checked_at": "2026-12-19T05:10:00+09:00"
+    },
+    {
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "coverage": "入口を取得。個別文書の網羅的照合、対象期間の確認は未完了。",
+      "checked_at": "2026-12-19T05:10:00+09:00"
+    },
+    {
+      "url": "https://www.cfius.gov/",
+      "coverage": "入口を取得。個別文書の網羅的照合、対象期間の確認は未完了。",
+      "checked_at": "2026-12-19T05:10:00+09:00"
+    }
+  ],
+  "missing_sources": [
+    "前回の最新保存公表時刻・24時間重複範囲および既存メール記録全体との照合",
+    "10情報源の個別本文・表・PDFの網羅的取得",
+    "OFAC 12月18日の一般許可・FAQの本文と個人情報を除く保存・訳文",
+    "歴史ケースと事後レビュー対象の確認",
+    "GitHub Actions US knowledge database sync とPostgreSQLの結果確認"
+  ],
+  "facts": [
+    {
+      "description": "OFACは12月18日、イラン関連一般許可II及びロシア関連一般許可131Mの発行とFAQ更新を公表。発表時刻不明。",
+      "source_url": "https://ofac.treasury.gov/recent-actions/20261218",
+      "published_at": null
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "type": "INFERENCE",
+      "description": "制裁や許可が輸送・取引に影響する場合、供給やコストを通じて物価に波及し得る。適用範囲と実際の供給変化は未確認。"
+    }
+  ],
+  "historical_comparisons": [
+    {
+      "status": "未評価",
+      "reason": "保存済み史料の確認と比較に必要な当時・現在のデータが不足。"
+    }
+  ],
+  "scenarios": {
+    "days": "資料不足のため判断保留",
+    "weeks": "資料不足のため判断保留",
+    "months": "資料不足のため判断保留",
+    "currency_pairs": "双方の経済・金利情報不足につき判断保留"
+  },
+  "invalidations": [
+    "許可本文が当該取引を認める場合",
+    "原油供給量に実質的な変化が確認されない場合"
+  ],
+  "review_after": null,
+  "review_status": "未確認",
+  "database_sync": "未確認",
+  "pc_notification": "未確認"
+}
