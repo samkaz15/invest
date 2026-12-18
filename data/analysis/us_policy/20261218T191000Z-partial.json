@@ -1,0 +1,41 @@
+{
+  "as_of": "2026-12-19T04:10:00+09:00",
+  "document_ids": [
+    "fincen-mail-20261218-identity-suspicious-activity"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "10情報源の個別文書と期間の網羅未確認",
+    "FinCEN報告PDF取得失敗",
+    "OFAC一般許可とFAQ未取得",
+    "EIA詳細表未確認",
+    "当時の歴史データと事後レビュー未確認",
+    "US knowledge database sync失敗"
+  ],
+  "facts": [
+    "FinCENの報告額は疑わしい活動に係る金額で、被害額・犯罪確定額と同一ではない。"
+  ],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "両通貨側資料不足により判断保留"
+    }
+  ],
+  "invalidations": [],
+  "review_after": null,
+  "status": "partial"
+}
