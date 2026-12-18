@@ -1,0 +1,62 @@
+{
+  "as_of": "2026-12-19T07:10:00+09:00",
+  "status": "partial",
+  "document_ids": [
+    "eia-wpsr-summary-20261216-complement"
+  ],
+  "sources_checked": [
+    {
+      "source": "EIA",
+      "period": "2026年12月11日終了週、12月16日公表概要",
+      "coverage": "概要全文、表・PDFは未確認"
+    },
+    {
+      "source": "OFAC",
+      "period": "12月18日発表",
+      "coverage": "再取得失敗"
+    },
+    {
+      "source": "TreasuryDirect 入札",
+      "period": "未確定",
+      "coverage": "入口のみ"
+    },
+    {
+      "source": "NY連銀",
+      "period": "未確定",
+      "coverage": "入口のみ"
+    }
+  ],
+  "missing_sources": [
+    "財務省ニュース、買戻し、FRB、ホワイトハウス、FEC、CFIUSは今回未確認",
+    "全情報源について差分の網羅期間および24時間重複の開始点未確定",
+    "歴史ケース、review_after事後レビュー、メール経路全件照合",
+    "EIAの概要以外の表・脚注・PDF",
+    "DB同期・PC通知"
+  ],
+  "facts": [
+    {
+      "document_id": "eia-wpsr-summary-20261216-complement",
+      "description": "12月11日終了週、原油処理量は日量1720万バレル、原油輸入は日量550万バレル。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：原油処理量・輸入・在庫の変化が持続し、供給不足を伴えばエネルギー価格と物価を通じて景気・金利へ影響し得る。需要弱含みや製品在庫増は反証要因。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "未評価",
+      "reason": "ケースと当時のインフレ、金利、流動性、エネルギー構造未照合"
+    }
+  ],
+  "scenarios": {
+    "days": "両国資料不足で通貨ペア判断保留",
+    "weeks": "供給と需要の継続的変化を確認",
+    "months": "生産・物価・政策反応を確認"
+  },
+  "invalidations": [
+    "在庫減が一時的、供給十分と判明",
+    "製品需要が縮小"
+  ],
+  "review_after": null
+}
