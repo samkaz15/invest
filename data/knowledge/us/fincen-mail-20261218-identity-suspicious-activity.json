@@ -1,0 +1,28 @@
+{
+  "id": "fincen-mail-20261218-identity-suspicious-activity",
+  "source_url": "https://www.fincen.gov/sites/default/files/100/FTA-Fraud-Dominates-Threat-Landscape.pdf",
+  "title_en": "FinCEN Analysis Reveals $319 Billion Linked to Identity-Related Suspicious Activity",
+  "title_ja": "FinCEN、本人確認関連の疑わしい活動を分析",
+  "published_at": null,
+  "published_date": "2026-12-18",
+  "published_time_note": "公表時刻不明",
+  "received_at": "2026-12-19T04:03:02+09:00",
+  "topics": [
+    "other_us"
+  ],
+  "original_text": "WASHINGTON—Today, the U.S. Department of the Treasury’s Financial Crimes Enforcement Network (FinCEN) issued a Financial Trend Analysis identifying $319 billion linked to identity-related suspicious activity in 2025. The analysis examines how criminals exploit identity validation, verification, and authentication processes to gain unauthorized access to financial accounts, products, and services.\n\n“Fraud poses one of the most significant threats facing Americans today,” said Secretary of the Treasury Scott Bessent. “Ensuring the integrity of identity verification systems underpinning financial transactions is critical to detecting and preventing fraud, money laundering, and cybercrime and protecting our financial system. Bad actors exploit these vulnerabilities, resulting in devastating financial losses for innocent American victims.”\n\nThe report, which analyzed patterns and trends identified in Bank Secrecy Act (BSA) data between 2019 and 2025, found that suspected fraud overwhelmingly dominated identity-related suspicious activity. In 2025, financial institutions reported approximately 2 million identity-related BSA reports associated with suspected fraud, totaling approximately $243 billion in suspicious activity.\n\nFinCEN analyzed approximately 16 million identity-related BSA reports totaling more than $2.1 trillion between 2019 and 2025, one of the most comprehensive strategic studies undertaken using BSA data to date. FinCEN’s analysis found the following prominent trends:\n\nIdentity-Related Suspicious Activity Represents Nearly Half of All BSA Reporting\n\nIn 2025 FinCEN received approximately 5 million BSA reports identifying more than $950 billion in suspicious activity, equivalent to approximately 3.1 percent of U.S. Gross Domestic Product (GDP).\nOf all reports in 2025, approximately 2.3 million reports, or 46 percent, involved identity-related suspicious activity. Those reports identified approximately $319 billion in suspicious activity, representing just over one percent of U.S. GDP.\n\nFraud Trends: Account Takeovers Emerging as the Fastest Growing Threat\n\nFraud-related suspicious activity more than doubled between 2019 and 2025 in both volume and value.\nAmong individual fraud typologies, account takeovers experienced the fastest growth during the review period. From 2019 through 2025 account takeover-related suspicious activity value increased 425 percent. In 2025, FinCEN received approximately 237,000 account takeover-related BSA reports totaling more than $25 billion.\n\nCybercrime and Insider Abuse Continue to Accelerate\n\nBetween 2019 and 2025, suspicious activity involving cyber incidents increased 333 percent by value and 242 percent by volume.\n“Abuse of access,” a money laundering typology involving misuse of authorized access or insider privileges, increased 234 percent by volume, making it the fastest-growing money laundering typology.\n\nFinCEN’s analysis of threat pattern and trend information derived from BSA data on additional topics can be found on its Financial Trend Analyses page.",
+  "translation_ja": "米財務省金融犯罪取締ネットワーク（FinCEN）は、2025年に本人確認に関連する疑わしい活動として報告された金額が3,190億ドルに上るとする金融動向分析を公表した。同分析は、犯罪者が本人性の確認・検証・認証の手続きを悪用し、金融口座や商品、サービスへ不正にアクセスする手口を検討している。\n\nベッセント財務長官は、詐欺は米国人が直面する最も深刻な脅威の一つであり、金融取引を支える本人確認システムの健全性の確保は、詐欺、資金洗浄、サイバー犯罪の発見・防止と金融システムの保護に不可欠だと述べた。また、悪意ある主体がこうした脆弱性を悪用し、被害者に深刻な金銭的損失をもたらしているとした。\n\n報告書は2019～2025年の銀行秘密法（BSA）関連データのパターンと傾向を分析し、本人確認関連の疑わしい活動では詐欺の疑いが圧倒的に多かったとした。2025年には金融機関から、詐欺の疑いに関連する本人確認関連BSA報告が約200万件提出され、疑わしい活動の総額は約2,430億ドルだった。\n\nFinCENは2019～2025年の本人確認関連BSA報告約1,600万件、総額2.1兆ドル超を分析した。BSAデータを使った戦略調査としては大規模なものの一つであり、主な傾向は次のとおり。\n\n【本人確認関連の疑わしい活動はBSA報告全体のほぼ半数】\n・2025年にFinCENが受理したBSA報告は約500万件で、疑わしい活動額は9,500億ドル超。米国の国内総生産（GDP）の約3.1％に相当する。\n・2025年の報告のうち約230万件、46％が本人確認関連の疑わしい活動だった。該当報告の疑わしい活動額は約3,190億ドルで、米GDPの1％強に相当する。\n\n【詐欺の傾向：口座乗っ取りが最も速く拡大】\n・詐欺関連の疑わしい活動は2019～2025年に件数・金額とも2倍以上になった。\n・個別の詐欺手口では、口座乗っ取りが調査期間中に最も速く拡大した。関連する疑わしい活動額は2019～2025年に425％増加した。2025年にFinCENが受け取った口座乗っ取り関連BSA報告は約23万7,000件で、総額は250億ドル超だった。\n\n【サイバー犯罪と内部者による悪用も拡大】\n・2019～2025年に、サイバー事案を伴う疑わしい活動は金額で333％、件数で242％増加した。\n・正当に認められたアクセスや内部者の権限を悪用する資金洗浄手口「アクセスの悪用」は件数で234％増加し、資金洗浄の類型で最も速く増加した。\n\nFinCENは、BSAデータを基にした他のテーマの脅威パターンや傾向の分析を、金融動向分析のページで公表している。",
+  "facts_ja": [
+    "金融機関等からの疑わしい活動報告額であり、実際の被害額や犯罪確定額を意味しない。",
+    "FinCENは2025年の本人確認関連の疑わしい活動報告額を約3190億ドルとした。"
+  ],
+  "inference_ja": [],
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "notification_eligible": false,
+  "missing_parts": [
+    "リンク先のFinCEN報告書PDFは取得失敗。全ページ、図表、脚注、原本の安全性は未確認。",
+    "既存記録の公開URL・内容ハッシュによる全件照合は未完了。"
+  ],
+  "document_kind": "財務省メール本文"
+}
