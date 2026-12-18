@@ -1,0 +1,53 @@
+{
+  "as_of": "2026-12-18T09:09:27+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "10情報源の全個別文書、表、PDFの網羅",
+    "TICの詳細表全文翻訳、リンク先",
+    "既存JSON全件の重複照合",
+    "歴史ケースと期限到来レビュー",
+    "NY連銀と財務省の個別取引結果"
+  ],
+  "facts": [
+    {
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0712/",
+      "published_at": null,
+      "published_date": "2026-12-15",
+      "retrieved_at": "2026-12-18T09:09:27+09:00",
+      "value": "10月の長期証券・短期証券・銀行資金の合計TIC純流入191億ドル。海外居住者の米長期証券純売却291億ドル。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "国債を含む資本フローは需給に関係するが保管地の帰属や価格・償還要因に注意し、国別の売買や市場方向を断定しない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "資料不足で判断保留",
+    "weeks": "資料不足で判断保留",
+    "months": "資料不足で判断保留",
+    "pairs": "両側の金利・景気情報不足で判断保留"
+  },
+  "invalidations": [
+    "原系列、保管地と国籍差、改定値と米日金利の確認"
+  ],
+  "review_after": null,
+  "retry": [
+    "TIC文書とリンク先全文・表・脚注の翻訳及び既存JSONとの照合",
+    "10情報源の個別資料",
+    "歴史と事後レビュー",
+    "DB・朝のまとめの反映確認"
+  ]
+}
