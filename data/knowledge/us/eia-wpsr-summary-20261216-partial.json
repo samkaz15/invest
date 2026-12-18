@@ -1,0 +1,28 @@
+{
+  "id": "eia-wpsr-summary-20261216-partial",
+  "source_url": "https://www.eia.gov/petroleum/supply/weekly/",
+  "title_en": "Weekly Petroleum Status Report Summary",
+  "title_ja": "米週間石油供給報告の概要（12月11日終了週）",
+  "published_at": null,
+  "publication_date": "2026-12-16",
+  "received_at": "2026-12-19T06:10:00+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "oil"
+  ],
+  "original_text": "Commercial crude oil inventories (excluding the Strategic Petroleum Reserve) decreased 2.1 million barrels to 422.5 million barrels, 1% below the five-year average. Gasoline inventories increased 3.1 million barrels, 2% above the five-year average. Distillate inventories increased 0.6 million barrels, 5% below the five-year average. Propane/propylene inventories decreased 3.2 million barrels, 9% above the five-year average.",
+  "translation_ja": "商業用原油在庫（戦略石油備蓄を除く）は210万バレル減の4億2250万バレルとなり、5年平均を1％下回った。ガソリン在庫は310万バレル増え、5年平均を2％上回った。留出油在庫は60万バレル増え、5年平均を5％下回った。プロパン・プロピレン在庫は320万バレル減り、5年平均を9％上回った。",
+  "facts_ja": [
+    "対象は12月11日終了週。公表日は12月16日で、新着と断定しない。",
+    "表のWCESTUS1は422481千バレル。概要の422.5百万バレルは丸め値。"
+  ],
+  "inference_ja": [
+    "原油と製品の在庫変化は異なり、単一方向の価格反応は導けない。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "概要の他の段落の翻訳、全表と脚注、PDF全ページおよび既存記録の全件照合は未完了。再試行する。"
+  ],
+  "notification_eligible": false
+}
