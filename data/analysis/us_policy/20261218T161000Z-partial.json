@@ -1,0 +1,43 @@
+{
+  "as_of": "2026-12-19T01:10:00+09:00",
+  "document_ids": [
+    "eia-20261216-weekly-petroleum-summary-20261211"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "treasury_buybacks:取得失敗",
+    "10情報源個別資料と期間の完全性未確認",
+    "EIA詳細表・PDF視覚確認未完了",
+    "歴史比較・期限到来レビュー未完了",
+    "重複の完全照合未完了"
+  ],
+  "facts": [
+    "EIAによれば12月11日終了週の商業原油在庫は前週比210万バレル減少。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "原油在庫は供給・需要を反映しうるが、価格と金利の反応は他要因と市場の織り込みに依存する。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "通貨双方の資料不足につき判断保留"
+    }
+  ],
+  "invalidations": [
+    "需給の他要因や市場の織り込みが在庫変化と異なる場合"
+  ],
+  "review_after": null,
+  "status": "partial"
+}
