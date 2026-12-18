@@ -1,0 +1,29 @@
+{
+  "id": "boj-20261218-policy-change-reference",
+  "title_ja": "日銀、短期金利の誘導目標を1.5％程度に引き上げ",
+  "summary_ja": "日銀は無担保コール翌日物の誘導目標を1.25％程度から1.5％程度に引き上げた。",
+  "notification_eligible": true,
+  "source": "日本銀行",
+  "source_url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+  "document_type": "金融政策決定会合の説明資料",
+  "published_date": "2026-12-18",
+  "published_at": null,
+  "published_time_note": "公表時刻は未確認（日本時間）",
+  "retrieved_at": "2026-12-18T12:06:45+09:00",
+  "facts_ja": [
+    "日本銀行の説明資料は無担保コール翌日物の誘導目標を1.25％程度から1.5％程度に引き上げると記載。",
+    "政策金利変更後も緩和的な金融環境は維持されるとし、経済・物価・金融情勢に応じて引き続き政策金利を引き上げる方針を示した。",
+    "調整の時期・ペースは見通しの実現可能性やリスクを点検し検討すると記載。"
+  ],
+  "inferences_ja": [
+    "短期の名目金利上昇は他の金利や日米の金利差に波及する可能性があるが、織り込みや米国側の要因も影響し、国債・金・ドル円の方向は断定できない。実質金利の変化は期待インフレ率も必要。"
+  ],
+  "content_scope": "公式説明資料の要約。全文複製なし",
+  "missing_parts": [
+    "決定文本体PDFの4ページの本文・図表は抽出できず未読。議決の詳細や反対意見は未確認。",
+    "公表時刻不明。総裁会見の発言は未取得。"
+  ],
+  "related_document_url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+  "copyright_note": "日本銀行の利用条件は出所明記で転載・複製を原則認め、商用などの例外に事前相談を求める。用途条件が未確認のため全文複製せず要約。https://www.boj.or.jp/about/copyright.htm",
+  "dedup_note": "GitHubの公開URL・資料名検索で一致なし。検索索引の完全性は未確認。"
+}
