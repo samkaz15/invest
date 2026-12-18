@@ -1,0 +1,46 @@
+{
+  "as_of": "2026-12-18T18:09:53+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "status": "入口取得。検索結果に12月17日オペが表示されるが、動的結果の個別表を本文で取得できず、金額・単位の検証保留。",
+      "period": "12月17日表示分のみ、完全性未確認"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "status": "一覧確認。前回確認済み12月17日付通知が先頭",
+      "period": "直近一覧のみ"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "status": "入口に12月16日報告を確認。表・値は今回未取得",
+      "period": "直近一覧のみ"
+    }
+  ],
+  "missing_sources": [
+    "財務省ニュース、入札、買戻し、FOMC、ホワイトハウス、FEC、CFIUSの今回の個別差分未確認",
+    "NY連銀個別取引表・EIA表・過去の評価対象一覧・同時点の相手国資料",
+    "最新保存済み公表時刻に24時間を重ねた全期間"
+  ],
+  "facts": [
+    "OFACの一覧には前回確認済み12月17日付通知が表示される"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "FRBによる買入れは国債の市場保有と準備預金に影響し得るが、今回の個別結果を取得できず評価保留"
+  ],
+  "historical_comparisons": [
+    "前回2020年市場機能支援との比較を参照。初期実質金利・物価・資金・エネルギー構造の詳細は未確認"
+  ],
+  "scenarios": [
+    "日、週、月の方向およびUSD/JPY等の通貨ペアは双方の実証データ不足で判断保留"
+  ],
+  "invalidations": [
+    "NY連銀の個別表・決済状態や市場需給の一次資料で条件を確認"
+  ],
+  "review_after": null
+}
