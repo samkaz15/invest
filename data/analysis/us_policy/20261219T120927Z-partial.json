@@ -1,0 +1,85 @@
+{
+  "as_of": "2026-12-19T21:09:27+09:00",
+  "status": "partial",
+  "document_ids": [
+    "fed-fomc-20261209-statement",
+    "fed-fomc-20261209-implementation"
+  ],
+  "sources_checked": [
+    {
+      "id": "fed_fomc",
+      "status": "12/9声明と実施要領本文を確認、既存ファイル名と照合。既発表。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "12/17結果PDF再取得エラー"
+    },
+    {
+      "id": "ofac",
+      "status": "最新措置一覧は読み込み中で内容未取得"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "週報入口のみ"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "検索結果で候補を発見したが前回本文の動的表未取得、数値未採用"
+    },
+    {
+      "id": "treasury_news",
+      "status": "今回未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "今回未確認"
+    },
+    {
+      "id": "white_house",
+      "status": "今回未確認"
+    },
+    {
+      "id": "fec_results",
+      "status": "今回未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "今回未確認"
+    }
+  ],
+  "missing_sources": [
+    "24時間重複の10情報源完全走査",
+    "国債入札・買戻し・FRB実売買表",
+    "EIA詳細PDF全頁",
+    "OFAC全措置",
+    "州認証",
+    "期限到来レビュー"
+  ],
+  "facts": [
+    {
+      "document_id": "fed-fomc-20261209-statement",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published_at": "2026-12-10T04:00:00+09:00",
+      "retrieved_at": "2026-12-19T21:09:27+09:00",
+      "description": "FOMCは12対0でFF金利誘導目標を4.00〜4.25％に0.25ポイント引上げ、潤沢な準備預金を維持する政策を継続。既発表。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": "短期政策金利と準備供給に関する決定は短期資金金利・国債需要に影響し得るが、実際の資産買入れや市場の織り込みは別途確認が必要。",
+  "historical_comparisons": "2020年3月15日のケースでは政策金利を0〜0.25％に引下げ国債等の保有増を表明した。今回再確認したのは金利引上げ方針で、同一視しない。初期インフレ・実質金利・エネルギー構造等の同時点比較は未完了。",
+  "scenarios": {
+    "days": "織り込みと実際の流動性が確認できず方向保留",
+    "weeks": "準備需要とオペ実績を確認する",
+    "months": "インフレと雇用次第のため方向保留",
+    "fx": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDはいずれも相手通貨側の資料不足で保留"
+  },
+  "invalidations": [
+    "実際のオペ規模",
+    "準備需要の変化",
+    "インフレ・雇用・他国政策",
+    "市場の織り込み"
+  ],
+  "review_after": null,
+  "review_note": "到来分の探索未実施",
+  "delivery": "既報のDB同期失敗・復旧未確認、Mac実機未確認"
+}
