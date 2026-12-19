@@ -1,0 +1,28 @@
+{
+  "id": "boj-20261218-complementary-deposit-amendment-visual-complement",
+  "supersedes": "boj-20261218-complementary-deposit-amendment",
+  "title_ja": "日銀の補完当座預金制度改正、付利の新旧を確認",
+  "summary_ja": "日銀の改正資料を画像で確認し、補完当座預金制度の適用利率が1.25％から1.5％に変更されることを確認しました。",
+  "notification_eligible": true,
+  "source": "日本銀行",
+  "source_url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
+  "published_at": null,
+  "published_date": "2026-12-18",
+  "published_time_note": "公表時刻不明（日本時間）",
+  "retrieved_at": "2026-12-20T05:05:50+09:00",
+  "document_type": "金融政策決定会合に伴う制度改正",
+  "facts_ja": [
+    "日銀は補完当座預金制度基本要領の適用利率を年1.25％から年1.5％に改正。12月21日から実施する。",
+    "PDF別紙の横線による削除と挿入を画像で確認。"
+  ],
+  "inference_ja": [
+    "付利の名目金利は短期金融市場に関係し得るが、実質金利や金・ドル円の方向は期待物価や米国側の条件も必要で判断保留。"
+  ],
+  "content_scope": "全2ページを画像確認し、内容を要約。原文全文は複製しない。",
+  "missing_parts": [
+    "公表時刻不明。",
+    "実際の日銀オペ結果と会見動画は別資料で未確認。"
+  ],
+  "rights": "日銀の著作権・利用条件 https://www.boj.or.jp/about/copyright.htm を参照し、出典を示して要約。",
+  "dedup_note": "同一URLの既存文書を補完。新旧の削除線が未確認だった点のみ新情報。"
+}
