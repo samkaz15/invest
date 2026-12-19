@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-12-19T13:10:00+09:00",
+  "document_ids": [
+    "ofac-russia-gl-131m-20261218"
+  ],
+  "sources_checked": [
+    "ofac"
+  ],
+  "missing_sources": [
+    "財務省ニュース",
+    "財務省入札",
+    "財務省買戻し",
+    "FRB",
+    "NY連銀",
+    "ホワイトハウス",
+    "EIA",
+    "FEC",
+    "CFIUS",
+    "FAQ全文訳とJSON",
+    "メール経路全件照合",
+    "PDF画像とハッシュ",
+    "公式期限相違の訂正・最新状態",
+    "史料比較とreview_after"
+  ],
+  "facts": [
+    "FAQ1225は131Mの維持整理期限を2027年2月20日、131M原文(b)は3月20日00:01 EDTと記載。公式文書の不一致であり誤記と断定しない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "許可期限が事業継続・供給に及ぶ場合に原油需給から物価、景気、金利へ波及し得る。"
+  ],
+  "historical_comparisons": "未実施",
+  "scenarios": "日・週・月の各通貨ペアと金の方向は資料不足で保留",
+  "invalidations": [
+    "期限解釈の変更",
+    "契約不成立",
+    "他の供給障害",
+    "需要変化"
+  ],
+  "review_after": null,
+  "previous_db_sync": "failure",
+  "pc_notification": "unverified",
+  "retry": true
+}
