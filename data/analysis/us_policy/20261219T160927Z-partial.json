@@ -1,0 +1,93 @@
+{
+  "as_of": "2026-12-20T01:09:27+09:00",
+  "status": "partial",
+  "document_ids": [
+    "fincen-mail-20261218-identity-suspicious-activity"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "12月18日FinCENプレスリリース本文を取得、既存メール本文と照合。リンク先34ページPDFは抽出結果の一部のみ確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "入口のみ、個別結果表未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "入口、12月17日PDF再取得失敗"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "入口のみ"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口のみ、実売買表未取得"
+    },
+    {
+      "id": "white_house",
+      "status": "入口のみ"
+    },
+    {
+      "id": "ofac",
+      "status": "入口が読み込み中で一覧取得不能"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "入口のみ、PDF未取得"
+    },
+    {
+      "id": "fec_results",
+      "status": "入口のみ、州認証未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "入口のみ、個別資料未確認"
+    }
+  ],
+  "coverage_note": "前回00:09以降を対象、各情報源の最終完全確認時点不明。24時間重複走査未完。",
+  "missing_sources": [
+    "国債入札・買戻し・FRB売買表",
+    "OFAC一覧",
+    "EIA週報PDF",
+    "FinCEN報告書の画像・図表・全34ページ読了および原本保存",
+    "州認証",
+    "全既存本文・内容ハッシュ照合",
+    "期限到来レビュー"
+  ],
+  "facts": [
+    {
+      "document_id": "fincen-mail-20261218-identity-suspicious-activity",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0718/",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "retrieved_at": "2026-12-20T01:09:27+09:00",
+      "description": "FinCENによれば2025年の本人確認関連の疑わしい活動報告額は約3190億ドル。被害額や犯罪確定額ではない。既存メール本文と照合。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": "金融システムに関する報告。国債・原油・為替への直接の因果影響は資料不足で判断保留。",
+  "historical_comparisons": "2020年3月15日FRB初期ケースの金融市場機能・政策金利・国債購入とは対象が異なる。両時点のインフレ、実質金利、流動性、エネルギー構造の比較未完。歴史3件は初期要約で精度未検証。",
+  "scenarios": {
+    "days": "報告額は疑わしい活動の申告額であり、そのまま価格に結びつけず保留",
+    "weeks": "資金供給・金融機関政策に関する追加資料を確認",
+    "months": "実績と政策対応を確認",
+    "pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは両通貨の資料不足で保留"
+  },
+  "invalidations": [
+    "実際の損失と報告額の相違",
+    "銀行の対応や金融情勢の追加資料"
+  ],
+  "review_after": null,
+  "review_note": "期限到来分未探索・未実施",
+  "retry": [
+    "財務省買戻しPDF・入札表・NY連銀表",
+    "FinCEN報告書全34ページ・表・脚注の確認",
+    "OFAC一覧",
+    "既存全記録との重複照合",
+    "期限到来レビュー",
+    "DB同期"
+  ],
+  "sync": "PostgreSQL復旧、PC通知、朝まとめ連携はいずれも未確認"
+}
