@@ -1,0 +1,87 @@
+{
+  "as_of": "2026-12-19T18:09:26+09:00",
+  "status": "partial",
+  "document_ids": [
+    "ofac-937321-20261104-venezuela-general-license-5aa",
+    "ofac-russia-gl-131m-20261218",
+    "ofac-iran-gl-ii-20261218"
+  ],
+  "sources_checked": [
+    {
+      "id": "ofac",
+      "status": "ロシア・イラン制裁一覧とGL5AA本文を取得。12/18措置一覧の全項目は未取得。"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "data hubの動的表を検索結果で発見したが個別一次表を開くと抽出できず、数値は採用保留。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "入口・12/17 PDFは内部エラー。"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "本実行未確認"
+    },
+    {
+      "id": "treasury_news",
+      "status": "本実行未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "本実行未確認"
+    },
+    {
+      "id": "white_house",
+      "status": "本実行未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "本実行未確認"
+    },
+    {
+      "id": "fec_results",
+      "status": "本実行未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "本実行未確認"
+    }
+  ],
+  "missing_sources": [
+    "10情報源の個別一次資料の完全な確認",
+    "NY連銀オペ結果表の原表示",
+    "財務省買戻し結果PDF",
+    "OFAC全措置一覧とGL5AAの最新改定履歴",
+    "EIA PDF残頁",
+    "州認証",
+    "歴史比較の当初マクロ構造",
+    "過去分析の期限到来レビュー"
+  ],
+  "facts": [
+    {
+      "source_url": "https://ofac.treasury.gov/media/937321/download",
+      "published_date": "2026-11-04",
+      "published_at": null,
+      "retrieved_at": "2026-12-19T18:09:26+09:00",
+      "detail": "GL5AAはPDVSA 2020年債の一定取引を12月18日以降認める条項を含む。11月4日付であり新規発表ではない。後続の改定・現在の有効性は未確認。既存記録が存在する。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": "許可文言は特定債券に係る取引に限定され、原油供給や価格への影響を直ちに推定できない。国債買戻しはFRB国債購入と別に扱う。",
+  "historical_comparisons": "1973年石油危機の初期史料付き要約は供給制約とインフレ緊張を示すが、本債券許可から石油供給ショックを推定できない。基礎インフレ、実質金利、政策余地、流動性、エネルギー構造は比較未完了。後年解説を当時の情報にしない。",
+  "scenarios": {
+    "days": "許可が有効で対象取引が行われる場合でも市場反応は債券固有の条件による。",
+    "weeks": "原油供給に影響する別の制裁や実供給を確認するまで価格方向保留。",
+    "months": "持続性・政策反応が不明、判断保留。",
+    "fx": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDはいずれも相手通貨側の資料不足につき保留。"
+  },
+  "invalidations": [
+    "許可の後続改定・失効",
+    "実際の対象取引と原油供給量",
+    "日米等の金利・景気・市場織り込み"
+  ],
+  "review_after": null,
+  "review_note": "期限到来分の探索と事後レビューは未実施。",
+  "delivery": "前回DB同期の失敗の復旧未確認。PC実機通知未確認。"
+}
