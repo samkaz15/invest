@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-12-20T05:05:50+09:00",
+  "status": "partial",
+  "coverage": "前回04:05 JST以降を確認。全情報源の最終完全確認時点は不明、網羅的な期間照合未完。",
+  "sources_checked": [
+    {
+      "source": "日銀補完当座預金制度基本要領改正",
+      "source_url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
+      "published_at": null,
+      "published_date": "2026-12-18",
+      "retrieved_at": "2026-12-20T05:05:50+09:00",
+      "scope": "全2ページの本文・画像確認。旧記録の未確認事項を補完し、旧記録を残して新IDで追加。",
+      "facts": "適用利率の新旧は年1.25％から1.5％。12月21日から実施。"
+    },
+    {
+      "source": "日銀オペ",
+      "source_url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261218.xlsx",
+      "scope": "再取得失敗、全表未読。"
+    },
+    {
+      "source": "日銀国債補完供給",
+      "source_url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "scope": "再取得失敗、全表未読。"
+    },
+    {
+      "source": "日銀新着・財務省入札カレンダー",
+      "scope": "入口のみ、個別文書の全期間確認未完。"
+    }
+  ],
+  "dedup": "同一URLの boj-20261218-complementary-deposit-amendment を supersedes する新ID boj-20261218-complementary-deposit-amendment-visual-complement を保存。新旧金利は既存の決定文にも記載されており、補完分は旧文書の削除線の視覚確認。全既存記録のハッシュ照合は未完。",
+  "inference": "付利の名目金利は短期金融市場に影響し得るが、実質金利、金、ドル円の方向は期待物価・米国側条件などが不明のため保留。",
+  "missing_parts": [
+    "オペ・国債補完供給XLSX全表",
+    "総裁会見動画内容",
+    "全期間・全既存記録の網羅的重複照合"
+  ],
+  "retry": [
+    "両XLSX再取得",
+    "会見動画と12月21日予定の文書確認",
+    "既存全件との差分照合"
+  ],
+  "mac_notification": "実機未確認。GitHub保存を通知成功と混同しない。",
+  "existing_tasks": "Gmail webhook、朝まとめ、既存タスクは変更なし"
+}
