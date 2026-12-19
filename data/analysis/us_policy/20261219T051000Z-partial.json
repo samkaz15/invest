@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-12-19T14:10:00+09:00",
+  "document_ids": [
+    "ofac-20261218-faq1224-131m",
+    "ofac-russia-gl-131m-20261218"
+  ],
+  "sources_checked": [
+    "ofac",
+    "treasury_buybacks"
+  ],
+  "missing_sources": [
+    "財務省ニュース",
+    "財務省入札",
+    "FRB",
+    "NY連銀",
+    "ホワイトハウス",
+    "EIA",
+    "FEC",
+    "CFIUS",
+    "買戻し動的結果",
+    "公式期限不一致の解決",
+    "PDF画像",
+    "メール経路全件照合",
+    "史料比較",
+    "review_after"
+  ],
+  "facts": [
+    "FAQ1224の交渉期限2026-12-19と131M原文の2027-01-23 00:01 ESTが不一致。FAQ1225の維持期限2027-02-20と131M原文の2027-03-20 00:01 EDTも不一致。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "許可と事業が実際の供給に影響した場合の原油・物価・金利経路。"
+  ],
+  "historical_comparisons": "未実施",
+  "scenarios": "日週月の各通貨ペア・金は資料不足で方向保留",
+  "invalidations": [
+    "期限の訂正",
+    "取引不成立",
+    "他の需給変化"
+  ],
+  "review_after": null,
+  "retry": true,
+  "db_sync": "前回失敗、今回未確認"
+}
