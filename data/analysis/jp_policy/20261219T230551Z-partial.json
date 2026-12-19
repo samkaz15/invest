@@ -1,0 +1,52 @@
+{
+  "as_of": "2026-12-20T08:05:51+09:00",
+  "status": "partial",
+  "coverage": "前回07:05 JST以降を対象。情報源ごとの最終完全確認時点不明、期間内全資料と既存全件の照合未完。",
+  "sources_checked": [
+    {
+      "source": "日銀公表予定",
+      "source_url": "https://www.boj.or.jp/about/calendar/",
+      "retrieved_at": "2026-12-20T08:05:51+09:00",
+      "facts": "日銀の12月18日更新予定表では、同日実施の総裁会見の記者会見資料は12月21日公表予定、時刻未定。予定であり公表済みではない。12月17・18日会合の主な意見は12月28日8:50予定。",
+      "published_at": null
+    },
+    {
+      "source": "総裁会見動画案内",
+      "source_url": "https://www.boj.or.jp/about/release/sousaidouga.htm",
+      "retrieved_at": "2026-12-20T08:05:51+09:00",
+      "facts": "12月18日の総裁会見動画配信開始を日銀新着で確認。動画本文は未視聴、発言内容・新規性を判断できない。公表時刻不明。",
+      "published_at": null
+    },
+    {
+      "source": "日銀オペと国債補完供給",
+      "urls": [
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261218.xlsx",
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+      ],
+      "scope": "再取得失敗、全表未確認。"
+    },
+    {
+      "source": "財務省入札カレンダー",
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "scope": "入口確認、全個別資料の確認未完。"
+    }
+  ],
+  "dedup": "会見本文・既存全件を照合できず新規性未確認。既存の決定文・20年国債入札は前回までに照合済み。通知対象JSONを追加していない。",
+  "rights": "日銀著作権ページを前回確認。出所表記で複製可能な場合があるが商用・画像・禁止注記は事前相談。個別権利未確認、原文全文の複製なし。財務省の利用条件は取得失敗。",
+  "inference": "予定は決定や発言内容ではない。未視聴の会見から金利、国債、金、ドル円の方向は推論できない。",
+  "missing_parts": [
+    "会見動画と12月21日予定の記者会見資料",
+    "両XLSXの全表",
+    "全情報源と既存記録の網羅照合",
+    "PDF画像",
+    "財務省の再配布条件"
+  ],
+  "retry": [
+    "会見動画視聴と12月21日の資料取得",
+    "両XLSX再取得",
+    "財務省の他入札・買戻しと既存全件の照合",
+    "財務省の再配布条件確認"
+  ],
+  "mac_notification": "実機未確認。GitHub保存と通知成功は別。",
+  "existing_tasks": "Gmail webhook、朝まとめ、既存タスクに変更なし"
+}
