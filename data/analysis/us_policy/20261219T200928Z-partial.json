@@ -1,0 +1,90 @@
+{
+  "as_of": "2026-12-20T05:09:28+09:00",
+  "status": "partial",
+  "document_ids": [
+    "eia-wpsr-summary-20261216-complement"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "入口のみ"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "入口のみ、結果表未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "入口、12月17日結果PDF取得失敗"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "入口のみ"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口のみ、国債実売買表未取得"
+    },
+    {
+      "id": "white_house",
+      "status": "入口のみ"
+    },
+    {
+      "id": "ofac",
+      "status": "一覧は読み込み中のまま取得不能"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "12月11日終了週の週間在庫表を再取得。週報PDF未取得"
+    },
+    {
+      "id": "fec_results",
+      "status": "入口のみ、州認証未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "入口のみ"
+    }
+  ],
+  "coverage": "前回04:09以降を対象。ソース別の最終完全確認時点不明、24時間重複走査は未完。",
+  "missing_sources": [
+    "入札・買戻し・FRB実オペ結果",
+    "OFAC一覧",
+    "EIA週報PDF全頁",
+    "州認証",
+    "全既存記録のハッシュ照合",
+    "期限到来レビューの残条件"
+  ],
+  "facts": [
+    {
+      "document_id": "eia-wpsr-summary-20261216-complement",
+      "source_url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_NUS_W.htm",
+      "published_date": "2026-12-16",
+      "published_at": null,
+      "retrieved_at": "2026-12-20T05:09:28+09:00",
+      "description": "既発表。EIAの週間表では12月11日終了週の商業用原油在庫は422481千バレル、前週424555千バレル。既存概要の丸め値と一致。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": "推論：供給・需要が在庫に影響すれば、エネルギー価格と物価・実質所得を通じ政策や金利に波及し得る。単一週で原因と価格方向を断定しない。",
+  "historical_comparisons": "2020年3月15日FRB初期ケースは政策金利引下げと国債等保有増方針であり石油在庫統計とは対象が異なる。インフレ・実質金利・流動性・エネルギー構造の同時点比較は未完。3件は初期要約で精度未検証。",
+  "scenarios": {
+    "days": "織り込み不明のため方向保留",
+    "weeks": "在庫・輸入・需要の継続性を確認",
+    "months": "物価転嫁・政策反応次第",
+    "pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは双方の資料不足で保留"
+  },
+  "invalidations": [
+    "在庫変化が一時的で供給需要と整合しない",
+    "他国政策、市場の織り込みの変化"
+  ],
+  "review_after": null,
+  "review_note": "前回の期限到来レビューの残条件は未評価",
+  "retry": [
+    "買戻しPDF、入札表、NY連銀表",
+    "OFAC一覧、EIA PDF",
+    "重複照合と事後レビュー残条件",
+    "DB同期"
+  ],
+  "sync": "PostgreSQL復旧、PC通知、朝まとめへの提供は未確認"
+}
