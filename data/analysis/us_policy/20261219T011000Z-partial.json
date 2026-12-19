@@ -1,0 +1,40 @@
+{
+  "as_of": "2026-12-19T10:10:00+09:00",
+  "document_ids": [
+    "treasury-buyback-20261216-results"
+  ],
+  "sources_checked": [
+    "treasury_buybacks",
+    "nyfed_operations"
+  ],
+  "missing_sources": [
+    "個別発表の24時間重複照合",
+    "財務省ニュース",
+    "入札",
+    "FRB",
+    "ホワイトハウス",
+    "OFAC",
+    "EIA",
+    "FEC",
+    "CFIUS",
+    "NY連銀取引結果",
+    "買戻しPDF画像・表の完全訳・原本・ハッシュ",
+    "12月17日買戻し結果",
+    "歴史比較・事後レビュー"
+  ],
+  "facts": [
+    "12月16日買戻しの額面提示288億5500万ドル、受入125億ドル、35対象銘柄中12銘柄を受入。決済予定12月17日。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "決済が完了した場合の債券残存額と財務省現金の変化。他の資金フローが影響する。"
+  ],
+  "historical_comparisons": "未実施",
+  "scenarios": "日週月・全ペア・金の方向は情報不足で保留",
+  "invalidations": [
+    "決済不成立",
+    "他の発行・償還や財政資金フロー"
+  ],
+  "review_after": null,
+  "retry": true
+}
