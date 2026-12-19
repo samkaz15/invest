@@ -1,0 +1,48 @@
+{
+  "as_of": "2026-12-20T07:05:51+09:00",
+  "status": "partial",
+  "coverage": "前回06:05 JST以降を対象。各情報源の完全確認時点は不明で、期間内全資料の確認は未完。",
+  "sources_checked": [
+    {
+      "source": "財務省20年利付国債第198回入札",
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261217.htm",
+      "published_date": "2026-12-17",
+      "published_at": null,
+      "retrieved_at": "2026-12-20T07:05:51+09:00",
+      "scope": "本文と入札表を確認。価格競争応募1兆9840億円、決定5317億円、平均利回り3.506%、最高3.525%。第I非価格競争決定1677億円。",
+      "dedup": "既存 data/knowledge/jp/mof-20261217-20y-198-auction-result.json を直接取得し同じURLと値を照合。前回の新規性未確定を解消。新規保存・再通知なし。"
+    },
+    {
+      "source": "日銀オペ・国債補完供給",
+      "scope": "12月18日オペおよび12月補完供給のXLSXは再取得失敗、全表未読。",
+      "urls": [
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261218.xlsx",
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+      ]
+    },
+    {
+      "source": "日銀新着と財務省入札カレンダー",
+      "scope": "入口を確認。全個別資料・会見動画は未確認。"
+    }
+  ],
+  "rights": {
+    "url": "https://www.boj.or.jp/about/copyright.htm",
+    "scope": "日銀サイトは出所明記で転載・複製可能な場合があるが、商用、禁止注記、画像等は事前相談が必要。個別資料の権利と利用目的の確認は未完。全文複製せず要約。"
+  },
+  "inference": "入札は需給の一材料だが、名目利回りのみから実質金利・金・ドル円の方向を断定できない。国債入札と日銀の実売買は別。",
+  "missing_parts": [
+    "両XLSX全表",
+    "総裁会見動画",
+    "全資料・既存記録の網羅照合",
+    "決定PDFの各ページ画像",
+    "財務省の再配布条件"
+  ],
+  "retry": [
+    "両XLSX再取得",
+    "会見動画とPDF画像確認",
+    "財務省の他入札・買戻し資料と既存全件の照合",
+    "再配布条件確認"
+  ],
+  "mac_notification": "実機未確認。GitHub保存と通知成功は別。",
+  "existing_tasks": "Gmail webhook、朝まとめ、既存タスクに変更なし"
+}
