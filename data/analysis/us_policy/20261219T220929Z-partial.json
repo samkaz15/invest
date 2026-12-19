@@ -1,0 +1,93 @@
+{
+  "as_of": "2026-12-20T07:09:29+09:00",
+  "status": "partial",
+  "document_ids": [
+    "eia-wpsr-summary-20261216-complement"
+  ],
+  "coverage": "前回06:09 JST以降。全情報源の最終完全確認時点は不明、24時間重複走査は未完。",
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "入口のみ、個別全文未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "入口のみ、個別入札表未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "入口確認、12月17日PDF再取得失敗"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "入口のみ、当該期間の個別文書未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口のみ、実売買表未取得"
+    },
+    {
+      "id": "white_house",
+      "status": "入口のみ、個別文書未確認"
+    },
+    {
+      "id": "ofac",
+      "status": "一覧読み込み中で取得できず"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "個別週間在庫表を取得、既存の概要記録と照合。関連PDF未確認"
+    },
+    {
+      "id": "fec_results",
+      "status": "入口のみ、州の認証未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "入口のみ、個別資料未確認"
+    }
+  ],
+  "missing_sources": [
+    "財務省入札・買戻しPDF",
+    "NY連銀実取引表",
+    "OFAC一覧",
+    "EIA週報PDF",
+    "個別一次文書の網羅確認",
+    "既存全件とメール経路のハッシュ照合",
+    "期限到来レビュー"
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_NUS_W.htm",
+      "published_at": null,
+      "published_date": "2026-12-16",
+      "retrieved_at": "2026-12-20T07:09:29+09:00",
+      "document_id": "eia-wpsr-summary-20261216-complement",
+      "text": "12月11日終了週の商業原油在庫422481千バレル、前週424555千バレル。既存概要の丸め値と一致。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": "推論：供給制約や需要増が続けば在庫・エネルギー価格・物価を通じて政策や資金需給に波及し得る。単週の在庫減少だけで原因や価格方向は特定できない。",
+  "historical_comparisons": "2020年3月15日の同時代FRB実施要領と史例を確認。当時は短期資金市場と市場機能を支える国債・MBS購入方針であり、在庫統計とは異なる。当初のインフレ・実質金利・エネルギー構造などの比較は資料不足。史例は初期要約で精度未検証。",
+  "scenarios": {
+    "days": "織り込みが不明なため方向保留",
+    "weeks": "生産、輸入、在庫、製品需要を確認",
+    "months": "物価転嫁・金利政策の反応に依存",
+    "pairs": "USD/JPY・EUR/USD・USD/CHF・USD/CAD・AUD/USDは両通貨側の資料不足で保留"
+  },
+  "invalidations": [
+    "在庫減が一時的",
+    "供給増や需要減で価格転嫁が抑えられる",
+    "他国政策や織り込みが変わる"
+  ],
+  "review_after": null,
+  "review_note": "期限到来分の一覧と評価データは未確認。",
+  "retry": [
+    "買戻しPDF・入札とNY連銀実取引表",
+    "OFAC一覧",
+    "各情報源の個別一次文書",
+    "全既存記録照合",
+    "期限到来レビュー"
+  ],
+  "sync": "GitHub分析保存とDB反映・PC通知・朝まとめ反映は別。DB・PC・朝まとめ反映は未確認。"
+}
