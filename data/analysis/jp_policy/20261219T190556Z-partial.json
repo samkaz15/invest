@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-12-20T04:05:56+09:00",
+  "status": "partial",
+  "coverage": "前回03:05 JST以降を対象。情報源別の最終完全確認時点は不明、全期間・全既存記録の照合未完。",
+  "sources_checked": [
+    {
+      "source": "日銀政策変更の参考資料",
+      "source_url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "published_at": null,
+      "published_date": "2026-12-18",
+      "retrieved_at": "2026-12-20T04:05:56+09:00",
+      "scope": "PDF本文と全1ページの画像を確認。既存記録のURLと内容に一致。",
+      "facts": "短期金利の誘導目標を1.25％程度から1.5％程度に変更。見通しやリスクを点検し調整の時期とペースを検討すると日銀が説明。"
+    },
+    {
+      "source": "日銀オペ",
+      "source_url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261218.xlsx",
+      "scope": "再取得失敗。全表未読。"
+    },
+    {
+      "source": "日銀国債補完供給",
+      "source_url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "scope": "再取得失敗。全表未読。"
+    },
+    {
+      "source": "日銀新着・財務省カレンダー",
+      "scope": "一覧を取得、全個別文書と対象期間は未確認。"
+    }
+  ],
+  "dedup": "参考PDFは既存boj-20261218-policy-change-referenceとURL・内容照合。全129件の本文・時刻・内容ハッシュ照合は未完。新規文書保存なし。",
+  "rights": "日銀利用条件 https://www.boj.or.jp/about/copyright.htm を確認。商用・画像等には例外があるため原文全文は複製せず要約とURLを記録。",
+  "inference": "金利の名目上昇が債券や日米金利差に影響し得るが、実質金利には期待物価も関係する。織り込み、実オペ、米国側条件が不明で金・ドル円の方向は保留。",
+  "missing_parts": [
+    "両XLSX全表",
+    "12月18日総裁会見動画と12月21日公表予定の文書",
+    "全期間と既存全記録の網羅的重複照合"
+  ],
+  "retry": [
+    "両XLSXの再取得",
+    "総裁会見動画・予定文書の確認",
+    "対象期間と既存記録の照合"
+  ],
+  "mac_notification": "実機未確認",
+  "existing_tasks": "Gmail webhook・朝まとめ・既存タスクを変更せず"
+}
