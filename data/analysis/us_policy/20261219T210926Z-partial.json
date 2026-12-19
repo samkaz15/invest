@@ -1,0 +1,95 @@
+{
+  "as_of": "2026-12-20T06:09:26+09:00",
+  "status": "partial",
+  "document_ids": [
+    "eia-wpsr-summary-20261216-complement"
+  ],
+  "coverage": "前回05:09 JST以降。24時間重複照合は未完、各情報源の最終完全確認時点は不明。",
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "検索と12月16日の個別発表を部分確認。全発表未照合",
+      "url": "https://home.treasury.gov/news/press-releases/sb0716"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "入口のみ、個別表未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "12月17日結果PDF再取得失敗",
+      "url": "https://fiscaldata.treasury.gov/static-data/published-reports/buybacks/result/BBR_20261217184000.pdf"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "検索結果のみ、今回本文未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口のみ、実オペ表未取得"
+    },
+    {
+      "id": "white_house",
+      "status": "今回未確認"
+    },
+    {
+      "id": "ofac",
+      "status": "一覧がLoading actionsで取得不可"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "検索結果で12月16日公表を確認、表は前回記録を参照"
+    },
+    {
+      "id": "fec_results",
+      "status": "今回未確認、州認証未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "今回未確認"
+    }
+  ],
+  "missing_sources": [
+    "個別国債入札・買戻しPDF・NY連銀取引表",
+    "OFAC全一覧",
+    "EIA週報PDF全頁",
+    "ホワイトハウス・FEC・CFIUS今回未確認",
+    "既存メール経路を含む全件ハッシュ照合",
+    "期限到来レビューの残件"
+  ],
+  "facts": [
+    {
+      "document_id": "eia-wpsr-summary-20261216-complement",
+      "published_at": null,
+      "published_date": "2026-12-16",
+      "retrieved_at": "2026-12-20T05:09:28+09:00",
+      "source_url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_NUS_W.htm",
+      "description": "前回取得のEIA表では12月11日終了週の商業原油在庫は422481千バレル、前週424555千バレル。既存文書と照合済み。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": "推論：在庫減少が持続的な供給制約または需要増を示す場合は原油価格・物価に圧力を与え、政策金利と資金需給に波及し得る。単週の在庫だけでは原因・価格方向は決められない。",
+  "historical_comparisons": "2020年3月15日のFRB緩和・市場機能支援は石油在庫公表とは異なる。当初インフレ、実質金利、財政余地、エネルギー構造の比較資料は未取得。史例は初期要約で市場予測精度は未検証。",
+  "scenarios": {
+    "days": "供給・需要と織り込み不明のため方向保留",
+    "weeks": "在庫・生産・輸入・製品需要の持続を確認",
+    "months": "物価転嫁と金融政策の反応に依存",
+    "pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは両通貨側の資料不足により判断保留"
+  },
+  "invalidations": [
+    "在庫減が一時的である",
+    "需要減退や供給増が価格転嫁を抑える",
+    "他国の金利や政策が相対優位を変える"
+  ],
+  "review_after": null,
+  "review_note": "期限到来分は必要な比較データ未取得で未評価。",
+  "retry": [
+    "買戻しPDF",
+    "入札・NY連銀の個別結果表",
+    "OFAC一覧",
+    "未確認情報源とEIA PDF",
+    "既存文書照合",
+    "事後レビュー"
+  ],
+  "sync": "今回のGitHub記録とPostgreSQL反映、PC通知、朝のまとめへの実際の反映は別。DB・PC・まとめの状態は未確認。"
+}
