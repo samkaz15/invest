@@ -1,0 +1,55 @@
+{
+  "as_of": "2026-12-20T01:05:51+09:00",
+  "status": "partial",
+  "coverage": "前回12月20日00:05 JST以降を対象。情報源の最終完全確認時点は不明で既存全件との重複照合は未完。",
+  "sources_checked": [
+    {
+      "source": "日銀政策決定文",
+      "source_url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "published_at": "2026-12-18T11:53:00+09:00",
+      "published_at_basis": "既存訂正記録。今回PDF自体には時刻記載なし",
+      "retrieved_at": "2026-12-20T01:05:51+09:00",
+      "scope": "PDF本文と全5ページ画像を確認。既存記録とURL・内容照合。追加複製なし。",
+      "facts": "翌日物誘導目標1.5％程度を7対2で決定し12月21日適用。反対委員は現状維持を主張。実質金利は短期中心に低いと日銀が評価。"
+    },
+    {
+      "source": "日銀公表予定",
+      "source_url": "https://www.boj.or.jp/about/calendar/",
+      "published_at": null,
+      "retrieved_at": "2026-12-20T01:05:51+09:00",
+      "scope": "12月18日更新の予定表を確認。12月18日分総裁会見の公表は12月21日、時刻未定。予定であり会見本文ではない。"
+    },
+    {
+      "source": "日銀オペ",
+      "source_url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261218.xlsx",
+      "retrieved_at": "2026-12-20T01:05:51+09:00",
+      "scope": "12月18日オファー・結果XLSXの再取得失敗。表全体未読。"
+    },
+    {
+      "source": "日銀国債補完供給",
+      "source_url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "scope": "XLSX再取得失敗、全表未読。"
+    },
+    {
+      "source": "財務省",
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "scope": "入札カレンダー入口のみ、全個別結果は未照合。"
+    }
+  ],
+  "rights": "日銀利用条件を参照。全文複製せず要約とURL。",
+  "dedup": "決定文は既存 boj-20261218-policy-decision-timestamp-correction とURL・内容照合。新規通知対象なしと断定できる網羅性はない。",
+  "inference": "政策金利が国債利回りや日米金利差に影響する可能性はあるが、実際の国債オペと市場の織り込み・米国側条件が未確認のため金・ドル円の方向は判断保留。",
+  "missing_parts": [
+    "オペと国債補完供給のXLSX全表",
+    "12月18日総裁会見動画の内容と公表予定の文書",
+    "財務省各個別結果の網羅照合",
+    "全129件の本文・時刻・ハッシュ照合"
+  ],
+  "retry": [
+    "XLSXの再取得",
+    "会見動画の確認、12月21日の会見文書の確認",
+    "既存記録と差分の全件照合"
+  ],
+  "mac_notification": "実機未確認",
+  "existing_tasks": "既存タスク・Gmail webhook・朝まとめの変更なし"
+}
