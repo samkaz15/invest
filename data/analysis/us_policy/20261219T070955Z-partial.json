@@ -1,0 +1,112 @@
+{
+  "as_of": "2026-12-19T16:09:55+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "一覧と12月18日FinCEN個別本文確認。重点分野への直接的関連は未確認。添付分析は未取得。"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "入口を開いたが個別結果・表は未確認。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "入口の結果表は動的表示で取得できず、12月17日結果PDFは内部エラー。"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "会合一覧のみ。個別文書未確認。"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口のみ。売買の個別結果未取得。"
+    },
+    {
+      "id": "white_house",
+      "status": "入口のみ。個別大統領令未確認。"
+    },
+    {
+      "id": "ofac",
+      "status": "一覧は読み込み中で内容取得失敗。"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "入口および1ページの表PDFにアクセス。表全体・脚注の照合未完了。前回9ページPDFの残部未確認。"
+    },
+    {
+      "id": "fec_results",
+      "status": "入口のみ。州認証未確認。"
+    },
+    {
+      "id": "cfius",
+      "status": "入口のみ。個別政策・規制未確認。"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "missing": "一覧と12月18日FinCEN個別本文確認。重点分野への直接的関連は未確認。添付分析は未取得。"
+    },
+    {
+      "id": "treasury_auctions",
+      "missing": "入口を開いたが個別結果・表は未確認。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "missing": "入口の結果表は動的表示で取得できず、12月17日結果PDFは内部エラー。"
+    },
+    {
+      "id": "fed_fomc",
+      "missing": "会合一覧のみ。個別文書未確認。"
+    },
+    {
+      "id": "nyfed_operations",
+      "missing": "入口のみ。売買の個別結果未取得。"
+    },
+    {
+      "id": "white_house",
+      "missing": "入口のみ。個別大統領令未確認。"
+    },
+    {
+      "id": "ofac",
+      "missing": "一覧は読み込み中で内容取得失敗。"
+    },
+    {
+      "id": "eia_petroleum",
+      "missing": "入口および1ページの表PDFにアクセス。表全体・脚注の照合未完了。前回9ページPDFの残部未確認。"
+    },
+    {
+      "id": "fec_results",
+      "missing": "入口のみ。州認証未確認。"
+    },
+    {
+      "id": "cfius",
+      "missing": "入口のみ。個別政策・規制未確認。"
+    }
+  ],
+  "facts": [
+    {
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0718/",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "retrieved_at": "2026-12-19T16:09:55+09:00",
+      "detail": "FinCENは2025年の本人確認関連の疑わしい活動に3190億ドルが関連すると発表。疑わしい活動の報告額であり、確定した犯罪損失額を意味しない。重点分野との直接の関連未確認。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": "前回EIA記録を参照。追加資料不足で方向判断保留。",
+  "historical_comparisons": "史料・当初条件の比較未実施、次回再試行。",
+  "scenarios": {
+    "days": "資料不足で判断保留",
+    "weeks": "資料不足で判断保留",
+    "months": "資料不足で判断保留",
+    "pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは両側の資料不足で判断保留。"
+  },
+  "invalidations": "エネルギー需給、実質金利、相手国の金融政策と市場織り込みの変化を確認する。",
+  "review_after": null,
+  "review_note": "期限到来分の検索と事後レビューは未実施。",
+  "dedup": "既存知識の完全照合未実施につき新規知識JSONなし。",
+  "sync": "前回DB同期・artifact workflow失敗。今回のDBとPC通知は未確認。"
+}
