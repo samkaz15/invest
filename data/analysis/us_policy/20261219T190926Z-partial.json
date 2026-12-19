@@ -1,0 +1,99 @@
+{
+  "as_of": "2026-12-20T04:09:26+09:00",
+  "status": "partial",
+  "document_ids": [
+    "ustreas-buybacks-20261104-7fd8bf40",
+    "treasury-buyback-result-20261217-5y7y"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "入口のみ"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "入口のみ、個別結果表未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "11月4日公表の暫定日程PDF表を確認、既存記録と照合。12月17日結果PDF/XML取得失敗"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "入口のみ"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口のみ、実績表未取得"
+    },
+    {
+      "id": "white_house",
+      "status": "入口のみ"
+    },
+    {
+      "id": "ofac",
+      "status": "入口のみ、動的一覧未取得"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "入口のみ"
+    },
+    {
+      "id": "fec_results",
+      "status": "入口のみ、州認証未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "入口のみ"
+    }
+  ],
+  "coverage": "前回03:09以降を対象。各情報源の完全確認時点不明で24時間重複走査未完。",
+  "missing_sources": [
+    "国債入札・買戻し・FRB実オペの個別結果",
+    "財務省買戻し結果PDFの銘柄表と脚注",
+    "OFAC措置一覧",
+    "EIA週報PDF",
+    "州認証",
+    "全既存文書とのハッシュ照合",
+    "期限到来レビューの残条件"
+  ],
+  "facts": [
+    {
+      "document_id": "ustreas-buybacks-20261104-7fd8bf40",
+      "source_url": "https://home.treasury.gov/system/files/221/Tentative-Buyback-Schedule.pdf",
+      "published_date": "2026-11-04",
+      "published_at": null,
+      "retrieved_at": "2026-12-20T04:09:26+09:00",
+      "description": "既発表の暫定日程には12月17日の名目5〜7年ゾーンの流動性支援買戻し上限40億ドルが掲載されていた。予定であり買戻し実績ではない。"
+    },
+    {
+      "document_id": "treasury-buyback-result-20261217-5y7y",
+      "description": "既存結果記録は一部抽出で応募額面48.93億ドル・受入8.97億ドルを記録。今回結果PDFを取得できず独立再検証不能。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": "推論：国債買戻しは市場流通残高と財務省資金需給に影響し得るが、同時の発行や決済、投資家需要次第である。暫定上限だけでは実績や金利方向を判断しない。",
+  "historical_comparisons": "2020年3月15日のFRBケースは中央銀行の国債・MBS保有増方針で、財務省の債務管理上の買戻しと主体・目的が異なる。当初のインフレ、実質金利、流動性、エネルギー構造の比較未完。歴史3件は初期要約で予測精度未検証。",
+  "scenarios": {
+    "days": "決済・市場反応と織り込み未確認",
+    "weeks": "発行・償還・買戻しの組合せを確認",
+    "months": "財政資金需給と投資家需要次第",
+    "pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは両通貨側の資料不足で保留"
+  },
+  "invalidations": [
+    "実施額や決済が予定と異なる",
+    "発行・償還が買戻しの影響を相殺",
+    "投資家需要や相手国政策が変わる"
+  ],
+  "review_after": null,
+  "review_note": "期限到来の既存部分レビューの残条件は未確認",
+  "retry": [
+    "結果PDFと表・脚注",
+    "入札・NY連銀オペ実績",
+    "OFAC一覧とEIA PDF",
+    "既存全件重複照合",
+    "レビュー残条件",
+    "DB同期"
+  ],
+  "sync": "DB同期の復旧、PC通知、朝まとめへの提供は未確認"
+}
