@@ -1,0 +1,79 @@
+{
+  "as_of": "2026-12-19T17:09:26+09:00",
+  "status": "partial",
+  "document_ids": [
+    "fincen-mail-20261218-identity-suspicious-activity",
+    "treasury-buyback-result-20261217-5y7y",
+    "eia-wpsr-summary-20261216-complement"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "一覧と既存FinCENメール本文を照合"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "入口のみ、表未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "対象PDF再取得失敗、既存部分記録を照合"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "data hub結果表が動的、取得できず"
+    },
+    {
+      "id": "ofac",
+      "status": "一覧が読み込み中で内容取得できず"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "入口及び既存概要記録を照合"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "本実行未確認"
+    },
+    {
+      "id": "white_house",
+      "status": "本実行未確認"
+    },
+    {
+      "id": "fec_results",
+      "status": "本実行未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "本実行未確認"
+    }
+  ],
+  "missing_sources": [
+    "個別入札とFRB購入・売却の実績",
+    "買戻しPDF表と脚注",
+    "OFACの一覧",
+    "EIA週報PDF残頁",
+    "FOMC、ホワイトハウス、FEC州認証、CFIUSの差分",
+    "既存全件のURL・ハッシュ本文照合"
+  ],
+  "facts": [
+    "12月17日財務省買戻しの既存部分記録は応募48億9300万ドル、受入8億9700万ドルと記載。FRB購入と区別。今回はPDF原本を取得できていない。",
+    "前回財務省FinCEN発表の本文・訳は同内容のメール記録に保存済み。PDFは未取得。"
+  ],
+  "reported": [],
+  "causal_channels": "財務省買戻しは対象債の市場供給と財務省資金需要に影響し得るが、同時の発行・償還・市場予想が不明。EIA在庫減は供給・需要変化を通じ物価と実質所得へ影響し得るが、原因・今後の持続は未確定。",
+  "historical_comparisons": "1973-74石油ショック初期ケースは供給制約とインフレ政策の緊張を示す後年解説。今回のEIA在庫減だけでは同規模供給危機と認定できない。当時と現在のエネルギー構造、当初インフレ・実質金利・流動性の比較数値は未取得。後年解説を当時利用可能な情報として扱わない。",
+  "scenarios": {
+    "days": "在庫減が持続し供給途絶を伴うなら原油需給が引き締まる可能性。需要減や供給増は反証。",
+    "weeks": "供給高が持続し企業価格へ波及すればインフレ期待に影響し得る。転嫁弱化は反証。",
+    "months": "政策反応と実質金利は成長、賃金、期待に依存。現時点で方向保留。",
+    "fx": "USD/JPY・EUR/USD・USD/CHF・USD/CAD・AUD/USDは両通貨側の十分な資料がなく保留。"
+  },
+  "invalidations": [
+    "需要減・供給増・在庫回復",
+    "市場予想・実質金利・相手国金融政策の変化"
+  ],
+  "review_after": null,
+  "review_note": "期限到来分の確認は未実施。",
+  "delivery": "GitHub保存とDB反映を区別。前回US knowledge sync失敗は復旧未確認。Mac通知未検証。"
+}
