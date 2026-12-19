@@ -1,0 +1,83 @@
+{
+  "id": "us-policy-20261219T0610Z-partial",
+  "run_at": "2026-12-19T15:10:25+09:00",
+  "status": "partial",
+  "previous_report": "docs/reports/us_policy/20261219T051000Z-partial.md",
+  "coverage_window": "前回確認から本実行時までの差分を意図。各一覧の網羅的走査は未完了のため、期間内の新着有無は確定できない。",
+  "sources": [
+    {
+      "id": "treasury_news",
+      "status": "not_checked_this_run"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "not_checked_this_run"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "fetch_failed",
+      "url": "https://fiscaldata.treasury.gov/static-data/published-reports/buybacks/result/BBR_20261217184000.pdf",
+      "missing": "個別買戻し結果PDFが内部エラー、本文と表を未取得。再試行。"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "not_checked_this_run"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "not_checked_this_run"
+    },
+    {
+      "id": "white_house",
+      "status": "not_checked_this_run"
+    },
+    {
+      "id": "ofac",
+      "status": "partial",
+      "missing": "既知のFAQと一般許可131Mを再確認。新着一覧の全期間網羅は未確認。FAQ 1224/1225と許可文書の期限記述の不一致は未解決。"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "partial",
+      "url": "https://ir.eia.gov/wpsr/overview.pdf",
+      "missing": "週報PDF第1ページの一部の表のみ確認。第1ページの残部、2〜9ページ、原本バイナリ、ハッシュ、目視確認と全文翻訳は未完了。PDFのURLは更新され得る。"
+    },
+    {
+      "id": "fec_results",
+      "status": "not_checked_this_run"
+    },
+    {
+      "id": "cfius",
+      "status": "not_checked_this_run"
+    }
+  ],
+  "findings": [
+    {
+      "kind": "official_fact",
+      "source": "EIA Weekly Petroleum Status Report overview",
+      "period": "2026-12-11週",
+      "published_date": "2026-12-16",
+      "published_time": "不明",
+      "retrieved_at": "2026-12-19T15:10:00+09:00",
+      "retrieval_time_note": "実行中の概算。秒単位未記録。",
+      "values": "原油在庫合計685.6百万バレル、前週691.6。商業在庫422.5、前週424.6。戦略備蓄263.1、前週267.1。ガソリン在庫226.3、前週223.2。原油生産推計日量14.202百万バレル、前週14.215。原油輸入5.500、輸出4.284、純輸入1.216百万バレル／日。",
+      "caveats": "戦略備蓄欄には国外・商業保管契約下の非米国分を含み得る。減少は売却の証明ではない。週間原油生産は推計。表の一部抜粋。"
+    },
+    {
+      "kind": "source_discrepancy",
+      "detail": "FAQ 1224の交渉期限は2026年12月19日、一般許可131Mは2027年1月23日。FAQ 1225の維持期限は2027年2月20日、一般許可131Mは2027年3月20日。各文書の対象や文脈の相違を含め解消未確認、いずれかを誤記・訂正と断定しない。"
+    }
+  ],
+  "analysis": "条件付き推論：在庫減が供給不足を示し他条件が一定なら原油価格に上向き圧力、エネルギー費用を通じ物価・実質所得・金融政策期待に影響し得る。製品在庫増、需要変化、供給増、既織り込みは反証・相殺要因。日・週・月の方向についてデータ不足のため判断保留。名目金利と実質金利は区別する。USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDはいずれも相手通貨側の十分な資料がなく判断保留。",
+  "history": "史料付きケースとの比較及び期限到来分の事後レビューは本実行未完了。過去の分析を予測精度検証済みとしない。",
+  "dedup": "EIA既存サマリー記録あり。個別PDFの既存記録との照合及び全文取得が未完了のため、新しい知識JSONは作成していない。",
+  "retry": [
+    "10情報源の一覧と個別一次資料を前回記録から24時間重複で走査",
+    "財務省買戻しPDF取得",
+    "EIA原本PDF取得、全ページ・脚注・図表・翻訳・重複確認",
+    "OFAC FAQと許可の期限不一致を追跡",
+    "履歴比較とreview_after到来分のレビュー",
+    "US knowledge database sync失敗の確認"
+  ],
+  "delivery": "本実行の記録を朝のまとめが参照できるGitHub報告へ保存予定。DB反映及びMac通知は未確認。"
+}
