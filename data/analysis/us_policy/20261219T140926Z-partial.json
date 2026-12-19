@@ -1,0 +1,91 @@
+{
+  "as_of": "2026-12-19T23:09:26+09:00",
+  "status": "partial",
+  "document_ids": [
+    "eia-wpsr-summary-20261216-complement",
+    "fed-fomc-20261209-statement"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "coverage": "入口のみ、個別本文未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "coverage": "入口のみ、結果表未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "coverage": "入口のみ。12月17日PDF再取得失敗"
+    },
+    {
+      "id": "fed_fomc",
+      "coverage": "12月9日声明本文再取得、既存照合。他の期間未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "coverage": "入口と動的ダッシュボードを取得したが実績表未取得。検索スニペットは採用しない"
+    },
+    {
+      "id": "white_house",
+      "coverage": "入口のみ、個別文書未確認"
+    },
+    {
+      "id": "ofac",
+      "coverage": "一覧が読み込み中、取得不能"
+    },
+    {
+      "id": "eia_petroleum",
+      "coverage": "12月11日終了週の在庫表本文・数値を確認。週報PDF・脚注未取得"
+    },
+    {
+      "id": "fec_results",
+      "coverage": "入口のみ、州認証未取得"
+    },
+    {
+      "id": "cfius",
+      "coverage": "入口のみ、個別文書未確認"
+    }
+  ],
+  "coverage_note": "各情報源の最終完全確認時点不明、必要な24時間重複走査は未完。",
+  "missing_sources": [
+    "入札・買戻し・FRB実際売買の結果表",
+    "OFAC一覧",
+    "EIA週報PDF全頁と脚注",
+    "州認証",
+    "期限到来レビュー",
+    "全既存記録URL・時刻・内容ハッシュ照合"
+  ],
+  "facts": [
+    {
+      "document_id": "eia-wpsr-summary-20261216-complement",
+      "source_url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_NUS_W.htm",
+      "published_at": null,
+      "retrieved_at": "2026-12-19T23:09:26+09:00",
+      "description": "EIA表では12月11日終了週の商業用原油在庫は422,481千バレル、前週424,555千バレル。既存の12月16日週報概要の丸め値と整合。表の公表時刻不明。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": "推論：原油供給・需要の変化が在庫に反映される場合、エネルギー価格と物価を通じ政策金利や実質所得に影響し得る。週次在庫だけでは原因も価格方向も確定できない。",
+  "historical_comparisons": "2020年3月15日の史料付き初期ケースでは政策金利を0〜0.25%とし国債等保有増を表明。2026年12月9日の利上げと政策方向は異なる。インフレ・実質金利・流動性・エネルギー構造の同時点比較は未完。初期3件は予測精度検証済みではない。",
+  "scenarios": {
+    "days": "在庫変化が市場予想を超えるか未確認、方向保留",
+    "weeks": "供給・輸入・需要と在庫の継続性を確認",
+    "months": "物価転嫁と政策反応の条件付き、データ不足",
+    "pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは両通貨の資料不足で保留"
+  },
+  "invalidations": [
+    "在庫変動が一時的で供給・需要の変化と一致しない場合",
+    "市場織り込みや他国政策が異なる場合"
+  ],
+  "review_after": null,
+  "review_status": "期限到来分は探索・レビュー未了、再試行",
+  "db_sync": "前回報告の失敗からの回復未確認",
+  "pc_delivery": "未確認",
+  "retry": [
+    "買戻しPDF、NY連銀表、OFAC一覧",
+    "週報PDFと既存メール経路の照合",
+    "期限到来レビュー",
+    "DB同期状況"
+  ]
+}
