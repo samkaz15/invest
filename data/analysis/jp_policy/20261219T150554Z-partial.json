@@ -1,0 +1,40 @@
+{
+  "as_of": "2026-12-20T00:05:54+09:00",
+  "status": "partial",
+  "coverage": "前回2026-12-19 23:05 JST以降の差分を確認。最終完全確認時点は不明、全期間・全既存本文の照合未完。",
+  "sources_checked": [
+    {
+      "source": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "result": "日次一覧では12月18日付オファー・落札結果XLSXと国債補完供給売却銘柄XLSXを確認。両ファイル本体へのアクセス失敗、内容と表は未取得。公表時刻不明。",
+      "retrieved_at": "2026-12-20T00:05:54+09:00"
+    },
+    {
+      "source": "財務省買入消却",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/syokyaku/resul419.htm",
+      "result": "12月4日付既存結果の本文・表を再確認。応募636億円、買入決定150億円、買入日12月7日。古い既存資料で、新着ではない。正確な公表時刻不明。",
+      "retrieved_at": "2026-12-20T00:05:54+09:00"
+    },
+    {
+      "source": "日銀著作権条件",
+      "url": "https://www.boj.or.jp/about/copyright.htm",
+      "result": "出所明記の転載・複製には商用、転載禁止注記、画像等の例外があり、無断改変不可。今回は原文全文を複製せず。"
+    }
+  ],
+  "dedup": "財務省買入消却結果は既存 mof-20261204-inflation-linked-buyback-result とURL・内容照合。今回新規文書JSONなし。全レコードの内容ハッシュ照合は未完。",
+  "inference": "買入決定と決済完了は別。実際の流通残高への影響や市場の織り込みは未確認で、金利・金・ドル円の方向は判断保留。",
+  "missing_parts": [
+    "日銀12月18日オペXLSX全表、国債補完供給XLSX全表",
+    "日銀総裁会見動画",
+    "決定文PDF全ページ視覚確認",
+    "財務省買入消却の決済完了",
+    "全情報源の差分網羅と既存レコード全件重複照合"
+  ],
+  "retry": [
+    "両XLSXを再取得し内容を確認",
+    "動画・PDF全ページ確認",
+    "既存全件と差分照合"
+  ],
+  "mac_notification": "実機未確認",
+  "automation": "既存タスク、Gmail webhook、朝まとめは変更なし"
+}
