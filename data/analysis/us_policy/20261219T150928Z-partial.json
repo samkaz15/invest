@@ -1,0 +1,100 @@
+{
+  "as_of": "2026-12-20T00:09:28+09:00",
+  "status": "partial",
+  "document_ids": [
+    "ofac-mail-20261218-sdn-iran-ii-russia-131m",
+    "ofac-russia-gl-131m-20261218",
+    "ofac-iran-gl-ii-20261218"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "入口のみ"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "入口のみ、結果表未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "入口。12月17日PDF取得失敗、全頁未読"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "会合一覧入口のみ"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口のみ、実績表未取得"
+    },
+    {
+      "id": "white_house",
+      "status": "入口のみ、個別文書未確認"
+    },
+    {
+      "id": "ofac",
+      "status": "12月18日措置本文と一般許可131M、IIのPDF本文・全ページ画像確認。SDN一覧には個人情報があるため複製せず"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "入口のみ、週報PDF未取得"
+    },
+    {
+      "id": "fec_results",
+      "status": "入口のみ、州認証未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "入口のみ、個別文書未確認"
+    }
+  ],
+  "coverage_note": "前回23:09以降を対象。各ソースの最終完全確認時点不明、24時間重複走査未完。",
+  "missing_sources": [
+    "財務省入札・買戻し・NY連銀結果表",
+    "OFAC一覧の対象期間網羅・全文翻訳",
+    "一般許可PDF原本のバイナリ保存・安全検査",
+    "EIA週報PDF",
+    "州認証",
+    "既存全文のURL時刻ハッシュ照合",
+    "過去のレビュー"
+  ],
+  "facts": [
+    {
+      "source_url": "https://ofac.treasury.gov/system/files/100/russia_gl131m.pdf",
+      "published_at": null,
+      "published_date": "2026-12-18",
+      "retrieved_at": "2026-12-20T00:09:28+09:00",
+      "description": "OFAC一般許可131MはLukoil International GmbH等の売却条件付き契約の交渉・締結について一定取引を許可し、契約履行は別途許可が条件。ロシア所在者・口座への送金は許可しない。既存原文・翻訳あり。"
+    },
+    {
+      "source_url": "https://ofac.treasury.gov/system/files/100/iran_gl_ii.pdf",
+      "published_at": null,
+      "published_date": "2026-12-18",
+      "retrieved_at": "2026-12-20T00:09:28+09:00",
+      "description": "一般許可IIは一定の取引終了処理を2027年1月16日米東部標準時00:01まで認め、凍結対象者への支払いは米国所在の利付凍結口座へ行う条件を置く。既存文書あり。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": "推論：許可や制裁は資産移転、物流、供給期待に影響し得る。実際の売却や原油供給量の変化は確認できず、価格方向は保留。",
+  "historical_comparisons": "2020年3月15日史料付きケースは国債・MBS保有増と政策金利引下げを記録。今回の制裁許可は政策手段も対象も異なる。両時点のインフレ、実質金利、流動性、エネルギー構造の比較は未完。歴史3件は初期要約で精度検証済みではない。",
+  "scenarios": {
+    "days": "許可範囲と市場織り込みを確認",
+    "weeks": "実際の売却と物流への影響を確認",
+    "months": "供給実績や他の供給要因次第",
+    "pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは双方の資料不足で判断保留"
+  },
+  "invalidations": [
+    "実際の売却が成立しない、別途許可が下りない",
+    "物流や供給が変化しない、他の供給が相殺",
+    "市場織り込み・相手国政策が異なる"
+  ],
+  "review_after": null,
+  "review_note": "期限到来レビュー未実施",
+  "retry": [
+    "OFAC全件の重複照合とPDFバイナリ安全確認",
+    "入札・買戻し・NY連銀実績表",
+    "期限到来レビュー",
+    "DB同期と朝まとめ連携状態"
+  ],
+  "sync": "PostgreSQL以前の失敗からの復旧未確認。Mac通知未確認。"
+}
