@@ -1,0 +1,97 @@
+{
+  "as_of": "2026-12-20T03:09:26+09:00",
+  "status": "partial",
+  "document_ids": [
+    "fed-fomc-20261209-statement",
+    "fed-fomc-20261209-implementation"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "入口のみ"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "入口のみ、結果表未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "入口、12月17日PDF再取得失敗"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "12月9日声明PDFの2ページ本文・画像を確認、既存文書と照合"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口のみ、実売買表未取得"
+    },
+    {
+      "id": "white_house",
+      "status": "入口のみ、個別文書未確認"
+    },
+    {
+      "id": "ofac",
+      "status": "入口は読み込み中、措置一覧未取得"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "週間在庫表のみ、週報PDF未取得"
+    },
+    {
+      "id": "fec_results",
+      "status": "入口のみ、州認証未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "入口のみ、個別文書未確認"
+    }
+  ],
+  "coverage": "前回02:09以降を対象。最終完全確認時点は各情報源とも不明で24時間重複走査は未完。",
+  "missing_sources": [
+    "財務省入札・買戻し結果表",
+    "NY連銀の実売買表",
+    "OFAC措置一覧",
+    "EIA週報PDF全頁",
+    "州認証",
+    "既存文書全件と内容ハッシュ照合",
+    "PDFバイナリ保存・安全確認",
+    "期限到来レビューの残条件"
+  ],
+  "facts": [
+    {
+      "document_id": "fed-fomc-20261209-statement",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+      "published_at": "2026-12-09T14:00:00-05:00",
+      "retrieved_at": "2026-12-20T03:09:26+09:00",
+      "description": "声明と実施要領を含む2ページPDFを本文・画像で確認。FOMCは政策金利目標を4.00〜4.25％に0.25ポイント引上げ、潤沢な準備維持を継続。既存記録あり。"
+    },
+    {
+      "document_id": "fed-fomc-20261209-implementation",
+      "description": "実施要領は準備残高付利4.15％を12月10日から適用し、準備維持のため必要時に短期国債等の購入を指示。実際の購入結果ではない。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": "推論：金利引上げは調達費用・需要・物価に、準備管理は短期資金需給に影響し得る。実オペ額と織り込みが未確認で方向は保留。",
+  "historical_comparisons": "2020年3月15日の初期ケースは政策金利を0〜0.25％とし国債等保有を増やす方針。今回再確認した利上げとは政策方向が異なる。両時点のインフレ・実質金利・流動性・エネルギー構造比較は未完。履歴3件は初期要約で精度未検証。",
+  "scenarios": {
+    "days": "織り込みと実オペ未確認",
+    "weeks": "準備需要・国債供給・物価を確認",
+    "months": "物価・雇用・他国政策の組合せ次第",
+    "pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは相手国側資料不足により判断保留"
+  },
+  "invalidations": [
+    "実際のオペや準備需要が仮定と異なる",
+    "他国政策、市場の織り込み、物価・雇用が変化"
+  ],
+  "review_after": null,
+  "review_note": "既存の期限到来レビューの残条件は未評価",
+  "retry": [
+    "買戻しPDF・国債入札とFRB実売買表",
+    "OFAC一覧・EIA PDF",
+    "FOMC PDF原本の安全性確認",
+    "重複照合・事後レビューの残条件",
+    "DB同期状態確認"
+  ],
+  "sync": "PostgreSQL復旧・PC通知・朝まとめへの連携はいずれも未確認"
+}
