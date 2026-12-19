@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-12-19T11:10:00+09:00",
+  "document_ids": [
+    "ofac-russia-gl-131m-20261218"
+  ],
+  "sources_checked": [
+    "ofac"
+  ],
+  "missing_sources": [
+    "財務省ニュース",
+    "財務省入札",
+    "財務省買戻し",
+    "FRB",
+    "NY連銀",
+    "ホワイトハウス",
+    "EIA",
+    "FEC",
+    "CFIUS",
+    "各ソースの24時間重複照合",
+    "メール経路全件照合",
+    "PDF画像・原本・ハッシュ",
+    "イラン許可II全文訳",
+    "歴史比較とreview_after"
+  ],
+  "facts": [
+    "131Mは契約履行に別途許可を要する条件付き交渉等を許可し、ロシア国内への送金を許可しない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "契約・物流維持が実現した場合、原油供給から物価・景気・金利へ条件付きで波及し得る。"
+  ],
+  "historical_comparisons": "未実施",
+  "scenarios": "日・週・月の通貨と金の方向は資料不足により保留",
+  "invalidations": [
+    "契約不成立",
+    "追加許可不発",
+    "供給障害",
+    "需要変化"
+  ],
+  "review_after": null,
+  "knowledge_sync": "queued at check",
+  "pc_notification": "unknown",
+  "retry": true
+}
