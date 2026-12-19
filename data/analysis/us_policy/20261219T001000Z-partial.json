@@ -1,0 +1,49 @@
+{
+  "as_of": "2026-12-19T09:10:00+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "individual source coverage and full lookback",
+    "buyback dynamic results",
+    "auctions tables",
+    "FRBNY operations",
+    "OFAC action index and PDF visual",
+    "EIA tables and PDF",
+    "state certifications",
+    "CFIUS individual publications",
+    "deduplication and Japanese full translations",
+    "history cases",
+    "review_after checks"
+  ],
+  "facts": [
+    "前回取得のOFAC 131Mは別途許可を条件とする契約交渉の許可であり、売却完了ではない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "条件付きで供給・原油・物価・金利に波及。実際の供給と需要は未確認。"
+  ],
+  "historical_comparisons": "未実施",
+  "scenarios": "日・週・月とも資料不足、通貨ペアの方向を保留",
+  "invalidations": [
+    "別途許可不発",
+    "取引不成立",
+    "他の供給障害",
+    "需要変化"
+  ],
+  "review_after": null,
+  "retry": true,
+  "knowledge_status": "dedup and full source processing pending",
+  "database_sync": "unknown",
+  "pc_notification": "unknown"
+}
