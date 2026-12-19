@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-12-19T12:10:00+09:00",
+  "document_ids": [
+    "ofac-iran-gl-ii-20261218"
+  ],
+  "sources_checked": [
+    "ofac",
+    "eia_petroleum",
+    "treasury_buybacks",
+    "nyfed_operations"
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "fed_fomc",
+    "white_house",
+    "fec_results",
+    "cfius",
+    "全情報源24時間重複照合",
+    "メール経路全件照合",
+    "PDF視覚確認・安全確認・ハッシュ",
+    "NY連銀・財務省買戻し個別結果",
+    "EIA全表",
+    "史料比較・review_after"
+  ],
+  "facts": [
+    "OFAC一般許可IIは指定事業体の取引整理を一定条件と期限で許可。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "実際の供給変化が生じる場合に限り需給から物価・景気・金利へ波及し得る。"
+  ],
+  "historical_comparisons": "未実施",
+  "scenarios": "日・週・月の通貨および金の方向は保留",
+  "invalidations": [
+    "取引不成立",
+    "実供給が不変",
+    "他の需給変動"
+  ],
+  "review_after": null,
+  "previous_database_sync": "failed; timestamp null handling",
+  "artifact_workflow": "failed; immutable conflict",
+  "current_db_sync": "not yet verified",
+  "retry": true
+}
