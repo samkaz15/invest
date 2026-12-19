@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-12-20T02:05:51+09:00",
+  "status": "partial",
+  "coverage": "前回01:05以降の差分を対象。最後の完全確認時点不明、網羅的な期間照合は未完。",
+  "sources_checked": [
+    {
+      "source": "財務省20年債第198回入札結果",
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261217.htm",
+      "published_at": null,
+      "published_date": "2026-12-17",
+      "retrieved_at": "2026-12-20T02:05:51+09:00",
+      "facts": "価格競争入札の応募額1兆9840億円、募入決定5317億円、平均利回り3.506％。第I非価格競争入札決定1677億円。",
+      "scope": "本文・表を確認。第II非価格競争入札は本文時点では予定。既存記録と照合済み。"
+    },
+    {
+      "source": "日銀オペ",
+      "source_url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261218.xlsx",
+      "scope": "再取得失敗、全表未読。"
+    },
+    {
+      "source": "日銀国債補完供給",
+      "source_url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "scope": "再取得失敗、全表未読。"
+    },
+    {
+      "source": "日銀新着・公表予定、財務省入札カレンダー",
+      "scope": "入口・一覧のみ。個別資料と全期間の確認は未完。"
+    }
+  ],
+  "dedup": "財務省20年債結果は既存mof-20261217-20y-198-auction-resultとURL・内容照合。全129件の本文ハッシュと時刻の照合は未完。新規文書保存なし。",
+  "inference": "入札結果は国債発行の需給判断材料だが、市場の期待と実際の市場取引は別。織り込みや米国側の金利・為替条件は未確認で金利・金・ドル円の方向は保留。",
+  "rights": "原文を複製せず要約と出典を保存。日銀利用条件 https://www.boj.or.jp/about/copyright.htm を参照。",
+  "missing_parts": [
+    "12月18日オペ・国債補完供給XLSX全表",
+    "総裁会見動画内容",
+    "直近全個別資料と既存記録全件の重複照合"
+  ],
+  "retry": [
+    "XLSX再取得",
+    "総裁会見動画・12月21日予定の文書確認",
+    "各情報源の未確認期間と既存レコードの照合"
+  ],
+  "mac_notification": "実機未確認",
+  "existing_tasks": "Gmail webhook、朝まとめ、既存タスク変更なし"
+}
