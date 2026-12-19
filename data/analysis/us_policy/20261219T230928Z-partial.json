@@ -1,0 +1,93 @@
+{
+  "as_of": "2026-12-20T08:09:28+09:00",
+  "status": "partial",
+  "document_ids": [
+    "ofac-iran-gl-ii-20261218"
+  ],
+  "coverage": "前回07:09 JST以降。各情報源の最終完全確認時点不明。24時間の重複照合は未完。",
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "今回未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "検索のみ、個別結果未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "12月17日結果PDF再取得失敗"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "今回未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "データハブ表示は動的で実取引表未取得。検索スニペットの数値は採用しない"
+    },
+    {
+      "id": "white_house",
+      "status": "検索結果のみ、個別本文未確認"
+    },
+    {
+      "id": "ofac",
+      "status": "個別2026-12-18公式措置ページ本文を取得。一般許可IIは既存の別PDF記録に収録。追加・削除一覧の全件翻訳と関連文書は未完",
+      "url": "https://ofac.treasury.gov/recent-actions/20261218/"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "今回未確認、前回の既存記録を参照"
+    },
+    {
+      "id": "fec_results",
+      "status": "今回未確認、州認証未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "今回未確認"
+    }
+  ],
+  "facts": [
+    {
+      "source_url": "https://ofac.treasury.gov/recent-actions/20261218/",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "retrieved_at": "2026-12-20T08:09:28+09:00",
+      "text": "OFACはイラン関連の取引整理を扱う一般許可IIと、ロシア関連の一般許可131M、FAQの更新を掲載。指定リストの追加と削除も公表した。公表日以外の時刻と個別措置の効力はリンク先の確認が必要。",
+      "translation_scope": "本文冒頭の概要のみ。個人情報を含む指定リストの原文複製・全文訳は未実施。既存の一般許可IIの別文書は既に保存済み。"
+    }
+  ],
+  "reported": [],
+  "missing_sources": [
+    "買戻しPDF",
+    "NY連銀の実売買表",
+    "OFAC関連の一般許可131MとFAQ、指定リストの詳細、全文翻訳・個人情報除外処理",
+    "他の一次情報源の期間別網羅確認",
+    "メール経路含む重複照合",
+    "期限到来レビュー"
+  ],
+  "dedup": "一般許可IIはofac-iran-gl-ii-20261218が既存。今回の個別措置ページ自体とメール経路の照合は未完のため新規知識JSONを保留し再試行する。",
+  "causal_channels": "推論：制裁や取引整理の範囲が実際の石油物流を制約すれば供給・価格・インフレから金利と資金需給に波及し得る。除外や代替ルート・需要が不明で規模や方向を断定できない。",
+  "historical_comparisons": "2020年FRB市場機能支援は金融流動性が主対象であり、今回は取引制限と許可で伝達経路が異なる。インフレ・実質金利・エネルギー構造の同時点比較未完。初期史例で精度検証済みではない。",
+  "scenarios": {
+    "days": "規制の適用範囲と織り込みを確認",
+    "weeks": "実物流、例外と代替を確認",
+    "months": "持続する供給需要と物価転嫁を確認",
+    "pairs": "USD/JPY・EUR/USD・USD/CHF・USD/CAD・AUD/USDは両国側の資料不足で保留"
+  },
+  "invalidations": [
+    "実物流に影響がない",
+    "許可や代替供給が制約を相殺",
+    "需要と他国金利の変化"
+  ],
+  "review_after": null,
+  "review_note": "期限到来分の一覧と比較時系列は未確認。",
+  "retry": [
+    "OFACページ全文を個人情報を除き処理、関連許可・FAQ・メール記録を照合",
+    "買戻しPDF・NY連銀表",
+    "各情報源の対象期間",
+    "期限到来レビュー"
+  ],
+  "sync": "GitHub、PostgreSQL、PC、朝まとめの反映は別。DB・PC・朝まとめ反映は未確認。"
+}
