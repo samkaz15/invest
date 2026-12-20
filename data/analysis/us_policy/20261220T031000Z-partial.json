@@ -1,0 +1,128 @@
+{
+  "as_of": "2026-12-20T12:10:00+09:00",
+  "status": "partial",
+  "coverage": "前回11:09以降の差分確認を試行。情報源ごとの最終完全確認時刻不明、規定の24時間重複照合未完。入口取得は網羅確認を意味しない。",
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "一覧入口取得、対象期間の個別本文未確認",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "attempted_interval": "前回2026-12-20T11:09:26+09:00から今回まで。24時間重複確認未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "入口取得、動的な個別入札表・結果未取得",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "attempted_interval": "前回2026-12-20T11:09:26+09:00から今回まで。24時間重複確認未完"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "入口取得、動的結果表の行なし。12月17日結果PDF再取得失敗",
+      "url": "https://www.treasurydirect.gov/auctions/buy-backs/",
+      "attempted_interval": "前回2026-12-20T11:09:26+09:00から今回まで。24時間重複確認未完"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "会合一覧取得、対象期間の個別資料の網羅照合未実施",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "attempted_interval": "前回2026-12-20T11:09:26+09:00から今回まで。24時間重複確認未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口取得、個別の実売買表未取得",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "attempted_interval": "前回2026-12-20T11:09:26+09:00から今回まで。24時間重複確認未完"
+    },
+    {
+      "id": "white_house",
+      "status": "一覧取得、個別文書と完全な期間網羅未確認",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "attempted_interval": "前回2026-12-20T11:09:26+09:00から今回まで。24時間重複確認未完"
+    },
+    {
+      "id": "ofac",
+      "status": "FAQ 1224/1225本文及びGL131M PDFリンク取得。対象期間全件照合未完",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "attempted_interval": "前回2026-12-20T11:09:26+09:00から今回まで。24時間重複確認未完"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "一覧取得、12月16日週報が表示。今回個別表の再照合未実施",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "attempted_interval": "前回2026-12-20T11:09:26+09:00から今回まで。24時間重複確認未完"
+    },
+    {
+      "id": "fec_results",
+      "status": "入口取得、州の認証資料は未確認",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "attempted_interval": "前回2026-12-20T11:09:26+09:00から今回まで。24時間重複確認未完"
+    },
+    {
+      "id": "cfius",
+      "status": "入口取得、個別政策文書の期間網羅未確認",
+      "url": "https://www.cfius.gov/",
+      "attempted_interval": "前回2026-12-20T11:09:26+09:00から今回まで。24時間重複確認未完"
+    }
+  ],
+  "document_ids": [],
+  "facts": [
+    {
+      "source_url": "https://ofac.treasury.gov/faqs/1224",
+      "published_date": "2026-12-18更新",
+      "published_at": null,
+      "retrieved_at": "2026-12-20T12:10:00+09:00",
+      "text": "FAQはGL 131Mの売却交渉・条件付き契約の期限を2026年12月19日と記載。実際の売却・処分・移転には別途許可が必要としている。FAQと以前確認した許可PDFの期限の不一致は未解決。時刻・時間帯不明。",
+      "scope": "既存情報の再確認、新規文書としての保存・重複判定は未完"
+    },
+    {
+      "source_url": "https://ofac.treasury.gov/faqs/1225",
+      "published_date": "2026-12-18更新",
+      "published_at": null,
+      "retrieved_at": "2026-12-20T12:10:00+09:00",
+      "text": "FAQはGL 131Mに基づくLIG関連の維持・事業縮小に関する期限を2027年2月20日と記載。条項ごとに異なる期限に留意し許可PDFと照合を要する。"
+    }
+  ],
+  "reported": [],
+  "missing_sources": [
+    "買戻し結果PDFの本文・表",
+    "10情報源の対象期間の個別文書・表の網羅",
+    "既存メール経路を含むURL・公表時刻・ハッシュ照合",
+    "GL 131M PDFとFAQの期限不一致の原因",
+    "期限到来レビュー一覧と事後データ",
+    "相手国の一次資料",
+    "各長文・PDFの未取得部分"
+  ],
+  "workflow_findings": {
+    "previous_db": "前回commit 2d93362c のUS knowledge database sync はインポート時のNone値replaceで失敗。対象レコード・現DB状態未確認。",
+    "previous_artifacts": "前回Japanese artifactsは既存翻訳とのimmutable conflictで失敗。現状未確認。",
+    "links": [
+      "https://github.com/samkaz15/invest/actions/runs/50563356647",
+      "https://github.com/samkaz15/invest/actions/runs/50563356631"
+    ]
+  },
+  "causal_channels": "推論：制裁の適用条件が実際の供給・物流を変化させた場合、エネルギー価格や物価、実質所得、政策金利と資金需給に波及し得る。交渉許可は売却の実行でも供給減の実証でもない。",
+  "historical_comparisons": "既存史例2020年3月15日は政策金利0〜0.25%、市場機能維持のため国債少なくとも5000億ドル、MBS少なくとも2000億ドルの保有増方針。当時の直接的な流動性支援と今回の条件付き制裁許可は異なる。当時及び現在のインフレ、実質金利、エネルギー構造の比較は資料不足。3件は初期要約で精度検証なし。",
+  "scenarios": {
+    "days": "既存情報の織り込みと実売買不明で方向保留",
+    "weeks": "供給・物流、適用範囲および他の生産・在庫の変化次第",
+    "months": "物価転嫁、景気と政策反応次第",
+    "pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは両側の十分な一次資料不足で判断保留"
+  },
+  "invalidations": [
+    "供給・物流が変化しない",
+    "他の供給や需要が相殺",
+    "各国政策や織り込みが異なる"
+  ],
+  "review_after": null,
+  "review_note": "到来分の一覧と事後データを未確認",
+  "retry": [
+    "個別資料・表を全情報源で取得し24時間重複照合",
+    "買戻しPDF及びNY連銀取引表",
+    "FAQとGL131M原文の期限不一致",
+    "メール経路との重複照合",
+    "DB同期失敗と翻訳成果物競合の原因特定",
+    "期限到来レビュー",
+    "朝6時まとめへの反映確認"
+  ],
+  "sync": "過去のDB同期は失敗。今回のDB・PC通知・朝6時まとめへの反映は未確認。新規knowledge文書は作成していない。"
+}
