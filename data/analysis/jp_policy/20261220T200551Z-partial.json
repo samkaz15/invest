@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-12-21T05:05:51+09:00",
+  "status": "partial",
+  "coverage": "日銀ニュース・公表予定と財務省国債新着を確認。JP既存レコードの一覧を照合。過去未確認期間の全資料と既存本文の網羅照合は未完。",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/about/calendar/",
+      "result": "12月18日分総裁記者会見の文書は12月21日公表予定、時刻未定と掲載。本文と動画発言は未読。"
+    },
+    {
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "result": "ニュース一覧にアクセス。個別資料は網羅未確認。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "result": "国債新着一覧にアクセス。金利CSVは取得不能。"
+    }
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261218.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv"
+  ],
+  "missing": [
+    "上記2件のXLSXとCSVは再取得エラー",
+    "総裁会見の発言は未確認",
+    "既存レコードとの全件内容照合未完"
+  ],
+  "new_knowledge_records": 0,
+  "interpretation": "取得失敗を新着なしと判定しない。未確認分を次回再試行。",
+  "mac_notification": "実機未確認",
+  "rights": "原文全文の複製なし"
+}
