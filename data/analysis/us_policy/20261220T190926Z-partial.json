@@ -1,0 +1,66 @@
+{
+  "as_of": "2026-12-21T04:09:26+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/buy-backs/",
+      "scope": "再取得エラー",
+      "period": "未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_16/wpsr_2026_12_16.php",
+      "scope": "再取得エラー",
+      "period": "未確認"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "scope": "一覧は読み込み中のままで個別資料未取得",
+      "period": "未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "scope": "会合一覧を取得。個別資料と差分は未確認",
+      "period": "未確認"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "scope": "一覧入口を取得。個別資料と差分は未確認",
+      "period": "未確認"
+    }
+  ],
+  "prior_review": {
+    "id": "20261216T151001Z-7e72eff6",
+    "review_after": null,
+    "status": "該当分析にレビュー期限は設定されていない。全履歴の到来分は未特定。"
+  },
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "通貨両側の資料が不足するためペア別方向を判断保留。"
+    }
+  ],
+  "invalidations": [],
+  "review_after": null,
+  "missing_sources": [
+    "他5情報源の今回の再確認",
+    "各情報源の既存最新公表時刻および差分期間の確定",
+    "個別一次資料の本文・表・PDF",
+    "review_after到来分の網羅的特定と評価",
+    "過去事例との具体的比較データ"
+  ],
+  "retry": "前回からの未処理期間を維持。買戻し一覧、EIA、OFACの再取得、個別資料と既存レコード照合、到来済みレビュー確認を再試行。",
+  "github": "今回新たな一次資料の保存なし",
+  "postgresql": "未確認",
+  "pc_notification": "実機未確認",
+  "morning_summary": "取込未確認"
+}
