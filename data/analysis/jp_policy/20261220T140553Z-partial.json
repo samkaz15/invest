@@ -1,0 +1,45 @@
+{
+  "run_at_jst": "2026-12-20T23:05:53+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261220T130610Z-partial.json",
+  "coverage": "前回未確認分を引き継ぎ。全件差分照合は未完了。",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "scope": "抽出テキストを確認、PDF全ページの視覚確認と既存記録照合は未完了",
+      "published_date_jst": "2026-12-18",
+      "published_time_jst": null,
+      "fact": "日銀は無担保コール翌日物を1.5％程度とする市場調節方針を賛成7反対2で決定。新方針は12月21日適用。",
+      "inference": "名目短期金利の誘導方針であり、実質金利や為替方向を単独で確定しない。",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261217.htm",
+      "scope": "入札結果本文と表を確認、既存レコード全体との照合未完了",
+      "published_date_jst": "2026-12-17",
+      "published_time_jst": null,
+      "fact": "20年利付国債第198回の価格競争入札の募入決定額5317億円、募入最高利回り3.525％。第II非価格競争入札は別途実施予定と記載。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/about/calendar/",
+      "scope": "公表予定を確認。総裁会見12月18日分の文書は12月21日公表予定、時刻未定。予定であり公表済みではない。"
+    }
+  ],
+  "missing": [
+    "前回からの未確認期間の網羅と既存knowledgeのURL・時刻・内容による完全重複照合",
+    "12月18日総裁会見の発言本文と動画の内容",
+    "日銀PDFのページごとの視覚確認",
+    "日銀金融政策とオペ一覧は取得結果が4か月前のキャッシュで最新性を確認できず",
+    "財務省報道発表入口は取得エラー"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261218.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.mof.go.jp/about_mof/press_release/index.htm"
+  ],
+  "retry_status": "2件のXLSXと財務省報道発表入口はいずれも取得不可。新着なしと扱わない。",
+  "knowledge_created": 0,
+  "mac_notification": "実機未確認",
+  "redistribution": "原文全文を複製せず、要約と公式URLを記録。"
+}
