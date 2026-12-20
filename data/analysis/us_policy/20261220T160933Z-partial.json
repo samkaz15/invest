@@ -1,0 +1,58 @@
+{
+  "as_of": "2026-12-21T01:09:33+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/system/files/100/russia_gl131m.pdf",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "retrieved_at": "2026-12-21T01:09:33+09:00",
+      "pages": 2,
+      "scope": "両ページの抽出テキストを確認し条文を翻訳。図版・ページの視覚確認、PDF原本のメタデータ安全確認、既存レコードとの重複確認は未完了。",
+      "translation_ja": "（a）本許可（d）の制限を除き、Lukoilまたは関連会社との間で、Lukoil International GmbH（LIG）またはLIGが直接・間接に単独もしくは合算で50％以上を保有する事業体（総称してLIG事業体）の売却・処分・移転に係る契約の交渉および締結に通常付随し必要な、大統領令14024で禁止される取引を、米東部標準時2027年1月23日午前0時01分まで許可する。ただし契約の履行はOFACの別途許可取得を明示的な条件とする。（a）注：条件付き契約には、未履行契約、未履行の仮請求書、基本合意、公募入札への応札・提案など受諾可能な未履行の申出、法的拘束力のある覚書、その他同様の合意を含む。（b）（d）の制限を除き、LIG事業体の事業、契約、その他合意の維持または終了処理に通常付随し必要な、大統領令14024で禁止される取引を、米東部夏時間2027年3月20日午前0時01分まで許可する。（c）LIG事業体の凍結口座は、（b）により許可された取引のために使用、引落しまたは入金できる。（d）本許可は、（1）（c）で許可する場合を除く31 CFR第V章に基づき凍結された資産の解除、（2）別途許可される場合を除く、（a）記載の凍結対象者以外の規則に基づく凍結対象者との取引を含むロシア有害外国活動制裁規則で他に禁止される取引、（3）ロシア連邦内の人または口座への資金移転を許可しない。（e）2026年12月18日発効で、2026年11月19日付の一般許可131Lを本許可131Mにより全面的に置き換える。日付：2026年12月18日。",
+      "facts": "一般許可131Mは131Lを12月18日付で置き換え、売却関連の条件付き契約・維持取引を一定の条件で許可する。売却の実行は別途許可が条件。",
+      "inference": "実際の石油供給への影響は事業継続と取引実施の状況次第で、価格方向は判断保留。",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/buy-backs/",
+      "scope": "取得エラー"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_16/wpsr_2026_12_16.php",
+      "scope": "アーカイブ再取得エラー"
+    },
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "scope": "一覧のみ取得、個別差分未確認"
+    },
+    {
+      "id": "ofac_index",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "scope": "一覧が読み込み中で表示されない"
+    }
+  ],
+  "missing_sources": [
+    "他6情報源の今回の再確認",
+    "既存メール経路を含むURL・公表時刻・内容ハッシュ照合",
+    "OFAC PDF全ページ視覚確認と原本安全確認",
+    "歴史事例との史料付き比較および事後レビュー",
+    "全情報源の対象期間の確定"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "retry": "一般許可131M・IIの重複と原本を検証し、未確認期間および各情報源の取得を再試行。",
+  "github": "一次資料JSON・訳文ファイル未保存",
+  "postgresql": "未確認",
+  "pc_notification": "実機未確認"
+}
