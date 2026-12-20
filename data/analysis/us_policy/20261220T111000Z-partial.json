@@ -1,0 +1,99 @@
+{
+  "as_of": "2026-12-20T20:10:00+09:00",
+  "status": "partial",
+  "coverage": "前回19:10以降の確認を試行。最終完全確認時刻不明、24時間重複照合未完。",
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "入口取得・個別本文未確認",
+      "attempted_interval": "2026-12-20 19:10〜20:10 JST、24時間重複照合未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "入口取得・個別結果表未確認",
+      "attempted_interval": "2026-12-20 19:10〜20:10 JST、24時間重複照合未完"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "入口・12月17日結果PDF取得失敗",
+      "attempted_interval": "2026-12-20 19:10〜20:10 JST、24時間重複照合未完"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "入口取得・個別本文未確認",
+      "attempted_interval": "2026-12-20 19:10〜20:10 JST、24時間重複照合未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口取得・個別売買表未確認",
+      "attempted_interval": "2026-12-20 19:10〜20:10 JST、24時間重複照合未完"
+    },
+    {
+      "id": "white_house",
+      "status": "入口取得・個別本文未確認",
+      "attempted_interval": "2026-12-20 19:10〜20:10 JST、24時間重複照合未完"
+    },
+    {
+      "id": "ofac",
+      "status": "入口とFAQ1224取得、期限不一致未解明",
+      "attempted_interval": "2026-12-20 19:10〜20:10 JST、24時間重複照合未完"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "入口取得・個別表未再確認",
+      "attempted_interval": "2026-12-20 19:10〜20:10 JST、24時間重複照合未完"
+    },
+    {
+      "id": "fec_results",
+      "status": "入口取得・州認証未確認",
+      "attempted_interval": "2026-12-20 19:10〜20:10 JST、24時間重複照合未完"
+    },
+    {
+      "id": "cfius",
+      "status": "入口取得・個別文書未確認",
+      "attempted_interval": "2026-12-20 19:10〜20:10 JST、24時間重複照合未完"
+    }
+  ],
+  "document_ids": [],
+  "facts": [
+    {
+      "source_url": "https://ofac.treasury.gov/faqs/1224",
+      "published_at": null,
+      "published_date": "2026-12-18更新",
+      "retrieved_at": "2026-12-20T20:10:00+09:00",
+      "text": "FAQはLIG売却交渉期限を12月19日と記載、実際の売却には別途許可が必要と説明。GL131M本文との期限不一致は未解明。既存情報の再確認。"
+    }
+  ],
+  "reported": [],
+  "missing_sources": [
+    "各情報源の個別本文・表とメール経路の網羅照合",
+    "買戻しPDF・NY連銀取引表",
+    "OFAC期限不一致の理由",
+    "期限到来分析の事後時系列",
+    "相手国資料"
+  ],
+  "causal_channels": "推論：制裁が実際の供給・物流を変える場合、原油価格から物価・景気、金利・資金需給に波及し得る。交渉許可は実売却や供給減ではない。",
+  "historical_comparisons": "2020年3月FRB対応は市場機能・流動性への直接支援で条件付き制裁許可とは異なる。両時点のインフレ・実質金利・エネルギー構造は資料不足。3史例は初期要約で精度未検証。",
+  "scenarios": {
+    "days": "織り込み不明で保留",
+    "weeks": "供給・需要・在庫次第",
+    "months": "物価転嫁と政策反応次第",
+    "pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは両側の資料不足で保留"
+  },
+  "invalidations": [
+    "実供給が変化しない",
+    "他の供給・需要が相殺",
+    "他国政策や織り込みが異なる"
+  ],
+  "review_after": null,
+  "review_note": "前回以前に追加した未評価レビューの観測データは未取得。その他の期限到来分の照合も未完。",
+  "retry": [
+    "個別資料・表と24時間重複照合",
+    "買戻しPDF・NY連銀取引表",
+    "OFAC期限不一致",
+    "メール経路照合",
+    "期限到来レビューと時系列取得",
+    "DB同期・翻訳競合と朝まとめ反映確認"
+  ],
+  "sync": "過去のDB同期失敗。現在のPostgreSQL反映・PC通知・朝まとめ取り込みは未確認。"
+}
