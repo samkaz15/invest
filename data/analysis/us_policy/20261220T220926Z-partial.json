@@ -1,0 +1,95 @@
+{
+  "as_of": "2026-12-21T07:09:26+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "period": "最新保存公表時刻・未確認期間の起点未確定",
+      "scope": "入口を取得。個別資料・表の期間全体の照合は未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "period": "最新保存公表時刻・未確認期間の起点未確定",
+      "scope": "入口を取得。個別資料・表の期間全体の照合は未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "period": "最新保存公表時刻・未確認期間の起点未確定",
+      "scope": "入口を取得。個別資料・表の期間全体の照合は未完。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "period": "最新保存公表時刻・未確認期間の起点未確定",
+      "scope": "入口を取得。個別資料・表の期間全体の照合は未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "period": "最新保存公表時刻・未確認期間の起点未確定",
+      "scope": "入口を取得。個別資料・表の期間全体の照合は未完。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "period": "最新保存公表時刻・未確認期間の起点未確定",
+      "scope": "入口を取得。個別資料・表の期間全体の照合は未完。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period": "最新保存公表時刻・未確認期間の起点未確定",
+      "scope": "入口を取得。個別資料・表の期間全体の照合は未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "period": "最新保存公表時刻・未確認期間の起点未確定",
+      "scope": "入口を取得。個別資料・表の期間全体の照合は未完。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "period": "最新保存公表時刻・未確認期間の起点未確定",
+      "scope": "入口を取得。個別資料・表の期間全体の照合は未完。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "period": "最新保存公表時刻・未確認期間の起点未確定",
+      "scope": "入口を取得。個別資料・表の期間全体の照合は未完。"
+    }
+  ],
+  "existing_records": "知識一覧788件と歴史ケース3件のファイル名を確認。財務省12月17日買戻し、EIA12月16日概要、OFAC12月16日メールの既存レコードがある。",
+  "missing_sources": [
+    "財務省買戻しの個別PDFは再取得失敗",
+    "EIA12月16日アーカイブは再取得失敗",
+    "10情報源の個別文書・表・添付PDFを期間全体で確認できていない",
+    "各情報源の最終公表時刻、24時間重複範囲の確定",
+    "過去のreview_after到来分の網羅的特定",
+    "添付資料の個人情報・再配布確認"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [
+    "史料付き初期3事例の一覧を確認。具体的比較と当初のインフレ・実質金利・流動性・エネルギー構造は未検証。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "通貨両側の一次資料不足につき方向は判断保留。"
+    }
+  ],
+  "invalidations": [],
+  "review_after": null,
+  "retry": "未取得PDF・EIA全表と、各源の前回未完了期間を再取得・既存記録と照合する。",
+  "github": "今回新規知識JSONなし。",
+  "postgresql": "未確認",
+  "pc_notification": "実機未確認",
+  "morning_summary": "取込未確認"
+}
