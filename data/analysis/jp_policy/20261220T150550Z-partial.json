@@ -1,0 +1,40 @@
+{
+  "as_of": "2026-12-21T00:05:50+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261220T140553Z-partial.json",
+  "coverage": "12月17日以降の財務省国債新着一覧及び日銀新着一覧を確認。前回までの未確認分を引き継ぐ。全件・既存記録との網羅照合は未完。",
+  "sources_checked": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261217.htm",
+      "published_date": "2026-12-17",
+      "published_time_jst": null,
+      "retrieved_at": "2026-12-21T00:05:50+09:00",
+      "facts": "2年利付国債1月債は入札予定12月24日、発行予定額2兆8000億円程度。予定であり入札結果ではない。",
+      "dedup": "既存記録全体との照合未了。再試行対象。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261217.htm",
+      "published_date": "2026-12-17",
+      "published_time_jst": null,
+      "retrieved_at": "2026-12-21T00:05:50+09:00",
+      "facts": "国庫短期証券第1427回の価格競争入札募入決定額2兆3977億7000万円、募入最高利回り1.4507%。",
+      "dedup": "既存記録全体との照合未了。再試行対象。"
+    }
+  ],
+  "inference": "予定の発行額や単一入札結果だけで、市場全体の需給や為替・金の方向を断定できない。",
+  "missing": [
+    "日銀オペXLSX2件は再取得に失敗",
+    "総裁会見の発言本文と動画は未読",
+    "日銀PDF全ページの視覚確認",
+    "既存knowledgeの公開URL・公表時刻・内容との網羅照合"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261218.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261217.htm",
+    "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261217.htm"
+  ],
+  "new_knowledge_records": 0,
+  "mac_notification": "実機未確認",
+  "rights": "財務省資料は全文複製せず要点と公式URLを記録。"
+}
