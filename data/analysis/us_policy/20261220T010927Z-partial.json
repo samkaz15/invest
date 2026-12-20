@@ -1,0 +1,95 @@
+{
+  "as_of": "2026-12-20T10:09:27+09:00",
+  "status": "partial",
+  "document_ids": [
+    "ofac-russia-gl-131m-20261218-visual-page-correction"
+  ],
+  "coverage": "前回09:09 JST以降、全情報源の完全確認時点不明。24時間の重複照合未完。",
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "今回未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "今回未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "12月17日PDF再取得失敗"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "今回未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "今回未確認"
+    },
+    {
+      "id": "white_house",
+      "status": "今回未確認"
+    },
+    {
+      "id": "ofac",
+      "status": "一般許可131MのPDF全2ページ画像確認、既存のページ境界誤りを新IDで訂正。FAQ1224・1225と許可の期限不一致は解消せず。",
+      "source_url": "https://ofac.treasury.gov/system/files/100/russia_gl131m.pdf"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "今回未確認"
+    },
+    {
+      "id": "fec_results",
+      "status": "今回未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "今回未確認"
+    }
+  ],
+  "facts": [
+    {
+      "source_url": "https://ofac.treasury.gov/system/files/100/russia_gl131m.pdf",
+      "published_at": null,
+      "published_date": "2026-12-18",
+      "retrieved_at": "2026-12-20T10:09:27+09:00",
+      "document_id": "ofac-russia-gl-131m-20261218-visual-page-correction",
+      "text": "PDFの第2ページは(b)から始まる。許可文は交渉期限2027年1月23日EST、維持期限3月20日EDTと記載。FAQ1224・1225の各期限表記と不一致、理由未解明。"
+    }
+  ],
+  "reported": [],
+  "missing_sources": [
+    "FAQとPDFの不一致理由",
+    "PDF原本・メタデータの安全確認",
+    "買戻し結果PDF",
+    "NY連銀の実売買表",
+    "他情報源の個別資料",
+    "全既存記録とメール経路の照合",
+    "期限到来レビュー"
+  ],
+  "dedup": "既存131Mを残し、画像確認でページ境界を訂正した新IDがsupersedes。新たな許可ではなく通知対象外。",
+  "causal_channels": "推論：許可が石油供給や物流を変える場合に限り物価・金利・資金需給への波及があり得る。売却成立や実際の供給変化は未確認。",
+  "historical_comparisons": "2020年FRB市場機能支援は金融流動性を直接対象とし今回の条件付き資産売却許可と異なる。インフレ・実質金利・エネルギー構造比較は未完、史例は精度未検証。",
+  "scenarios": {
+    "days": "期限の不一致と適用条件を確認",
+    "weeks": "事業維持と売却の別途許可を確認",
+    "months": "実供給・物価転嫁・政策対応を確認",
+    "pairs": "USD/JPY・EUR/USD・USD/CHF・USD/CAD・AUD/USDは両通貨側の資料不足で保留"
+  },
+  "invalidations": [
+    "供給に影響がない",
+    "代替供給や需要減が相殺",
+    "他国政策や市場の織り込みが変わる"
+  ],
+  "review_after": null,
+  "review_note": "期限到来分の一覧・観測データ未確認",
+  "retry": [
+    "FAQ期限不一致の根拠と更新状態",
+    "PDF原本・安全確認",
+    "買戻しPDFとNY連銀表",
+    "他情報源・全既存記録の照合",
+    "事後レビュー"
+  ],
+  "sync": "GitHub保存とPostgreSQL反映、PC、朝まとめ反映は別。DB・PC・朝まとめは未確認。"
+}
