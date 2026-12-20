@@ -1,0 +1,48 @@
+{
+  "as_of": "2026-12-20T11:05:50+09:00",
+  "status": "partial",
+  "coverage": "前回10:05 JST以降を対象。最終完全確認時点は不明、対象期間と既存記録の全件照合未完。",
+  "sources_checked": [
+    {
+      "source": "日銀オペレーション",
+      "source_url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "retrieved_at": "2026-12-20T11:05:50+09:00",
+      "facts": "公式一覧には12月18日オファー・落札結果及び12月の国債補完供給のXLSXが掲載されている。",
+      "missing": "両ファイルの再取得失敗につき内容・表・実売買金額は未確認。",
+      "urls": [
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261218.xlsx",
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+      ]
+    },
+    {
+      "source": "日銀新着",
+      "source_url": "https://www.boj.or.jp/whatsnew/",
+      "scope": "一覧入口のみ。総裁会見動画・講演本文を未視聴・未確認。",
+      "retrieved_at": "2026-12-20T11:05:50+09:00"
+    },
+    {
+      "source": "財務省国債入札カレンダー",
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "scope": "入口のみ、各入札・買戻しの全件確認未完。",
+      "retrieved_at": "2026-12-20T11:05:50+09:00"
+    }
+  ],
+  "dedup": "前回の決定文画像補完は既存記録あり。対象期間全体・既存knowledge全件の照合は未完。通知対象の追加なし。",
+  "rights": "日本銀行公式の利用条件は前回確認、全文や画像の複製は行わない。財務省の個別資料の利用条件は未確認。",
+  "inference": "一覧の掲載だけでは実際の売買額・需給への影響を判断できず、名目金利、実質金利、金、ドル円の方向は保留。入札と実売買は別。",
+  "missing_parts": [
+    "両XLSX全表",
+    "総裁会見動画",
+    "日銀・財務省の対象期間内の個別文書",
+    "既存記録の全件照合",
+    "財務省利用条件"
+  ],
+  "retry": [
+    "XLSX両件再取得",
+    "会見動画および12月21日公表予定資料",
+    "各資料と既存全件の照合",
+    "財務省利用条件"
+  ],
+  "mac_notification": "Mac実機で未確認。GitHub保存と通知成功は別。",
+  "existing_tasks": "米国業務、Gmail webhook、朝まとめに変更なし"
+}
