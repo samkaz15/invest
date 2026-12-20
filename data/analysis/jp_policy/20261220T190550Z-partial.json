@@ -1,0 +1,29 @@
+{
+  "as_of": "2026-12-21T04:05:50+09:00",
+  "status": "partial",
+  "coverage": "日銀新着・公表予定及び財務省国債新着を閲覧し、既存知識131件のファイル名を確認。過去の未確認期間と全件本文の照合は未完了。",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/about/calendar/",
+      "scope": "12月18日分の総裁記者会見は12月21日公表予定、時刻未定。文書・動画の発言内容は未読。"
+    },
+    {
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "scope": "一覧を確認、個別資料の網羅照合は未完。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "scope": "国債新着一覧を確認、国債金利CSVは取得できず内容未読。"
+    }
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261218.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv"
+  ],
+  "missing": "上記3ファイルは今回も取得エラー。総裁会見発言、個別資料・既存記録の網羅照合は未完了。未取得を新着なしとは扱わない。",
+  "new_knowledge_records": 0,
+  "mac_notification": "実機未確認",
+  "rights": "原文全文の複製なし",
+  "next": "3表、総裁会見本文・動画、過去未確認期間を再試行する。"
+}
