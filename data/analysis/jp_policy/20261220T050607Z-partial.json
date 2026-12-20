@@ -1,0 +1,41 @@
+{
+  "as_of": "2026-12-20T14:06:07+09:00",
+  "status": "partial",
+  "coverage": "前回13:06 JST以降の差分を試行。既存131件のJSON本文を取得し国庫短期証券第1427回のURL・内容を照合。全情報源の期間網羅は未完。",
+  "sources_checked": [
+    {
+      "source": "財務省 国庫短期証券第1427回入札結果",
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261217.htm",
+      "published_date": "2026-12-17",
+      "published_at": null,
+      "retrieved_at": "2026-12-20T14:06:07+09:00",
+      "facts": "平均利回り1.4357%、最高利回り1.4507%、価格競争の応募10兆6416億円、募入2兆3977億7000万円。入札結果であり日銀実売買ではない。",
+      "dedup": "既存mof-20261217-tbill-1427-auction-result.jsonのURL・公表日・数値に一致。公表時刻は両方不明。前回の保存保留候補は既存情報のため新規通知対象にしない。"
+    },
+    {
+      "source": "日銀オペ",
+      "source_url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "status": "12月18日オペと12月国債補完供給のXLSX再取得失敗。両表未読。"
+    },
+    {
+      "source": "日銀・財務省新着",
+      "status": "入口取得、各発表本文・期間全体の網羅確認未完"
+    }
+  ],
+  "rights": {
+    "url": "https://www.mof.go.jp/about_mof/notice/index.html",
+    "scope": "前回確認：原則出典付き利用規約が適用、例外・第三者権利確認を要する。全文複製せず要約とURLを利用。"
+  },
+  "inference": "入札結果のみでは名目・実質金利、金、ドル円の方向を断定できない。",
+  "missing_parts": [
+    "日銀オペ2件のXLSX全表",
+    "総裁会見動画",
+    "期間内の個別資料を網羅する確認"
+  ],
+  "retry": [
+    "日銀オペおよび国債補完供給XLSXを再取得",
+    "総裁会見動画と個別発表を確認"
+  ],
+  "mac_notification": "Mac実機未確認。GitHub保存は通知成功を意味しない。",
+  "existing_tasks": "米国業務・Gmail webhook・朝6時まとめに変更なし"
+}
