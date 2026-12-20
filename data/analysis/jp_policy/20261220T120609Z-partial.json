@@ -1,0 +1,42 @@
+{
+  "as_of": "2026-12-20T21:06:09+09:00",
+  "status": "partial",
+  "coverage": "前回20:06 JST以降を対象に差分確認を試行。情報源別の最終完全確認時刻は不明で個別資料の網羅照合未完。",
+  "sources_checked": [
+    {
+      "source": "財務省20年利付国債第198回第II非価格競争入札結果",
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261217a.htm",
+      "published_date": "2026-12-17",
+      "published_at": null,
+      "retrieved_at": "2026-12-20T21:06:09+09:00",
+      "facts": "第II非価格競争入札に応募はなかった。価格競争・第I非価格競争の結果とは別で、日銀の実売買ではない。",
+      "dedup": "既存mof-20261217-20y-198-noncompetitive-iiと公開URL・日付・内容が一致。正確な公表時刻は双方不明。"
+    },
+    {
+      "source": "日銀オペ",
+      "source_url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "retrieved_at": "2026-12-20T21:06:09+09:00",
+      "status": "12月18日オペと12月国債補完供給XLSXは再取得失敗、両表未読。"
+    },
+    {
+      "source": "日銀政策・財務省新着",
+      "source_url": "https://www.boj.or.jp/mopo/mpmdeci/state_2026/index.htm",
+      "retrieved_at": "2026-12-20T21:06:09+09:00",
+      "status": "一覧取得。期間内の個別資料・総裁会見動画発言の網羅照合未完。"
+    }
+  ],
+  "inference": "第II入札の応募状況のみでは市場全体の需給、名目・実質金利、金、ドル円の方向を判断できない。",
+  "rights": "財務省利用条件 https://www.mof.go.jp/about_mof/notice/index.html を既存記録で確認。原文を全文複製せず要約と出典を記録。",
+  "missing_parts": [
+    "日銀オペXLSX2件の全表",
+    "総裁会見動画の発言内容",
+    "期間内の個別資料と既存記録の網羅照合"
+  ],
+  "retry": [
+    "日銀オペXLSX2件の再取得",
+    "総裁会見動画の確認",
+    "個別資料の公開URL・公表時刻・内容と既存記録を照合"
+  ],
+  "notification": "新規knowledge文書なし。Mac通知の実機成功は未確認。",
+  "existing_tasks": "米国業務・Gmail webhook・朝6時まとめは変更なし。"
+}
