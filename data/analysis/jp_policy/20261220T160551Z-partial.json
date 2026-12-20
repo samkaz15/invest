@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-12-21T01:05:51+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261220T150550Z-partial.json",
+  "coverage": "日銀新着、財務省国債新着、公表予定を閲覧。前回までの未確認期間は継続。既存記録との網羅的照合は未完。",
+  "sources_checked": [
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "scope": "12月18日掲載の12月17日国債金利CSVを発見し取得を試みたがアクセス不可。利回り数値は未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/calendar/",
+      "scope": "12月18日分の総裁記者会見について12月21日公表予定、時刻未定との記載を確認。予定であり発言本文は未読。"
+    }
+  ],
+  "existing_record_checked": "mof-20261217-20y-198-noncompetitive-iiの既存JSONを読み、12月17日第II入札は保存済みであることを確認。他資料の完全照合は未了。",
+  "missing": [
+    "日銀オペXLSX2件が再取得できず表は未読",
+    "財務省国債金利CSVは取得できず表は未読",
+    "総裁会見動画・発言原文未読",
+    "日銀PDF全ページ視覚確認および既存知識全体の重複照合未完"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261218.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+    "https://www.boj.or.jp/about/calendar/"
+  ],
+  "new_knowledge_records": 0,
+  "mac_notification": "実機未確認",
+  "rights": "日本語原文の全文複製は行っていない。",
+  "interpretation": "取得失敗を新着なしと扱わない。"
+}
