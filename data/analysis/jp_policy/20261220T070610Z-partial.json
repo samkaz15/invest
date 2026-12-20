@@ -1,0 +1,43 @@
+{
+  "as_of": "2026-12-20T16:06:10+09:00",
+  "status": "partial",
+  "coverage": "前回15:06以降の差分確認を試行。情報源別の最終完全確認時点不明で全個別資料の網羅照合未完。",
+  "sources_checked": [
+    {
+      "source": "日銀政策決定と会見",
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/state_2026/index.htm",
+      "retrieved_at": "2026-12-20T16:06:10+09:00",
+      "status": "12月18日決定・参考PDFを一覧で確認。既存ファイル名として決定・参考・補完当座預金改正が存在するが今回本文と既存内容の照合未実施。総裁会見の動画案内ページを開いたが動画発言は未取得。",
+      "conference_url": "https://www.boj.or.jp/about/release/sousaidouga.htm",
+      "published_at": null
+    },
+    {
+      "source": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "status": "12月18日のオペXLSXと12月国債補完供給XLSXは再取得失敗、両表未読。",
+      "retrieved_at": "2026-12-20T16:06:10+09:00"
+    },
+    {
+      "source": "財務省新着",
+      "url": "https://www.mof.go.jp/public_relations/whats_new/202612.html",
+      "status": "一覧取得。個別発行・入札・買戻しの全件照合未完。",
+      "retrieved_at": "2026-12-20T16:06:10+09:00"
+    }
+  ],
+  "dedup": "data/knowledge/jp一覧131件を取得し関連ファイル名を確認。各文書のURL・時刻・内容による今回の網羅的照合は未完。前回第1427回短期証券の入札結果は既存と一致確認済み。",
+  "facts": [],
+  "inference": "実際の国債需給と政策条件が変化すれば金利に影響し得るが、入口の確認のみで名目・実質金利、金、ドル円の方向は判断できない。",
+  "rights": "前回確認の財務省利用条件 https://www.mof.go.jp/about_mof/notice/index.html を参照。今回全文複製なし。個別日銀資料の権利・例外は未再確認。",
+  "missing_parts": [
+    "日銀オペ2件のXLSX全表",
+    "総裁会見動画の発言全体",
+    "期間中の各資料の個別本文・図表と既存レコードの照合"
+  ],
+  "retry": [
+    "日銀オペXLSX2件を再取得",
+    "会見動画発言を確認",
+    "日銀・財務省の個別資料を取得し既存URL等と照合"
+  ],
+  "notification": "新規knowledge文書は保存なし。Mac実機での通知成功は未確認。",
+  "existing_tasks": "米国業務、Gmail webhook、朝6時まとめは変更なし。"
+}
