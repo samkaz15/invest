@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-12-20T09:05:50+09:00",
+  "status": "partial",
+  "coverage": "前回08:05 JST以降を対象。全情報源・既存記録の網羅照合は未完。",
+  "sources_checked": [
+    {
+      "source": "日銀金融市場調節方針変更",
+      "source_url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "published_at": "2026-12-18T11:53:00+09:00",
+      "retrieved_at": "2026-12-20T09:05:50+09:00",
+      "facts": "PDFは参考を含め5ページ。参考ページ画像で公表時刻11時53分を確認。政策金利1.5%程度の誘導を7対2で決定し12月21日から適用。",
+      "dedup": "既存 boj-20261218-policy-decision-timestamp-correction が旧文書をsupersedesし、公表時刻と5ページを既に訂正済み。再通知なし。前々回の調査履歴に残る4ページ・時刻不明という記述はこの訂正済み記録を参照して解消。残る4ページ画像は今回未確認。"
+    },
+    {
+      "source": "日銀オペおよび国債補完供給",
+      "scope": "XLSX両件再取得失敗、全表未読。",
+      "urls": [
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261218.xlsx",
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+      ]
+    },
+    {
+      "source": "日銀新着・財務省入札カレンダー",
+      "scope": "入口のみ確認。対象期間の全個別資料・会見動画未確認。"
+    }
+  ],
+  "inference": "名目政策金利の変更は金利差と国債需給に影響し得るが、実質金利や金・ドル円の方向は他国要因や織り込みが不明で判断保留。",
+  "rights": "日銀の利用条件は前回確認。出所明記、商用・画像等は例外。原文全文複製なし。財務省利用条件の確認は未完。",
+  "missing_parts": [
+    "オペ・補完供給XLSX全表",
+    "会見動画",
+    "決定PDFの参考を除く4ページの画像確認",
+    "全資料・既存記録の網羅照合",
+    "財務省利用条件"
+  ],
+  "retry": [
+    "XLSX再取得",
+    "会見動画と12月21日予定の資料確認",
+    "PDF残り4ページ画像確認",
+    "財務省資料・既存全件照合と権利確認"
+  ],
+  "mac_notification": "実機未確認。GitHub保存とMac通知は別。",
+  "existing_tasks": "Gmail webhook、朝まとめ、既存タスクに変更なし"
+}
