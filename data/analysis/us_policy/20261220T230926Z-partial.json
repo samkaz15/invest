@@ -1,0 +1,97 @@
+{
+  "as_of": "2026-12-21T08:09:26+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "period": "前回の未確認起点から今回まで：起点未確定",
+      "scope": "入口取得、個別資料の網羅確認未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "period": "前回の未確認起点から今回まで：起点未確定",
+      "scope": "入口取得、個別資料の網羅確認未完"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "period": "前回の未確認起点から今回まで：起点未確定",
+      "scope": "入口取得、個別資料の網羅確認未完"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "period": "前回の未確認起点から今回まで：起点未確定",
+      "scope": "入口取得、個別資料の網羅確認未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "period": "前回の未確認起点から今回まで：起点未確定",
+      "scope": "入口取得、個別資料の網羅確認未完"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "period": "前回の未確認起点から今回まで：起点未確定",
+      "scope": "入口取得、個別資料の網羅確認未完"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period": "前回の未確認起点から今回まで：起点未確定",
+      "scope": "入口取得、個別資料の網羅確認未完"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "period": "前回の未確認起点から今回まで：起点未確定",
+      "scope": "入口取得、個別資料の網羅確認未完"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "period": "前回の未確認起点から今回まで：起点未確定",
+      "scope": "入口取得、個別資料の網羅確認未完"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "period": "前回の未確認起点から今回まで：起点未確定",
+      "scope": "入口取得、個別資料の網羅確認未完"
+    }
+  ],
+  "facts": [
+    {
+      "source_url": "https://ir.eia.gov/wpsr/summary.txt",
+      "fact": "EIAの12月11日終了週の概要本文を再取得。既存の12月16日公表記録があるため新規JSONを作成しない。公表時刻は今回未再確認。",
+      "retrieved_at": "2026-12-21T08:09:26+09:00"
+    }
+  ],
+  "reported": [],
+  "missing_sources": [
+    "OFAC一覧はLoading actionsのまま、制裁の全件未取得",
+    "TreasuryDirect買戻し表は行が表示されず、前回未取得の個別PDFは今回未確認",
+    "EIA表CSVとPDFの全体、対象資料全ページ、10情報源の個別資料と期間の網羅照合は未完",
+    "既存記録の全URL・時刻・内容ハッシュによる完全照合およびreview_after到来分の特定は未完"
+  ],
+  "causal_channels": [],
+  "historical_comparisons": [
+    "史料付きケース3件を読んだ。1973年供給制約、2007–09年の信用収縮、2020年の流動性対応は別事象。現在の初期インフレ、実質金利、流動性、エネルギー構造との比較に必要な一次データは不足。前2件は後年の解説であり当時の情報として扱わない。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "両通貨側の資料不足につき各ペアの方向は判断保留"
+    }
+  ],
+  "invalidations": [],
+  "review_after": null,
+  "retry": "OFAC動的一覧、買戻し結果PDF、EIA表、他の各源の個別資料・未確認期間・事後レビューを再取得して既存記録と照合。",
+  "postgresql": "未確認",
+  "pc_notification": "実機未確認",
+  "morning_summary": "取込未確認"
+}
