@@ -1,0 +1,36 @@
+{
+  "as_of": "2026-12-21T03:05:50+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261220T170551Z-partial.json",
+  "coverage": "日銀の新着・公表予定・オペ一覧、財務省の国債新着一覧を確認。2026年12月18日までの未確認資料を引き継ぐ。全資料の本文と既存JSONの網羅照合は未完。",
+  "sources_checked": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "fact": "日銀一覧には12月18日のオファー・落札結果と12月分国債補完供給売却銘柄の表が掲載されている。",
+      "missing": "両リンクを実際に選択してもXLSX取得エラー。表内の種類・金額・結果は未読。掲載の事実は取引実行の確認ではない。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/calendar/",
+      "fact": "12月18日分の総裁記者会見文書は12月21日公表予定、時刻未定と掲載。発言内容は未読。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "missing": "国債金利CSVの実データは取得不可。"
+    }
+  ],
+  "dedup": "既存JP knowledge 131件のファイル名を確認。前回確認した日銀12月18日決定・財務省12月17日の対象資料は既存記録あり。全件の内容照合は未完。",
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261218.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv"
+  ],
+  "retry_tasks": [
+    "上記3表を再取得",
+    "総裁会見本文または動画を確認",
+    "過去の未確認期間を既存記録と照合"
+  ],
+  "new_knowledge_records": 0,
+  "interpretation": "未取得を新着なしと扱わない。",
+  "mac_notification": "実機未確認",
+  "rights": "公開文書の全文複製なし。"
+}
