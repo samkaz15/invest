@@ -1,0 +1,56 @@
+{
+  "as_of": "2026-12-21T03:09:29+09:00",
+  "status": "partial",
+  "document_ids": [
+    "treasury-buyback-result-20261217-5y7y",
+    "eia-wpsr-summary-20261216-complement"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/buy-backs/",
+      "period": "既存記録の12月17日操作を確認したが、差分期間の完全性は不明",
+      "scope": "一覧と個別PDFの再取得はエラー。既存JSONによると応募48億9300万ドル、受入8億9700万ドル。財務省買戻しでFRB購入ではない。銘柄別表・脚注は既存記録でも未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_16/wpsr_2026_12_16.php",
+      "period": "既存12月16日公表・12月11日終了週の概要を確認。今回の差分期間は未確定。",
+      "scope": "アーカイブ取得エラー。既存JSONに概要原文・訳文、表・脚注は未取得と記録。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "period": "未確認",
+      "scope": "入口を再取得。個別オペ結果は未読。"
+    }
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [
+    "推論：財務省の買戻しは対象債の民間保有残高に影響し得るが、新規発行、償還、金融政策オペと資金繰りを併せて見なければ市場全体への効果は判断できない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "米国と相手国の金利・景気・織り込みが不足し、USDJPY等の方向は保留。"
+    }
+  ],
+  "invalidations": [
+    "発行・償還・買戻し・FRB購入の実績と資金需給、相手国の金利を確認する。"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "他7情報源の今回の再確認",
+    "対象期間の完全性・未処理資料の網羅",
+    "買戻しPDFの銘柄別表・脚注の視覚確認と翻訳",
+    "EIA全表・脚注",
+    "歴史事例と当初のインフレ・実質金利・流動性・エネルギー構造の比較",
+    "review_after到来分の検証"
+  ],
+  "retry": "既存の部分記録を維持し、PDFとEIA表を再取得して必要なら新IDとsupersedesで補完。未確認期間を24時間重複して照合する。",
+  "github": "参照した2資料は既存保存済み。新たな一次資料の保存はなし。",
+  "postgresql": "未確認",
+  "pc_notification": "実機未確認"
+}
