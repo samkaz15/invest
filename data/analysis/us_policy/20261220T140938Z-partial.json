@@ -1,0 +1,49 @@
+{
+  "as_of": "2026-12-20T23:09:38+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "period": "一覧に12月15日〜18日の項目を確認。既存最終公表時刻不明、差分期間未確定",
+      "scope": "一覧のみ、個別本文未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/buy-backs/",
+      "period": "不明",
+      "scope": "取得エラー"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period": "不明",
+      "scope": "動的一覧はLoading actionsのままで個別項目未取得"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "period": "12月16日公開号の掲載を確認、他期間の差分不明",
+      "scope": "12月16日版のアーカイブ入口と表データを開いたが、全表・本文・脚注の検証と既存記録照合は未完了"
+    }
+  ],
+  "missing_sources": [
+    "他の6情報源の今回の再確認",
+    "各情報源の最新保存済み公表時刻と既存メール経路との照合",
+    "一次資料の翻訳とPDF全ページ",
+    "歴史3ケースと出典",
+    "review_after到来分と価格・反証データ"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "retry": "前回からの未確認期間を引き継ぎ、既存記録と24時間重複で照合。OFAC動的一覧と財務省買戻しを再取得。EIAの版別原文・表を完全確認し、重複確認後に保存する。",
+  "github": "一次資料は未保存",
+  "postgresql": "未確認",
+  "pc_notification": "未確認"
+}
