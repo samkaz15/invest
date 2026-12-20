@@ -1,0 +1,23 @@
+{
+  "run_at": "2026-12-21T08:05:50+09:00",
+  "status": "partial",
+  "scope": "日銀・財務省の政策、発言、国債入札・売買",
+  "checked": [
+    "docs/agents/jp-policy-mac-notifications.md",
+    "docs/CONSTITUTION.md",
+    "data/knowledge/jp/ のファイル一覧",
+    "https://www.boj.or.jp/",
+    "https://www.boj.or.jp/mopo/",
+    "https://www.mof.go.jp/jgbs/",
+    "https://www.mof.go.jp/jgbs/auction/calendar/"
+  ],
+  "gaps": [
+    "日銀新着一覧 https://www.boj.or.jp/whatsnew.htm の取得に失敗",
+    "講演・会見・政策決定会合・国債オペ・入札・買戻しの個別資料、PDF、図表および公表時刻の網羅照合は未完了",
+    "既存レコードの内容と公開URLの全面照合は未完了。新着なしと判定できない",
+    "再配布条件は未確認。原文は複製していない"
+  ],
+  "new_records": [],
+  "retry": "日銀新着一覧と個別資料、財務省個別入札・買戻し資料を次回再取得し既存記録と照合する",
+  "mac_notification": "実機未確認"
+}
