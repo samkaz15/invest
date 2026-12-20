@@ -1,0 +1,37 @@
+{
+  "as_of": "2026-12-21T02:05:51+09:00",
+  "status": "partial",
+  "coverage": "日銀・財務省の新着一覧と日本経路の131件のファイル名を確認。候補４件のJSON本文を確認したが、全件本文の照合は未実施。",
+  "dedup_confirmed": [
+    {
+      "id": "boj-20261218-policy-decision",
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "note": "同一資料の既存記録を確認。後続の視覚確認補完と時刻訂正も既存。公表時刻は既存補完によると12月18日11:53 JST。"
+    },
+    {
+      "id": "mof-20261217-2y-auction-schedule",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261217.htm",
+      "note": "前回保留した資料は既存JSONとURL・日付・内容が一致。公表時刻は不明。"
+    },
+    {
+      "id": "mof-20261217-tbill-1427-auction-result",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261217.htm",
+      "note": "前回保留した資料は既存JSONとURL・日付・内容が一致。公表時刻は不明。"
+    }
+  ],
+  "correction_to_prior_run": "前回まで日銀決定PDFの視覚確認・時刻が未確認と記録したが、既存補完JSONに全5ページの画像確認と11:53 JSTを記録済み。今回の新たな視覚確認ではない。",
+  "missing": [
+    "日銀オペXLSX2件と財務省金利CSVは再取得失敗",
+    "総裁会見の発言本文・動画は未確認",
+    "一覧以外の対象資料と全既存JSON本文の網羅照合"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261218.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv"
+  ],
+  "new_knowledge_records": 0,
+  "mac_notification": "実機未確認",
+  "rights": "原文全文複製なし",
+  "next": "未取得表と総裁会見を再取得し既存記録と照合する。"
+}
