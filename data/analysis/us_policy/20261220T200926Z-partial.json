@@ -1,0 +1,101 @@
+{
+  "as_of": "2026-12-21T05:09:26+09:00",
+  "status": "partial",
+  "document_ids": [
+    "ofac-20261216-counter-narcotics-sdn-email"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "period": "最新保存公表時刻・未処理期間の起点は未確定",
+      "scope": "入口にアクセス。個別資料・表の期間全体の照合は未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "period": "最新保存公表時刻・未処理期間の起点は未確定",
+      "scope": "入口にアクセス。個別資料・表の期間全体の照合は未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "period": "最新保存公表時刻・未処理期間の起点は未確定",
+      "scope": "入口にアクセス。個別資料・表の期間全体の照合は未完。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "period": "最新保存公表時刻・未処理期間の起点は未確定",
+      "scope": "入口にアクセス。個別資料・表の期間全体の照合は未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "period": "最新保存公表時刻・未処理期間の起点は未確定",
+      "scope": "入口にアクセス。個別資料・表の期間全体の照合は未完。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "period": "最新保存公表時刻・未処理期間の起点は未確定",
+      "scope": "入口にアクセス。個別資料・表の期間全体の照合は未完。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period": "最新保存公表時刻・未処理期間の起点は未確定",
+      "scope": "入口に加えて12月16日の個別措置を取得。添付の図は未読。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "period": "最新保存公表時刻・未処理期間の起点は未確定",
+      "scope": "入口にアクセス。個別資料・表の期間全体の照合は未完。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "period": "最新保存公表時刻・未処理期間の起点は未確定",
+      "scope": "入口にアクセス。個別資料・表の期間全体の照合は未完。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "period": "最新保存公表時刻・未処理期間の起点は未確定",
+      "scope": "入口にアクセス。個別資料・表の期間全体の照合は未完。"
+    }
+  ],
+  "facts": [
+    "OFACの2026年12月16日付個別措置は、麻薬関連指定追加と麻薬・北朝鮮関連指定解除を掲載している。公表時刻不明。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：対象のリストに金や原油の供給へ直接の影響があるかは添付資料と事業活動が未確認で、判断保留。"
+  ],
+  "historical_comparisons": [
+    "3事例の比較に必要な当初のインフレ・実質金利・流動性・エネルギー構造の資料は今回未確認。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "通貨両側の資料不足によりペア別方向は保留。"
+    }
+  ],
+  "invalidations": [
+    "対象の事業活動と実際の貿易・供給動向を確認する。"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "個別措置に付属する2図",
+    "米財務省買戻し個別PDFとEIAアーカイブ再取得エラー",
+    "10情報源の個別文書・表の期間全体と既存記録の重複照合",
+    "到来済みreview_afterの全件特定"
+  ],
+  "retry": "OFAC添付図、買戻しPDF、EIA表、および未確認期間を再取得。個人情報を保存せず既存メール記録と別文書の重複を確認。",
+  "privacy": "個別リストの個人識別情報は履歴に転記していない。",
+  "github": "分析・報告の保存。今回新規の知識JSONは未保存。",
+  "postgresql": "未確認",
+  "pc_notification": "実機未確認",
+  "morning_summary": "取込未確認"
+}
