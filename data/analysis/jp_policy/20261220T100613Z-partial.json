@@ -1,0 +1,42 @@
+{
+  "as_of": "2026-12-20T19:06:13+09:00",
+  "status": "partial",
+  "coverage": "前回18:06 JST以降の差分確認を試行。情報源別の最終完全確認時点は不明で、全個別資料の網羅照合は未完。",
+  "sources_checked": [
+    {
+      "source": "財務省20年利付国債第198回入札結果",
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261217.htm",
+      "published_date": "2026-12-17",
+      "published_at": null,
+      "retrieved_at": "2026-12-20T19:06:13+09:00",
+      "facts": "平均利回り3.506%、最高利回り3.525%、価格競争応募1兆9840億円、募入5317億円、第I非価格競争募入1677億円。国債入札であり日銀実売買ではない。",
+      "dedup": "既存mof-20261217-20y-198-auction-result.jsonとURL・公表日・上記数値が一致。正確な公表時刻は双方不明。"
+    },
+    {
+      "source": "日銀オペ",
+      "source_url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "retrieved_at": "2026-12-20T19:06:13+09:00",
+      "status": "12月18日オペと12月国債補完供給XLSXは再取得失敗、両表未読。"
+    },
+    {
+      "source": "日銀金融政策・財務省新着",
+      "source_url": "https://www.boj.or.jp/mopo/mpmdeci/state_2026/index.htm",
+      "retrieved_at": "2026-12-20T19:06:13+09:00",
+      "status": "一覧取得。対象期間の全個別資料・総裁会見動画内容の照合未完。"
+    }
+  ],
+  "inference": "入札結果は需給判断の一材料だが市場織り込み・他国要因・実質金利が不明で金利、金、ドル円の方向は判断保留。",
+  "rights": "財務省利用条件 https://www.mof.go.jp/about_mof/notice/index.html を前回確認。原文全文を複製せず要約と公式URLを記録。",
+  "missing_parts": [
+    "日銀オペXLSX2件の全表",
+    "総裁会見動画の発言内容",
+    "期間内の個別発表本文・表と既存記録の網羅照合"
+  ],
+  "retry": [
+    "日銀オペXLSX2件の再取得",
+    "総裁会見動画の確認",
+    "各公式資料と既存URL・公表時刻・内容の照合"
+  ],
+  "notification": "新規knowledge文書なし。Mac通知の実機成功は未確認。",
+  "existing_tasks": "米国業務・Gmail webhook・朝6時まとめは変更なし。"
+}
