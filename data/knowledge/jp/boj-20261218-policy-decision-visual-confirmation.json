@@ -1,0 +1,25 @@
+{
+  "id": "boj-20261218-policy-decision-visual-confirmation",
+  "supersedes": "boj-20261218-policy-decision-timestamp-correction",
+  "title_ja": "日銀決定文の全5ページを画像で確認",
+  "summary_ja": "12月18日の日銀決定文は全5ページを確認し、公表時刻は11時53分だった。",
+  "notification_eligible": true,
+  "source": "日本銀行",
+  "source_url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+  "published_at": "2026-12-18T11:53:00+09:00",
+  "retrieved_at": "2026-12-20T10:05:50+09:00",
+  "facts_ja": [
+    "今回、本文・別紙の1〜4ページを画像で確認。参考の5ページは前回画像で公表時刻を確認済み。",
+    "無担保コール翌日物を1.5％程度で推移させる方針を7対2で決定し、12月21日から適用する。"
+  ],
+  "inference_ja": [
+    "画像確認は既存決定文の補完であり、新たな利上げ決定を意味しない。金やドル円への方向は織り込みや他国要因が不明なため判断保留。"
+  ],
+  "content_scope": "5ページの抽出本文と画像に基づく要約、原文全文の複製なし",
+  "missing_parts": [
+    "日銀オペ結果と総裁会見動画は別資料として未取得。",
+    "全既存記録の網羅的照合は未完。"
+  ],
+  "rights": "https://www.boj.or.jp/about/copyright.htm の条件を確認。原文全文・画像を複製せず要約と出典を記録。",
+  "dedup_note": "公表時刻訂正の旧IDを残し、未確認だった1〜4ページの画像確認を補完。追加の政策決定ではない。"
+}
