@@ -1,0 +1,42 @@
+{
+  "as_of": "2026-12-20T18:06:09+09:00",
+  "status": "partial",
+  "coverage": "前回17:06 JST以降を対象に確認を試行。情報源別の最終完全確認時点は不明で全個別資料の網羅照合未完。",
+  "sources_checked": [
+    {
+      "source": "日銀金融政策決定文",
+      "source_url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "published_at": "2026-12-18T11:53:00+09:00",
+      "retrieved_at": "2026-12-20T18:06:09+09:00",
+      "facts": "12月18日、無担保コール翌日物を1.5％程度に誘導する方針を7対2で決定、12月21日から適用。5ページPDFの抽出本文を再確認。",
+      "dedup": "同一URL・公表時刻・内容は既存boj-20261218-policy-decision-visual-confirmationおよび訂正文に記録済み。新規決定ではない。",
+      "missing_parts": "今回のPDF画像再確認未実施。総裁会見は別資料として未取得。"
+    },
+    {
+      "source": "日銀オペ",
+      "source_url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "status": "12月18日オペと12月国債補完供給のXLSXは取得失敗、両表未読。",
+      "retrieved_at": "2026-12-20T18:06:09+09:00"
+    },
+    {
+      "source": "財務省",
+      "source_url": "https://www.mof.go.jp/public_relations/whats_new/202612.html",
+      "status": "一覧取得。個別入札・買戻し資料の網羅照合未完。",
+      "retrieved_at": "2026-12-20T18:06:09+09:00"
+    }
+  ],
+  "inference": "政策条件が金利・国債需給や為替に影響し得るが、織り込み・他国政策・名目と実質金利が未確認のため方向は判断保留。",
+  "rights": "既存文書の日銀利用条件 https://www.boj.or.jp/about/copyright.htm を参照し全文は複製しない。",
+  "missing_parts": [
+    "日銀オペXLSX2件の全表",
+    "総裁会見動画の発言全体",
+    "対象期間の全個別資料と既存記録の網羅照合"
+  ],
+  "retry": [
+    "オペXLSX2件再取得",
+    "総裁会見内容を確認",
+    "日銀・財務省の個別資料を取得し既存URL等と照合"
+  ],
+  "notification": "新規knowledge文書保存なし。Mac通知の実機成功は未確認。",
+  "existing_tasks": "米国業務・Gmail webhook・朝6時まとめは変更なし。"
+}
