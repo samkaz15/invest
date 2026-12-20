@@ -1,0 +1,79 @@
+{
+  "as_of": "2026-12-21T00:09:26+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/system/files/100/iran_gl_ii.pdf",
+      "source_date": "2026-12-18",
+      "publication_time": null,
+      "retrieved_at": "2026-12-21T00:09:26+09:00",
+      "scope": "公開PDF抽出テキストの条文(a)(b)を確認。全ページの視覚確認・再配布用原本の安全確認・既存レコードとの重複照合は未完",
+      "translation_ja": "一般許可II：U M Khona and Coを含む取引の終了処理を許可する。（a）本許可の（b）に定める場合を除き、U M Khona and Co（Khona）またはKhonaが直接もしくは間接に50％以上の持分を持つ事業体が関与する取引の終了に通常付随し必要な、大統領令13846で禁止されるすべての取引を、米東部標準時2027年1月16日午前0時01分まで許可する。ただし、資産凍結対象者への支払いは、米国内に所在する利息付き凍結口座へ行わなければならない。（b）本許可は、大統領令13846で別途禁止される取引を許可しない。これには、別途許可される場合を除き、（a）に記載された凍結対象者以外の同大統領令による凍結対象者を含む取引を含む。日付：2026年12月18日。",
+      "facts": "OFACの一般許可IIは指定事業体関連取引の終了処理を期限付きで許可し、凍結対象者への支払い条件と例外を定める。",
+      "inference": "原油・金供給への実際の影響は、対象取引と他の供給条件が未確認のため保留。",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/buy-backs/",
+      "scope": "再取得エラー",
+      "period": "未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/data-hub",
+      "scope": "入口で動的オペ表が表示されず、数値を確認できない",
+      "period": "未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "scope": "入口を取得。個別本文と差分は未確認",
+      "period": "未確認"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "scope": "入口を取得。個別本文と差分は未確認",
+      "period": "未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "scope": "入口を取得。個別結果未確認",
+      "period": "未確認"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "scope": "入口を取得。各州の認証資料未確認",
+      "period": "未確認"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "scope": "入口を取得。個別資料未確認",
+      "period": "未確認"
+    }
+  ],
+  "missing_sources": [
+    "最新保存済み公表時刻およびメール経路を含む重複照合",
+    "10情報源の期間内個別資料・表の網羅",
+    "PDF全ページの視覚確認・原本の安全確認",
+    "歴史事例の史料とreview_after到来分の評価",
+    "財務省発表一覧とEIAの今回再取得"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "retry": "OFACの一般許可IIの全ページと既存記録を確認し、文書保存要否を判定。買戻し一覧とNY連銀の動的表を再取得。未処理期間を引き継ぎ、対象期間を24時間重複して照合。",
+  "github": "一次資料のknowledge JSON・日本語訳は未保存",
+  "postgresql": "未確認",
+  "pc_notification": "実機未確認"
+}
