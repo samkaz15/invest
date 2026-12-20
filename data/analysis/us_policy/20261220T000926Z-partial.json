@@ -1,0 +1,100 @@
+{
+  "as_of": "2026-12-20T09:09:26+09:00",
+  "status": "partial",
+  "document_ids": [
+    "ofac-russia-gl-131m-20261218"
+  ],
+  "coverage": "前回08:09 JST以降。情報源別の完全確認時点不明、24時間重複走査未完。",
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "今回未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "今回未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "12月17日PDF再取得失敗"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "今回未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "動的ページの実取引表未取得"
+    },
+    {
+      "id": "white_house",
+      "status": "今回未確認"
+    },
+    {
+      "id": "ofac",
+      "status": "一般許可131MのPDF抽出本文とFAQ1224・1225を取得。既存の原文訳JSONと照合。許可とFAQに期限の不一致を確認。PDFの画像・原本保存は未確認",
+      "url": "https://ofac.treasury.gov/system/files/100/russia_gl131m.pdf"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "今回未確認"
+    },
+    {
+      "id": "fec_results",
+      "status": "今回未確認、州認証未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "今回未確認"
+    }
+  ],
+  "facts": [
+    {
+      "document_id": "ofac-russia-gl-131m-20261218",
+      "source_url": "https://ofac.treasury.gov/system/files/100/russia_gl131m.pdf",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "retrieved_at": "2026-12-20T09:09:26+09:00",
+      "text": "一般許可131Mは条件付き契約の交渉・締結期限を2027年1月23日米東部標準時00:01、維持・整理期限を2027年3月20日米東部夏時間00:01と記載。実際の売却履行は別途許可が必要。既存記録に原文・訳あり。",
+      "conflict": "同日更新と記載されたFAQ1224は交渉期限を2026年12月19日、FAQ1225は維持・整理期限を2027年2月20日と記載し、PDFと不一致。どちらを現時点の実務上の期限とすべきか未解決。",
+      "related_urls": [
+        "https://ofac.treasury.gov/faqs/1224",
+        "https://ofac.treasury.gov/faqs/1225"
+      ]
+    }
+  ],
+  "reported": [],
+  "missing_sources": [
+    "PDF画像・原本安全確認",
+    "期限不一致の理由・FAQの更新状態",
+    "買戻しPDF・NY連銀表",
+    "他情報源の期間内資料",
+    "既存メール経路を含む全件照合",
+    "期限到来レビュー"
+  ],
+  "dedup": "131MのPDFは既存記録と一致、再保存せず。FAQ自体の既存記録と全文翻訳は未照合・未保存で再試行。",
+  "causal_channels": "推論：許可範囲が事業維持や石油取引に影響すれば供給や物価を通じ金利に波及し得る。売却成立、実需給、期待に関する資料は不足。",
+  "historical_comparisons": "2020年3月のFRB市場機能支援は金融流動性を直接対象とし、今回の資産売却関連許可とは異なる。当初インフレ・実質金利・エネルギー構造の同時点比較未完。史例は未検証の初期要約。",
+  "scenarios": {
+    "days": "許可期限とFAQの不一致の解消を確認",
+    "weeks": "事業維持・売却に関する別途許可や供給を確認",
+    "months": "供給、物価転嫁、金融政策反応次第",
+    "pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは両通貨の資料不足で判断保留"
+  },
+  "invalidations": [
+    "許可が実供給に影響しない",
+    "代替供給や需要減が相殺",
+    "両国政策・市場の織り込みが変化"
+  ],
+  "review_after": null,
+  "review_note": "期限到来分の一覧と評価時系列は未確認。",
+  "retry": [
+    "FAQ1224・1225の期限不一致を一次資料で再確認",
+    "FAQの既存記録照合と翻訳",
+    "PDF画像・安全確認",
+    "買戻しPDFとNY連銀表",
+    "全情報源・既存レコード照合",
+    "事後レビュー"
+  ],
+  "sync": "GitHub保存、DB、PC、朝まとめの反映は別。DB・PC・朝まとめは未確認。"
+}
