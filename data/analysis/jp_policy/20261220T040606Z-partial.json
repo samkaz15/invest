@@ -1,0 +1,39 @@
+{
+  "as_of": "2026-12-20T13:06:06+09:00",
+  "status": "partial",
+  "coverage": "前回12:06以降の差分を試行。既存全件と対象期間全体の照合は未完。",
+  "sources_checked": [
+    {
+      "source": "財務省 国庫短期証券第1427回入札結果",
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261217.htm",
+      "published_date": "2026-12-17",
+      "published_at": null,
+      "retrieved_at": "2026-12-20T13:06:06+09:00",
+      "facts": "価格競争入札の応募額10兆6416億円、募入決定額2兆3977億7000万円、平均利回り1.4357%、最高利回り1.4507%。第I非価格競争の募入決定額7022億円。発行日は12月21日。入札決定であり日銀売買ではない。",
+      "dedup": "GitHubコード検索でURL断片の一致は得られず、検索網羅性および既存全件照合は未確認。通知文書の新規保存は保留。"
+    },
+    {
+      "source": "日銀オペ",
+      "source_url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "scope": "12月18日オペ及び12月国債補完供給のXLSXを再取得できず、全表未読。"
+    }
+  ],
+  "rights": {
+    "url": "https://www.mof.go.jp/about_mof/notice/index.html",
+    "scope": "財務省は特記なければ同省に著作権帰属、権利表記がなければ公共データ利用規約第1.0版が適用と説明。例外・第三者権利確認が必要。全文複製は行わない。"
+  },
+  "inference": "入札結果は国債需給の一指標であり、これだけから名目・実質金利、金やドル円の方向を断定できない。",
+  "missing_parts": [
+    "日銀両XLSXの全表",
+    "総裁会見の動画本文",
+    "既存記録との網羅照合",
+    "期間内の講演・政策・オペ・買戻しの全個別文書"
+  ],
+  "retry": [
+    "既存data/knowledge/jp全件を取得して第1427回のURL・時刻・内容を照合し、未保存なら通知対象JSONを保存",
+    "日銀オペおよび国債補完供給XLSXを再取得",
+    "会見動画と各個別文書を確認"
+  ],
+  "mac_notification": "Mac実機での通知成功は未確認",
+  "existing_tasks": "米国業務・Gmail webhook・朝6時まとめを変更していない"
+}
