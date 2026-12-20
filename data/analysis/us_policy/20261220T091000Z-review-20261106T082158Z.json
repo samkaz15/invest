@@ -1,0 +1,14 @@
+{
+  "id": "20261220T091000Z-review-20261106T082158Z",
+  "reviewed_analysis_id": "20261106T082158Z-e024e0c8",
+  "original_as_of": "2026-11-06T08:21:58Z",
+  "original_review_after": "2026-11-13T08:21:58Z",
+  "reviewed_at": "2026-12-20T18:10:00+09:00",
+  "status": "unassessed",
+  "reason": "当初の金利上振れ・下振れ条件について、予想時点以後の同年限入札需要・実質金利・エネルギー需給・両国金利の対応系列を今回取得できず、成否は判定できない。",
+  "next_steps": [
+    "当初時点以後の観測値と取得元・時刻を取得",
+    "既存レビューとの意味上の照合を継続し根拠を追記"
+  ],
+  "prediction_accuracy_claim": null
+}
