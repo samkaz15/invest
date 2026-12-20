@@ -1,0 +1,69 @@
+{
+  "as_of": "2026-12-21T06:09:26+09:00",
+  "status": "partial",
+  "document_ids": [
+    "ofac-20261216-counter-narcotics-sdn-email"
+  ],
+  "sources_checked": [
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions/20261216",
+      "period": "2026年12月16日付、公表時刻不明",
+      "scope": "個別措置と添付図2件にアクセス。各PDFは1ページ、抽出テキストに図の一部があるが視覚確認・全文翻訳・個人情報除外検証は未完。個人情報は転記せず。",
+      "attachments": [
+        "https://ofac.treasury.gov/system/files/100/20261216_bahamas_drug_network.pdf",
+        "https://ofac.treasury.gov/system/files/100/20261216_cocaine_routes.pdf"
+      ]
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/BBR_20261217184000.pdf",
+      "period": "2026年12月17日",
+      "scope": "既存買戻しの結果表PDFを再取得したがエラー"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_16/wpsr_2026_12_16.php",
+      "period": "2026年12月16日版",
+      "scope": "再取得エラー"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "period": "未確定",
+      "scope": "入口を取得、実績の表は未確認"
+    }
+  ],
+  "facts": [
+    "OFACは12月16日付の麻薬関連指定追加・麻薬及び北朝鮮関連指定解除の資料に2図を添付。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：図と対象事業全体の確認が不十分で、金・原油の実供給や為替への影響は判断保留。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "通貨ペア双方の金利・景気と関連資料が未確認のため保留。"
+    }
+  ],
+  "invalidations": [
+    "対象事業の性格と実際の供給・取引への影響、相手国の金利・景気を確認する。"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "添付2図の視覚確認・読取、再利用可否と個人情報の精査",
+    "買戻しPDF銘柄別表・脚注",
+    "EIA週報アーカイブ及び全表",
+    "残り情報源の今回の再確認",
+    "各情報源の差分期間・既存記録の完全照合",
+    "到来済み事後レビューと歴史比較に必要な資料"
+  ],
+  "retry": "2図は未読部分として再確認。PDF・EIA・未確認期間を再試行し、重複照合後に公開文書を保存。",
+  "privacy": "図やリスト内の個人情報は保存せず。",
+  "github": "今回、新規知識JSONは未保存。",
+  "postgresql": "未確認",
+  "pc_notification": "実機未確認",
+  "morning_summary": "取込未確認"
+}
