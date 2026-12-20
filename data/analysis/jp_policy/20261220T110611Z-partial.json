@@ -1,0 +1,42 @@
+{
+  "as_of": "2026-12-20T20:06:11+09:00",
+  "status": "partial",
+  "coverage": "前回19:06 JST以降を対象に差分確認を試行。情報源別の最終完全確認時刻は不明で全個別資料の網羅照合は未完。",
+  "sources_checked": [
+    {
+      "source": "財務省 国庫短期証券第1427回入札結果",
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261217.htm",
+      "published_date": "2026-12-17",
+      "published_at": null,
+      "retrieved_at": "2026-12-20T20:06:11+09:00",
+      "facts": "価格競争応募10兆6416億円、募入2兆3977億7000万円、平均利回り1.4357%、最高1.4507%、第I非価格競争募入7022億円。入札結果であり日銀実売買ではない。",
+      "dedup": "既存mof-20261217-tbill-1427-auction-resultと同一URL・日付・主要数値。正確な公表時刻は双方不明。"
+    },
+    {
+      "source": "日銀オペ",
+      "source_url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "retrieved_at": "2026-12-20T20:06:11+09:00",
+      "status": "12月18日オペと12月国債補完供給のXLSXは再取得失敗、全表未読。"
+    },
+    {
+      "source": "日銀政策決定・財務省新着",
+      "source_url": "https://www.boj.or.jp/mopo/mpmdeci/state_2026/index.htm",
+      "status": "一覧取得。対象期間内の全個別本文と総裁会見動画の発言照合は未完。",
+      "retrieved_at": "2026-12-20T20:06:11+09:00"
+    }
+  ],
+  "inference": "入札結果は需給の一材料だが織り込み、他国要因、名目・実質金利の同時点情報が不十分なため金利、金、ドル円の方向は判断保留。",
+  "rights": "財務省利用条件 https://www.mof.go.jp/about_mof/notice/index.html を前回確認。原文全文を複製せず要約と公開URLを記録。",
+  "missing_parts": [
+    "日銀オペXLSX2件の全表",
+    "総裁会見動画の発言全体",
+    "対象期間の個別資料と既存記録の網羅照合"
+  ],
+  "retry": [
+    "日銀オペXLSX2件の再取得",
+    "総裁会見動画の確認",
+    "各個別資料と既存URL・公表時刻・内容を照合"
+  ],
+  "notification": "新規knowledge文書なし。Mac通知の実機成功は未確認。",
+  "existing_tasks": "米国業務・Gmail webhook・朝6時まとめは変更なし。"
+}
