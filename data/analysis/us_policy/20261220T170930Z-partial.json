@@ -1,0 +1,75 @@
+{
+  "as_of": "2026-12-21T02:09:30+09:00",
+  "status": "partial",
+  "document_ids": [
+    "ofac-iran-gl-ii-20261218",
+    "ofac-russia-gl-131m-20261218-visual-page-correction"
+  ],
+  "sources_checked": [
+    {
+      "id": "ofac",
+      "urls": [
+        "https://ofac.treasury.gov/system/files/100/iran_gl_ii.pdf",
+        "https://ofac.treasury.gov/system/files/100/russia_gl131m.pdf"
+      ],
+      "scope": "公式PDFの抽出本文を再確認。別URLで同一内容の既存JSONを確認。131Mは既存補完で2ページ視覚確認済み。IIは既存記録で視覚確認未了。",
+      "period": "2026-12-18付の2資料。発表時刻不明。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/buy-backs/",
+      "scope": "取得エラー",
+      "period": "未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_16/wpsr_2026_12_16.php",
+      "scope": "取得エラー",
+      "period": "未確認"
+    }
+  ],
+  "dedup": "前回まで新規保存未実施と記録した2資料は別URLで既存の知識JSONに保存済み。131Mは後続の視覚補完も存在。内容と日付を照合。新たな通知用JSONは作成しない。",
+  "facts": [],
+  "reported": [],
+  "causal_channels": [
+    "推論：制裁によって対象事業の操業や物流が変化し実供給が減れば、他条件が一定なら物価と景気に波及し得る。一般許可だけでは実際の供給変化を確認できない。"
+  ],
+  "historical_comparisons": [
+    {
+      "id": "oil-shock-1973-1974",
+      "comparison": "後年の連銀史による供給制約事例。今回の許可だけでは供給減は確認されず、当時の禁輸・減産と同一視しない。当初のインフレ・実質金利・輸入構造の定量比較は未取得。",
+      "source_kind": "retrospective"
+    },
+    {
+      "id": "great-recession-2007-2009",
+      "comparison": "後年の連銀史は信用・需要ショックを整理。今回の対象は制裁許可で、信用危機の発生を意味しない。",
+      "source_kind": "retrospective"
+    },
+    {
+      "id": "fed-response-2020-03-15",
+      "comparison": "当時のFRB実施要領は市場機能と資産購入に関する資料であり、今回の制裁許可とは制度と経路が異なる。",
+      "source_kind": "contemporaneous"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "実際の物流・生産、米国と相手国の金利・景気・市場織り込みが未確認につき通貨ペアの方向判断は保留。"
+    }
+  ],
+  "invalidations": [
+    "対象事業の操業・輸送と輸出入実績、代替供給、および価格・金利の変化を確認する。"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "ほか8情報源の今回の再確認と個別資料・表の網羅",
+    "最新保存時刻と24時間の重複期間の確定",
+    "一般許可IIの画像確認と両文書の原本・メタデータ検証",
+    "各歴史事例の当初の実質金利・インフレ・ドル資金需給およびエネルギー構造の比較データ",
+    "review_after到来分の事後評価"
+  ],
+  "retry": "前回未完了期間を継続、買戻し一覧・EIA週報を再取得し、個別資料と既存記録を照合。",
+  "github": "OFACの2件は以前に保存済み。PDF原本保存は既存記録で未確認・未保存。",
+  "postgresql": "未確認",
+  "pc_notification": "実機未確認"
+}
