@@ -1,0 +1,26 @@
+{
+  "id": "treasury-long-term-notice-20261221",
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_long_term_rate&field_tdr_date_value=2026",
+  "title_en": "U.S. Department of the Treasury Daily Treasury Long-Term Rates Update",
+  "title_ja": "米財務省の日次長期国債利回りの更新通知",
+  "published_at": null,
+  "received_at": "2026-12-22T05:56:27+09:00",
+  "topics": [
+    "treasuries"
+  ],
+  "original_text": "You are subscribed to Daily Treasury Long-Term Rates for U.S. Department of the Treasury. This information has recently been updated, and is now available.",
+  "translation_ja": "米財務省の日次長期国債利回りの配信を購読しています。この情報が更新され、閲覧できるようになりました。",
+  "facts_ja": [
+    "メールは長期国債利回り情報の更新を通知したが、数値は含まない。",
+    "公開ページの表が読み込み中のため数値、対象日、公表時刻を確認できない。"
+  ],
+  "inference_ja": [],
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "リンク先公開表の利回り数値・対象日・公表時刻・前日比較未取得。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米財務省の長期国債利回りの更新通知を受信、数値の取得と照合は未完了のままである。",
+  "dedup_note": "GitHub検索で該当URL一致なし。索引の完全性は未確認。"
+}
