@@ -1,0 +1,90 @@
+{
+  "as_of": "2026-12-21T13:09:25+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "period": "前回未確認期間の起点不明〜2026-12-21 13:09 JST",
+      "scope": "入口取得。個別資料と更新時刻の網羅照合は未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "period": "前回未確認期間の起点不明〜2026-12-21 13:09 JST",
+      "scope": "入口取得。個別資料と更新時刻の網羅照合は未完"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "period": "前回未確認期間の起点不明〜2026-12-21 13:09 JST",
+      "scope": "入口取得。個別資料と更新時刻の網羅照合は未完"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "period": "前回未確認期間の起点不明〜2026-12-21 13:09 JST",
+      "scope": "入口取得。個別資料と更新時刻の網羅照合は未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "period": "前回未確認期間の起点不明〜2026-12-21 13:09 JST",
+      "scope": "入口取得。個別資料と更新時刻の網羅照合は未完"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "period": "前回未確認期間の起点不明〜2026-12-21 13:09 JST",
+      "scope": "入口取得。個別資料と更新時刻の網羅照合は未完"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period": "前回未確認期間の起点不明〜2026-12-21 13:09 JST",
+      "scope": "入口取得。個別資料と更新時刻の網羅照合は未完"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "period": "前回未確認期間の起点不明〜2026-12-21 13:09 JST",
+      "scope": "入口取得。個別資料と更新時刻の網羅照合は未完"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "period": "前回未確認期間の起点不明〜2026-12-21 13:09 JST",
+      "scope": "入口取得。個別資料と更新時刻の網羅照合は未完"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "period": "前回未確認期間の起点不明〜2026-12-21 13:09 JST",
+      "scope": "入口取得。個別資料と更新時刻の網羅照合は未完"
+    }
+  ],
+  "facts": [],
+  "reported": [],
+  "missing_sources": [
+    "12月17日の財務省買戻しPDFは再取得失敗、個別表と脚注未確認",
+    "NY連銀データダッシュボードは主要コンテンツが取得結果に現れず、12月18日取引の内容は未確認",
+    "10情報源の個別資料、既存文書のURL・時刻・ハッシュの全件照合、EIA全表及びreview_after到来分の特定は未完了"
+  ],
+  "causal_channels": [],
+  "historical_comparisons": [
+    "初期3事例の当初と現状におけるインフレ、実質金利、流動性、エネルギー構造の資料不足。後年の解説を当時情報として扱わない。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "通貨両側の一次資料不足により方向を判断保留"
+    }
+  ],
+  "invalidations": [],
+  "review_after": null,
+  "retry": "買戻しPDF、NY連銀の個別オペ、EIA全表、各源の未確認期間と事後レビューを再取得する。",
+  "postgresql": "未確認",
+  "pc_notification": "実機未確認",
+  "morning_summary": "取込未確認"
+}
