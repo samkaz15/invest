@@ -1,0 +1,104 @@
+{
+  "as_of": "2026-12-21T14:09:27+09:00",
+  "status": "partial",
+  "document_ids": [
+    "ofac-russia-gl-131m-20261218"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "period": "前回未確認起点不明〜2026-12-21 14:09 JST",
+      "scope": "入口取得。個別資料・期間の網羅照合未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "period": "前回未確認起点不明〜2026-12-21 14:09 JST",
+      "scope": "入口取得。個別資料・期間の網羅照合未完"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "period": "前回未確認起点不明〜2026-12-21 14:09 JST",
+      "scope": "入口取得。個別資料・期間の網羅照合未完"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "period": "前回未確認起点不明〜2026-12-21 14:09 JST",
+      "scope": "入口取得。個別資料・期間の網羅照合未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "period": "前回未確認起点不明〜2026-12-21 14:09 JST",
+      "scope": "入口取得。個別資料・期間の網羅照合未完"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "period": "前回未確認起点不明〜2026-12-21 14:09 JST",
+      "scope": "入口取得。個別資料・期間の網羅照合未完"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period": "前回未確認起点不明〜2026-12-21 14:09 JST",
+      "scope": "入口と既存の131M本文を再取得。全件照合未完"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "period": "前回未確認起点不明〜2026-12-21 14:09 JST",
+      "scope": "入口取得。個別資料・期間の網羅照合未完"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "period": "前回未確認起点不明〜2026-12-21 14:09 JST",
+      "scope": "入口取得。個別資料・期間の網羅照合未完"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "period": "前回未確認起点不明〜2026-12-21 14:09 JST",
+      "scope": "入口取得。個別資料・期間の網羅照合未完"
+    }
+  ],
+  "facts": [
+    {
+      "id": "ofac-russia-gl-131m-20261218",
+      "source_url": "https://ofac.treasury.gov/system/files/100/russia_gl131m.pdf",
+      "published_at": null,
+      "retrieved_at": "2026-12-21T14:09:27+09:00",
+      "summary_ja": "条件付き契約の履行には別途OFAC許可が必要。既存記録あり。"
+    }
+  ],
+  "reported": [],
+  "missing_sources": [
+    "財務省12月17日買戻し結果PDFは再取得失敗。個別銘柄表・脚注は未確認。",
+    "NY連銀ダッシュボードの個別オペ情報は取得結果に表示されず未確認。",
+    "各情報源の個別資料と期間、既存原文ハッシュ、EIA全表、事後レビュー期限到来分の網羅確認未完。"
+  ],
+  "causal_channels": [
+    "INFERENCE: 資産売却・エネルギー供給が変化すれば物価や金利に波及し得るが、許可のみで売却成立や供給変化は確認できない。"
+  ],
+  "historical_comparisons": [
+    "1973年の供給制約のケースは後年の解説。初期インフレ・実質金利・流動性・エネルギー構造の当時と現在の比較資料は不足。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "通貨両側の資料不足につき方向は判断保留"
+    }
+  ],
+  "invalidations": [
+    "別途許可、取引成立、供給・在庫の実績が前提を変え得る。"
+  ],
+  "review_after": null,
+  "retry": "買戻しPDF、NY連銀個別オペ、EIA全表、各源の未確認期間及びレビュー対象を再確認。",
+  "postgresql": "未確認",
+  "pc_notification": "実機未確認",
+  "morning_summary": "取込未確認"
+}
