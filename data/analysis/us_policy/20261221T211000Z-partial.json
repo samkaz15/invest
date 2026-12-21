@@ -1,0 +1,168 @@
+{
+  "as_of": "2026-12-22T06:10:00+09:00",
+  "status": "partial",
+  "previous": "data/analysis/us_policy/20261221T201000Z-partial.json",
+  "document_ids": [
+    "treasury-bill-rates-notice-20261221-205625z",
+    "treasury-real-yield-curve-notice-20261221",
+    "treasury-trump-accounts-spacex-20261221-mail",
+    "treasury-sb0719-20261221-mail"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "attempted_interval": "2026-12-22T05:10:00+09:00/2026-12-22T06:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口と既存FinCENメール記録を確認。全個別発表の網羅・添付PDF未了",
+      "missing_interval": "最新保存公表時刻からの24時間重複を各情報源で完全に確認できていない"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "attempted_interval": "2026-12-22T05:10:00+09:00/2026-12-22T06:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口確認、個別入札結果と数値表未取得",
+      "missing_interval": "最新保存公表時刻からの24時間重複を各情報源で完全に確認できていない"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/buy-backs/",
+      "attempted_interval": "2026-12-22T05:10:00+09:00/2026-12-22T06:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口確認、個別買戻し結果と数値表未取得",
+      "missing_interval": "最新保存公表時刻からの24時間重複を各情報源で完全に確認できていない"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "attempted_interval": "2026-12-22T05:10:00+09:00/2026-12-22T06:10:00+09:00",
+      "status": "partial",
+      "coverage": "会合一覧確認、差分全件の本文とPDF未取得",
+      "missing_interval": "最新保存公表時刻からの24時間重複を各情報源で完全に確認できていない"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "attempted_interval": "2026-12-22T05:10:00+09:00/2026-12-22T06:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口確認、個別売買実績表を未照合",
+      "missing_interval": "最新保存公表時刻からの24時間重複を各情報源で完全に確認できていない"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "attempted_interval": "2026-12-22T05:10:00+09:00/2026-12-22T06:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口確認、全命令・外交声明の本文未照合",
+      "missing_interval": "最新保存公表時刻からの24時間重複を各情報源で完全に確認できていない"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "attempted_interval": "2026-12-22T05:10:00+09:00/2026-12-22T06:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口確認、動的一覧と関連許可PDFの全件比較未了",
+      "missing_interval": "最新保存公表時刻からの24時間重複を各情報源で完全に確認できていない"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "attempted_interval": "2026-12-22T05:10:00+09:00/2026-12-22T06:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口の過去号一覧は12月16日を表示、在庫・輸出入等の表全文未取得",
+      "missing_interval": "最新保存公表時刻からの24時間重複を各情報源で完全に確認できていない"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "attempted_interval": "2026-12-22T05:10:00+09:00/2026-12-22T06:10:00+09:00",
+      "status": "partial",
+      "coverage": "FECは結果認証が州の責任と説明、州別認証資料未照合",
+      "missing_interval": "最新保存公表時刻からの24時間重複を各情報源で完全に確認できていない"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "attempted_interval": "2026-12-22T05:10:00+09:00/2026-12-22T06:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口確認、個別公表と添付資料未照合",
+      "missing_interval": "最新保存公表時刻からの24時間重複を各情報源で完全に確認できていない"
+    }
+  ],
+  "facts": [
+    {
+      "type": "FACT",
+      "document_id": "treasury-bill-rates-notice-20261221-205625z",
+      "published_at": null,
+      "received_at": "2026-12-22T05:56:25+09:00",
+      "summary": "財務省の短期国債利回り更新通知。対象日・数値は公開表から未取得。"
+    },
+    {
+      "type": "FACT",
+      "document_id": "treasury-real-yield-curve-notice-20261221",
+      "published_at": null,
+      "received_at": "2026-12-22T05:56:17+09:00",
+      "summary": "財務省の実質利回り曲線更新通知。対象日・数値は公開表から未取得。"
+    },
+    {
+      "type": "FACT",
+      "document_id": "treasury-sb0719-20261221-mail",
+      "published_at": null,
+      "received_at": "2026-12-22T01:05:40+09:00",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0719/",
+      "summary": "財務省メールによればFinCENの通報報奨最終規則は官報掲載30日後に発効。PDF本文未取得のため規則の細部未検証。"
+    },
+    {
+      "type": "FACT",
+      "document_id": "treasury-trump-accounts-spacex-20261221-mail",
+      "published_at": null,
+      "received_at": "2026-12-22T06:03:59+09:00",
+      "source_url": "https://trumpaccounts.gov/",
+      "summary": "財務省メールは子ども向け口座900万超に各2株の寄付と発表。個別公開発表URLと寄付の独立検証は未確認。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "type": "INFERENCE",
+      "description": "実質利回りが上昇し他の条件が一定なら金の保有機会費用が上がり得るが、実際の利回り値がなく今回の変化は判定できない。原油は供給・需要から物価・景気を経て金利に波及し得るが、今回在庫表と供給影響を確認していない。",
+      "invalidation": "公開利回り表・原油需給表が仮定と異なる場合、または他要因が支配的な場合は仮説を見直す。"
+    }
+  ],
+  "historical_comparisons": [
+    {
+      "status": "未評価",
+      "reason": "史料付きケースの当初の物価・実質金利・流動性・エネルギー構造および現在の対照データを今回検証できず比較保留。3件は初期要約であり精度検証済みではない。"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "判断保留",
+      "reason": "日米双方、他通貨側の金利・景気と取得資料不足。USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDの方向を示せない。"
+    }
+  ],
+  "invalidations": [
+    "公開表、入札・買戻しの個別結果、NY連銀実績、他通貨側資料を取得し仮定と照合する。"
+  ],
+  "review_after": null,
+  "review_status": "過去の到来分を今回検索・評価できず、要再試行。",
+  "missing_sources": [
+    "10情報源の24時間重複・個別資料全体",
+    "短期・名目・実質金利表の対象日と数値",
+    "FinCEN最終規則PDF・関連PDFの全文、ページと視覚確認",
+    "史料比較と到来済み事後レビュー",
+    "朝6時まとめへの実際の取り込み状況",
+    "PC通知実機結果"
+  ],
+  "database_sync": {
+    "commit": "a5111b44929f38e00adf87f9f86e659b703289ef",
+    "workflow": "US knowledge database sync",
+    "run": 583,
+    "status": "completed",
+    "conclusion": "failure",
+    "postgresql": "反映成功を確認できず"
+  },
+  "retry": true
+}
