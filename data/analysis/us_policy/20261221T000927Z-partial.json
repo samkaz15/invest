@@ -1,0 +1,70 @@
+{
+  "as_of": "2026-12-21T09:09:27+09:00",
+  "status": "partial",
+  "document_ids": [
+    "ofac-iran-gl-ii-20261218",
+    "ofac-russia-gl-131m-20261218",
+    "treasury-buyback-result-20261217-5y7y"
+  ],
+  "sources_checked": [
+    {
+      "id": "ofac",
+      "period": "2026-12-18発表文書を再確認。期間網羅性未確認",
+      "scope": "イランII全文とロシア131Mの2ページ抽出本文。既存文書と照合",
+      "url": "https://ofac.treasury.gov/press-releases?page=0"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "2026-12-17個別結果の再取得を試行",
+      "scope": "PDF取得失敗、既存記録のみ確認",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/BBR_20261217184000.pdf"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "起点未確定",
+      "scope": "入口のみ取得、表未取得",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/"
+    }
+  ],
+  "missing_sources": [
+    "財務省ニュース、入札、FRB、NY連銀、ホワイトハウス、FEC、CFIUSの7情報源は今回未取得",
+    "OFAC全件一覧及び最新公表時刻から24時間を重ねた網羅確認は未完了",
+    "12月17日買戻しPDFの銘柄別表・脚注は再取得失敗、EIA表・PDF未取得",
+    "既存記録の全件内容ハッシュ照合、レビュー期限到来分の特定は未完了"
+  ],
+  "facts": [
+    {
+      "id": "ofac-iran-gl-ii-20261218",
+      "fact": "一般許可IIは指定事業体の取引整理に期限と条件を設ける。公表時刻不明。",
+      "source_url": "https://ofac.treasury.gov/system/files/100/iran_gl_ii.pdf",
+      "retrieved_at": "2026-12-21T09:09:27+09:00"
+    },
+    {
+      "id": "ofac-russia-gl-131m-20261218",
+      "fact": "131MはLukoil Internationalの条件付き契約交渉等を許可する一方、契約履行には別途許可が必要。公表時刻不明。",
+      "source_url": "https://ofac.treasury.gov/system/files/100/russia_gl131m.pdf",
+      "retrieved_at": "2026-12-21T09:09:27+09:00"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 制裁の適用範囲や資産処分が供給に影響する場合、エネルギー価格、インフレ及び金利に波及しうるが、本資料のみでは供給変化は確認できない。"
+  ],
+  "historical_comparisons": [
+    "前回確認した1973年の供給制約とは供給網・金融政策・米国のエネルギー構造の相違を検証する必要がある。当初のインフレ、実質金利、流動性及び現在の値は未取得。歴史ケースは初期要約。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "通貨両側の一次資料不足によりUSDJPY等の方向は判断保留"
+    }
+  ],
+  "invalidations": [
+    "対象資産の実際の処分、供給・在庫の変化、別途許可の有無が推論を修正しうる"
+  ],
+  "review_after": null,
+  "retry": "買戻しPDF、EIA表、OFAC一覧及び未取得7情報源、過去review_afterを再取得・照合する。",
+  "postgresql": "未確認",
+  "pc_notification": "実機未確認",
+  "morning_summary": "取込未確認"
+}
