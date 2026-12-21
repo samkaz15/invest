@@ -1,0 +1,104 @@
+{
+  "as_of": "2026-12-22T03:10:00+09:00",
+  "previous": "data/analysis/us_policy/20261221T171000Z-partial.json",
+  "status": "partial",
+  "document_ids": [
+    "treasury-sb0719-20261221-mail"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "attempted_interval": "2026-12-22 02:10〜03:10 JST",
+      "status": "入口・検索結果確認、個別発表の全期間確認は未了",
+      "coverage": "24時間の重複期間を含む網羅照合未了"
+    },
+    {
+      "id": "treasury_auctions",
+      "attempted_interval": "2026-12-22 02:10〜03:10 JST",
+      "status": "入口・検索結果確認、個別発表の全期間確認は未了",
+      "coverage": "24時間の重複期間を含む網羅照合未了"
+    },
+    {
+      "id": "treasury_buybacks",
+      "attempted_interval": "2026-12-22 02:10〜03:10 JST",
+      "status": "入口・検索結果確認、個別発表の全期間確認は未了",
+      "coverage": "24時間の重複期間を含む網羅照合未了"
+    },
+    {
+      "id": "fed_fomc",
+      "attempted_interval": "2026-12-22 02:10〜03:10 JST",
+      "status": "入口・検索結果確認、個別発表の全期間確認は未了",
+      "coverage": "24時間の重複期間を含む網羅照合未了"
+    },
+    {
+      "id": "nyfed_operations",
+      "attempted_interval": "2026-12-22 02:10〜03:10 JST",
+      "status": "入口・検索結果確認、個別発表の全期間確認は未了",
+      "coverage": "24時間の重複期間を含む網羅照合未了"
+    },
+    {
+      "id": "white_house",
+      "attempted_interval": "2026-12-22 02:10〜03:10 JST",
+      "status": "入口・検索結果確認、個別発表の全期間確認は未了",
+      "coverage": "24時間の重複期間を含む網羅照合未了"
+    },
+    {
+      "id": "ofac",
+      "attempted_interval": "2026-12-22 02:10〜03:10 JST",
+      "status": "入口・検索結果確認、個別発表の全期間確認は未了",
+      "coverage": "24時間の重複期間を含む網羅照合未了"
+    },
+    {
+      "id": "eia_petroleum",
+      "attempted_interval": "2026-12-22 02:10〜03:10 JST",
+      "status": "入口・検索結果確認、個別発表の全期間確認は未了",
+      "coverage": "24時間の重複期間を含む網羅照合未了"
+    },
+    {
+      "id": "fec_results",
+      "attempted_interval": "2026-12-22 02:10〜03:10 JST",
+      "status": "入口・検索結果確認、個別発表の全期間確認は未了",
+      "coverage": "24時間の重複期間を含む網羅照合未了"
+    },
+    {
+      "id": "cfius",
+      "attempted_interval": "2026-12-22 02:10〜03:10 JST",
+      "status": "入口・検索結果確認、個別発表の全期間確認は未了",
+      "coverage": "24時間の重複期間を含む網羅照合未了"
+    }
+  ],
+  "facts": [
+    {
+      "type": "FACT",
+      "document_id": "treasury-sb0719-20261221-mail",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0719/",
+      "summary": "制裁等に関する通報者報奨制度の最終規則について、メール経路で記録済み。",
+      "publication_date": "2026-12-21 米国日付・時刻不明",
+      "received_at": "2026-12-22T01:05:40+09:00"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "type": "INFERENCE",
+      "description": "制裁執行が実取引を制約すれば原油取引費用へ波及し得るが、発表自体は新たな供給削減を示さない。",
+      "invalidation": "執行や実取引量に変化が確認されなければ経路の重要性は弱い。"
+    }
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [
+    "両通貨の根拠不足のため為替方向は保留"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "FinCEN最終規則PDF再取得失敗。ページ・訳・図表欠損",
+    "TreasuryDirect入札・買戻し動的表とNY連銀ダッシュボード個別オペのデータ取得未了",
+    "OFAC個別資料、州別選挙認証、EIA全文表",
+    "過去史料との比較と事後レビュー",
+    "メール経路を含む全記録のハッシュ重複照合",
+    "PostgreSQL同期は直近該当コミットで失敗。反映未確認",
+    "PC通知、朝まとめ反映は未確認"
+  ],
+  "retry": true
+}
