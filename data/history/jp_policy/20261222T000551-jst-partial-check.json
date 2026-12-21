@@ -1,0 +1,52 @@
+{
+  "run_id": "20261222T000551-jst",
+  "started_at": "2026-12-22T00:05:51+09:00",
+  "recorded_at": "2026-12-22T00:06:39+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261221T230550-jst-partial-check.json",
+  "coverage_note": "前回記録以降の差分を一部確認。取得不能な資料があり、網羅確認や新着なしとは判定できない。",
+  "checks": [
+    {
+      "source": "日本銀行オペ統計",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261221.xlsx",
+      "status": "取得失敗",
+      "retry": true
+    },
+    {
+      "source": "日本銀行補完貸付統計",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "status": "取得失敗",
+      "retry": true
+    },
+    {
+      "source": "日本銀行公表予定",
+      "url": "https://www.boj.or.jp/about/calendar",
+      "status": "一覧確認",
+      "note": "12月22日17時頃の銘柄別国債保有額は予定であり、今回の公表結果ではない。"
+    },
+    {
+      "source": "財務省第122回国債市場特別参加者会合",
+      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/index.html",
+      "status": "一覧確認、資料PDF再取得失敗",
+      "pdf_url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214pd122.pdf",
+      "missing": "前回未確認のPDF 17〜25ページを含む本文・図表の追加確認は未了。",
+      "retry": true
+    }
+  ],
+  "pending": [
+    {
+      "source": "日本銀行2026年12月18日総裁会見PDF",
+      "status": "前回未取得。今回再取得未実施",
+      "retry": true
+    },
+    {
+      "source": "日本銀行・財務省の対象一覧全般",
+      "status": "前回以降の完全な網羅確認は未了",
+      "retry": true
+    }
+  ],
+  "knowledge_records_created": 0,
+  "dedup": "前回保存済みの第122回議事要旨を重複作成せず。未取得資料は内容比較不能。",
+  "mac_notification": "実機での通知成功は未確認",
+  "other_systems": "既存の米国業務、Gmail webhook、朝6時まとめは変更していない"
+}
