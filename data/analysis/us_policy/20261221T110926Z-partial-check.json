@@ -1,0 +1,55 @@
+{
+  "as_of": "2026-12-21T20:09:26+09:00",
+  "status": "partial",
+  "previous_analysis": "data/analysis/us_policy/20261221T100930Z-partial-check.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "ofac",
+      "period": "2026-12-18付資料。公表時刻・版の変更時刻は不明。",
+      "urls": [
+        "https://ofac.treasury.gov/system/files/100/russia_gl131m.pdf",
+        "https://ofac.treasury.gov/faqs/1224/",
+        "https://ofac.treasury.gov/faqs/1225/",
+        "https://ofac.treasury.gov/system/files/100/iran_gl_ii.pdf"
+      ],
+      "scope": "131M PDF全2ページを画像でも確認しFAQと再照合。PDFとFAQの期限不一致は解消せず。II PDF1ページ抽出本文を取得。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "差分期間未確定",
+      "scope": "入口の再取得がアクセスエラー。"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "差分期間未確定",
+      "scope": "入口を再取得、動的な個別結果表は未取得。"
+    }
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "text": "131M PDF画像は交渉期限2027年1月23日00:01 EST、維持・終了期限同年3月20日00:01 EDTと表示。FAQはそれぞれ2026年12月19日と2027年2月20日を表示。改定経緯と現時点の有効版は確定できない。",
+      "source_url": "https://ofac.treasury.gov/system/files/100/russia_gl131m.pdf",
+      "retrieved_at": "2026-12-21T20:09:26+09:00"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "missing_sources": [
+    "OFAC文書間の差異の理由と現行版",
+    "既存knowledgeおよびメール経路との完全な重複照合",
+    "PDF全文の翻訳と保存",
+    "他の情報源の個別資料",
+    "歴史比較と到来レビュー",
+    "通貨両側の資料"
+  ],
+  "retry": "OFAC改定履歴、重複照合、未取得各資料を次回再確認。",
+  "database_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "実際の取り込み未確認"
+}
