@@ -1,0 +1,45 @@
+{
+  "run_id": "20261221T200554-jst-partial-check",
+  "started_at": "2026-12-21T20:05:54+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261221T190550-jst-partial-check.json",
+  "coverage": "前回以後の差分確認を試行。最新の保存済み文書全件との照合が未完のため網羅性不明。",
+  "sources": [
+    {
+      "name": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "入口を確認。",
+      "missing": "12月21日のオファー・落札結果xlsxと国債補完供給銘柄xlsxは再取得失敗。金額や銘柄は不明。",
+      "retry_urls": [
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261221.xlsx",
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+      ]
+    },
+    {
+      "name": "日銀総裁会見",
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
+      "result": "PDF直接取得に再度失敗。",
+      "missing": "既存補足に記載された未読ページ・図表は引き続き未確認。"
+    },
+    {
+      "name": "財務省週間予定",
+      "url": "https://www.mof.go.jp/public_relations/weekly_schedule/",
+      "result": "予定表には12月22日10:30流動性供給入札、12:35結果、12月24日10:30 2年利付国債入札、12:35結果と記載。予定は変更あり得る。",
+      "missing": "予定は結果や実売買ではない。発表時刻・過去記録との完全照合は未確認。"
+    },
+    {
+      "name": "財務省入札カレンダー",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "入口を確認。",
+      "missing": "個別資料と既存記録の完全照合は未完了。"
+    }
+  ],
+  "records_created": [],
+  "retry": [
+    "オペ2件のxlsx",
+    "会見PDF未読ページ",
+    "対象一次資料と既存knowledge全件の照合"
+  ],
+  "notification_status": "Mac通知は実機未確認。",
+  "other_tasks": "米国業務、Gmail webhook、朝6時まとめの設定変更なし。"
+}
