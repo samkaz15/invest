@@ -1,0 +1,36 @@
+{
+  "run_id": "20261222T030552-jst",
+  "as_of": "2026-12-22T03:06:30+09:00",
+  "status": "partial",
+  "previous": "data/history/jp_policy/20261222T020552-jst-partial-check.json",
+  "created": [
+    "data/knowledge/jp/boj-governor-press-20261218-20261221-addendum-20261222.json"
+  ],
+  "checks": [
+    {
+      "source": "植田総裁会見",
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
+      "status": "URL直接取得は失敗したが検索済みPDFの抽出テキストから4〜5、7〜8、12〜13ページ付近を確認。残りの全ページと視覚確認は未了。",
+      "retry": true
+    },
+    {
+      "source": "日銀オペ結果XLSX",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261221.xlsx",
+      "status": "再取得失敗",
+      "retry": true
+    },
+    {
+      "source": "財務省会合PDF",
+      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214pd122.pdf",
+      "status": "再取得失敗。未確認の17〜25ページを含む。",
+      "retry": true
+    },
+    {
+      "source": "財務省入札・新着および日銀オペ一覧",
+      "status": "入口取得。全対象期間・資料の網羅確認は未了。",
+      "retry": true
+    }
+  ],
+  "dedup": "同一会見の補完は旧IDを残しsupersedes。再通知対象外。",
+  "notification": "Mac実機は未確認。"
+}
