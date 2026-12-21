@@ -1,0 +1,40 @@
+{
+  "run_id": "20261222T020552-jst",
+  "as_of": "2026-12-22T02:06:32+09:00",
+  "status": "partial",
+  "previous": "data/history/jp_policy/20261222T010553-jst-partial-check.json",
+  "created": [
+    "data/knowledge/jp/boj-governor-press-20261218-published-20261221.json"
+  ],
+  "checks": [
+    {
+      "source": "日本銀行会見資料",
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
+      "status": "前回未取得だったPDFの冒頭から3ページ付近を取得。4ページ以降は未読、全ページ数・図表視覚確認未了。",
+      "retry": true
+    },
+    {
+      "source": "日銀オペ12月21日",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261221.xlsx",
+      "status": "取得失敗",
+      "retry": true
+    },
+    {
+      "source": "財務省会合資料",
+      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214pd122.pdf",
+      "status": "取得失敗、17〜25ページを含む図表は未確認",
+      "retry": true
+    },
+    {
+      "source": "財務省入札予定",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "12月22日の流動性供給入札は予定。結果は未確認。"
+    }
+  ],
+  "missing": [
+    "日銀・財務省全対象の網羅的差分",
+    "内容ハッシュによる完全な既存データ照合",
+    "Mac通知の実機確認"
+  ],
+  "notification": "GitHub保存とMac通知の成否は別。実機未確認。"
+}
