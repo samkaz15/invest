@@ -1,0 +1,40 @@
+{
+  "run_id": "20261221T160604-jst-partial-check",
+  "started_at": "2026-12-21T16:06:04+09:00",
+  "status": "partial",
+  "basis": "既存記録との差分確認。確認できた範囲のみを記録し、未取得を新着なしとしない。",
+  "sources": [
+    {
+      "name": "日本銀行 新着情報・総裁記者会見",
+      "status": "partial",
+      "finding": "2026年12月18日の総裁記者会見の12月21日公開PDFについて、既存記録の補足を保存。公開時刻は不明。",
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
+      "limitations": "15ページ中、既存記録の1〜3ページと今回確認した5〜6、12〜13ページ以外は未確認。8〜9ページは一部のみ確認。図表の目視確認は未実施。"
+    },
+    {
+      "name": "日本銀行 金融市場調節・国債オペ",
+      "status": "partial",
+      "limitations": "12月21日のオペ関連xlsxを取得できず、内容未確認。再取得が必要。"
+    },
+    {
+      "name": "財務省 国債入札・買入消却",
+      "status": "partial",
+      "limitations": "12月の入札日程を確認。買戻しの個別資料は未検証であり、再確認が必要。"
+    }
+  ],
+  "records_created": [
+    {
+      "id": "boj-20261221-ueda-press-20261218-supplement-1606",
+      "path": "data/knowledge/jp/boj-20261221-ueda-press-20261218-supplement-1606.json",
+      "commit": "7c027698fd35d4d9726c9a5502376af39c6c42c5",
+      "supersedes": "boj-20261221-ueda-press-20261218"
+    }
+  ],
+  "retry": [
+    "会見PDFの未確認ページおよび図表を確認",
+    "日銀12月21日オペ関連xlsxを再取得",
+    "財務省の買戻し個別一次資料を確認"
+  ],
+  "notification_status": "GitHub保存済み。Mac実機での通知成功は未確認。",
+  "schedule_status": "本実行では既存タスクを停止・削除していない。"
+}
