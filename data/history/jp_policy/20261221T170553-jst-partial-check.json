@@ -1,0 +1,43 @@
+{
+  "run_id": "20261221T170553-jst-partial-check",
+  "started_at": "2026-12-21T17:05:53+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261221T160604-jst-partial-check.json",
+  "review_window": "前回確認後から本実行時刻までを対象としたが、一覧の十分な取得と既存記録全件照合が未完了。",
+  "sources": [
+    {
+      "name": "日銀ニュース一覧",
+      "url": "https://www.boj.or.jp/whatsnew/index.htm",
+      "status": "partial",
+      "missing": "今回の取得結果から12月21日の一覧を確認できず。講演・会見・決定会合の差分は未確定。"
+    },
+    {
+      "name": "日銀オペ",
+      "url": "https://www.boj.or.jp/mopo/measures/mkt_ope/index.htm",
+      "status": "partial",
+      "missing": "入口を確認。12月21日の個別買入・売却オペおよび前回未取得xlsxを確認できず。"
+    },
+    {
+      "name": "財務省入札",
+      "url": "https://www.mof.go.jp/jgbs/auction/",
+      "status": "partial",
+      "missing": "入札情報の入口を確認。指定カレンダーURLは取得失敗。個別入札・買戻しは未確認。"
+    },
+    {
+      "name": "総裁会見PDF",
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
+      "status": "failed",
+      "missing": "PDF直接取得失敗。前回記録の未確認ページと図表を再確認できず。"
+    }
+  ],
+  "records_created": [],
+  "deduplication": "直前の会見補足JSONを確認。全既存資料との照合は未完了。新規対象なしとは判定しない。",
+  "retry": [
+    "日銀ニュース一覧から前回以後の個別資料取得",
+    "日銀オペxlsxの再取得",
+    "財務省の入札・買戻し個別一次資料を確認",
+    "会見PDF未確認ページと図表の再取得"
+  ],
+  "notification_status": "Mac実機での通知成功は未確認。",
+  "other_tasks": "米国業務、Gmail webhook、朝6時まとめの設定は変更していない。"
+}
