@@ -1,0 +1,45 @@
+{
+  "run_id": "20261221T220551-jst-partial-check",
+  "started_at": "2026-12-21T22:05:51+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261221T210550-jst-partial-check.json",
+  "coverage": "前回以後の差分確認を試行。既存knowledge検索を実施したが全件照合は未完了。",
+  "sources": [
+    {
+      "name": "財務省新着情報",
+      "url": "https://www.mof.go.jp/public_relations/whats_new/202612.html",
+      "result": "12月21日掲載の第122回国債市場特別参加者会合議事要旨を発見。",
+      "missing": "公表時刻不明。"
+    },
+    {
+      "name": "財務省会合議事要旨",
+      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214.html",
+      "result": "当局が短期国債への振替を検討し、超長期債の扱いについて参加者の意見が分かれた。案と決定を区別して保存。",
+      "missing": "171行以降および配付資料17〜25ページの図表は未確認。"
+    },
+    {
+      "name": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "missing": "12月21日のxlsxを再取得できず、結果表は未確認。"
+    },
+    {
+      "name": "日銀総裁会見",
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
+      "missing": "PDF直接取得失敗。先行記録の未読ページと図表は未確認。"
+    }
+  ],
+  "records_created": [
+    {
+      "id": "mof-jgbpd-122-minutes-20261221",
+      "path": "data/knowledge/jp/mof-jgbpd-122-minutes-20261221.json",
+      "commit": "0af11c9952adf0abae487e5f089bbb6003600df2"
+    }
+  ],
+  "retry": [
+    "会合本文残部および配付資料",
+    "日銀オペxlsxと会見PDF",
+    "既存記録全件との重複照合"
+  ],
+  "notification_status": "GitHubに保存済み。Mac実機通知は未確認。",
+  "other_tasks": "既存の米国業務、Gmail webhook、朝6時まとめを変更していない。"
+}
