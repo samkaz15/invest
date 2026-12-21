@@ -1,0 +1,102 @@
+{
+  "as_of": "2026-12-22T01:10:09+09:00",
+  "status": "partial",
+  "previous": "data/analysis/us_policy/20261221T151000Z-partial.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "period": "前回00:10 JSTから今回01:10 JSTの差分を対象とした入口確認。全期間・個別資料の網羅性未検証",
+      "status": "入口と12月21日付FinCEN発表本文を確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "period": "前回00:10 JSTから今回01:10 JSTの差分を対象とした入口確認。全期間・個別資料の網羅性未検証",
+      "status": "入口のみ、個別文書未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "period": "前回00:10 JSTから今回01:10 JSTの差分を対象とした入口確認。全期間・個別資料の網羅性未検証",
+      "status": "入口のみ、個別文書未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "period": "前回00:10 JSTから今回01:10 JSTの差分を対象とした入口確認。全期間・個別資料の網羅性未検証",
+      "status": "入口のみ、個別文書未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "period": "前回00:10 JSTから今回01:10 JSTの差分を対象とした入口確認。全期間・個別資料の網羅性未検証",
+      "status": "入口のみ、個別文書未確認"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "period": "前回00:10 JSTから今回01:10 JSTの差分を対象とした入口確認。全期間・個別資料の網羅性未検証",
+      "status": "入口のみ、個別文書未確認"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period": "前回00:10 JSTから今回01:10 JSTの差分を対象とした入口確認。全期間・個別資料の網羅性未検証",
+      "status": "入口は動的リスト表示待ちで個別件名取得不能"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "period": "前回00:10 JSTから今回01:10 JSTの差分を対象とした入口確認。全期間・個別資料の網羅性未検証",
+      "status": "入口と12月16日付週報の要約および表の一部を確認"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "period": "前回00:10 JSTから今回01:10 JSTの差分を対象とした入口確認。全期間・個別資料の網羅性未検証",
+      "status": "入口のみ、個別文書未確認"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "period": "前回00:10 JSTから今回01:10 JSTの差分を対象とした入口確認。全期間・個別資料の網羅性未検証",
+      "status": "入口のみ、個別文書未確認"
+    }
+  ],
+  "facts": [
+    {
+      "type": "FACT",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0719/",
+      "published_at": "2026-12-21（米国日付、時刻不明）",
+      "retrieved_at": "2026-12-22T01:10:09+09:00",
+      "summary": "FinCENは金融犯罪・制裁違反等の通報者への報奨制度の最終規則を公表。施行は官報掲載から30日後、支払いは2027年6月開始見込みと財務省が説明。官報掲載日と規則本文未確認。"
+    },
+    {
+      "type": "FACT",
+      "source_url": "https://ir.eia.gov/wpsr/summary.txt",
+      "published_at": "2026-12-16（時刻不明）",
+      "observation_date": "2026-12-11",
+      "retrieved_at": "2026-12-22T01:10:09+09:00",
+      "summary": "商業原油在庫は前週比210万バレル減の4億2250万バレル。表冒頭は4億2248.1万バレルと記載。最新発表とは限らず、前回からの新着ではない。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "missing_sources": [
+    "既存メール・knowledge全件とのURL・時刻・ハッシュ照合",
+    "FinCEN規則全文・官報",
+    "EIA表全169行とPDF",
+    "入札・買戻し動的表、NY連銀個別オペ、OFACリスト",
+    "FEC経由の州認証",
+    "史料付き歴史比較と到来レビュー",
+    "朝のまとめ・DB同期・PC通知の状況"
+  ],
+  "retry": true,
+  "notes": "取得済み一次資料の完全な原文・翻訳保存は重複照合不十分のため未実施。通貨ペアと金の判断は資料不足で保留。"
+}
