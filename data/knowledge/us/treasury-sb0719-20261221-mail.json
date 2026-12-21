@@ -1,0 +1,38 @@
+{
+  "id": "treasury-sb0719-20261221-mail",
+  "source_url": "https://home.treasury.gov/news/press-releases/sb0719/",
+  "title_en": "Treasury Takes Final Step to Begin Whistleblower Awards",
+  "title_ja": "米財務省、通報者報奨制度の最終規則を公表",
+  "published_at": null,
+  "published_date_original": "2026-12-21",
+  "received_at": "2026-12-22T01:05:40+09:00",
+  "topics": [
+    "sanctions",
+    "oil",
+    "other_us"
+  ],
+  "original_text": "*WASHINGTON*— Today, the U.S. Department of the Treasury’s Financial Crimes Enforcement Network (FinCEN) issued a final rule [公開リンク] that will operationalize payouts for eligible whistleblower tips related to fraud, sanctions violations, and other illicit finance.\n\n“Few resources are more valuable in protecting the American people from terrorists, fraudsters, and criminal networks than the knowledge of those willing to come forward,” said *Secretary of the Treasury Scott Bessent. *“Today, we are taking the final step to pay cash rewards to those whistleblowers. Their vigilance safeguards our national security and financial system by holding violators to account.”\n\n\n \n\nFinCEN expects to begin issuing payouts in June 2027. The final rule includes: \n\n\n  * Procedures for whistleblowers to share information about potential violations in a timely and secure manner, including for submitting an award application; \n  * Eligibility criteria for making awards and the process for adjudicating award applications; \n  * Awards of 10 to 30 percent of collected monetary penalties for individuals whose tip leads to a successful enforcement action by Treasury or the Department of Justice; and \n  * Protections for whistleblowers who provide information to FinCEN’s whistleblower program. \n\nThe final rule is effective 30 days after it is published in the \"Federal Register\", but FinCEN encourages whistleblowers to submit information at any time, and to provide detailed, specific documentation to support their claims.\n\n \n\nThis includes information about violations of the Bank Secrecy Act or Office of Foreign Assets Control-administered sanctions regulations that may involve the use of Iranian proxies and facilitators operating outside of Iran, as discussed in FinCEN's whistleblower bulletin on Iran-related finance [公開リンク] (available in several languages [公開リンク]).  \n\n \n\nFinCEN is also interested in information about violations of the Bank Secrecy Act or sanctions programs that may involve, enable, or arise out of a suspected fraud scheme, as discussed in FinCEN’s whistleblower bulletin on fraud-related violations [公開リンク].\n\n \n\nTo learn more about the whistleblower program, including how to report tips and submit award applications, visit FinCEN’s webpage for the Office of the Whistleblower [公開リンク].",
+  "translation_ja": "【ワシントン】米財務省金融犯罪取締ネットワーク（FinCEN）は、詐欺、制裁違反、その他の不正金融に関する適格な通報への報奨金支払いを実施するための最終規則を公表した。\n\nベッセント財務長官は、テロリストや詐欺師、犯罪組織から米国民を守るうえで、名乗り出る人々の知識は極めて貴重であり、通報者への現金報奨を支払う最終段階に進む、その警戒心が違反者に責任を負わせ、安全保障と金融システムを守る、と述べた。\n\nFinCENは2027年6月に支払いを始める見込みとしている。最終規則には、報奨申請を含む、違反の可能性に関する情報を適時かつ安全に共有する手続き、報奨の適格基準と申請の審査手続き、財務省または司法省による執行の成功につながる通報をした人に対する徴収済み金銭制裁額の10〜30％の報奨、FinCENの通報制度に情報を提供する人の保護が含まれる。\n\n最終規則は官報掲載の30日後に発効する。FinCENはいつでも情報を提出でき、主張を裏付ける具体的で詳細な資料を提供するよう促している。\n\n対象には、イラン国外で活動するイランの代理人や協力者が関わる可能性のある銀行秘密法またはOFAC所管の制裁規則の違反に関する情報が含まれ、イラン関連の不正金融に関する通報者向け資料で説明している。複数言語版もある。\n\nFinCENはまた、詐欺の疑いのある仕組みに関係し、これを可能にし、またはそこから生じる可能性のある銀行秘密法や制裁制度の違反に関する情報にも関心があり、詐欺関連違反に関する通報者向け資料で説明している。\n\n通報や報奨申請を含む制度の詳細はFinCENの通報者事務局の公式ページを参照。",
+  "facts_ja": [
+    "FinCENが通報報奨制度の最終規則を公表した。官報掲載日は未確認。",
+    "イラン関連金融の資料に原油密輸・制裁回避の記載があるが、今回の発表は新たな原油制裁や供給量変更の発表ではない。"
+  ],
+  "inference_ja": [
+    "執行制度の変更が将来の制裁遵守費用に影響する可能性はあるが、実際の執行や原油供給への影響は未確認。"
+  ],
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "メール本文にリンクされた最終規則PDFは取得失敗、ページ数・内容・訳・図表未確認。",
+    "イラン関連及び詐欺関連PDFは本文の一部取得のみ、全ページ視覚確認・翻訳・権利と個人情報確認未了。別文書として保存するため再試行。"
+  ],
+  "related_public_urls": [
+    "https://www.fincen.gov/sites/default/files/100/Whistleblower-Final-Rule.pdf",
+    "https://www.fincen.gov/system/files/2026-09/Iran-FinCEN-WB-Bulletin-RE-Iran.pdf",
+    "https://www.fincen.gov/system/files/2026-02/owb-whistleblower-bulletin.pdf"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米財務省が制裁違反などの通報報奨制度の最終規則を公表、原油関連資料の確認は継続中",
+  "privacy_note": "配送情報と連絡先を除き、個人化されたリンクは公開リンク表記に置換。",
+  "dedup_note": "GitHub検索で表題一致なし。索引の完全性は未確認。"
+}
