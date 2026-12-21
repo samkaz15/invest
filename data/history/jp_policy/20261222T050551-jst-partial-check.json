@@ -1,0 +1,40 @@
+{
+  "run_id": "20261222T050551-jst",
+  "as_of": "2026-12-22T05:06:00+09:00",
+  "status": "partial",
+  "previous": "data/history/jp_policy/20261222T040552-jst-partial-check.json",
+  "coverage": "04:06〜05:06 JSTの差分を対象に日銀・財務省一覧を確認。全資料・既存記録との内容照合は未完。",
+  "checks": [
+    {
+      "source": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "一覧取得。12月21日結果XLSXは再取得失敗、買入・売却額と銘柄は未確認。",
+      "retry": true
+    },
+    {
+      "source": "財務省国債市場特別参加者会合資料",
+      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214pd122.pdf",
+      "result": "再取得失敗。前回未確認の17〜25ページを含む図表未確認。",
+      "retry": true
+    },
+    {
+      "source": "日銀総裁会見",
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/index.htm",
+      "result": "会見一覧確認。12月18日会見は既存記録と補足があり、未読ページ・視覚確認は未了。",
+      "retry": true
+    },
+    {
+      "source": "財務省新着と入札",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "12月22日の流動性供給入札は予定であり、結果は未確認。",
+      "retry": true
+    },
+    {
+      "source": "日銀予定",
+      "url": "https://www.boj.or.jp/about/calendar",
+      "result": "12月22日17時頃の銘柄別国債保有残高は予定。"
+    }
+  ],
+  "knowledge_records_created": 0,
+  "notification": "Mac実機での配信成功は未確認。"
+}
