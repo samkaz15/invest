@@ -1,0 +1,46 @@
+{
+  "run_id": "20261222T070551-jst",
+  "as_of": "2026-12-22T07:06:00+09:00",
+  "status": "partial",
+  "previous": "data/history/jp_policy/20261222T060551-jst-partial-check.json",
+  "coverage": "前回06:06 JST以降の差分を対象に入口を確認。過去の欠損も再試行。全件および既存記録の完全照合は未了。",
+  "checks": [
+    {
+      "source": "日銀会見",
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
+      "status": "12月21日掲載、18日会見の15ページPDFを取得。冒頭では政策金利目標を1.25%程度から1.5%程度に変更した会合の決定を説明。追加利上げのペースは特定せずと総裁が発言。会見資料は前回履歴で保存済みと確認されているため重複作成せず。全ページの視覚確認と既存文書の補完照合は未了。",
+      "published_at": null,
+      "published_date": "2026-12-21",
+      "retrieved_at": "2026-12-22T07:06:00+09:00",
+      "retry": true
+    },
+    {
+      "source": "財務省特別参加者会合",
+      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214.html",
+      "status": "12月21日掲載の議事要旨入口を確認。資料PDFの再取得に失敗し17〜25ページを含め未読部分あり。既存記録の完全照合未了。",
+      "retry": true
+    },
+    {
+      "source": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "status": "入口は取得。12月21日実績XLSXの各オペ・銘柄を本回取得・照合できず。",
+      "retry": true
+    },
+    {
+      "source": "財務省入札",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "入札予定表を確認。12月22日分の結果は未確認。予定を結果と扱わない。",
+      "retry": true
+    },
+    {
+      "source": "財務省国債新着",
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "一覧に12月21日の会合議事要旨と12月18日国債金利情報を確認。個別数値表と既存記録の全件照合は未了。",
+      "retry": true
+    }
+  ],
+  "facts_vs_inferences": "会見の利上げは12月18日の決定の説明であり、新たな決定ではない。日米金利と実質金利の双方のデータ未取得により金とドル円の方向は判断保留。",
+  "knowledge_records_created": 0,
+  "retry": true,
+  "notification": "Mac実機での通知成否は未確認。"
+}
