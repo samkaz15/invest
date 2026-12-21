@@ -1,0 +1,44 @@
+{
+  "run_id": "20261221T180550-jst-partial-check",
+  "started_at": "2026-12-21T18:05:50+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261221T170553-jst-partial-check.json",
+  "coverage": "前回実行以後の差分を試行。既存記録全件と公表時刻の照合が未完了のため網羅性不明。",
+  "sources": [
+    {
+      "name": "財務省12月入札カレンダー",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "一覧を取得。12月21日とある行は借入予定日で、入札予定日は12月10日。次の一覧上の国債入札は12月22日予定。予定は変更され得る。",
+      "missing": "一覧の最終更新時刻不明、全個別発表の差分は未照合。"
+    },
+    {
+      "name": "財務省買入消却個別結果",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/syokyaku/resul419.htm",
+      "result": "12月4日公表の個別本文・表を確認。12月7日買入予定、決定額面150億円、応募額面636億円。既往資料であり今回の新規発表と扱わない。",
+      "missing": "公表時刻不明、全既存記録との照合は未完了。"
+    },
+    {
+      "name": "日本銀行オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "12月21日掲載のオファー・落札結果と国債補完供給銘柄のxlsxへのリンクを確認。",
+      "missing": "両xlsx取得失敗。実際の銘柄・取引額・オファー結果未確認。",
+      "retry_urls": [
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261221.xlsx",
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+      ]
+    },
+    {
+      "name": "日銀講演・会見・決定会合",
+      "result": "既存の12月21日会見補足の記録を参照。",
+      "missing": "会見PDF未読部分と資料差分の網羅確認未完了。"
+    }
+  ],
+  "records_created": [],
+  "retry": [
+    "両xlsxの取得と表確認",
+    "会見PDF未読ページを確認",
+    "新着資料と既存knowledge全件の照合"
+  ],
+  "notification_status": "Mac実機未確認。",
+  "other_tasks": "既存米国業務・Gmail webhook・朝のまとめの設定変更なし。"
+}
