@@ -1,0 +1,107 @@
+{
+  "as_of": "2026-12-21T10:09:29+09:00",
+  "status": "partial",
+  "document_ids": [
+    "eia-20261216-weekly-petroleum-summary-20261211"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "period": "前回未確認期間の起点不明〜2026-12-21 10:09 JST",
+      "scope": "入口取得。個別資料と期間全体の照合未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "period": "前回未確認期間の起点不明〜2026-12-21 10:09 JST",
+      "scope": "入口取得。個別資料と期間全体の照合未完"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "period": "前回未確認期間の起点不明〜2026-12-21 10:09 JST",
+      "scope": "入口取得。個別資料と期間全体の照合未完"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "period": "前回未確認期間の起点不明〜2026-12-21 10:09 JST",
+      "scope": "入口取得。個別資料と期間全体の照合未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "period": "前回未確認期間の起点不明〜2026-12-21 10:09 JST",
+      "scope": "入口取得。個別資料と期間全体の照合未完"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "period": "前回未確認期間の起点不明〜2026-12-21 10:09 JST",
+      "scope": "入口取得。個別資料と期間全体の照合未完"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period": "前回未確認期間の起点不明〜2026-12-21 10:09 JST",
+      "scope": "入口取得。個別資料と期間全体の照合未完"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "period": "前回未確認期間の起点不明〜2026-12-21 10:09 JST",
+      "scope": "入口と12月16日公表の石油バランス表CSVの抽出部分を確認。表全体と他表・PDFは未確認"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "period": "前回未確認期間の起点不明〜2026-12-21 10:09 JST",
+      "scope": "入口取得。個別資料と期間全体の照合未完"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "period": "前回未確認期間の起点不明〜2026-12-21 10:09 JST",
+      "scope": "入口取得。個別資料と期間全体の照合未完"
+    }
+  ],
+  "facts": [
+    {
+      "id": "eia-20261216-weekly-petroleum-summary-20261211",
+      "source_url": "https://ir.eia.gov/wpsr/psw01.2.csv",
+      "released_date": "2026-12-16",
+      "published_time": "不明",
+      "retrieved_at": "2026-12-21T10:09:29+09:00",
+      "summary_ja": "12月11日週末の商業原油在庫（戦略備蓄除外）は422,481千バレル。既存概要記録と同一週。",
+      "original_excerpt": "Weekly U.S. Ending Stocks excluding SPR of Crude Oil, WCESTUS1, Weekly, 422481.0, thousand barrels",
+      "translation_ja": "米国の週間原油期末在庫（戦略石油備蓄を除く）は422,481千バレル。"
+    }
+  ],
+  "reported": [],
+  "missing_sources": [
+    "買戻し12月17日結果PDFは再取得失敗。銘柄別表・脚注未確認",
+    "EIAの表CSVの全行、他表及びPDFは未照合。12月16日公表概要の既存記録との差分・訂正確認は未完",
+    "OFAC動的一覧の全件、10情報源の個別資料と確認期間の網羅照合、既存原文ハッシュ照合、期限到来レビューの特定は未完"
+  ],
+  "causal_channels": [
+    "INFERENCE: 在庫変化が持続的な供給不足を示す場合、原油価格から物価・景気・金利へ波及し得る。単週の在庫水準だけでは需給要因や市場方向は決められない。"
+  ],
+  "historical_comparisons": [
+    "1973年の石油供給制約との比較には当初・現在のインフレ、実質金利、流動性、エネルギー構造の確認が必要。既存の1973年ケースは後年の解説であり当時の情報として使わない。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "通貨ペア両側の資料不足につき方向は判断保留"
+    }
+  ],
+  "invalidations": [
+    "原油生産・輸入・製品需要や在庫の追加確認により需給の解釈は変わりうる"
+  ],
+  "review_after": null,
+  "retry": "買戻しPDF、EIA全表、OFAC動的一覧、未完了資料・既存文書・review_afterを再取得・照合",
+  "postgresql": "未確認",
+  "pc_notification": "実機未確認",
+  "morning_summary": "取込未確認"
+}
