@@ -1,0 +1,26 @@
+{
+  "id": "boj-20261221-fsb-repo-202611",
+  "title_ja": "日銀が11月の日本のレポ取引統計を公表",
+  "summary_ja": "日銀は11月の日本のレポ取引統計を公表し、11月30日の円建て現先取引の新規約定額を79兆4274億円と掲載した。",
+  "notification_eligible": true,
+  "source": "日本銀行",
+  "source_url": "https://www.boj.or.jp/statistics/bis/repo/repo2611.pdf",
+  "published_at": null,
+  "published_date": "2026-12-21",
+  "published_time_note": "公表時刻不明（日本時間）",
+  "retrieved_at": "2026-12-21T10:05:50+09:00",
+  "document_type": "レポ市場統計",
+  "facts_ja": [
+    "日本銀行金融市場局は2026年11月のFSBレポ統計日本分を掲載した。",
+    "PDF2ページの円建て現先取引の新規約定額は11月30日が794,274億円。この値の担保は全証券であり国債限定ではない。"
+  ],
+  "inference_ja": [
+    "資金調達と担保需要を考える参考となるが、単日の出来高だけでは国債需給や金利、金、ドル円の方向を判定できない。"
+  ],
+  "content_scope": "10ページPDFの目次および2ページの新規約定額と注を抽出して要約。全文の複製なし。",
+  "missing_parts": [
+    "PDFの他ページと図表全体、元のExcelおよび表の画像上の列対応は未確認。公表時刻は不明。",
+    "既存ファイル名一覧を照合したが全レコードのURL・内容照合は未了。"
+  ],
+  "rights": "日本銀行著作権情報 https://www.boj.or.jp/about/copyright.htm 参照。原文は複製せず要約と公式URLを記録。"
+}
