@@ -1,0 +1,150 @@
+{
+  "as_of": "2026-12-22T07:10:00+09:00",
+  "status": "partial",
+  "previous": "data/analysis/us_policy/20261221T211000Z-partial.json",
+  "document_ids": [
+    "eia-wpsr-summary-week-ending-20261211",
+    "treasury-refundable-tax-credits-final-rule-20261221-mail"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "attempted_interval": "2026-12-22T06:10:00+09:00/2026-12-22T07:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口取得。既存の税額控除メールを確認。個別公式規則は未取得。",
+      "missing_interval": "最新保存公表時刻からの24時間重複期間の網羅と既存全記録の照合は未了"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "attempted_interval": "2026-12-22T06:10:00+09:00/2026-12-22T07:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口と結果ページ取得。動的な個別入札結果表は表示されず。",
+      "missing_interval": "最新保存公表時刻からの24時間重複期間の網羅と既存全記録の照合は未了"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "attempted_interval": "2026-12-22T06:10:00+09:00/2026-12-22T07:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口取得、個別買戻し表未確認。",
+      "missing_interval": "最新保存公表時刻からの24時間重複期間の網羅と既存全記録の照合は未了"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "attempted_interval": "2026-12-22T06:10:00+09:00/2026-12-22T07:10:00+09:00",
+      "status": "partial",
+      "coverage": "会合一覧取得。個別本文・PDFの期間網羅は未了。",
+      "missing_interval": "最新保存公表時刻からの24時間重複期間の網羅と既存全記録の照合は未了"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "attempted_interval": "2026-12-22T06:10:00+09:00/2026-12-22T07:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口取得、個別売買実績表未取得。",
+      "missing_interval": "最新保存公表時刻からの24時間重複期間の網羅と既存全記録の照合は未了"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "attempted_interval": "2026-12-22T06:10:00+09:00/2026-12-22T07:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口取得、各命令・外交声明の期間網羅は未了。",
+      "missing_interval": "最新保存公表時刻からの24時間重複期間の網羅と既存全記録の照合は未了"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "attempted_interval": "2026-12-22T06:10:00+09:00/2026-12-22T07:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口の一覧が読み込み中で個別措置未確認。",
+      "missing_interval": "最新保存公表時刻からの24時間重複期間の網羅と既存全記録の照合は未了"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "attempted_interval": "2026-12-22T06:10:00+09:00/2026-12-22T07:10:00+09:00",
+      "status": "partial",
+      "coverage": "一覧および12月11日終了週の概要本文を取得・翻訳。表・脚注・PDFは未取得。",
+      "missing_interval": "最新保存公表時刻からの24時間重複期間の網羅と既存全記録の照合は未了"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "attempted_interval": "2026-12-22T06:10:00+09:00/2026-12-22T07:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口確認、州の認証資料は未確認。",
+      "missing_interval": "最新保存公表時刻からの24時間重複期間の網羅と既存全記録の照合は未了"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "attempted_interval": "2026-12-22T06:10:00+09:00/2026-12-22T07:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口確認、個別更新の期間網羅は未了。",
+      "missing_interval": "最新保存公表時刻からの24時間重複期間の網羅と既存全記録の照合は未了"
+    }
+  ],
+  "facts": [
+    {
+      "type": "FACT",
+      "document_id": "eia-wpsr-summary-week-ending-20261211",
+      "source_url": "https://ir.eia.gov/wpsr/summary.txt",
+      "published_at": null,
+      "retrieved_at": "2026-12-22T07:10:00+09:00",
+      "summary": "12月11日終了週の商業原油在庫は前週比210万バレル減の4億2250万バレル。12月16日掲載の旧データで、今回の新発表ではない。"
+    },
+    {
+      "type": "FACT",
+      "document_id": "treasury-refundable-tax-credits-final-rule-20261221-mail",
+      "published_at": null,
+      "received_at": "2026-12-22T06:34:43+09:00",
+      "summary": "財務省メールは4種の還付可能税額控除について受給資格を明確化し2026課税年度から適用すると説明。政府の不正主張は独立未検証。官報規則本体・PDF・発効日未取得。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "type": "INFERENCE",
+      "description": "在庫減は供給・需要の差を示すが、輸入・生産・需要等の複合要因のため単独では価格方向を特定できない。原油が持続的に上昇すれば投入費用と物価に波及し得るが、需要減退は逆方向に作用する。",
+      "invalidation": "次週の生産・輸入・需要・在庫表や物価・市場情報が異なる経路を示す場合。"
+    }
+  ],
+  "historical_comparisons": [
+    {
+      "status": "未評価",
+      "reason": "史料ケースおよび当初の実質金利・流動性・エネルギー構造を今回照合していない。初期3件は経済史全体でも検証済み予測でもない。"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "判断保留",
+      "reason": "現在の需給・日米双方および他通貨側の金利景気データ不足。USDJPY、EURUSD、USDCHF、USDCAD、AUDUSDの方向は保留。"
+    }
+  ],
+  "invalidations": [
+    "EIA表と次週データ、国債入札・買戻し・NY連銀実績、両通貨の資料で検証。"
+  ],
+  "review_after": null,
+  "review_status": "到来分の検索と事後レビューは未了。",
+  "missing_sources": [
+    "10情報源の24時間重複と個別文書の網羅",
+    "入札・買戻しとNY連銀個別実績",
+    "FinCEN最終規則PDF・関連PDF、税額控除規則PDF",
+    "EIA週報の全表・脚注・PDF",
+    "歴史事例の比較と過去分析の事後レビュー",
+    "朝6時まとめとMac実機通知の反映確認"
+  ],
+  "database_sync": {
+    "workflow": "US knowledge database sync",
+    "run": 584,
+    "commit": "d595faf00fb7a6519f76d5893021e8ffe2e10ebb",
+    "conclusion": "failure",
+    "postgresql": "反映成功未確認"
+  },
+  "retry": true
+}
