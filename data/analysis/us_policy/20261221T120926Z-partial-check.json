@@ -1,0 +1,54 @@
+{
+  "as_of": "2026-12-21T21:09:26+09:00",
+  "status": "partial",
+  "previous_analysis": "data/analysis/us_policy/20261221T110926Z-partial-check.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "ofac",
+      "period": "12月18日付131M及びFAQ。公表時刻不明。",
+      "urls": [
+        "https://ofac.treasury.gov/system/files/100/russia_gl131m.pdf",
+        "https://ofac.treasury.gov/faqs/1224/",
+        "https://ofac.treasury.gov/faqs/1225/"
+      ],
+      "scope": "PDF抽出本文とFAQ再確認。期限の不一致は未解決。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "差分期間不明",
+      "scope": "入口の取得エラー。"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "差分期間不明",
+      "scope": "入口のみ取得。売買結果表未取得。"
+    }
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "source_url": "https://ofac.treasury.gov/system/files/100/russia_gl131m.pdf",
+      "text": "PDFには交渉期限2027年1月23日00:01 EST、維持・終了期限2027年3月20日00:01 EDTと記載。FAQ 1224・1225の表示期限とは一致せず、正しい現行版は未確定。",
+      "retrieved_at": "2026-12-21T21:09:26+09:00"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "missing_sources": [
+    "版不一致の原因",
+    "既存knowledgeとメールの完全照合",
+    "PDF全文の原文・訳文のknowledge保存",
+    "他情報源の差分と個別表",
+    "歴史比較・過去レビュー",
+    "相手通貨の資料"
+  ],
+  "retry": "版の履歴と重複を確認しPDF全文を保存。買戻しデータ等の取得を再試行。",
+  "database_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "実際の取り込み未確認"
+}
