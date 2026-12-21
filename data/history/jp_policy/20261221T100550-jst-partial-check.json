@@ -1,0 +1,27 @@
+{
+  "run_at": "2026-12-21T10:05:50+09:00",
+  "status": "partial",
+  "checked": [
+    "docs/agents/jp-policy-mac-notifications.md",
+    "docs/CONSTITUTION.md",
+    "https://www.boj.or.jp/whatsnew/index.htm",
+    "https://www.boj.or.jp/statistics/bis/repo/index.htm",
+    "https://www.boj.or.jp/statistics/bis/repo/repo2611.pdf",
+    "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+    "data/knowledge/jp/ ファイル名一覧"
+  ],
+  "new_records": [
+    "boj-20261221-fsb-repo-202611"
+  ],
+  "findings": [
+    "前回未取得のFSBレポ統計PDFを取得し、2ページの11月30日の円建て新規約定金額を確認。全証券担保のレポ取引であり国債買入れではない。",
+    "財務省カレンダーの先の入札は予定と結果を区別。"
+  ],
+  "gaps": [
+    "FSBレポ統計の残りの表、元のExcel及び画像上の表の列対応は未確認。",
+    "日銀オペの個別結果、総裁会見の内容、財務省買入消却資料及び既存レコードの全内容照合は未完了。",
+    "新着の網羅性は判定できない。"
+  ],
+  "retry": "未確認ページ・表及びオペ・会見・買入消却を取得して既存情報と照合する。",
+  "mac_notification": "実機未確認"
+}
