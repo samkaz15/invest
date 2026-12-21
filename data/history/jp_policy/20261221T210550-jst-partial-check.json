@@ -1,0 +1,38 @@
+{
+  "run_id": "20261221T210550-jst-partial-check",
+  "started_at": "2026-12-21T21:05:50+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261221T200554-jst-partial-check.json",
+  "coverage": "前回以後の差分を試行。既存knowledge全件との照合は未完了。",
+  "sources": [
+    {
+      "name": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "一覧入口を再取得。",
+      "missing": "12月21日のオファー・落札結果xlsx、国債補完供給銘柄xlsxへの再アクセスはいずれも失敗。",
+      "retry_urls": [
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261221.xlsx",
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+      ]
+    },
+    {
+      "name": "日銀会見",
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
+      "result": "直接取得に失敗。",
+      "missing": "先行記録に記載された未読ページ・図表を確認できず。"
+    },
+    {
+      "name": "財務省",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "12月入札カレンダーを取得。",
+      "missing": "個別資料と既存記録の完全照合は未完了。"
+    }
+  ],
+  "records_created": [],
+  "retry": [
+    "xlsx2件とPDFの再取得",
+    "対象個別資料と既存knowledgeの照合"
+  ],
+  "notification_status": "Mac実機の通知成功は未確認。",
+  "other_tasks": "米国業務、Gmail webhook、朝6時まとめの設定は変更していない。"
+}
