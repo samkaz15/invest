@@ -1,0 +1,26 @@
+{
+  "run_at": "2026-12-21T09:05:52+09:00",
+  "status": "partial",
+  "checked": [
+    "docs/agents/jp-policy-mac-notifications.md",
+    "docs/CONSTITUTION.md",
+    "https://www.boj.or.jp/whatsnew/index.htm",
+    "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+    "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+    "data/knowledge/jp/boj-20261218-policy-decision.json",
+    "https://www.boj.or.jp/statistics/bis/repo/index.htm"
+  ],
+  "findings": [
+    "日銀ニュース一覧の代替URLを取得。12月18日政策決定PDFの公開URLは既存レコードと一致。",
+    "財務省12月入札カレンダーは直近の国債入札結果として12月17日を表示。将来の予定は実施済みの結果ではない。",
+    "12月21日掲載のFSBレポ統計の入口を確認。個別統計表は未取得で対象性を判定できない。"
+  ],
+  "gaps": [
+    "日銀オペの個別結果・総裁会見動画の内容・財務省買入消却の個別資料を網羅照合できていない。",
+    "FSBレポ統計のデータ表、政策決定PDFの図表視覚確認、全文照合は未完了。",
+    "既存記録の全面的なURL・時刻・内容照合は未完了。新着なしとは判定できない。"
+  ],
+  "new_records": [],
+  "retry": "未取得表・オペ・会見・買入消却資料を取得して既存記録と照合する。",
+  "mac_notification": "実機未確認"
+}
