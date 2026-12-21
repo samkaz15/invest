@@ -1,0 +1,81 @@
+{
+  "as_of": "2026-12-22T00:10:00+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "入口取得のみ、個別原文と全期間の確認未了",
+      "coverage": "差分期間の網羅未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "入口取得のみ、個別原文と全期間の確認未了",
+      "coverage": "差分期間の網羅未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "入口取得のみ、個別原文と全期間の確認未了",
+      "coverage": "差分期間の網羅未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "入口取得のみ、個別原文と全期間の確認未了",
+      "coverage": "差分期間の網羅未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口取得のみ、個別原文と全期間の確認未了",
+      "coverage": "差分期間の網羅未確認"
+    },
+    {
+      "id": "white_house",
+      "status": "入口取得のみ、個別原文と全期間の確認未了",
+      "coverage": "差分期間の網羅未確認"
+    },
+    {
+      "id": "ofac",
+      "status": "入口取得のみ、個別原文と全期間の確認未了",
+      "coverage": "差分期間の網羅未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "入口取得のみ、個別原文と全期間の確認未了",
+      "coverage": "差分期間の網羅未確認"
+    },
+    {
+      "id": "fec_results",
+      "status": "入口取得のみ、個別原文と全期間の確認未了",
+      "coverage": "差分期間の網羅未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "入口取得のみ、個別原文と全期間の確認未了",
+      "coverage": "差分期間の網羅未確認"
+    }
+  ],
+  "missing_sources": [
+    "財務省入札・買戻しの動的表と個別結果",
+    "NY連銀の個別取引",
+    "OFAC個別文書",
+    "EIA個別表",
+    "選挙州別認証",
+    "既存メール記録と原文ハッシュによる完全照合",
+    "史料付き歴史ケースと事後レビュー"
+  ],
+  "facts": [
+    {
+      "fact": "ホワイトハウス大統領措置一覧の先頭は2026年12月15日付",
+      "source_url": "https://www.whitehouse.gov/presidential-actions/",
+      "limitation": "一覧確認のみ。新規発表の不存在を意味しない"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "limitations": "一次資料本文の取得と差分照合が不十分なため、為替ペアと金は判断保留。DB同期、朝のまとめへの反映、PC通知は未確認。",
+  "retry": "各情報源の対象期間の個別資料、表、PDF、履歴、メール重複照合を再試行"
+}
