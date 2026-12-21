@@ -1,0 +1,65 @@
+{
+  "as_of": "2026-12-21T18:09:26+09:00",
+  "status": "partial",
+  "previous_analysis": "data/analysis/us_policy/20261221T080926Z-partial-check.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "ofac",
+      "period": "12月18日公表の個別ページを確認、公表時刻不明、差分開始点未確定",
+      "url": "https://ofac.treasury.gov/recent-actions/20261218/",
+      "scope": "冒頭の一般許可の説明と制裁一覧の一部を確認。個人情報を含む一覧の全文は保存せず。リンク先許可文書・FAQは未取得。"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "差分期間未確定",
+      "scope": "検索結果に12月18日のオペ表示があるが、公式画面の動的な結果表を抽出できず、金額は未確認。"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "差分期間未確定",
+      "scope": "検索で12月16日週報を発見、対象表本文未取得。"
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "差分期間未確定",
+      "scope": "検索したが対象個別入札結果未取得。"
+    }
+  ],
+  "missing_sources": [
+    "財務省ニュース・財務省買戻し・FOMC・ホワイトハウス・FEC・CFIUSの今回の確認",
+    "既存メール経路とknowledgeの全件照合",
+    "個別PDFの原文と訳文",
+    "歴史比較・到来レビュー",
+    "通貨両側の資料"
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "source_url": "https://ofac.treasury.gov/recent-actions/20261218/",
+      "published_at": null,
+      "published_date": "2026-12-18",
+      "retrieved_at": "2026-12-21T18:09:26+09:00",
+      "summary_ja": "OFACはイラン関連の取引終了に関する一般許可IIと、ルクオイルの海外事業売却に関する交渉・条件付き契約等のロシア関連一般許可131Mの発行を記載。許可の具体的条件と期限は別文書未確認。",
+      "scope": "告知冒頭のみ。制裁対象者の個人情報は保存しない。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "label": "INFERENCE",
+      "text": "輸出・取引にかかる制約や許可条件が実際の供給・物流を変えれば石油需給や物価に影響し得る。許可本文、執行実態、供給量および他国側の情報が不足し、影響方向・規模は判断保留。"
+    }
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [
+    "許可本文が対象取引を想定以上に認める場合、制約増加の仮説は弱まる。",
+    "供給・物流データに影響が見られなければ価格伝達の仮説を見直す。"
+  ],
+  "review_after": null,
+  "retry": "許可II・131MとFAQを取得、公開時刻・全既存記録・メール経路を照合し必要なら知見JSON保存。その他情報源と歴史・事後レビューを確認。",
+  "database_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "実際の取り込み未確認"
+}
