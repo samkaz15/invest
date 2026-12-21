@@ -1,0 +1,27 @@
+{
+  "id": "treasury-bill-rates-notice-20261221-205625z",
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_bill_rates&field_tdr_date_value=2026",
+  "title_en": "U.S. Department of the Treasury Daily Treasury Bill Rates Update",
+  "title_ja": "米財務省の日次短期国債利回り表の更新通知",
+  "published_at": null,
+  "received_at": "2026-12-22T05:56:25+09:00",
+  "topics": [
+    "treasuries"
+  ],
+  "original_text": "You are subscribed to Daily Treasury Bill Rates for U.S. Department of the Treasury. This information has recently been updated, and is now available.",
+  "translation_ja": "米財務省の日次短期国債利回りの配信を購読しています。この情報が更新され、閲覧できるようになりました。",
+  "facts_ja": [
+    "財務省のメールは日次短期国債利回り情報の更新を通知した。通知自体に利回り数値はない。",
+    "リンク先の取得では表が読み込み中で、12月21日分の利回り・対象日と更新時刻を確認できなかった。"
+  ],
+  "inference_ja": [],
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "公開表の数値と公表時刻は未取得。各種年限・前日差は不明。公開表は別記録に部分保存。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米財務省の短期国債利回り表の更新通知を受信、数値の取得と照合は未完了のままである",
+  "dedup_note": "GitHub検索でURL該当なし。ただし検索索引の完全性は未確認。",
+  "received_at_kind": "email_received"
+}
