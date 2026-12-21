@@ -1,0 +1,24 @@
+{
+  "run_at": "2026-12-21T13:05:51+09:00",
+  "status": "partial",
+  "checked": [
+    "docs/agents/jp-policy-mac-notifications.md",
+    "docs/CONSTITUTION.md",
+    "data/history/jp_policy/20261221T120550-jst-partial-check.json",
+    "https://www.boj.or.jp/whatsnew/index.htm",
+    "https://www.boj.or.jp/about/press/kaiken_2026/",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/index.htm",
+    "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm"
+  ],
+  "findings": [
+    "12月21日のオペ一覧は掲載を確認したが、推定したXLSX URLへの直接取得も失敗し、実施・落札内容は未確認。",
+    "日銀ニュース一覧は12月21日掲載の研究論文2件と既存のFSBレポ統計を表示。会見発言の本文は今回確認できなかった。"
+  ],
+  "gaps": [
+    "オペXLSX、総裁会見の本文と動画、財務省買入消却の個別資料、研究論文PDF、既存FSBレポ統計の残りの表は未確認。",
+    "既存知識全件のURL・時刻・内容照合は未完。新着なしと判定しない。"
+  ],
+  "new_records": [],
+  "retry": "正式リンクを確認しオペ表、会見本文、研究論文及び財務省個別資料を再取得する。",
+  "mac_notification": "実機未確認"
+}
