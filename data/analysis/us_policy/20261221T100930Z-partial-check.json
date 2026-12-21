@@ -1,0 +1,58 @@
+{
+  "as_of": "2026-12-21T19:09:30+09:00",
+  "status": "partial",
+  "previous_analysis": "data/analysis/us_policy/20261221T090926Z-partial-check.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "ofac",
+      "period": "2026年12月18日付資料、公開時刻不明",
+      "urls": [
+        "https://ofac.treasury.gov/system/files/100/iran_gl_ii.pdf",
+        "https://ofac.treasury.gov/system/files/100/russia_gl131m.pdf",
+        "https://ofac.treasury.gov/faqs/1224/",
+        "https://ofac.treasury.gov/faqs/1225/"
+      ],
+      "scope": "PDF抽出本文とFAQ本文を確認。131Mは2ページ、IIは1ページの抽出テキスト。原文・訳文の保存および図像の視認は未完。FAQと許可本文の期限に不一致があり照合必要。"
+    }
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "text": "表示された131M PDF本文は交渉・条件付き契約の期限を2027年1月23日午前0時01分EST、維持・終了を2027年3月20日午前0時01分EDTと記載。一方、FAQ 1224は交渉期限を2026年12月19日、FAQ 1225は維持・終了期限を2027年2月20日と記載。どちらが現時点で有効か、改定・表示の経緯は未確認。",
+      "source_url": "https://ofac.treasury.gov/system/files/100/russia_gl131m.pdf",
+      "retrieved_at": "2026-12-21T19:09:30+09:00"
+    },
+    {
+      "label": "FACT",
+      "text": "II PDF抽出本文は条件付き取引終了の許可期限を2027年1月16日午前0時01分ESTと記載。対象と例外を本文で確認。",
+      "source_url": "https://ofac.treasury.gov/system/files/100/iran_gl_ii.pdf",
+      "retrieved_at": "2026-12-21T19:09:30+09:00"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "label": "INFERENCE",
+      "text": "許可範囲と期限が物流や供給に影響する場合、原油需給・物価を経由して金利に波及し得る。ただし文書間の不一致、実需、取引量が未検証のため方向・規模は保留。"
+    }
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [
+    "両資料の不一致が後の改定やキャッシュと判明した場合、当時の有効条件を訂正する。"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "公式FAQとPDFの期限・版の不一致の解消",
+    "メール経路と既存knowledgeの全件重複照合",
+    "PDF原文と訳文のknowledge保存",
+    "残る情報源の差分確認",
+    "歴史比較と事後レビュー",
+    "通貨両側の資料"
+  ],
+  "retry": "期限と改定履歴を公式原本で確認し、重複照合後、版別に保存する。",
+  "database_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "実際の取り込み未確認"
+}
