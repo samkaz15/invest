@@ -1,0 +1,25 @@
+{
+  "run_at": "2026-12-21T11:05:54+09:00",
+  "status": "partial",
+  "checked": [
+    "docs/CONSTITUTION.md",
+    "docs/agents/jp-policy-mac-notifications.md",
+    "data/history/jp_policy/20261221T100550-jst-partial-check.json",
+    "https://www.boj.or.jp/whatsnew/index.htm",
+    "https://www.boj.or.jp/about/calendar",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/index.htm",
+    "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm"
+  ],
+  "findings": [
+    "日銀公表予定は12月18日分総裁会見の掲載を12月21日、時刻未定としている。会見の発言本文は未取得。",
+    "FSBレポ統計の予定時刻は8:50だが実際の公開時刻は別途確認できていない。既存レコードの公表時刻は変更していない。",
+    "日銀日次オペの過去データ一覧には12月18日のXLSXがあるが中身は未取得。国債買入れの有無は未判定。"
+  ],
+  "gaps": [
+    "日銀オペの個別結果XLSX、総裁会見本文・動画、財務省買入消却の個別資料、先行レポ統計の残り図表は未取得・未照合。",
+    "既存記録全件のURL・内容の照合は未完了。未確認を新着なしと扱わない。"
+  ],
+  "new_records": [],
+  "retry": "会見本文の公開を再確認し、日次オペXLSX・買入消却個別資料及びレポ統計の表を取得する。",
+  "mac_notification": "実機未確認"
+}
