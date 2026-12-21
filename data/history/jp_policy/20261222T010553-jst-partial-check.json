@@ -1,0 +1,46 @@
+{
+  "run_id": "20261222T010553-jst",
+  "as_of": "2026-12-22T01:05:53+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261222T000551-jst-partial-check.json",
+  "coverage": "前回以降の差分および未取得資料の部分確認。網羅確認は未了。",
+  "checks": [
+    {
+      "source": "日本銀行オペレーション一覧",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "12月21日付オファー・落札結果と国債補完供給売却銘柄の掲載を確認。表データの内容は未取得。",
+      "published_time_jst": "不明"
+    },
+    {
+      "source": "日銀オペ12月21日XLSX",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261221.xlsx",
+      "result": "取得失敗",
+      "retry": true
+    },
+    {
+      "source": "財務省第122回会合資料PDF",
+      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214pd122.pdf",
+      "result": "取得失敗。前回未確認の17〜25ページを含む図表は未確認。",
+      "retry": true
+    },
+    {
+      "source": "財務省入札カレンダー",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "12月22日の流動性供給入札は予定。12月21日は特別会計借入予定日であり入札日ではない。結果を推定しない。"
+    },
+    {
+      "source": "財務省新着情報",
+      "url": "https://www.mof.go.jp/public_relations/whats_new/202612.html",
+      "result": "12月21日掲載の第122回議事要旨は前回記録済み。差分の個別内容照合は未了。"
+    }
+  ],
+  "pending": [
+    "日銀総裁会見PDF",
+    "補完供給売却銘柄XLSX",
+    "日銀講演・決定会合と財務省個別資料の網羅確認",
+    "内容による重複照合"
+  ],
+  "knowledge_records_created": 0,
+  "notification": "Mac実機未確認",
+  "other_systems": "米国業務・Gmail webhook・朝まとめを変更せず"
+}
