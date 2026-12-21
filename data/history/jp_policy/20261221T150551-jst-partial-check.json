@@ -1,0 +1,24 @@
+{
+  "run_at": "2026-12-21T15:05:51+09:00",
+  "status": "partial",
+  "checked": [
+    "docs/agents/jp-policy-mac-notifications.md",
+    "docs/CONSTITUTION.md",
+    "https://www.boj.or.jp/whatsnew/index.htm",
+    "https://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
+    "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+    "data/knowledge/jp/ファイル名一覧"
+  ],
+  "new_records": [
+    "boj-20261221-ueda-press-20261218"
+  ],
+  "findings": [
+    "12月18日の総裁記者会見の書面が12月21日に掲載された。冒頭3ページを中心に記録し公表時刻は不明。"
+  ],
+  "gaps": [
+    "会見PDF4〜15ページの要約網羅性、画像・図表は未確認。",
+    "日銀12月21日オペXLSX、財務省買入消却の個別資料、FSBレポ統計の全表及び既存記録全体の照合は未完了。"
+  ],
+  "retry": "会見記録残りのページを確認し必要な補完を新ID・supersedesで追記。オペXLSXと買入消却資料も再取得。",
+  "mac_notification": "実機未確認"
+}
