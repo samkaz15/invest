@@ -1,0 +1,108 @@
+{
+  "as_of": "2026-12-22T04:10:00+09:00",
+  "previous": "data/analysis/us_policy/20261221T181000Z-partial.json",
+  "status": "partial",
+  "document_ids": [
+    "treasury-sb0719-20261221-mail"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "attempted_interval": "2026-12-22 03:10〜04:10 JST",
+      "coverage": "入口確認。全個別発表と24時間重複分は未確認。",
+      "status": "入口のみ"
+    },
+    {
+      "id": "treasury_auctions",
+      "attempted_interval": "2026-12-22 03:10〜04:10 JST",
+      "coverage": "入口確認。全個別発表と24時間重複分は未確認。",
+      "status": "入口のみ"
+    },
+    {
+      "id": "treasury_buybacks",
+      "attempted_interval": "2026-12-22 03:10〜04:10 JST",
+      "coverage": "入口確認。全個別発表と24時間重複分は未確認。",
+      "status": "入口のみ"
+    },
+    {
+      "id": "fed_fomc",
+      "attempted_interval": "2026-12-22 03:10〜04:10 JST",
+      "coverage": "入口確認。全個別発表と24時間重複分は未確認。",
+      "status": "入口のみ"
+    },
+    {
+      "id": "nyfed_operations",
+      "attempted_interval": "2026-12-22 03:10〜04:10 JST",
+      "coverage": "入口確認。全個別発表と24時間重複分は未確認。",
+      "status": "運用計画の公式表も確認、個別実績未確認"
+    },
+    {
+      "id": "white_house",
+      "attempted_interval": "2026-12-22 03:10〜04:10 JST",
+      "coverage": "入口確認。全個別発表と24時間重複分は未確認。",
+      "status": "入口のみ"
+    },
+    {
+      "id": "ofac",
+      "attempted_interval": "2026-12-22 03:10〜04:10 JST",
+      "coverage": "入口確認。全個別発表と24時間重複分は未確認。",
+      "status": "一覧が読み込み待ち"
+    },
+    {
+      "id": "eia_petroleum",
+      "attempted_interval": "2026-12-22 03:10〜04:10 JST",
+      "coverage": "入口確認。全個別発表と24時間重複分は未確認。",
+      "status": "入口のみ"
+    },
+    {
+      "id": "fec_results",
+      "attempted_interval": "2026-12-22 03:10〜04:10 JST",
+      "coverage": "入口確認。全個別発表と24時間重複分は未確認。",
+      "status": "入口のみ"
+    },
+    {
+      "id": "cfius",
+      "attempted_interval": "2026-12-22 03:10〜04:10 JST",
+      "coverage": "入口確認。全個別発表と24時間重複分は未確認。",
+      "status": "入口のみ"
+    }
+  ],
+  "facts": [
+    {
+      "type": "FACT",
+      "source_url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "retrieved_at": "2026-12-22T04:10:00+09:00",
+      "published_at": null,
+      "summary": "2026年12月14日〜2027年1月14日のNY連銀計画は再投資購入約124億ドルと準備預金管理購入約100億ドル。既存の期間計画であり、実施済み取引や今回の新着ではない。"
+    },
+    {
+      "type": "FACT",
+      "document_id": "treasury-sb0719-20261221-mail",
+      "summary": "FinCEN通報者報奨制度の財務省発表はメール経路で保存済み。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "type": "INFERENCE",
+      "description": "国債購入は民間の保有供給や準備預金に影響し得るが、再投資と新規の準備管理購入、発行・財務省買戻し及び実施結果を区別する必要がある。",
+      "invalidation": "実施額や償還・発行が計画と異なる場合、需給への推論は変わる。"
+    }
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [
+    "米国・対通貨国の両側の金利・市場織り込みが不足するため通貨ペア方向は判断保留。"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "FinCEN最終規則PDFは再取得失敗",
+    "米財務省入札・買戻しとNY連銀の個別結果表",
+    "OFAC個別資料、EIA全文表、州別認証",
+    "歴史ケースと事後レビュー",
+    "完全な内容ハッシュ重複照合",
+    "US knowledge database syncは該当コミットで失敗、PostgreSQL反映未確認",
+    "朝まとめ取り込み・PC通知は未確認"
+  ],
+  "retry": true
+}
