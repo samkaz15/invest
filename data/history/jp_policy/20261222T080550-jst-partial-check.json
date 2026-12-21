@@ -1,0 +1,52 @@
+{
+  "run_id": "20261222T080550-jst",
+  "as_of": "2026-12-22T08:06:00+09:00",
+  "status": "partial",
+  "previous": "data/history/jp_policy/20261222T070551-jst-partial-check.json",
+  "coverage": "前回07:06以降の差分候補と以前の未取得を確認。公表時刻が不明な資料、24時間以上の未確認範囲、既存knowledge全件照合が残る。",
+  "checks": [
+    {
+      "source": "財務省第468回流動性供給入札予定",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261215.htm",
+      "published_date": "2026-12-15",
+      "published_at": null,
+      "retrieved_at": "2026-12-22T08:06:00+09:00",
+      "status": "発行予定額は額面2500億円程度、入札予定12月22日、発行予定12月23日。12月15日公表済みの予定であり、今回の新発表や入札結果ではない。",
+      "retry": true
+    },
+    {
+      "source": "財務省入札カレンダー",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "12月22日の11年超39年未満対象入札の予定欄を確認。結果欄に実績リンクは未表示。日付を誤った速報扱いはしない。",
+      "retry": true
+    },
+    {
+      "source": "日銀日次オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "status": "12月21日のオファー・落札結果XLSXと国債売現先売却銘柄XLSXを一覧で確認したが、双方を開く試みはアクセス不可。実績金額・銘柄は未取得。",
+      "retry": true
+    },
+    {
+      "source": "財務省会合資料PDF",
+      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214pd122.pdf",
+      "status": "再取得を試みたがアクセス不可。17〜25ページを含む未読図表の照合は未了。",
+      "retry": true
+    },
+    {
+      "source": "日銀新着",
+      "url": "https://www.boj.or.jp/whatsnew",
+      "status": "一覧を取得したが、全対象資料の期間差分とPDF全頁の照合は未完了。",
+      "retry": true
+    },
+    {
+      "source": "財務省国債新着",
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "一覧取得、全個別資料と既存レコードの完全照合未完了。",
+      "retry": true
+    }
+  ],
+  "inference": "予定された追加発行額は需給に影響し得るが、入札結果や日銀の実際の売買量を示さない。金・ドル円は日米双方の金利や市場情報不足で方向を保留する。",
+  "knowledge_records_created": 0,
+  "retry": true,
+  "notification": "GitHubの履歴保存とMac実機通知は別で、実機通知の成否は未確認。"
+}
