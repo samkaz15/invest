@@ -1,0 +1,103 @@
+{
+  "as_of": "2026-12-22T05:10:00+09:00",
+  "status": "partial",
+  "previous": "data/analysis/us_policy/20261221T191000Z-partial.json",
+  "document_ids": [
+    "treasury-sb0719-20261221-mail"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "attempted_interval": "2026-12-22 04:10〜05:10 JST",
+      "coverage": "入口確認。24時間重複期間・全個別資料の網羅確認は未了。",
+      "status": "入口確認のみ"
+    },
+    {
+      "id": "treasury_auctions",
+      "attempted_interval": "2026-12-22 04:10〜05:10 JST",
+      "coverage": "入口確認。24時間重複期間・全個別資料の網羅確認は未了。",
+      "status": "入口確認のみ"
+    },
+    {
+      "id": "treasury_buybacks",
+      "attempted_interval": "2026-12-22 04:10〜05:10 JST",
+      "coverage": "入口確認。24時間重複期間・全個別資料の網羅確認は未了。",
+      "status": "入口確認のみ"
+    },
+    {
+      "id": "fed_fomc",
+      "attempted_interval": "2026-12-22 04:10〜05:10 JST",
+      "coverage": "入口確認。24時間重複期間・全個別資料の網羅確認は未了。",
+      "status": "入口確認のみ"
+    },
+    {
+      "id": "nyfed_operations",
+      "attempted_interval": "2026-12-22 04:10〜05:10 JST",
+      "coverage": "入口確認。24時間重複期間・全個別資料の網羅確認は未了。",
+      "status": "入口確認のみ"
+    },
+    {
+      "id": "white_house",
+      "attempted_interval": "2026-12-22 04:10〜05:10 JST",
+      "coverage": "入口確認。24時間重複期間・全個別資料の網羅確認は未了。",
+      "status": "入口確認のみ"
+    },
+    {
+      "id": "ofac",
+      "attempted_interval": "2026-12-22 04:10〜05:10 JST",
+      "coverage": "入口確認。24時間重複期間・全個別資料の網羅確認は未了。",
+      "status": "検索により12月18日付一般許可IIのPDF本文確認。差分網羅は未了。"
+    },
+    {
+      "id": "eia_petroleum",
+      "attempted_interval": "2026-12-22 04:10〜05:10 JST",
+      "coverage": "入口確認。24時間重複期間・全個別資料の網羅確認は未了。",
+      "status": "入口確認のみ"
+    },
+    {
+      "id": "fec_results",
+      "attempted_interval": "2026-12-22 04:10〜05:10 JST",
+      "coverage": "入口確認。24時間重複期間・全個別資料の網羅確認は未了。",
+      "status": "入口確認のみ"
+    },
+    {
+      "id": "cfius",
+      "attempted_interval": "2026-12-22 04:10〜05:10 JST",
+      "coverage": "入口確認。24時間重複期間・全個別資料の網羅確認は未了。",
+      "status": "入口確認のみ"
+    }
+  ],
+  "facts": [
+    {
+      "type": "FACT",
+      "source_url": "https://ofac.treasury.gov/system/files/100/iran_gl_ii.pdf",
+      "published_at": null,
+      "source_date": "2026-12-18",
+      "retrieved_at": "2026-12-22T05:10:00+09:00",
+      "summary": "OFACの一般許可IIはU M Khona and Co等に関する一定の取引の終了処理を2027年1月16日米東部標準時00:01まで限定的に認める。制裁対象者への支払いは米国内の利付凍結口座に限る条件がある。既存資料の再確認で新着扱いしない。",
+      "scope": "検索経由で本文を取得。原本全ページ数・視覚確認、本文以外の関連資料、既存データの完全照合は未了。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "type": "INFERENCE",
+      "description": "限定的な終了処理の許可は対象取引の決済方法に影響し得るが、石油の供給量が変化することを示すものではない。",
+      "invalidation": "対象取引や供給への影響を示す一次データが確認できなければ価格への因果は判断保留。"
+    }
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [
+    "対象通貨両側の材料不足で方向は保留。"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "FinCEN最終規則PDF再取得失敗",
+    "入札・買戻しとNY連銀個別結果表",
+    "OFAC一覧は動的で網羅未確認、一般許可IIのPDF全ページ視覚確認と既存記録照合",
+    "EIA表全文、州選挙認証、過去史料と事後レビュー",
+    "PostgreSQL同期は保存コミットで失敗、朝まとめ反映とPC通知未確認"
+  ],
+  "retry": true
+}
