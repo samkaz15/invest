@@ -1,0 +1,42 @@
+{
+  "run_id": "20261222T040552-jst",
+  "as_of": "2026-12-22T04:06:00+09:00",
+  "status": "partial",
+  "previous": "data/history/jp_policy/20261222T030552-jst-partial-check.json",
+  "coverage": "前回03:06 JST以降の差分を対象に入口を確認。既存資料との完全な内容照合および全対象の網羅は未了。",
+  "checks": [
+    {
+      "source": "日銀オペ一覧",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "status": "入口確認。12月21日オファー・落札結果XLSXは再取得失敗、個別金額・銘柄は未確認。",
+      "retry": true
+    },
+    {
+      "source": "日銀会見一覧",
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/index.htm",
+      "status": "入口確認。12月18日会見の未読ページ・全ページ数・視覚情報は未確認。",
+      "retry": true
+    },
+    {
+      "source": "財務省会合PDF",
+      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214pd122.pdf",
+      "status": "再取得失敗、17〜25ページを含む未確認分あり。",
+      "retry": true
+    },
+    {
+      "source": "財務省入札カレンダー",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "12月22日の流動性供給入札は予定であり、結果は未確認。",
+      "retry": true
+    },
+    {
+      "source": "財務省新着情報",
+      "url": "https://www.mof.go.jp/public_relations/whats_new/202612.html",
+      "status": "入口確認、個別資料の完全な差分確認未了。",
+      "retry": true
+    }
+  ],
+  "created": [],
+  "dedup": "前回の会見記録を再作成せず。未取得資料の内容比較は未完。",
+  "notification": "Mac実機での通知成功は未確認。"
+}
