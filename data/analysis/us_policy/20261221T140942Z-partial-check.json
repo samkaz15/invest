@@ -1,0 +1,57 @@
+{
+  "as_of": "2026-12-21T23:09:42+09:00",
+  "status": "partial",
+  "previous_analysis": "data/analysis/us_policy/20261221T130926Z-partial-check.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_auctions",
+      "period": "12月21日予定の入札、実行時点は米東部12月21日09:09頃",
+      "scope": "検索では個別結果を取得できず。未公表と断定できず、暫定予定と結果を区別する。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "差分開始時刻未確定",
+      "scope": "入口再取得エラー。"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "差分開始時刻未確定",
+      "scope": "データ入口は取得、動的結果表は取得できず。"
+    },
+    {
+      "id": "fed_fomc",
+      "period": "差分開始時刻未確定",
+      "scope": "会合一覧入口のみ取得。"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "差分開始時刻未確定",
+      "scope": "週報入口のみ取得。個別表未確認。"
+    },
+    {
+      "id": "ofac",
+      "period": "過去資料の候補",
+      "scope": "検索でサハリン2関連一般許可55Gを発見。本文全体・公表時刻・既存保存状況は未確認で、新規確定ではない。"
+    }
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "missing_sources": [
+    "入札・買戻し・NY連銀の個別結果",
+    "OFAC 131MのPDF・FAQ不一致",
+    "一般許可55G本文と既存記録・メール経路の重複照合",
+    "その他情報源の差分",
+    "歴史比較と到来レビュー",
+    "相手国側の資料"
+  ],
+  "retry": "55Gを一次本文で確認し発表時刻・既存記録と照合。12月21日入札結果・買戻し等を再取得。",
+  "database_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "実際の取り込み未確認"
+}
