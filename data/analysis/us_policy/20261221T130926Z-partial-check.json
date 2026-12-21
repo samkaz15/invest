@@ -1,0 +1,59 @@
+{
+  "as_of": "2026-12-21T22:09:26+09:00",
+  "status": "partial",
+  "previous_analysis": "data/analysis/us_policy/20261221T120926Z-partial-check.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/data-hub?s=09",
+      "period": "12月17日オペ。直近新規かは既存知見全件未照合。",
+      "scope": "検索に表示されたNY連銀の表を確認。12月17日米東部9:00–9:20に短期国債の買切り、応募333億9600万ドル、落札28億ドル、決済18日と表示。動的画面原本の再現性・詳細表は未確認。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+      "period": "2026年12月予定",
+      "scope": "検索表示の予定表に12月21日の13週・26週入札があるが、予定であり結果ではない。個別結果未取得。"
+    },
+    {
+      "id": "ofac",
+      "period": "12月18日発表",
+      "scope": "前回記録のPDF・FAQ間の期限不一致は本実行で再検証しておらず未解決。"
+    }
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "text": "NY連銀の検索表示には12月17日の短期国債買切り結果として額面28億ドルの受入れと記載。12月18日は決済日。取得は検索表示であり個別結果画面の完全確認が必要。",
+      "source_url": "https://www.newyorkfed.org/markets/data-hub?s=09",
+      "published_at": null,
+      "retrieved_at": "2026-12-21T22:09:26+09:00"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "label": "INFERENCE",
+      "text": "FRBによる短期国債買入れは保有・銀行準備や民間保有供給に影響し得るが、決済・財務省資金移動など他の要因を未確認であり、金利・為替方向を断定できない。"
+    }
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [
+    "NY連銀の個別結果や決済データが検索表示と異なれば事実と推論を見直す。"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "個別オペ結果・入札結果の完全取得",
+    "OFAC 131M PDFとFAQ期限不一致の解消",
+    "既存knowledgeおよびメールとの重複照合",
+    "PDF原文・訳文の保存",
+    "他の情報源の差分・歴史比較・事後レビュー",
+    "通貨両側の資料"
+  ],
+  "retry": "NY連銀個別結果と米財務省入札結果を取得し、既存メール経路と照合。OFAC期限の版を確認。",
+  "database_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "実際の取り込み未確認"
+}
