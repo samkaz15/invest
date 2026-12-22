@@ -1,0 +1,62 @@
+{
+  "as_of": "2026-12-23T04:06:27+09:00",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "name": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "checked_at": "2026-12-23T04:06:27+09:00",
+      "coverage": "公式一覧を取得。個別文書・PDF・表の網羅確認未完、公表時刻不明の既存記録があるため差分開始および未確認期間は未確定。"
+    },
+    {
+      "name": "日銀講演",
+      "url": "https://www.boj.or.jp/about/press/koen_2026/index.htm",
+      "checked_at": "2026-12-23T04:06:27+09:00",
+      "coverage": "公式一覧を取得。個別文書・PDF・表の網羅確認未完、公表時刻不明の既存記録があるため差分開始および未確認期間は未確定。"
+    },
+    {
+      "name": "日銀会見",
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/index.htm",
+      "checked_at": "2026-12-23T04:06:27+09:00",
+      "coverage": "公式一覧を取得。個別文書・PDF・表の網羅確認未完、公表時刻不明の既存記録があるため差分開始および未確認期間は未確定。"
+    },
+    {
+      "name": "日銀政策決定",
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "checked_at": "2026-12-23T04:06:27+09:00",
+      "coverage": "公式一覧を取得。個別文書・PDF・表の網羅確認未完、公表時刻不明の既存記録があるため差分開始および未確認期間は未確定。"
+    },
+    {
+      "name": "財務省国債入札・買戻し",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "checked_at": "2026-12-23T04:06:27+09:00",
+      "coverage": "公式一覧を取得。個別文書・PDF・表の網羅確認未完、公表時刻不明の既存記録があるため差分開始および未確認期間は未確定。"
+    },
+    {
+      "name": "日銀国債保有残高",
+      "url": "https://www.boj.or.jp/statistics/boj/other/mei/index.htm",
+      "checked_at": "2026-12-23T04:06:27+09:00",
+      "coverage": "公式一覧を取得。個別文書・PDF・表の網羅確認未完、公表時刻不明の既存記録があるため差分開始および未確認期間は未確定。"
+    },
+    {
+      "name": "日銀国庫短期証券買入額",
+      "url": "https://www.boj.or.jp/statistics/boj/other/tmei/index.htm",
+      "checked_at": "2026-12-23T04:06:27+09:00",
+      "coverage": "公式一覧を取得。個別文書・PDF・表の網羅確認未完、公表時刻不明の既存記録があるため差分開始および未確認期間は未確定。"
+    }
+  ],
+  "dedup": "既存知識一覧145件を確認。直前の2件は既存保存済み。今回新規JSONなし。全件本文・ハッシュの比較は未実施。",
+  "missing": [
+    "日銀オペ結果と国債補完供給銘柄、国債保有残高と短期国債買入額の4つのXLSXは再取得失敗。全シート・表・注記は未読。",
+    "講演・会見・政策決定・財務省買戻しの個別資料・PDFは未網羅。",
+    "新着なしと断定しない。Mac通知は実機未確認。"
+  ],
+  "retry": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261222.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+    "https://www.boj.or.jp/statistics/boj/other/tmei/release/2026/tmei261218.xlsx",
+    "個別資料と差分期間を確認。部分文書の補完は新IDとsupersedesで追記。"
+  ],
+  "previous": "data/analysis/jp_policy/20261222T180614Z-partial.json"
+}
