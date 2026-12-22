@@ -1,0 +1,103 @@
+{
+  "as_of": "2026-12-23T07:09:25+09:00",
+  "status": "partial",
+  "previous": "data/analysis/us_policy/20261222T210929Z-partial.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2026-12-23T07:09:25+09:00",
+      "coverage": "入口ページにアクセス。個別一次資料の全件・本文・表および公表時刻からの24時間重複照合は未完。差分起点未確定。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2026-12-23T07:09:25+09:00",
+      "coverage": "入口ページにアクセス。個別一次資料の全件・本文・表および公表時刻からの24時間重複照合は未完。差分起点未確定。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2026-12-23T07:09:25+09:00",
+      "coverage": "入口ページにアクセス。個別一次資料の全件・本文・表および公表時刻からの24時間重複照合は未完。差分起点未確定。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2026-12-23T07:09:25+09:00",
+      "coverage": "入口ページにアクセス。個別一次資料の全件・本文・表および公表時刻からの24時間重複照合は未完。差分起点未確定。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2026-12-23T07:09:25+09:00",
+      "coverage": "入口ページにアクセス。個別一次資料の全件・本文・表および公表時刻からの24時間重複照合は未完。差分起点未確定。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2026-12-23T07:09:25+09:00",
+      "coverage": "入口ページにアクセス。個別一次資料の全件・本文・表および公表時刻からの24時間重複照合は未完。差分起点未確定。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2026-12-23T07:09:25+09:00",
+      "coverage": "入口ページにアクセス。個別一次資料の全件・本文・表および公表時刻からの24時間重複照合は未完。差分起点未確定。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2026-12-23T07:09:25+09:00",
+      "coverage": "入口ページにアクセス。個別一次資料の全件・本文・表および公表時刻からの24時間重複照合は未完。差分起点未確定。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2026-12-23T07:09:25+09:00",
+      "coverage": "入口ページにアクセス。個別一次資料の全件・本文・表および公表時刻からの24時間重複照合は未完。差分起点未確定。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2026-12-23T07:09:25+09:00",
+      "coverage": "入口ページにアクセス。個別一次資料の全件・本文・表および公表時刻からの24時間重複照合は未完。差分起点未確定。"
+    }
+  ],
+  "facts": [
+    {
+      "source": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "description": "NY連銀の運営詳細は2026年12月14日から2027年1月14日の買入予定として、再投資約124億ドル、準備管理目的の追加約100億ドルを掲載。予定であり実施額ではない。掲載時刻未確認、以前からの情報で新規扱いしない。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "missing_sources": [
+    "米国債の12月21日の買入実績は検索結果に表示されたが、NY連銀の動的元ページでは当該数値を表示できず、個別結果を未検証として再取得する。",
+    "情報源10件の個別本文・表・PDFの網羅照合未完。既存メール経路も含むURL・時刻・ハッシュの全件照合未完。",
+    "前回、GitHub Contents APIの1000件上限で最新分析一覧・review_after対象を特定できず。今回も未解決。",
+    "歴史3例の本文と現在の条件を照合できず比較保留。"
+  ],
+  "retry": [
+    "https://www.newyorkfed.org/markets/data-hub",
+    "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+    "https://home.treasury.gov/news/press-releases",
+    "https://www.treasurydirect.gov/auctions/results/",
+    "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+    "https://www.whitehouse.gov/presidential-actions/",
+    "https://ofac.treasury.gov/recent-actions",
+    "https://www.eia.gov/petroleum/supply/weekly/",
+    "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+    "https://www.cfius.gov/",
+    "差分起点・期限到来レビューの確認"
+  ],
+  "db_status": "直近のデータ同期成否を今回未確認。GitHubへの記録とPostgreSQL反映は別。",
+  "pc_notification": "実機未確認"
+}
