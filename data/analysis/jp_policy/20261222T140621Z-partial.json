@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-12-22T23:06:21+09:00",
+  "status": "partial",
+  "sources": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261222.htm",
+      "published_at": "2026-12-22",
+      "published_time_jst": null,
+      "retrieved_at": "2026-12-22T23:06:21+09:00",
+      "fact": "第468回流動性供給入札の応募額8990億円、募入決定額2494億円、発行日12月23日。平均利回格差+0.043%。発行入札であり既発債の市場売買ではない。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261222a.htm",
+      "published_at": "2026-12-22",
+      "published_time_jst": null,
+      "retrieved_at": "2026-12-22T23:06:21+09:00",
+      "fact": "追加発行銘柄別の額面表を確認。"
+    }
+  ],
+  "inference": "追加発行は対象銘柄の供給・流動性に影響し得るが、相場への影響は需要や事前織込み次第。",
+  "missing": [
+    "既存knowledge一覧を取得できず、URL・公表時刻・内容の完全照合と差分期間の確定は未完。GitHub検索結果なしは不存在の証明ではない。",
+    "日銀の講演、会見、政策決定、オペと財務省買戻しの全個別資料・PDFは未確認。日銀新着URLは取得失敗。",
+    "財務省の著作権ページの取得失敗、全文再配布権は未確認。",
+    "新規性確認不十分のため通知対象JSONは未保存。Mac通知実機未確認。"
+  ],
+  "retry": [
+    "既存knowledge一覧を取得し2件を照合して必要なら通知対象JSONを作成",
+    "日銀の各一次資料・オペ、財務省買戻し、著作権条件を再確認",
+    "未取得PDF・図表と期間を確認"
+  ],
+  "notification_eligible": false
+}
