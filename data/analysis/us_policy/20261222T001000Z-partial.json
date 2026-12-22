@@ -1,0 +1,152 @@
+{
+  "as_of": "2026-12-22T09:10:00+09:00",
+  "status": "partial",
+  "previous": "data/analysis/us_policy/20261221T231000Z-partial.json",
+  "document_ids": [
+    "ofac-russia-general-license-131m-20261218",
+    "eia-wpsr-summary-week-ending-20261211"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "attempted_interval": "2026-12-22T08:10:00+09:00/2026-12-22T09:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口を確認。個別発表・メール経路との全件照合未了。",
+      "missing_interval": "必要な24時間重複とそれ以前の未取得期間の全件照合は未了"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "attempted_interval": "2026-12-22T08:10:00+09:00/2026-12-22T09:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口取得。個別入札結果表は動的に表示されず未確認。",
+      "missing_interval": "必要な24時間重複とそれ以前の未取得期間の全件照合は未了"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "attempted_interval": "2026-12-22T08:10:00+09:00/2026-12-22T09:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口取得。個別結果・表未取得。",
+      "missing_interval": "必要な24時間重複とそれ以前の未取得期間の全件照合は未了"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "attempted_interval": "2026-12-22T08:10:00+09:00/2026-12-22T09:10:00+09:00",
+      "status": "partial",
+      "coverage": "会合一覧確認、全声明とPDFの期間差分未確認。",
+      "missing_interval": "必要な24時間重複とそれ以前の未取得期間の全件照合は未了"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "attempted_interval": "2026-12-22T08:10:00+09:00/2026-12-22T09:10:00+09:00",
+      "status": "partial",
+      "coverage": "公式入口本文取得。12月21日短期国債買入れ結果が検索索引に見えるが、実際に開いたページでは結果表が表示されず、個別数値は未検証。",
+      "missing_interval": "必要な24時間重複とそれ以前の未取得期間の全件照合は未了"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "attempted_interval": "2026-12-22T08:10:00+09:00/2026-12-22T09:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口取得。個別命令・外交声明を網羅できず。",
+      "missing_interval": "必要な24時間重複とそれ以前の未取得期間の全件照合は未了"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "attempted_interval": "2026-12-22T08:10:00+09:00/2026-12-22T09:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口は動的一覧。既存131Mの2ページテキストを再確認、旧131L原本は取得失敗。",
+      "missing_interval": "必要な24時間重複とそれ以前の未取得期間の全件照合は未了"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "attempted_interval": "2026-12-22T08:10:00+09:00/2026-12-22T09:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口確認。既存12月11日終了週概要を参照、詳細表とPDF未取得。",
+      "missing_interval": "必要な24時間重複とそれ以前の未取得期間の全件照合は未了"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "attempted_interval": "2026-12-22T08:10:00+09:00/2026-12-22T09:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口確認。州別認証は未取得。",
+      "missing_interval": "必要な24時間重複とそれ以前の未取得期間の全件照合は未了"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "attempted_interval": "2026-12-22T08:10:00+09:00/2026-12-22T09:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口確認。個別公表の全期間照合未完了。",
+      "missing_interval": "必要な24時間重複とそれ以前の未取得期間の全件照合は未了"
+    }
+  ],
+  "facts": [
+    {
+      "type": "FACT",
+      "document_id": "ofac-russia-general-license-131m-20261218",
+      "source_url": "https://ofac.treasury.gov/system/files/100/russia_gl131m.pdf",
+      "published_at": null,
+      "published_date_original": "2026-12-18",
+      "retrieved_at": "2026-12-22T09:10:00+09:00",
+      "summary": "OFACはLIG売却契約の条件付き交渉・締結を2027年1月23日00:01米東部標準時まで許可。履行には別途許可が必要。既存資料であり新発表ではない。2ページテキスト確認、画像・注釈は未検証。"
+    }
+  ],
+  "reported": [
+    {
+      "type": "REPORTED",
+      "source_url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities?fuseaction=showSearchForm",
+      "summary": "公式サイトの検索索引に2026年12月21日分の短期国債買入れ結果候補が現れたが、リンク先で動的表を直接取得できず内容・公表時刻・既存記録との照合は未確認。数値を事実として採用しない。",
+      "retry": true
+    }
+  ],
+  "causal_channels": [
+    {
+      "type": "INFERENCE",
+      "description": "原油関連取引への条件付き許可は事業維持や売却交渉に影響し得るが、それだけで供給量・物価・金利の変化は確認できない。実際の供給減が持続すれば輸入価格や物価を押し上げ得る一方、需要減は逆に働き得る。",
+      "invalidation": "取引実行、供給・需要、インフレ、各国金利の実績が仮定に反する場合。"
+    }
+  ],
+  "historical_comparisons": [
+    {
+      "status": "未評価",
+      "reason": "史料ケースと当初の実質金利、インフレ、流動性、エネルギー構造を照合できていない。3件は初期要約。"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "判断保留",
+      "reason": "実際の供給と通貨双方の金利・景気資料不足によりUSDJPY、EURUSD、USDCHF、USDCAD、AUDUSDの方向は判断できない。"
+    }
+  ],
+  "invalidations": [
+    "NY連銀の個別結果表、OFAC新旧条項、EIA需給、通貨双方の金利資料を確認。"
+  ],
+  "review_after": null,
+  "review_status": "過去のreview_after到来分の調査・評価未了。",
+  "missing_sources": [
+    "10情報源の個別本文・表と24時間重複の完全照合",
+    "NY連銀12月21日結果候補の一次結果表",
+    "財務省入札・買戻しの個別結果",
+    "131Mの画像視覚確認と131L差分",
+    "FinCEN規則PDF再取得失敗",
+    "EIA詳細表、史料比較、事後レビュー",
+    "朝まとめとPC通知の反映確認"
+  ],
+  "database_sync": {
+    "workflow": "US knowledge database sync",
+    "run": 586,
+    "commit": "08efd0af7f7019034d04b52eea3c4dc26c0b8a89",
+    "conclusion": "failure",
+    "postgresql": "反映成功未確認"
+  },
+  "retry": true
+}
