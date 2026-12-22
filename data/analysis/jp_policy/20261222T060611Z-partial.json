@@ -1,0 +1,53 @@
+{
+  "as_of": "2026-12-22T15:06:11+09:00",
+  "interval_jst": "2026-12-22T14:06:11+09:00/2026-12-22T15:06:11+09:00",
+  "status": "partial",
+  "document_ids": [
+    "boj-governor-press-20261218-pages9-10-supplement-20261222",
+    "mof-liquidity-auction-468-result-20261222"
+  ],
+  "facts": [
+    "12月18日総裁会見、21日掲載の15ページPDFの9〜10ページ付近を補足確認。総裁は金融機関の債券投資・預金のリスク管理と長期的ALMの必要性に言及。新規発表ではない。",
+    "第468回流動性供給入札の追加発行銘柄は一覧にリンク未表示。入札結果は既存保存済み。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
+      "status": "9〜10ページ付近を部分テキスト確認、旧記録をsupersedesする補足を保存"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261222.xlsx",
+      "status": "再取得失敗、データ表未読"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "一覧確認、追加発行銘柄は未リンク"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "一覧確認、買戻し個別資料の全件照合未完"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/",
+      "status": "入口確認、個別資料の網羅確認未完"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/copyright.htm",
+      "status": "著作権案内を開き、全文転載せず要約を記録"
+    }
+  ],
+  "missing": [
+    "日銀12月22日オペXLSX、12月21日オペ・国債売現先の表は未取得・未読。新着なしとは扱わない。",
+    "総裁会見PDFの全15ページと図表・視覚情報は未網羅。",
+    "政策決定会合・講演・財務省買戻しの資料と既存記録との完全照合は未完。",
+    "第468回追加発行銘柄と実発行完了は未確認。"
+  ],
+  "retry": [
+    "日銀オペXLSXと売現先表",
+    "総裁会見PDF残余ページ",
+    "財務省追加発行銘柄・買戻し",
+    "既存JSONと公開URL・公表時刻・内容の全件照合"
+  ],
+  "github_supplement_commit": "9648b484fab9314262c3a6781cac180ab9da4f00",
+  "mac_notification": "実機未確認"
+}
