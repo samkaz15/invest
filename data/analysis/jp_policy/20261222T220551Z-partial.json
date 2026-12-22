@@ -1,0 +1,36 @@
+{
+  "as_of": "2026-12-23T07:05:51+09:00",
+  "status": "partial",
+  "previous": "data/analysis/jp_policy/20261222T210550Z-partial.json",
+  "sources_checked": [
+    {
+      "name": "日銀新着",
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "coverage": "12月21・22日の一覧を確認。個別資料は未網羅。"
+    },
+    {
+      "name": "日銀オペ一覧",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "coverage": "12月22日のオファー／落札結果と補完供給銘柄の掲載を確認。XLSX本体は今回未取得。"
+    },
+    {
+      "name": "財務省国債新着・入札カレンダー",
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "coverage": "12月22日の第468回入札通知・結果・追加銘柄の掲載を確認。既存ファイル名と照合。個別全文と他の日付は未網羅。"
+    }
+  ],
+  "dedup": "JP保存一覧と12月22日の掲載名を照合。今回の検索対象から既存記録と異なる資料を確認できていないが、全レコードの本文・内容ハッシュ照合は未完。",
+  "missing": [
+    "保有残高と国庫短期証券買入額のXLSXを再取得したがツールからアクセスできず全シート・注記は未確認。",
+    "オペ結果と補完供給銘柄XLSX、総裁会見PDF未読ページは今回未取得。",
+    "正式な公表時刻は不明、未取得期間は差分起点の確定不可。取得失敗を新着なしとしない。",
+    "Mac実機通知は未確認。"
+  ],
+  "retry": [
+    "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+    "https://www.boj.or.jp/statistics/boj/other/tmei/release/2026/tmei261218.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261222.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "会見PDF未読ページと全個別資料の照合。補完は新IDとsupersedes。"
+  ]
+}
