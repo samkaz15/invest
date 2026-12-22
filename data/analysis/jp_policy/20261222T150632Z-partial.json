@@ -1,0 +1,48 @@
+{
+  "as_of": "2026-12-23T00:06:32+09:00",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "coverage": "2026年12月の一覧・12月22日流動性供給入札結果と追加発行銘柄を既存記録と照合。結果・銘柄はともに同一URL・日付・内容で登録済み。発表時刻は公式文書に記載がなく不明。",
+      "retrieved_at": "2026-12-23T00:06:32+09:00"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "coverage": "12月22日掲載オファー・落札結果、国債補完供給銘柄のXLSXへのリンクを確認。両XLSXは取得失敗し表の内容は未読。",
+      "retrieved_at": "2026-12-23T00:06:32+09:00"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "coverage": "一覧のみ取得。個別PDFは今回未読。",
+      "retrieved_at": "2026-12-23T00:06:32+09:00"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/koen_2026/index.htm",
+      "coverage": "一覧のみ取得。個別講演と会見は網羅確認未完。",
+      "retrieved_at": "2026-12-23T00:06:32+09:00"
+    }
+  ],
+  "dedup": {
+    "existing_files_checked": 143,
+    "read_success": 143,
+    "duplicates": [
+      "mof-liquidity-auction-468-result-20261222",
+      "mof-liquidity-auction-468-issued-securities-20261222"
+    ],
+    "new_documents": []
+  },
+  "rights": "財務省利用案内は特記なき情報にPDL1.0が適用されると記載。今回全文再配布せず既存の要約を参照。",
+  "missing": [
+    "差分起点は最新の全既存資料の公表時刻を体系的に確定できず不明。",
+    "日銀12月22日オファー・落札結果XLSXと国債補完供給銘柄XLSXは取得失敗、全シート・表未読。",
+    "講演、総裁会見、政策決定の個別本文とPDF、財務省買戻しの網羅確認未完。",
+    "Mac通知の実機での成功は未確認。"
+  ],
+  "retry": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261222.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "講演・会見・政策決定PDFと財務省買戻しの差分照合"
+  ],
+  "prior_run": "data/analysis/jp_policy/20261222T140621Z-partial.json"
+}
