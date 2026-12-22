@@ -1,0 +1,120 @@
+{
+  "as_of": "2026-12-22T17:10:45+09:00",
+  "status": "partial",
+  "document_ids": [
+    "eia-wpsr-table1-week-20261211-excerpt-20261222"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "attempted_interval": "2026-12-22T16:10:07+09:00/2026-12-22T17:10:45+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別一次資料・表および24時間重複分の網羅確認未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "attempted_interval": "2026-12-22T16:10:07+09:00/2026-12-22T17:10:45+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別一次資料・表および24時間重複分の網羅確認未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "attempted_interval": "2026-12-22T16:10:07+09:00/2026-12-22T17:10:45+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別一次資料・表および24時間重複分の網羅確認未完。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "attempted_interval": "2026-12-22T16:10:07+09:00/2026-12-22T17:10:45+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別一次資料・表および24時間重複分の網羅確認未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "attempted_interval": "2026-12-22T16:10:07+09:00/2026-12-22T17:10:45+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別一次資料・表および24時間重複分の網羅確認未完。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "attempted_interval": "2026-12-22T16:10:07+09:00/2026-12-22T17:10:45+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別一次資料・表および24時間重複分の網羅確認未完。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "attempted_interval": "2026-12-22T16:10:07+09:00/2026-12-22T17:10:45+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別一次資料・表および24時間重複分の網羅確認未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "attempted_interval": "2026-12-22T16:10:07+09:00/2026-12-22T17:10:45+09:00",
+      "status": "partial",
+      "detail": "12月16日公表の既報週次サマリー本文と需給CSV表を取得。168行のうち4行を別資料として抜粋訳、残り未収録。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "attempted_interval": "2026-12-22T16:10:07+09:00/2026-12-22T17:10:45+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別一次資料・表および24時間重複分の網羅確認未完。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "attempted_interval": "2026-12-22T16:10:07+09:00/2026-12-22T17:10:45+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別一次資料・表および24時間重複分の網羅確認未完。"
+    }
+  ],
+  "facts": [
+    "EIAの12月16日公表・12月11日終了週の需給表では、戦略備蓄除く米原油在庫4億2248万1000バレル、原油生産日量1420万2000バレル、輸入550万、輸出428万4000バレル。今回取得した過去資料であり新規公表ではない。",
+    "サマリーでは商業原油在庫は前週比210万バレル減。既存に同週のサマリー複数あり、本文の重複記録は作成せず、異なるCSVの4行を部分保存。"
+  ],
+  "reported": [],
+  "missing_sources": [
+    "EIA需給CSV 168データ行の残り164行、週次PDF・地域別表は未保存・未翻訳。サマリーは既存記録と完全照合未完。",
+    "10情報源の期間内の個別一次資料・表および重複期間の網羅確認未完。取得失敗を新着なしとしない。",
+    "NY連銀の個別結果API、財務省入札・買戻し結果、FinCEN最終規則・OFAC131L PDF、無煙炭布告別表は未取得。",
+    "過去review_after到来分のレビューと全件照合未完。"
+  ],
+  "causal_channels": [
+    "推論：原油供給減や需要増が継続し価格上昇が消費者物価に波及した場合、景気と政策金利期待に影響し得る。ただし一週の在庫減だけで世界需給や価格方向を判定できない。"
+  ],
+  "historical_comparisons": [
+    "1973年の供給制約は物価・景気の両面に影響した後年の回顧。今回の米国は12月11日週の原油輸入・輸出・生産がそれぞれ観測されるが、当時の同一定義の統計、初期インフレ、実質金利、流動性は未取得。禁輸と週間在庫変動を同一視しない。",
+    "2020年のFRB資産購入は市場機能支援であり、今回の石油統計とは主体・目的が異なる。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日",
+      "condition": "EIA残余表・国債結果を確認",
+      "fx": "USDJPY等は相手国と米国の金利・景気資料不足で保留"
+    },
+    {
+      "horizon": "週",
+      "condition": "在庫・生産・輸出入・需要の継続性を点検",
+      "fx": "判断保留"
+    },
+    {
+      "horizon": "月",
+      "condition": "エネルギー価格の物価転嫁・実質金利を確認",
+      "fx": "判断保留"
+    }
+  ],
+  "invalidations": [
+    "輸入増、生産増または需要減で在庫の減少が反転すれば供給逼迫仮説を見直す。"
+  ],
+  "review_after": "2026-12-23T17:10:45+09:00",
+  "reviews": "到来済みの事後レビューは全件未照合。",
+  "storage": "EIA抜粋JSONコミット27a54b46ce41bcc6b80922cb9ab20ef03099318e。US knowledge database sync #591は確認時実行中。先行#590は失敗。DB反映、Mac実機通知、朝まとめ取込は未確認。"
+}
