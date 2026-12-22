@@ -1,0 +1,153 @@
+{
+  "as_of": "2026-12-22T10:10:00+09:00",
+  "status": "partial",
+  "previous": "data/analysis/us_policy/20261222T001000Z-partial.json",
+  "document_ids": [
+    "treasury-refundable-tax-credits-final-rule-20261221-mail",
+    "treasury-sb0719-20261221-mail",
+    "ofac-russia-general-license-131m-20261218"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "attempted_interval": "2026-12-22T09:10:00+09:00/2026-12-22T10:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口と12月21日税額控除の個別財務省記事sb0720、FinCEN発表sb0719を確認。既存メール記録あり。関連規則PDF・全記事の重複照合未了。",
+      "missing_interval": "最新保存日時からの24時間重複および先行欠損の完全照合は未完了。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "attempted_interval": "2026-12-22T09:10:00+09:00/2026-12-22T10:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口確認。個別入札結果・数値表の直接取得未了。",
+      "missing_interval": "最新保存日時からの24時間重複および先行欠損の完全照合は未完了。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "attempted_interval": "2026-12-22T09:10:00+09:00/2026-12-22T10:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口確認。個別買戻し結果表未取得。",
+      "missing_interval": "最新保存日時からの24時間重複および先行欠損の完全照合は未完了。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "attempted_interval": "2026-12-22T09:10:00+09:00/2026-12-22T10:10:00+09:00",
+      "status": "partial",
+      "coverage": "会合一覧確認。24時間重複内の全個別声明・PDF未照合。",
+      "missing_interval": "最新保存日時からの24時間重複および先行欠損の完全照合は未完了。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "attempted_interval": "2026-12-22T09:10:00+09:00/2026-12-22T10:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口と結果画面を確認。12月21日買入候補の動的な結果表は今回も直接取得できず。",
+      "missing_interval": "最新保存日時からの24時間重複および先行欠損の完全照合は未完了。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "attempted_interval": "2026-12-22T09:10:00+09:00/2026-12-22T10:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口確認。大統領令・外交声明本文の期間網羅未了。",
+      "missing_interval": "最新保存日時からの24時間重複および先行欠損の完全照合は未完了。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "attempted_interval": "2026-12-22T09:10:00+09:00/2026-12-22T10:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口は一覧が動的。既存131Mと旧131Lの差分・原本視覚確認未了、131L原本は取得失敗。",
+      "missing_interval": "最新保存日時からの24時間重複および先行欠損の完全照合は未完了。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "attempted_interval": "2026-12-22T09:10:00+09:00/2026-12-22T10:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口確認。既存12月11日終了週の概要訳を参照、詳表・PDFは未取得。",
+      "missing_interval": "最新保存日時からの24時間重複および先行欠損の完全照合は未完了。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "attempted_interval": "2026-12-22T09:10:00+09:00/2026-12-22T10:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口確認。州の認証資料は未取得。",
+      "missing_interval": "最新保存日時からの24時間重複および先行欠損の完全照合は未完了。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "attempted_interval": "2026-12-22T09:10:00+09:00/2026-12-22T10:10:00+09:00",
+      "status": "partial",
+      "coverage": "入口確認。個別投資政策資料の期間全件未照合。",
+      "missing_interval": "最新保存日時からの24時間重複および先行欠損の完全照合は未完了。"
+    }
+  ],
+  "facts": [
+    {
+      "type": "FACT",
+      "document_id": "treasury-refundable-tax-credits-final-rule-20261221-mail",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0720/",
+      "published_at": null,
+      "published_date_original": "2026-12-21",
+      "received_at": "2026-12-22T06:34:43+09:00",
+      "retrieved_at": "2026-12-22T10:10:00+09:00",
+      "summary": "既存メールと同内容の財務省個別発表URLを発見し本文を確認。4種類の控除の還付部分の資格を明確化し2026課税年度から適用と説明。規則原本PDFと発効日未確認。政府の不正利用に関する主張は独立検証していない。"
+    }
+  ],
+  "reported": [
+    {
+      "type": "REPORTED",
+      "source_url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities?fuseaction=showSearchForm",
+      "summary": "12月21日NY連銀短期国債購入の検索索引上の候補は、公式ページの動的表を直接取得できず数値未検証。",
+      "retry": true
+    }
+  ],
+  "causal_channels": [
+    {
+      "type": "INFERENCE",
+      "description": "給付対象の変更は対象世帯の可処分所得に影響し得るが、対象人数、予算・実施状況は未取得で、消費や債券需給への規模と方向は評価できない。",
+      "invalidation": "規則の施行状況、対象世帯や財政実績が仮定と異なる場合。"
+    }
+  ],
+  "historical_comparisons": [
+    {
+      "status": "未評価",
+      "reason": "史料ケースの当初の物価、金利、流動性、エネルギー構造と現時点を照合できず。3件は初期要約。"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "判断保留",
+      "reason": "金利や通貨双方の景気資料不足によりUSDJPY、EURUSD、USDCHF、USDCAD、AUDUSD方向を判定できない。"
+    }
+  ],
+  "invalidations": [
+    "財務省規則原本、NY連銀結果表、EIA需給及び通貨双方の金利・景気資料を照合。"
+  ],
+  "review_after": null,
+  "review_status": "過去分析の到来分の検索・事後レビュー未実施。",
+  "missing_sources": [
+    "10情報源の個別本文・表と24時間重複の完全照合",
+    "税額控除規則原本PDFと発効日",
+    "FinCEN最終規則PDFおよびOFAC131L原本",
+    "NY連銀・財務省入札・買戻し実績表",
+    "史料比較と過去レビュー",
+    "朝まとめへの反映とMac通知の実機結果"
+  ],
+  "database_sync": {
+    "workflow": "US knowledge database sync",
+    "run": 586,
+    "commit": "08efd0af7f7019034d04b52eea3c4dc26c0b8a89",
+    "conclusion": "failure",
+    "postgresql": "反映成功未確認"
+  },
+  "retry": true
+}
