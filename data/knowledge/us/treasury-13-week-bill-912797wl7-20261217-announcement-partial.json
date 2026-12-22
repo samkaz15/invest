@@ -1,0 +1,48 @@
+{
+  "id": "treasury-13-week-bill-912797wl7-20261217-announcement-partial",
+  "source_url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/announcements/A_20261217_2.pdf",
+  "title_en": "Treasury Offering Announcement: 13-Week Bill",
+  "title_ja": "米財務省、13週物国庫短期証券の発行条件を通知",
+  "published_at": null,
+  "published_date": "2026-12-17",
+  "received_at": "2026-12-22T13:10:10+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "treasuries"
+  ],
+  "original_text": "Security Description: 13-Week Bill; Security Term: 91-Day; Reopening: Yes; Offering Amount ($): 95,000,000,000; CUSIP: 912797WL7; Competitive Auction Close: 12/21/2026 - 11:30 AM ET; Issue Date: 12/24/2026; Maturity Date: 03/25/2027.",
+  "translation_ja": "証券：13週物国庫短期証券。期間91日。追加発行。発行予定額950億ドル。銘柄識別番号912797WL7。競争入札締切2026年12月21日米東部時間11時30分。発行日12月24日、満期日2027年3月25日。",
+  "facts_ja": [
+    "12月17日付の募集通知を2026年12月22日13:10 JSTに取得した未処理の古い資料であり、今回の新規発表ではない。公表時刻は不明。紙面の掲載解禁時刻は公表時刻と同一と断定しない。",
+    "競争入札の結果や実発行額はこの発行条件通知では確定していない。"
+  ],
+  "inference_ja": [
+    "予定額の追加発行は需給に影響し得るが、実際の入札結果・他の発行償還・市場需要を確認するまで金利方向は判断保留。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "notification_eligible": false,
+  "missing_parts": [
+    "本文・表・脚注の多数の行を未翻訳。PDF掲載の連絡先アドレスは個人情報除外のため収録しない。",
+    "検索サービスでPDFをテキスト抽出し第1ページを画面表示したが、ページ数とその他ページ、全表・脚注の視覚的完全性は未確認。",
+    "PDFバイナリ、SHA256、再配布権・埋込メタデータの安全性を未確認のため原本未保存。",
+    "全既存JSONの公開URL・時刻・ハッシュによる照合未完。"
+  ],
+  "pdf": {
+    "sha256": null,
+    "page_count": null,
+    "ocr_used": false,
+    "pages": [
+      {
+        "page": 1,
+        "original_text": "Security Description: 13-Week Bill; Security Term: 91-Day; Reopening: Yes; Offering Amount ($): 95,000,000,000; CUSIP: 912797WL7.",
+        "extraction_status": "partial",
+        "translation_ja": "13週物国庫短期証券、期間91日、追加発行、予定額950億ドル、銘柄識別番号912797WL7。",
+        "translation_status": "partial"
+      }
+    ],
+    "visual_review_complete": false,
+    "privacy_review_complete": false
+  },
+  "dedup_note": "GitHubコード検索でCUSIPの一致なし。索引網羅と全件照合は未確認。"
+}
