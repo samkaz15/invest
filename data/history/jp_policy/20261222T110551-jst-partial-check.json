@@ -1,0 +1,53 @@
+{
+  "run_id": "20261222T110551-jst",
+  "as_of": "2026-12-22T11:06:26+09:00",
+  "status": "partial",
+  "previous": "data/history/jp_policy/20261222T100551-jst-partial-check.json",
+  "coverage": "前回10:06から11:06 JSTの差分候補を確認。既存記録のURL全文検索と過去欠損の完全照合は未了。",
+  "knowledge_records_created": [
+    "boj-statement-of-accounts-20261220-20261222",
+    "mof-liquidity-auction-468-offer-20261222"
+  ],
+  "checks": [
+    {
+      "source": "日銀営業毎旬報告",
+      "url": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261220.htm",
+      "status": "12月22日公表、12月20日現在の資産負債表・注・別表を取得。時点残高を記録、個別オペ売買と区別。公表時刻不明。直前旬・銘柄別変化未照合。",
+      "retry": true
+    },
+    {
+      "source": "財務省流動性供給入札",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261222.htm",
+      "status": "12月22日付の実施通知と表を取得。額面約2500億円、締切11:50、結果・募入額未確認。",
+      "retry": true
+    },
+    {
+      "source": "財務省金利表",
+      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "status": "CSV再取得失敗、値・前日比不明。",
+      "retry": true
+    },
+    {
+      "source": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "status": "一覧は取得。12月21日XLSXの実績・銘柄は取得できず。",
+      "retry": true
+    },
+    {
+      "source": "財務省特別参加者会合資料",
+      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214pd122.pdf",
+      "status": "PDF再取得失敗。17〜25頁を含む未読部分あり。",
+      "retry": true
+    },
+    {
+      "source": "日銀・財務省の転載条件",
+      "status": "資料の条件ページの取得に失敗。原文の全文転載はせず独自要約と公式URLで記録。",
+      "retry": true
+    }
+  ],
+  "inference": "日銀の国債残高は時点残高で売買額を示さない。入札の発行予定も結果ではない。日米の名目・実質金利と期待などが不足しドル円・金の方向は保留。",
+  "dedup_status": "GitHub検索でac261220、offer20261222の一致なし。検索索引の完全性は未確認。",
+  "github": "2文書をmainへ追加済み。",
+  "mac_notification": "実機通知の成否は未確認。",
+  "retry": true
+}
