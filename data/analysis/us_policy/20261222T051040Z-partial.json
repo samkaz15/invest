@@ -1,0 +1,120 @@
+{
+  "as_of": "2026-12-22T14:10:40+09:00",
+  "status": "partial",
+  "document_ids": [
+    "treasury-13-week-bill-912797wl7-20261217-announcement-supplement-20261222"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "attempted_interval": "2026-12-22T13:10:10+09:00/2026-12-22T14:10:40+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別資料・表の網羅確認未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "attempted_interval": "2026-12-22T13:10:10+09:00/2026-12-22T14:10:40+09:00",
+      "status": "partial",
+      "detail": "12月17日募集通知PDFを再取得し1ページの本文・表・脚注を抽出し訳を補足。結果・原本・視覚上の最終照合は未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "attempted_interval": "2026-12-22T13:10:10+09:00/2026-12-22T14:10:40+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別資料・表の網羅確認未完。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "attempted_interval": "2026-12-22T13:10:10+09:00/2026-12-22T14:10:40+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別資料・表の網羅確認未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "attempted_interval": "2026-12-22T13:10:10+09:00/2026-12-22T14:10:40+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別資料・表の網羅確認未完。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "attempted_interval": "2026-12-22T13:10:10+09:00/2026-12-22T14:10:40+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別資料・表の網羅確認未完。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "attempted_interval": "2026-12-22T13:10:10+09:00/2026-12-22T14:10:40+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別資料・表の網羅確認未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "attempted_interval": "2026-12-22T13:10:10+09:00/2026-12-22T14:10:40+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別資料・表の網羅確認未完。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "attempted_interval": "2026-12-22T13:10:10+09:00/2026-12-22T14:10:40+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別資料・表の網羅確認未完。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "attempted_interval": "2026-12-22T13:10:10+09:00/2026-12-22T14:10:40+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別資料・表の網羅確認未完。"
+    }
+  ],
+  "facts": [
+    "米財務省の12月17日付募集通知は13週物短期証券の追加発行予定額950億ドル、入札12月21日、発行日12月24日を記載。新着ではなく既存部分記録の補足。",
+    "PDF全体は1ページ。本文・表・脚注の抽出内容と訳を新IDで補足し旧IDをsupersedes。連絡先メールアドレスは除外。PDF原本およびSHA256は未保存。"
+  ],
+  "reported": [],
+  "missing_sources": [
+    "全10情報源の期間内個別資料・表と24時間重複期間の完全確認未完。",
+    "財務省入札結果、NY連銀個別結果表未取得。募集と結果、財務省買戻しとFRB購入は別。",
+    "PDF全表の視覚上最終照合・原本安全性・再配布権未確認のため翻訳partial。",
+    "前回FinCEN規則PDF・OFAC 131L・131M視覚確認・無煙炭布告別表は未処理。",
+    "到来済み事後レビューの全件確認未完。"
+  ],
+  "causal_channels": [
+    "条件付き推論：国債発行が需要を超える場合、民間消化負担から金利上昇圧力が生じ得るが、落札・償還・買戻し・FRB購入の実績不足で方向不明。"
+  ],
+  "historical_comparisons": [
+    "2020年3月FRBによる市場機能維持目的の国債買入れは今回の財務省募集とは主体・目的が異なる。両時点の当初インフレ・実質金利・流動性・エネルギー構造の数量比較は未取得。1973年事例は後年の回顧、当時の予測情報と混同しない。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日",
+      "condition": "入札結果・NY連銀個別表を検証",
+      "fx": "USDJPY・他通貨ペアは両側の資料不足で保留"
+    },
+    {
+      "horizon": "週",
+      "condition": "発行・償還・買戻しの実績と需要を確認",
+      "fx": "判断保留"
+    },
+    {
+      "horizon": "月",
+      "condition": "実発行、政策と物価の波及を点検",
+      "fx": "判断保留"
+    }
+  ],
+  "invalidations": [
+    "償還・買戻し・需要が発行を吸収する場合、金利上昇圧力の見立てを見直す。"
+  ],
+  "review_after": "2026-12-23T14:10:40+09:00",
+  "reviews": "過去の到来分は時系列・対象照合未完。",
+  "storage": "知識JSON 6c04a3c2b778e6ab50869c53091a4b4a9f4cd085、翻訳 bd5470ea0ac25b6beb05317e1629a40c40fe6af2。US knowledge database sync #589は先行記録1b6d3168d84b81bff780f7e0f186680c54ca334dについて失敗。今回#590は確認時実行中。PostgreSQL反映・Mac通知・朝まとめ取込は未確認。"
+}
