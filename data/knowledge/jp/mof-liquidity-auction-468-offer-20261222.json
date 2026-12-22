@@ -1,0 +1,25 @@
+{
+  "published_at": null,
+  "published_date": "2026-12-22",
+  "retrieved_at": "2026-12-22T11:06:26+09:00",
+  "notification_eligible": true,
+  "dedup_note": "GitHub検索で公式URLのファイル名部分の一致なし。索引の網羅性と全件照合は未確認。",
+  "rights_note": "公開本文の再配布権は未確認。全文転載せず独自要約と公式URLを記録。",
+  "missing_parts": [
+    "入札結果・追加発行銘柄・実際の募入額は未公表または未確認。",
+    "公表時刻は公式本文に記載がなく不明。"
+  ],
+  "id": "mof-liquidity-auction-468-offer-20261222",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261222.htm",
+  "title_ja": "財務省、流動性供給第468回入札の実施を通知",
+  "summary_ja": "財務省は流動性供給入札の実施を通知。発行予定額は約2500億円で、結果は未公表です。",
+  "facts_ja": [
+    "財務省は12月22日、残存期間11年超39年未満の流動性供給入札の実施を入札参加者に通知。発行予定総額は額面2500億円程度、発行日は12月23日。",
+    "対象は20年債163〜197回、30年債28〜91回、40年債1〜18回。締切は12月22日11時50分。希望利回格差入札・コンベンショナル方式。"
+  ],
+  "inference_ja": [
+    "追加発行は対象銘柄の供給と流動性に影響し得るが、応札・落札結果や市場価格への影響は本通知だけでは決まらない。"
+  ],
+  "content_scope": "summary",
+  "status": "offer_not_result"
+}
