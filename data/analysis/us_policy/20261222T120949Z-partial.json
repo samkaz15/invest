@@ -1,0 +1,95 @@
+{
+  "as_of": "2026-12-22T21:09:49+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "nyfed_operations",
+      "url": "https://markets.newyorkfed.org/api/tsy/all/results/summary/last/5.json",
+      "coverage": "APIの直近5件の集計表を確認。直近のオペ日は12月21日。銘柄別明細・結果公表タイムゾーンは未確認。",
+      "checked_at": "2026-12-22T21:09:49+09:00"
+    },
+    {
+      "id": "treasury_news",
+      "coverage": "入口のみ確認、対象期間内の個別文書・表の網羅確認未完。",
+      "checked_at": "2026-12-22T21:09:49+09:00"
+    },
+    {
+      "id": "treasury_auctions",
+      "coverage": "入口のみ確認、対象期間内の個別文書・表の網羅確認未完。",
+      "checked_at": "2026-12-22T21:09:49+09:00"
+    },
+    {
+      "id": "treasury_buybacks",
+      "coverage": "入口のみ確認、対象期間内の個別文書・表の網羅確認未完。",
+      "checked_at": "2026-12-22T21:09:49+09:00"
+    },
+    {
+      "id": "fed_fomc",
+      "coverage": "入口のみ確認、対象期間内の個別文書・表の網羅確認未完。",
+      "checked_at": "2026-12-22T21:09:49+09:00"
+    },
+    {
+      "id": "white_house",
+      "coverage": "入口のみ確認、対象期間内の個別文書・表の網羅確認未完。",
+      "checked_at": "2026-12-22T21:09:49+09:00"
+    },
+    {
+      "id": "ofac",
+      "coverage": "入口のみ確認、対象期間内の個別文書・表の網羅確認未完。",
+      "checked_at": "2026-12-22T21:09:49+09:00"
+    },
+    {
+      "id": "eia_petroleum",
+      "coverage": "入口のみ確認、対象期間内の個別文書・表の網羅確認未完。",
+      "checked_at": "2026-12-22T21:09:49+09:00"
+    },
+    {
+      "id": "fec_results",
+      "coverage": "入口のみ確認、対象期間内の個別文書・表の網羅確認未完。",
+      "checked_at": "2026-12-22T21:09:49+09:00"
+    },
+    {
+      "id": "cfius",
+      "coverage": "入口のみ確認、対象期間内の個別文書・表の網羅確認未完。",
+      "checked_at": "2026-12-22T21:09:49+09:00"
+    }
+  ],
+  "missing_sources": [
+    "最新保存済み文書の公表時刻・メール経路と全件照合できず、24時間重複期間・新規性は不明。",
+    "NY連銀の銘柄別結果・公表時刻のタイムゾーン、入札・買戻し・OFACの動的表は未確認。OFAC 131MのPDF再取得に失敗。",
+    "歴史ケースと過去review_after到来分は未照合、日米両側の金利・景気データ不足。"
+  ],
+  "facts": [
+    {
+      "source_url": "https://markets.newyorkfed.org/api/tsy/all/results/summary/last/5.json",
+      "text": "NY連銀APIの結果集計によると2026年12月21日の米国短期証券の買い切りオペは応札額面413億5600万ドル、落札額面41億9900万ドルで決済日は12月22日。国債入札や財務省の買戻しとは異なる。",
+      "published_at": null,
+      "retrieved_at": "2026-12-22T21:09:49+09:00",
+      "note": "API lastUpdatedは2026-12-21 09:20:46だがタイムゾーンを今回確認できず、公表時刻を確定しない。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 短期証券の買入れは対象資産の民間保有を減らし準備預金に影響し得るが、他のバランスシート要因や既存の織り込みで相殺され得る。価格・金利・為替方向は断定不可。"
+  ],
+  "historical_comparisons": "史料未照合、比較保留。",
+  "scenarios": {
+    "days": "実際の決済・短期市場動向を確認。",
+    "weeks": "買入れと満期・その他資金要因を併せて確認。",
+    "months": "準備預金・インフレ・政策の推移を確認。",
+    "currency_pairs": "日米双方の資料不足によりドル円を含め判断保留。"
+  },
+  "invalidations": [
+    "他の資金吸収要因が買入れの影響を相殺する場合、準備預金増加の推論は成り立たない。"
+  ],
+  "review_after": null,
+  "retry": [
+    "APIの銘柄別明細と時刻の確認",
+    "既存US知識・メール経路との重複照合",
+    "OFAC PDF・全情報源個別資料の再取得",
+    "歴史ケース・到来レビューの照合"
+  ],
+  "database_sync": "未確認",
+  "pc_notification": "未確認"
+}
