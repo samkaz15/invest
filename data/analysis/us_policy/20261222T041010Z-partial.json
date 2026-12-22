@@ -1,0 +1,121 @@
+{
+  "as_of": "2026-12-22T13:10:10+09:00",
+  "status": "partial",
+  "document_ids": [
+    "treasury-13-week-bill-912797wl7-20261217-announcement-partial",
+    "white-house-anthracite-proclamation-20261221-partial"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "attempted_interval": "2026-12-22T12:10:00+09:00/2026-12-22T13:10:10+09:00",
+      "status": "partial",
+      "detail": "入口を確認、期間内の個別資料と表の網羅確認は未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "attempted_interval": "2026-12-22T12:10:00+09:00/2026-12-22T13:10:10+09:00",
+      "status": "partial",
+      "detail": "12月17日付募集PDFを確認し抜粋訳。入札結果一次表は未確認。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "attempted_interval": "2026-12-22T12:10:00+09:00/2026-12-22T13:10:10+09:00",
+      "status": "partial",
+      "detail": "入口を確認、期間内の個別資料と表の網羅確認は未完。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "attempted_interval": "2026-12-22T12:10:00+09:00/2026-12-22T13:10:10+09:00",
+      "status": "partial",
+      "detail": "入口を確認、期間内の個別資料と表の網羅確認は未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "attempted_interval": "2026-12-22T12:10:00+09:00/2026-12-22T13:10:10+09:00",
+      "status": "partial",
+      "detail": "入口を確認、期間内の個別資料と表の網羅確認は未完。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "attempted_interval": "2026-12-22T12:10:00+09:00/2026-12-22T13:10:10+09:00",
+      "status": "partial",
+      "detail": "入口を確認、期間内の個別資料と表の網羅確認は未完。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "attempted_interval": "2026-12-22T12:10:00+09:00/2026-12-22T13:10:10+09:00",
+      "status": "partial",
+      "detail": "入口を確認、期間内の個別資料と表の網羅確認は未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "attempted_interval": "2026-12-22T12:10:00+09:00/2026-12-22T13:10:10+09:00",
+      "status": "partial",
+      "detail": "入口を確認、期間内の個別資料と表の網羅確認は未完。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "attempted_interval": "2026-12-22T12:10:00+09:00/2026-12-22T13:10:10+09:00",
+      "status": "partial",
+      "detail": "入口を確認、期間内の個別資料と表の網羅確認は未完。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "attempted_interval": "2026-12-22T12:10:00+09:00/2026-12-22T13:10:10+09:00",
+      "status": "partial",
+      "detail": "入口を確認、期間内の個別資料と表の網羅確認は未完。"
+    }
+  ],
+  "facts": [
+    "財務省の12月17日付募集PDFは13週物短期証券の追加発行予定950億ドル、12月21日競争入札を記載。これは今回の新規発表ではなく未処理の古い資料であり、募集予定は結果・発行実績とは異なる。",
+    "白亜館12月21日付無煙炭関税布告の部分記録は前回保存済み、別表と全文訳未完。"
+  ],
+  "reported": [],
+  "missing_sources": [
+    "全10情報源の個別資料・表および24時間重複期間の網羅確認未完。",
+    "PDFの第1ページを表示し抽出したが、ページ数・全ページ・全表脚注と訳、PDF原本の権利及び安全性は未確認、原本未保存。",
+    "財務省12月21日の入札結果とNY連銀取引結果は一次表未取得。検索表示の数値は未採用。",
+    "前回FinCEN規則PDFとOFAC 131L、131Mの視覚確認、無煙炭布告別表は再取得未了。",
+    "過去review_after到来分の事後レビュー未実施。"
+  ],
+  "causal_channels": [
+    "条件付き推論：国債供給が需要を上回れば民間消化負担や金利が上がり得るが、実入札結果と償還・買入れが不明なため方向を判定できない。"
+  ],
+  "historical_comparisons": [
+    "2020年3月のFRB市場機能支援策は国債買入れの例で、今回の財務省の新規募集とは主体と目的が異なる。当時の金融環境と今の実質金利・物価・流動性の定量比較は未取得。1973〜74年の石油ショックは後年回顧に基づく初期要約であり当時の予測情報に使わない。3ケースは経済史全体ではない。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日",
+      "condition": "国債入札・NY連銀取引の一次結果表を取得",
+      "fx": "USDJPY等は両国資料不足により判断保留"
+    },
+    {
+      "horizon": "週",
+      "condition": "発行・償還・買戻しの結果と流動性を比較",
+      "fx": "判断保留"
+    },
+    {
+      "horizon": "月",
+      "condition": "実際の発行量と政策・物価を確認",
+      "fx": "判断保留"
+    }
+  ],
+  "invalidations": [
+    "発行額を上回る民間需要、償還、買戻しやFRB買入れが確認されれば、供給増加による金利上昇の仮説を見直す。"
+  ],
+  "review_after": "2026-12-23T13:10:10+09:00",
+  "reviews": "到来分のレビュー対象と価格時系列の確認未完。",
+  "storage": "知識JSONはコミット1b6d3168d84b81bff780f7e0f186680c54ca334d、部分訳はe495c268bbecb3b03c1a6e99fdaec76c8996a2c4。先行知識コミット3d3bc3f5f94522771e1a60577678d2637ed9d751のUS knowledge database sync #588は失敗。今回コミットのDB反映は未確認。Mac通知・朝6時まとめへの読込未確認。"
+}
