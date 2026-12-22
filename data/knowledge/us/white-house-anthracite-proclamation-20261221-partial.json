@@ -1,0 +1,34 @@
+{
+  "id": "white-house-anthracite-proclamation-20261221-partial",
+  "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+  "title_en": "Adjusting Imports of Anthracite Coal into the United States",
+  "title_ja": "米国、無煙炭輸入の関税に関する大統領布告",
+  "published_at": null,
+  "published_date": "2026-12-21",
+  "received_at": "2026-12-22T12:10:00+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "tariffs",
+    "other_us"
+  ],
+  "original_text": "(1) Effective with respect to goods entered for consumption, or withdrawn from warehouse for consumption, on or after 12:01 a.m. eastern time on January 11, 2027, subchapter III of chapter 99 of the HTSUS is modified as provided in the Annex to this proclamation and the applicable ad valorem rate of duty for the import of anthracite coal shall be 100 percent, except as otherwise specified in this proclamation.\n(3) For products of Japan, the Republic of Korea, Taiwan, Switzerland, Liechtenstein, or an EU member country subject to tariffs under this proclamation, the sum of the additional section 232 tariff imposed pursuant to this proclamation and the applicable rate of duty under Column 1 of the HTSUS (Column 1 Duty Rate) shall be equal to 15 percent. For products of the UK subject to tariffs under this proclamation, the applicable rate of duty under this proclamation shall be 10 percent.",
+  "translation_ja": "（1）2027年1月11日米東部時間午前0時1分以降に消費のために輸入申告され、または保税倉庫から消費のために引き取られる物品について、米国統一関税表第99類第III節を本布告の別表のとおり改正し、無煙炭の輸入に適用される従価関税率を、本布告で別段の定めがある場合を除き100％とする。\n（3）本布告に基づく関税の対象となる日本、韓国、台湾、スイス、リヒテンシュタインまたはEU加盟国の産品には、本布告に基づく232条追加関税と関税表第1欄の適用税率の合計が15％となるようにする。英国の対象産品には本布告に基づく10％を適用する。",
+  "facts_ja": [
+    "12月21日付の大統領布告。公表時刻不明。無煙炭に関する措置であり、一般的な原油関税ではない。",
+    "基本税率100％は2027年1月11日米東部標準時00:01以降の対象通関に適用予定。日本等には232条追加関税と第1欄関税の合計15％の規定。英国は本布告の税率10％。",
+    "商務長官と大統領が国家安全保障上の懸念を主張したことは文書上の事実であり、その評価の独立検証ではない。"
+  ],
+  "inference_ja": [
+    "条件付き推論：対象輸入が減少し代替調達コストが高まる場合、製鋼コストや価格に波及し得る。対象規模・転嫁・対抗措置次第であり通貨方向は判定保留。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "本文の第1〜9段落および施行条項(2)、(4)〜(13)の原文・全訳はこのJSONに未収録。",
+    "本文の別表（Annex）の所在・本文・表は未取得。関税分類の詳細、例外・返還規定の完全性を確認できない。",
+    "公表時刻不明、全既存メール経路のURL・公表時刻・ハッシュ照合は未完。",
+    "記事全体の全文訳未完。次回補完は新IDとsupersedes。"
+  ],
+  "notification_eligible": false,
+  "dedup_note": "GitHubの既存US記録803件のファイル名およびanthracite検索を確認。一致なし。ただし全JSON内容とメール経路の網羅照合未完。"
+}
