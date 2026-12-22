@@ -1,0 +1,53 @@
+{
+  "as_of": "2026-12-22T14:06:11+09:00",
+  "interval_jst": "2026-12-22T13:06:20+09:00/2026-12-22T14:06:11+09:00",
+  "status": "partial",
+  "document_ids": [
+    "mof-liquidity-auction-468-result-20261222",
+    "boj-governor-press-20261218-20261221-addendum-20261222"
+  ],
+  "facts": [
+    "財務省第468回流動性供給入札結果の既存記録と公式URL・本文の応募額8990億円、募入決定額2494億円が一致。再通知・重複保存はしない。",
+    "日銀12月18日の総裁会見、12月21日掲載PDFは15ページであることを取得結果で確認。冒頭には決定会合による政策金利目標1.25％程度から1.5％程度への変更と、総裁の見解として将来の利上げの条件を記載。会見と政策決定は区別。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261222.htm",
+      "status": "既存と照合、重複"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "一覧で結果を確認、追加発行銘柄のリンク未確認"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
+      "status": "15ページであることと冒頭を確認。全ページの視覚確認未完、既存記録の補完候補"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "status": "12月22日XLSXが一覧にあるがファイル取得再試行でアクセス不能"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/",
+      "status": "一覧取得、個別文書の網羅照合未完"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "一覧取得、買戻しの全件確認未完"
+    }
+  ],
+  "missing": [
+    "日銀12月22日オファー・落札XLSX https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261222.xlsx は再取得でもアクセス不能。表は未読。12月21日のオペXLSX・売現先表も未読。",
+    "総裁会見PDFの全15ページの視覚的確認と未読箇所の要約、全既存記録との完全な内容照合は未完。",
+    "対象期間の政策決定・講演・会見・買戻しの個別資料は網羅未完。取得エラーを新着なしとしない。",
+    "追加発行銘柄、実際の発行完了未確認。"
+  ],
+  "retry": [
+    "日銀オペXLSXと売現先銘柄表",
+    "会見PDF15ページの全読と既存記録への新ID supersedes補足",
+    "財務省追加発行銘柄と買戻し",
+    "個別資料と既存記録の完全照合"
+  ],
+  "mac_notification": "実機未確認",
+  "copyright": "今回は新たな一次文書の全文複製なし。既存財務省レコードは同省利用規約を確認し要約保存済み。"
+}
