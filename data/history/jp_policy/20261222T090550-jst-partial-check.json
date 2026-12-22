@@ -1,0 +1,44 @@
+{
+  "run_id": "20261222T090550-jst",
+  "as_of": "2026-12-22T09:06:00+09:00",
+  "status": "partial",
+  "previous": "data/history/jp_policy/20261222T080550-jst-partial-check.json",
+  "coverage": "前回08:06から09:06 JSTまでを対象に公式一覧と前回未取得資料を再確認。既存knowledge全件および過去未確認期間の照合は未了。",
+  "checks": [
+    {
+      "source": "財務省入札カレンダー",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "12月22日の残存11年超39年未満の流動性供給入札は一覧に予定として記載。結果欄にリンクなし。結果は未確認。",
+      "retry": true
+    },
+    {
+      "source": "日銀オペレーション",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "status": "一覧取得。12月21日分オファー・落札結果XLSXの直接取得に再び失敗。数量・銘柄・個別実売買は未確認。",
+      "retry": true
+    },
+    {
+      "source": "財務省会合資料",
+      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214pd122.pdf",
+      "status": "PDF取得再試行はアクセス不可。17〜25ページを含む未読図表が残る。",
+      "retry": true
+    },
+    {
+      "source": "日銀新着",
+      "url": "https://www.boj.or.jp/whatsnew",
+      "status": "一覧先頭は12月21日掲載の総裁会見等。12月22日の個別資料はこの一覧では確認できないが、一覧取得のみでは全資料・全期間の新着なしといえない。",
+      "retry": true
+    },
+    {
+      "source": "財務省国債新着",
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "一覧取得。個別文書と既存記録の全件照合未了。",
+      "retry": true
+    }
+  ],
+  "inference": "入札予定は供給予定であり発行実績や日銀売買を意味しない。金利・ドル円・金の方向は日米両側と実質金利のデータ不足で判断保留。",
+  "knowledge_records_created": 0,
+  "retry": true,
+  "notification": "Mac実機での通知成否は未確認。",
+  "redistribution": "今回本文全文の複製は行わず、公式URLと確認結果のみ記録。"
+}
