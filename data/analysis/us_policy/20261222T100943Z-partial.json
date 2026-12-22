@@ -1,0 +1,65 @@
+{
+  "as_of": "2026-12-22T19:09:43+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "入口と最新サマリー本文を確認。対象週は12月11日まで、直近1時間の発表とはみなさない。表・脚注未確認。",
+      "checked_at": "2026-12-22T19:09:43+09:00"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "動的一覧が表示されず最新状態未確認。検索結果には12月18日項目があるが本文・許可証未確認。",
+      "checked_at": "2026-12-22T19:09:43+09:00"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/buy-backs/",
+      "coverage": "再取得エラー。",
+      "checked_at": "2026-12-22T19:09:43+09:00"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+      "coverage": "前回の布告を再取得。附属書と重複照合は未完。"
+    }
+  ],
+  "missing_sources": [
+    "残り6情報源の当該時間帯の確認未実施。最新保存公表時刻を確認できず、24時間重複照合期間を設定できない。",
+    "OFACの最新一覧・12月18日個別措置と一般許可の本文、財務省買戻し、EIA表・脚注、布告附属書、全文訳が未取得。",
+    "既存メール経路・US知識全件との重複照合および歴史ケース・到来レビューの照合は未完。"
+  ],
+  "facts": [
+    {
+      "source_url": "https://ir.eia.gov/wpsr/summary.txt",
+      "text": "EIA週報サマリーによると12月11日終了週の米商業原油在庫は前週比210万バレル減の4億2250万バレル、ガソリン在庫は310万バレル増。過去週の資料で新発表ではない。",
+      "published_at": null,
+      "retrieved_at": "2026-12-22T19:09:43+09:00"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 在庫減が継続し供給制約を伴う場合、原油需給を引き締め得るが、ガソリン在庫の増加や需要の変化もあるため、この一週の値だけでは価格や金利の方向は判断できない。"
+  ],
+  "historical_comparisons": "未実施。史料ケース未照合。",
+  "scenarios": {
+    "days": "新たな供給・在庫情報待ち。",
+    "weeks": "在庫変化・輸出入・稼働率を合わせて確認する。",
+    "months": "価格転嫁と需要・政策対応の資料不足で判断保留。",
+    "currency_pairs": "ドル円等は両国の最新資料不足で判断保留。"
+  },
+  "invalidations": [
+    "在庫減が一時的であり、供給増加または需要減退が続く場合。"
+  ],
+  "review_after": null,
+  "retry": [
+    "OFAC・買戻し資料とEIA表の再取得",
+    "無煙炭布告の附属書・全文訳と既存レコード照合",
+    "未確認の情報源と史料・レビューを確認"
+  ],
+  "database_sync": "未確認",
+  "pc_notification": "未確認"
+}
