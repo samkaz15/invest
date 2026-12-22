@@ -1,0 +1,29 @@
+{
+  "as_of": "2026-12-23T01:06:27+09:00",
+  "status": "partial",
+  "checked": [
+    "日銀オペ・講演・政策決定・総裁会見の一覧",
+    "財務省12月入札一覧",
+    "日本銀行国債銘柄別残高と国庫短期証券銘柄別買入額の一覧"
+  ],
+  "dedup": "既存143文書全件の本文をURL文字列で照合。4つのXLSXの完全一致なし。新たに残高と短期国債買入額の掲載情報を2件、未取得明記で保存。",
+  "created": [
+    "boj-jgb-holdings-20261218-published-20261222-partial",
+    "boj-tbill-purchases-20261218-published-20261222-partial"
+  ],
+  "missing": [
+    "直近の差分開始時刻は公表時刻が不明な記録があり特定できない。",
+    "12月22日の日銀オペ結果、国債売現先銘柄、12月18日時点国債残高・短期証券買入額の4つのXLSX取得が失敗。全表・全注記・数値は未読。",
+    "講演・会見・政策決定と財務省買戻しの全個別資料とPDFは未網羅。",
+    "Mac通知は実機未確認。"
+  ],
+  "retry": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261222.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+    "https://www.boj.or.jp/statistics/boj/other/tmei/release/2026/tmei261218.xlsx",
+    "各資料取得後は新IDとsupersedesで追記"
+  ],
+  "pc_notification": "実機未確認",
+  "previous": "data/analysis/jp_policy/20261222T150632Z-partial.json"
+}
