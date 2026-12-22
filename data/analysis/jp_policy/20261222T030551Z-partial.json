@@ -1,0 +1,46 @@
+{
+  "as_of": "2026-12-22T12:05:51+09:00",
+  "status": "partial",
+  "interval_jst": "2026-12-22T11:06:26+09:00/2026-12-22T12:05:51+09:00",
+  "facts": [
+    "財務省の流動性供給第468回入札実施通知を公式本文・表で確認。既存mof-liquidity-auction-468-offer-20261222とURLと内容が一致し重複作成しない。発行予定は額面約2500億円。入札通知は落札・実際の発行と異なる。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261222.htm",
+      "status": "本文・表確認、既存と一致"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "一覧確認、結果欄にリンクなし"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "status": "一覧確認、12月21日オファー・落札XLSXおよび国債売現先銘柄XLSX未取得・未読"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "status": "検索一覧のみ、講演・会見の網羅確認未完"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/calendar",
+      "status": "公表予定は確認、予定は決定や実績ではない"
+    }
+  ],
+  "missing": [
+    "日銀の決定会合、講演、会見の個別文書とPDFの全件調査未完。",
+    "日銀オペXLSXの中身・表および財務省国債買戻しの個別結果は未取得。新着なしと判定しない。",
+    "12月22日第468回入札結果・追加発行銘柄は未確認。結果発表予定12:35 JSTを過ぎた後に再試行。",
+    "既存記録の一覧と該当通知を照合したが、他資料についてURL・時刻・内容の全件照合未完。",
+    "再配布権の詳細確認未完。既存記録は全文複製せず要約。"
+  ],
+  "retry": [
+    "入札結果・追加発行銘柄",
+    "日銀12月21日オファー・落札表、国債売現先銘柄XLSX",
+    "日銀政策決定・会見・講演の個別資料とPDF",
+    "財務省買戻し個別結果",
+    "全件重複照合"
+  ],
+  "mac_notification": "実機未確認",
+  "existing_automation": "変更なし"
+}
