@@ -1,0 +1,123 @@
+{
+  "as_of": "2026-12-22T15:10:00+09:00",
+  "status": "partial",
+  "document_ids": [
+    "white-house-anthracite-proclamation-20261221-partial",
+    "treasury-13-week-bill-912797wl7-20261217-announcement-supplement-20261222"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "attempted_interval": "2026-12-22T14:10:40+09:00/2026-12-22T15:10:00+09:00",
+      "status": "partial",
+      "detail": "入口確認、個別資料・表の対象期間と24時間重複分は未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "attempted_interval": "2026-12-22T14:10:40+09:00/2026-12-22T15:10:00+09:00",
+      "status": "partial",
+      "detail": "入口確認、個別資料・表の対象期間と24時間重複分は未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "attempted_interval": "2026-12-22T14:10:40+09:00/2026-12-22T15:10:00+09:00",
+      "status": "partial",
+      "detail": "入口確認、個別資料・表の対象期間と24時間重複分は未完。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "attempted_interval": "2026-12-22T14:10:40+09:00/2026-12-22T15:10:00+09:00",
+      "status": "partial",
+      "detail": "入口確認、個別資料・表の対象期間と24時間重複分は未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "attempted_interval": "2026-12-22T14:10:40+09:00/2026-12-22T15:10:00+09:00",
+      "status": "partial",
+      "detail": "入口確認、個別資料・表の対象期間と24時間重複分は未完。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "attempted_interval": "2026-12-22T14:10:40+09:00/2026-12-22T15:10:00+09:00",
+      "status": "partial",
+      "detail": "12月21日無煙炭布告の本文を再確認、既存記録に該当。別表と大部分の全文訳は未取得。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "attempted_interval": "2026-12-22T14:10:40+09:00/2026-12-22T15:10:00+09:00",
+      "status": "partial",
+      "detail": "入口確認、個別資料・表の対象期間と24時間重複分は未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "attempted_interval": "2026-12-22T14:10:40+09:00/2026-12-22T15:10:00+09:00",
+      "status": "partial",
+      "detail": "一覧確認。画面の対象週・公表時刻は空、個別表未確認。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "attempted_interval": "2026-12-22T14:10:40+09:00/2026-12-22T15:10:00+09:00",
+      "status": "partial",
+      "detail": "入口確認、個別資料・表の対象期間と24時間重複分は未完。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "attempted_interval": "2026-12-22T14:10:40+09:00/2026-12-22T15:10:00+09:00",
+      "status": "partial",
+      "detail": "入口確認、個別資料・表の対象期間と24時間重複分は未完。"
+    }
+  ],
+  "facts": [
+    "12月21日付の無煙炭布告は前回の部分記録と同一URL。公表時刻は不明、追加の重複記録は作らない。",
+    "米財務省13週物募集通知は既存補足記録あり、12月17日付の古い募集であって今回の入札結果ではない。"
+  ],
+  "reported": [],
+  "missing_sources": [
+    "全10情報源の個別資料・表と24時間重複分の網羅確認未完。入口確認を新着なしとみなさない。",
+    "FinCEN最終規則PDF https://www.fincen.gov/sites/default/files/100/Whistleblower-Final-Rule.pdf とOFAC旧一般許可 https://ofac.treasury.gov/system/files/100/russia_gl131l.pdf は今回再取得失敗。ページは未読・未翻訳。",
+    "無煙炭布告の別表と全文訳、NY連銀12月21日の個別取引表、財務省国債入札・買戻し結果、EIA石油需給表は未取得。",
+    "過去のreview_after到来分の全件照合と価格時系列に基づくレビューは未完。"
+  ],
+  "causal_channels": [
+    "条件付き推論：輸入障壁が代替調達コストを高めた場合、製鋼費用から物価・景気と金利へ波及し得るが、対象量・転嫁・適用例外による。",
+    "国債発行が需要を超えれば消化負担を通じ金利上昇圧力になり得るが、入札・償還・買戻し・FRB実績は未確認。"
+  ],
+  "historical_comparisons": [
+    "1973年の原油供給制約は物価・景気両面に関係した事例であるが、今回の無煙炭関税とは商品・規模・政策手段が異なる。後年の回顧を当時の情報にしない。当初のインフレ、実質金利、流動性と両時点のエネルギー構造の数量比較は未取得。",
+    "2020年のFRB買入れは市場機能支援であり、財務省の国債募集と主体も政策目的も異なる。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日",
+      "condition": "国債入札・FRB取引表と関税別表を取得",
+      "fx": "USDJPY・その他ペアは両側の資料不足で保留"
+    },
+    {
+      "horizon": "週",
+      "condition": "対象取引量、供給と発行・償還・買戻しを確認",
+      "fx": "判断保留"
+    },
+    {
+      "horizon": "月",
+      "condition": "政策実施・実需・物価転嫁と実質金利を確認",
+      "fx": "判断保留"
+    }
+  ],
+  "invalidations": [
+    "対象輸入量が小さい、代替供給が安価または適用除外が広い場合は関税コスト波及仮説を見直す。",
+    "償還・買戻し・需要が発行を吸収する場合は供給圧力の仮説を見直す。"
+  ],
+  "review_after": "2026-12-23T15:10:00+09:00",
+  "reviews": "到来済み対象の照合は未完。予測精度は未検証。",
+  "storage": "先行補足JSONコミット6c04a3c2b778e6ab50869c53091a4b4a9f4cd085のUS knowledge database sync #590は失敗。PostgreSQL反映は確認できない。Mac実機通知、朝まとめへの読込も未確認。"
+}
