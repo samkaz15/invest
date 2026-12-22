@@ -1,0 +1,56 @@
+{
+  "as_of": "2026-12-23T02:06:17+09:00",
+  "status": "partial",
+  "sources_checked": [
+    {
+      "name": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "coverage": "一覧取得。12月22日のオペ結果・国債補完供給のXLSXを再取得したが両方失敗。全シート・数値未読。"
+    },
+    {
+      "name": "日銀国債銘柄別残高",
+      "url": "https://www.boj.or.jp/statistics/boj/other/mei/index.htm",
+      "coverage": "一覧取得。12月18日現在の資料XLSXは再取得失敗。12月22日掲載という事実は既存部分記録に保存済み。"
+    },
+    {
+      "name": "日銀短期証券銘柄別買入額",
+      "url": "https://www.boj.or.jp/statistics/boj/other/tmei/index.htm",
+      "coverage": "一覧取得。12月18日現在の資料XLSXは再取得失敗。12月22日掲載は既存部分記録に保存済み。"
+    },
+    {
+      "name": "日銀講演",
+      "url": "https://www.boj.or.jp/about/press/koen_2026/index.htm",
+      "coverage": "一覧取得、個別本文・PDFの網羅確認未完。"
+    },
+    {
+      "name": "日銀会見",
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/index.htm",
+      "coverage": "一覧取得、個別本文・PDFの網羅確認未完。"
+    },
+    {
+      "name": "日銀政策決定",
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "coverage": "一覧取得、個別本文・PDFの網羅確認未完。"
+    },
+    {
+      "name": "財務省国債入札・買戻し",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "coverage": "一覧を取得。12月22日の流動性供給入札に関連する公表資料は既存登録を確認。買戻し個別資料の網羅確認未完。"
+    }
+  ],
+  "dedup": "既存知識一覧145件を確認。前回保存した国債銘柄別残高と短期証券買入額の部分レコードを確認。新規JSONなし。",
+  "missing": [
+    "既存資料の公表時刻不明により差分の始点と情報源ごとの未確認期間は特定できない。",
+    "4つのXLSXは今回も取得失敗、全シート・表・注記の数値未確認。",
+    "個別資料・PDFを網羅できておらず、新着なしと判定しない。",
+    "Mac通知の成功は実機未確認。"
+  ],
+  "retry": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261222.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+    "https://www.boj.or.jp/statistics/boj/other/tmei/release/2026/tmei261218.xlsx",
+    "個別資料・PDFと差分起点の確認"
+  ],
+  "prior_run": "data/analysis/jp_policy/20261222T160627Z-partial.json"
+}
