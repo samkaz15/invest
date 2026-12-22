@@ -1,0 +1,128 @@
+{
+  "as_of": "2026-12-22T11:10:26+09:00",
+  "status": "partial",
+  "document_ids": [
+    "treasury-refundable-tax-credits-final-rule-20261221-mail",
+    "ofac-russia-general-license-131m-20261218"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "attempted_interval_jst": "2026-12-22T10:10:00+09:00/2026-12-22T11:10:26+09:00",
+      "status": "partial",
+      "detail": "一覧確認。12月21日付2件は既存メール経路の記録と照合。本文・関連規則の全体確認未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "attempted_interval_jst": "2026-12-22T10:10:00+09:00/2026-12-22T11:10:26+09:00",
+      "status": "partial",
+      "detail": "入口ページ確認。対象期間の入札ごとの本文・結果表は未取得。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "attempted_interval_jst": "2026-12-22T10:10:00+09:00/2026-12-22T11:10:26+09:00",
+      "status": "partial",
+      "detail": "入口ページ確認。対象期間の個別買戻し結果表は未取得。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "attempted_interval_jst": "2026-12-22T10:10:00+09:00/2026-12-22T11:10:26+09:00",
+      "status": "partial",
+      "detail": "カレンダー確認。対象期間の個別文書・添付資料の網羅確認未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "attempted_interval_jst": "2026-12-22T10:10:00+09:00/2026-12-22T11:10:26+09:00",
+      "status": "partial",
+      "detail": "入口確認。検索で12月21日分候補を発見したが、個別結果表を一次資料で直接検証できず数値は採用しない。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "attempted_interval_jst": "2026-12-22T10:10:00+09:00/2026-12-22T11:10:26+09:00",
+      "status": "partial",
+      "detail": "一覧ページ確認。対象期間の各公表本文・付属文書の網羅確認未完。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "attempted_interval_jst": "2026-12-22T10:10:00+09:00/2026-12-22T11:10:26+09:00",
+      "status": "partial",
+      "detail": "入口確認。動的一覧の個別結果確認未完。既存131Mの2ページは保存済みだが視覚確認と旧版比較未完。131L PDF再取得失敗。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "attempted_interval_jst": "2026-12-22T10:10:00+09:00/2026-12-22T11:10:26+09:00",
+      "status": "partial",
+      "detail": "入口確認。対象期間の個別公表・表・添付資料の網羅確認未完。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "attempted_interval_jst": "2026-12-22T10:10:00+09:00/2026-12-22T11:10:26+09:00",
+      "status": "partial",
+      "detail": "入口確認。州別速報・認証の確認未完。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "attempted_interval_jst": "2026-12-22T10:10:00+09:00/2026-12-22T11:10:26+09:00",
+      "status": "partial",
+      "detail": "入口確認。対象期間の投資政策の個別資料の網羅確認未完。"
+    }
+  ],
+  "missing_sources": [
+    "全10情報源について指定時間内の個別一次資料の本文・表の網羅的確認が未完。入口確認を新着なしと解釈しない。",
+    "FinCEN内部告発者最終規則PDF取得失敗。原文・訳文・ページ数は未確認。再試行 https://www.fincen.gov/sites/default/files/100/Whistleblower-Final-Rule.pdf",
+    "OFAC 131L旧版PDF取得失敗。差分比較・全ページ視覚確認未完。再試行 https://ofac.treasury.gov/system/files/100/russia_gl131l.pdf",
+    "前回以降の欠損を含むソース別24時間重複確認、およびメール経路との全件照合は未完。"
+  ],
+  "facts": [
+    "財務省の一覧には2026年12月21日付の還付可能税額控除に関する最終規則とFinCEN内部告発報奨に関する発表が掲載されている。公表時刻は一覧から不明。関連する既存メール経路のレコードとの重複を避け新規作成しない。",
+    "既存OFAC 131M記録には12月18日付の2ページの原文と訳文がある。全ページ視覚確認と旧版比較は未完。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "条件付き推論：国債発行が需要に比べ増えれば民間の消化負担と金利に上昇圧力となり得るが、実際の発行・買戻し・FRB取引の個別表が未確認のため今回の方向は判定できない。",
+    "条件付き推論：エネルギー供給の変化は価格、物価・景気、金利期待を通じ通貨に影響し得るが、関連する新規一次資料は十分検証できていない。"
+  ],
+  "historical_comparisons": [
+    "史料付き既存ケースの当初条件と当時資料の再確認が未完のため、具体的な比較は保留。3件の初期要約のみで経済史を網羅したとは扱わない。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日",
+      "condition": "入札・買戻し・FRB実取引の結果を一次表で確認した場合のみ需給を更新",
+      "fx": "両通貨の資料不足につき判断保留"
+    },
+    {
+      "horizon": "週",
+      "condition": "エネルギー供給と政策文書を検証できれば物価・景気・金利経路を再評価",
+      "fx": "両通貨の資料不足につき判断保留"
+    },
+    {
+      "horizon": "月",
+      "condition": "政策の実施と物価・流動性データを確認できれば中期影響を再評価",
+      "fx": "両通貨の資料不足につき判断保留"
+    }
+  ],
+  "invalidations": [
+    "需給の見立ては実際の入札応札・買戻し・FRB取引、民間需要が異なれば見直す。",
+    "供給ショックの見立ては実供給・在庫・需要が想定と異なれば見直す。"
+  ],
+  "review_after": "2026-12-23T11:10:26+09:00",
+  "reviews": "到来済みreview_afterの全件照合と事後レビューは未実施、再試行。",
+  "persistence_and_delivery": {
+    "github": "本分析と報告の保存を試行。既存原文レコードの新規複製なし。",
+    "postgresql": "既存コミット08efd0af7f7019034d04b52eea3c4dc26c0b8a89に対応する US knowledge database sync #586 は失敗。PostgreSQL反映は確認できない。",
+    "desktop_notification": "実機通知は未確認。",
+    "morning_digest": "朝6時まとめへの提供を依頼する既存経路の読込・配信は未確認。",
+    "retry": "未完の個別資料、PDF、事後レビュー、DB同期を再確認。"
+  }
+}
