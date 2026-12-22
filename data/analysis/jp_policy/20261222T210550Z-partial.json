@@ -1,0 +1,36 @@
+{
+  "as_of": "2026-12-23T06:05:50+09:00",
+  "status": "partial",
+  "previous": "data/analysis/jp_policy/20261222T200624Z-partial.json",
+  "sources_checked": [
+    {
+      "name": "日銀新着一覧",
+      "url": "https://www.boj.or.jp/whatsnew",
+      "coverage": "12月21・22日掲載分を確認。個別オペ・講演・政策決定資料は網羅未確認。"
+    },
+    {
+      "name": "日銀営業毎旬報告",
+      "url": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261220.htm",
+      "coverage": "本文・表確認、同URLと主要数値が既存記録と一致。"
+    },
+    {
+      "name": "財務省国債情報・第468回入札通知",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261222.htm",
+      "coverage": "一覧と通知本文を確認。通知は既存記録に一致。入札結果も既存記録あり。全個別資料の網羅確認未了。"
+    }
+  ],
+  "dedup": "既存JPディレクトリ一覧と対象の既存JSONを照合。閲覧した2資料に変更なし。全レコードの本文・ハッシュ照合は未完。",
+  "missing": [
+    "既存の4件のXLSX再取得を試行したが取得ツールからアクセスできず、全シート・数値・注記は未読。",
+    "日銀会見PDF残ページやその他の講演・政策決定・オペ、財務省発行・買戻しの個別資料は今回網羅未確認。",
+    "前回からの正確な差分期間は公表時刻不明や未確認資料のため確定できない。取得失敗は新着なしと区別。",
+    "Mac通知は実機未確認。"
+  ],
+  "retry": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261222.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+    "https://www.boj.or.jp/statistics/boj/other/tmei/release/2026/tmei261218.xlsx",
+    "個別資料の網羅確認と、補完時の新ID・supersedesによる保存"
+  ]
+}
