@@ -1,0 +1,106 @@
+{
+  "as_of": "2026-12-23T08:09:27+09:00",
+  "status": "partial",
+  "previous": "data/analysis/us_policy/20261222T220925Z-partial.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2026-12-23T08:09:27+09:00",
+      "coverage": "入口ページを開いた。個別資料本文・表の網羅確認は未了。既存最新公表時刻を確認できず、正確な差分期間・24時間の重複照合は未確定。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2026-12-23T08:09:27+09:00",
+      "coverage": "入口ページを開いた。個別資料本文・表の網羅確認は未了。既存最新公表時刻を確認できず、正確な差分期間・24時間の重複照合は未確定。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2026-12-23T08:09:27+09:00",
+      "coverage": "入口ページを開いた。個別資料本文・表の網羅確認は未了。既存最新公表時刻を確認できず、正確な差分期間・24時間の重複照合は未確定。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2026-12-23T08:09:27+09:00",
+      "coverage": "入口ページを開いた。個別資料本文・表の網羅確認は未了。既存最新公表時刻を確認できず、正確な差分期間・24時間の重複照合は未確定。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2026-12-23T08:09:27+09:00",
+      "coverage": "入口ページを開いた。個別資料本文・表の網羅確認は未了。既存最新公表時刻を確認できず、正確な差分期間・24時間の重複照合は未確定。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2026-12-23T08:09:27+09:00",
+      "coverage": "入口ページを開いた。個別資料本文・表の網羅確認は未了。既存最新公表時刻を確認できず、正確な差分期間・24時間の重複照合は未確定。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2026-12-23T08:09:27+09:00",
+      "coverage": "入口ページを開いた。個別資料本文・表の網羅確認は未了。既存最新公表時刻を確認できず、正確な差分期間・24時間の重複照合は未確定。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2026-12-23T08:09:27+09:00",
+      "coverage": "入口ページを開いた。個別資料本文・表の網羅確認は未了。既存最新公表時刻を確認できず、正確な差分期間・24時間の重複照合は未確定。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2026-12-23T08:09:27+09:00",
+      "coverage": "入口ページを開いた。個別資料本文・表の網羅確認は未了。既存最新公表時刻を確認できず、正確な差分期間・24時間の重複照合は未確定。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2026-12-23T08:09:27+09:00",
+      "coverage": "入口ページを開いた。個別資料本文・表の網羅確認は未了。既存最新公表時刻を確認できず、正確な差分期間・24時間の重複照合は未確定。"
+    }
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [
+    {
+      "cases": [
+        "oil-shock-1973-1974",
+        "fed-response-2020-03-15",
+        "great-recession-2007-2009"
+      ],
+      "note": "史料付き要約3件を閲覧。1973年の供給制約、2007～09年の信用危機、2020年の市場機能を支える政策は異なる。現在の発表とインフレ・実質金利・流動性・エネルギー構造の対照材料不足のため今回の類似性を判定しない。1973年と大不況は後年の解説。3件は初期要約であり価格検証済みではない。"
+    }
+  ],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "missing_sources": [
+    "NY連銀の12月21日の米国債買入結果は検索結果にあるが、公式の動的本文では前回再確認できず。今回APIへのアクセスも失敗し、数値・内訳・公表時刻は未検証。",
+    "指定10情報源の個別文書・PDF・表を網羅確認できず。既存メール経路を含むURL・公表時刻・内容ハッシュによる全件照合未完。",
+    "GitHubの分析ディレクトリ一覧が1000件で切れるため、最新差分起点およびreview_after到来分の特定は未完。",
+    "各国金利・景気の資料不足のため通貨ペア別の方向判断は保留。"
+  ],
+  "retry": [
+    "https://markets.newyorkfed.org/api/tsysecurities/search.json?startDate=12/21/2026&endDate=12/22/2026",
+    "https://home.treasury.gov/news/press-releases",
+    "https://www.treasurydirect.gov/auctions/results/",
+    "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+    "https://www.whitehouse.gov/presidential-actions/",
+    "https://ofac.treasury.gov/recent-actions",
+    "https://www.eia.gov/petroleum/supply/weekly/",
+    "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+    "https://www.cfius.gov/",
+    "GitHubの全履歴と期限到来レビューの確認"
+  ],
+  "db_status": "今回のPostgreSQL反映状態は未確認。GitHub保存とは別。",
+  "pc_notification": "Mac実機未確認"
+}
