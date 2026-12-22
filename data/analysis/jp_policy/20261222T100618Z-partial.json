@@ -1,0 +1,55 @@
+{
+  "as_of": "2026-12-22T19:06:18+09:00",
+  "interval_jst": "2026-12-22T18:06:29+09:00/2026-12-22T19:06:18+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "facts": [
+    "財務省の国債新着一覧で12月21日掲載の第122回国債市場特別参加者会合議事要旨を確認。12月14日の会合で理財局は2年債減額と短期国債への振替余地を検討課題と説明し、超長期債は現時点で減額の必要性は高くないとした。出席者の意見には反対や異なる需要認識もある。いずれも発行計画の決定ではない。既存記録との完全照合は未完。",
+    "財務省12月入札カレンダーでは12月22日の第468回流動性供給入札と、24日予定の2年債を区別。前者の銘柄表は前回履歴で保存済み。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214.html",
+      "status": "本文一部確認。2026-12-21掲載、時刻不明。原文全体と他の参加者意見は未確認、重複照合未完。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "12月22日・21日一覧確認。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "12月の入札・買入消却一覧確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "status": "最新講演・会見一覧を確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/",
+      "status": "入口確認。個別資料全件は未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261222.xlsx",
+      "status": "再取得エラー。内容未読。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261222a.htm",
+      "status": "再取得エラー。変更確認不可。"
+    }
+  ],
+  "inference": [
+    "発行構成が将来変更されれば年限別需給に影響し得るが、案段階であり決定・利回りの方向は断定できない。"
+  ],
+  "missing": [
+    "議事要旨全文および既存の議事要点・要旨記録との完全照合、個別JSONへの保存は未完。",
+    "日銀オペXLSX、売現先銘柄表、会見PDF全ページの視覚確認、個別の講演・会合資料の網羅確認は未完。",
+    "日銀オペ・財務省追加銘柄表の取得失敗を新着なしと扱わない。"
+  ],
+  "retry": [
+    "第122回議事要旨の全文・既存JSONの照合後、未収録なら1文書1JSONで保存",
+    "日銀オペXLSXと売現先銘柄表の取得",
+    "財務省追加銘柄表再取得",
+    "会見PDFの残余ページと視覚確認"
+  ],
+  "mac_notification": "実機未確認。"
+}
