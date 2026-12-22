@@ -1,0 +1,28 @@
+{
+  "id": "mof-liquidity-auction-468-result-20261222",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261222.htm",
+  "title_ja": "財務省、流動性供給第468回入札の結果を公表",
+  "summary_ja": "財務省の流動性供給入札は応募8990億円、募入決定2494億円でした。",
+  "published_at": null,
+  "published_date": "2026-12-22",
+  "retrieved_at": "2026-12-22T13:06:20+09:00",
+  "notification_eligible": true,
+  "content_scope": "summary",
+  "facts_ja": [
+    "財務省は流動性供給第468回入札について募入決定を公表した。発行日は2026年12月23日。",
+    "応募額は額面8990億円、募入決定額は額面2494億円。",
+    "募入最大利回格差はプラス0.048％、同格差の案分比率は79.7202％、募入平均利回格差はプラス0.043％。"
+  ],
+  "inference_ja": [
+    "追加発行は対象銘柄の流動性や需給に影響し得るが、この結果だけでは金利・為替・金相場の方向を確定できない。募入決定と実際の発行・流通市場売買は別。"
+  ],
+  "missing_parts": [
+    "公式本文に公表時刻の記載がないため不明。",
+    "銘柄別の追加発行額・実際の発行完了は未確認。PDF添付は確認した本文にない。",
+    "既存一覧とファイル名・URL検索で一致なし。ただし全既存レコード本文の完全照合は未完。"
+  ],
+  "rights_note": "財務省の利用規約は特記がなければPDL1.0適用と説明。公式ページの全文は複製せず要約と出典を記録。https://www.mof.go.jp/about_mof/notice/index.html",
+  "related_document_ids": [
+    "mof-liquidity-auction-468-offer-20261222"
+  ]
+}
