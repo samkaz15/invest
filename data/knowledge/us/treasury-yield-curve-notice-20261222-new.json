@@ -1,0 +1,24 @@
+{
+  "id": "treasury-yield-curve-notice-20261222-new",
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+  "title_en": "U.S. Department of the Treasury Daily Treasury Yield Curve Rates Update",
+  "title_ja": "米財務省の名目利回り更新通知",
+  "published_at": null,
+  "received_at": "2026-12-23T05:56:00+09:00",
+  "topics": [
+    "treasuries"
+  ],
+  "original_text": "You are subscribed to Daily Treasury Yield Curve Rates for U.S. Department of the Treasury. This information has recently been updated, and is now available.",
+  "translation_ja": "米財務省の名目利回りの配信登録者向けのお知らせです。この情報は最近更新され、利用可能になりました。",
+  "facts_ja": [
+    "財務省のメールは対象情報が更新され利用可能になったと通知。金利の数値、対象日と公表時刻は本文にない。"
+  ],
+  "inference_ja": [],
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "リンク先の動的利回り表は表示0行となり、金利数値・対象日・公表実時刻・前日差を未取得。公開表は別文書に部分保存し再取得する。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米財務省の名目利回りが更新されました。対象日と金利値、公表時刻は現在未確認です。"
+}
