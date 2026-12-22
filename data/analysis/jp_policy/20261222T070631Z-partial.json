@@ -1,0 +1,48 @@
+{
+  "as_of": "2026-12-22T16:06:31+09:00",
+  "interval_jst": "2026-12-22T15:06:11+09:00/2026-12-22T16:06:31+09:00",
+  "status": "partial",
+  "document_ids": [
+    "boj-governor-press-20261218-pages11-12-supplement-20261222"
+  ],
+  "facts": [
+    "12月18日会見・21日掲載PDFの11〜12ページ付近を部分確認。総裁は基調物価が2％に概ね到達したことは持続的・安定的な目標達成を必ずしも意味せず、2％への定着が必要と説明。既存会見の補足で新規発表ではない。",
+    "財務省の22日第468回入札結果は既存記録あり、追加発行銘柄は一覧上未リンク。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
+      "status": "11〜12ページ付近のテキスト確認、旧記録をsupersedesする補足を保存。残ページ・視覚情報は未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261222.xlsx",
+      "status": "再取得エラー、表未読"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "結果一覧確認。追加発行銘柄は未リンク"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/",
+      "status": "入口確認、個別資料の網羅確認未完"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "一覧確認、買戻しの個別資料の網羅確認未完"
+    }
+  ],
+  "missing": [
+    "日銀12月22日オペXLSXを再試行したがアクセス不能、表未読。12月21日オペと国債売現先表も未読。",
+    "総裁会見15ページ全ての視覚確認・全要約未完。",
+    "財務省追加発行銘柄、買戻し・日銀政策資料の個別照合未完。",
+    "既存JSONとの全内容・URL照合は未完。"
+  ],
+  "retry": [
+    "オペXLSXと売現先表",
+    "総裁会見の残余ページ",
+    "財務省追加発行銘柄・買戻し",
+    "全件重複照合"
+  ],
+  "github_supplement_commit": "d84a28d8fdf747f2c5de0645d32c814a98cd5bb2",
+  "mac_notification": "実機未確認。補足は既報会見のため再通知対象とせず。"
+}
