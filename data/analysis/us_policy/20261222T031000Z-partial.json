@@ -1,0 +1,120 @@
+{
+  "as_of": "2026-12-22T12:10:00+09:00",
+  "status": "partial",
+  "document_ids": [
+    "white-house-anthracite-proclamation-20261221-partial"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "attempted_interval": "2026-12-22T11:10:26+09:00/2026-12-22T12:10:00+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別文書・表の網羅確認未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "attempted_interval": "2026-12-22T11:10:26+09:00/2026-12-22T12:10:00+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別文書・表の網羅確認未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "attempted_interval": "2026-12-22T11:10:26+09:00/2026-12-22T12:10:00+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別文書・表の網羅確認未完。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "attempted_interval": "2026-12-22T11:10:26+09:00/2026-12-22T12:10:00+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別文書・表の網羅確認未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "attempted_interval": "2026-12-22T11:10:26+09:00/2026-12-22T12:10:00+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別文書・表の網羅確認未完。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "attempted_interval": "2026-12-22T11:10:26+09:00/2026-12-22T12:10:00+09:00",
+      "status": "partial",
+      "detail": "布告本文確認、別表未取得。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "attempted_interval": "2026-12-22T11:10:26+09:00/2026-12-22T12:10:00+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別文書・表の網羅確認未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "attempted_interval": "2026-12-22T11:10:26+09:00/2026-12-22T12:10:00+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別文書・表の網羅確認未完。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "attempted_interval": "2026-12-22T11:10:26+09:00/2026-12-22T12:10:00+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別文書・表の網羅確認未完。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "attempted_interval": "2026-12-22T11:10:26+09:00/2026-12-22T12:10:00+09:00",
+      "status": "partial",
+      "detail": "入口確認、対象期間の個別文書・表の網羅確認未完。"
+    }
+  ],
+  "missing_sources": [
+    "全10情報源の対象期間の個別資料・表の網羅確認、既存文書との24時間重複照合未完。入口確認を新着なしとみなさない。",
+    "無煙炭布告の別表と大部分の原文・訳は未保存。再取得・補完時は新IDとsupersedes。",
+    "NY連銀12月21日の国庫短期証券買入れの数値は検索インデックスに現れたが、個別結果表を直接取得できず未採用。",
+    "前回欠損のFinCEN規則PDF、OFAC 131L、既存131M視覚確認は今回未再取得。"
+  ],
+  "facts": [
+    "白亜館の12月21日付布告は無煙炭輸入について、原則100％の従価税率を2027年1月11日00:01米東部時間以降の対象通関に適用するとしている。公表時刻不明、取得2026年12月22日12:10 JST。日本等は第1欄税率と232条追加関税の合計15％、英国は本布告税率10％の規定。",
+    "発表・署名と将来の関税適用を区別。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：関税が対象輸入を減らし代替調達コストが上がる場合、製鋼コストから物価や景気、実質金利に波及し得る。対象規模・需要・転嫁次第であり方向を断定しない。"
+  ],
+  "historical_comparisons": [
+    "1973〜74年石油ショックの初期ケースは供給制約と物価・景気の両面を扱うが、禁輸・原油の事例と無煙炭への関税は対象・規模が異なる。既存史料は後年の公式回顧であり当時の予測情報に用いない。現在および当時の初期インフレ・実質金利・流動性・エネルギー輸出入の比較データは未取得。",
+    "2020年3月の同時代FRB文書は市場機能支援の国債・MBS購入と金利目標引下げを示すが、本布告は通商措置であり、政策・ショックの相違が大きい。市場時系列なし。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日",
+      "condition": "関税分類の別表と公表時刻を取得する",
+      "fx": "判断保留"
+    },
+    {
+      "horizon": "週",
+      "condition": "対象貿易量と代替供給・価格を確認する",
+      "fx": "判断保留"
+    },
+    {
+      "horizon": "月",
+      "condition": "実施・例外・価格転嫁と物価や金融政策を確認する",
+      "fx": "判断保留"
+    }
+  ],
+  "invalidations": [
+    "対象取引量が小さい、代替供給が安価、適用例外や取消しで波及が限定されればコスト上昇仮説を見直す。"
+  ],
+  "review_after": "2027-01-12T12:10:00+09:00",
+  "reviews": "過去review_after到来分の時系列確認未完、再試行。",
+  "storage": "知識JSONコミット3d3bc3f5f94522771e1a60577678d2637ed9d751。GitHub ActionsのDB同期を確認する操作はURL検証エラーで失敗、PostgreSQL反映不明。Mac通知未確認。朝まとめへの読込未確認。"
+}
