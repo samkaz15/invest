@@ -1,0 +1,94 @@
+{
+  "as_of": "2026-12-23T06:09:29+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2026-12-23T06:09:29+09:00",
+      "coverage": "入口ページ取得。保存済み公表時刻を網羅的に照合できず、24時間重複期間の個別本文・表の確認は未完。再試行。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2026-12-23T06:09:29+09:00",
+      "coverage": "入口ページ取得。保存済み公表時刻を網羅的に照合できず、24時間重複期間の個別本文・表の確認は未完。再試行。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2026-12-23T06:09:29+09:00",
+      "coverage": "入口ページ取得。保存済み公表時刻を網羅的に照合できず、24時間重複期間の個別本文・表の確認は未完。再試行。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2026-12-23T06:09:29+09:00",
+      "coverage": "入口ページ取得。保存済み公表時刻を網羅的に照合できず、24時間重複期間の個別本文・表の確認は未完。再試行。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2026-12-23T06:09:29+09:00",
+      "coverage": "入口ページ取得。保存済み公表時刻を網羅的に照合できず、24時間重複期間の個別本文・表の確認は未完。再試行。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2026-12-23T06:09:29+09:00",
+      "coverage": "入口ページ取得。保存済み公表時刻を網羅的に照合できず、24時間重複期間の個別本文・表の確認は未完。再試行。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2026-12-23T06:09:29+09:00",
+      "coverage": "入口ページ取得。保存済み公表時刻を網羅的に照合できず、24時間重複期間の個別本文・表の確認は未完。再試行。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2026-12-23T06:09:29+09:00",
+      "coverage": "入口ページ取得。保存済み公表時刻を網羅的に照合できず、24時間重複期間の個別本文・表の確認は未完。再試行。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2026-12-23T06:09:29+09:00",
+      "coverage": "入口ページ取得。保存済み公表時刻を網羅的に照合できず、24時間重複期間の個別本文・表の確認は未完。再試行。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2026-12-23T06:09:29+09:00",
+      "coverage": "入口ページ取得。保存済み公表時刻を網羅的に照合できず、24時間重複期間の個別本文・表の確認は未完。再試行。"
+    }
+  ],
+  "missing_sources": [
+    "10情報源とも個別資料の本文・表の網羅取得未完。",
+    "既存分析一覧はGitHub Contents APIが1000件で切れ、最新の差分起点・review_after到来分を特定できず。",
+    "Treasuryメール経路を含む全既存レコードのURL・時刻・ハッシュによる完全照合未完。",
+    "史料付き過去事例は一覧のみ確認、当初の経済構造比較および事後レビュー未完。"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "retry": [
+    "https://home.treasury.gov/news/press-releases",
+    "https://www.treasurydirect.gov/auctions/results/",
+    "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+    "https://www.whitehouse.gov/presidential-actions/",
+    "https://ofac.treasury.gov/recent-actions",
+    "https://www.eia.gov/petroleum/supply/weekly/",
+    "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+    "https://www.cfius.gov/"
+  ],
+  "db_status": "直近のメール保存コミット fe6c645c0fbcdac0bf86c12984e2ff248396e203 の US knowledge database sync #602 はキャンセル。PostgreSQLの反映成否は未確認。",
+  "pc_notification": "実機未確認"
+}
