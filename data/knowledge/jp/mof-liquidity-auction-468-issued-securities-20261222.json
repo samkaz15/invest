@@ -1,0 +1,90 @@
+{
+  "id": "mof-liquidity-auction-468-issued-securities-20261222",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261222a.htm",
+  "title_ja": "財務省、第468回流動性供給入札の追加発行銘柄を公表",
+  "summary_ja": "財務省は第468回流動性供給入札の追加発行銘柄を公表し、30年債と40年債に配分しました。",
+  "published_date": "2026-12-22",
+  "published_at": null,
+  "retrieved_at": "2026-12-22T17:06:26+09:00",
+  "notification_eligible": true,
+  "content_scope": "公式表の要約",
+  "facts_ja": [
+    "財務省は第468回流動性供給入札で追加発行した銘柄を公表。表には30年債9銘柄、40年債3銘柄が載る。",
+    "額面の内訳は30年債第28回1461億円、第29回307億円、第30回299億円、第32回50億円、第36回7億円、第44回10億円、第49回36億円、第88回50億円、第90回132億円。40年債第1回2億円、第2回99億円、第4回41億円。",
+    "表の合計は2494億円で、既存の同回入札の募入決定額2494億円と一致。入札結果通知の発行日は12月23日で、決済・発行完了の確認ではない。"
+  ],
+  "table": [
+    {
+      "security_type": "30年債",
+      "issue_number": 28,
+      "amount_oku_yen": 1461
+    },
+    {
+      "security_type": "30年債",
+      "issue_number": 29,
+      "amount_oku_yen": 307
+    },
+    {
+      "security_type": "30年債",
+      "issue_number": 30,
+      "amount_oku_yen": 299
+    },
+    {
+      "security_type": "30年債",
+      "issue_number": 32,
+      "amount_oku_yen": 50
+    },
+    {
+      "security_type": "30年債",
+      "issue_number": 36,
+      "amount_oku_yen": 7
+    },
+    {
+      "security_type": "30年債",
+      "issue_number": 44,
+      "amount_oku_yen": 10
+    },
+    {
+      "security_type": "30年債",
+      "issue_number": 49,
+      "amount_oku_yen": 36
+    },
+    {
+      "security_type": "30年債",
+      "issue_number": 88,
+      "amount_oku_yen": 50
+    },
+    {
+      "security_type": "30年債",
+      "issue_number": 90,
+      "amount_oku_yen": 132
+    },
+    {
+      "security_type": "40年債",
+      "issue_number": 1,
+      "amount_oku_yen": 2
+    },
+    {
+      "security_type": "40年債",
+      "issue_number": 2,
+      "amount_oku_yen": 99
+    },
+    {
+      "security_type": "40年債",
+      "issue_number": 4,
+      "amount_oku_yen": 41
+    }
+  ],
+  "inference_ja": [
+    "銘柄ごとの追加供給は当該債の流動性や需給に影響し得るが、他の需要・市場取引を確認するまで金利、金、ドル円の方向は確定できない。"
+  ],
+  "missing_parts": [
+    "公式本文に公表時刻の記載がなく不明。掲載予定時刻を実際の公表時刻と同一視しない。",
+    "決済・発行完了と市場売買の確認は未実施。",
+    "同一URLの全既存JSON本文との網羅照合は未完。"
+  ],
+  "rights_note": "財務省利用案内 https://www.mof.go.jp/about_mof/notice/index.html は特記がない情報にPDL1.0が適用されると説明。全文複製せず数値の要約と出典を記録。",
+  "related_document_ids": [
+    "mof-liquidity-auction-468-result-20261222"
+  ]
+}
