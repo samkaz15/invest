@@ -1,0 +1,25 @@
+{
+  "id": "boj-tbill-purchases-20261218-published-20261222-partial",
+  "source_url": "https://www.boj.or.jp/statistics/boj/other/tmei/release/2026/tmei261218.xlsx",
+  "source_page_url": "https://www.boj.or.jp/statistics/boj/other/tmei/index.htm",
+  "title_ja": "日銀、国庫短期証券の銘柄別買入額を掲載",
+  "summary_ja": "日銀が12月18日時点の国庫短期証券の銘柄別買入額を公表しました。数値は未取得です。",
+  "published_date": "2026-12-22",
+  "published_at": null,
+  "retrieved_at": "2026-12-23T01:06:27+09:00",
+  "notification_eligible": true,
+  "content_scope": "掲載情報のみ、資料の数値は未取得",
+  "facts_ja": [
+    "日銀の公開一覧に2026年12月22日掲載、2026年12月18日現在の資料として表示。",
+    "リンク先XLSXの取得に失敗し、シート・数値は未確認。"
+  ],
+  "inference_ja": [
+    "買入額と保有残高を混同しない。対象期間や実際の金額は未確認。",
+    "需給、金利、金や為替への方向は資料と他の要因を確認するまで判断保留。"
+  ],
+  "missing_parts": [
+    "XLSXの全シート・表・注記が未取得。掲載実時刻不明。再取得する。",
+    "公表日時は日付のみ確認、予定時刻は実際の公表時刻とみなさない。"
+  ],
+  "rights_note": "日本銀行ウェブサイトの著作権・免責事項を参照。XLSX未取得につき権利未確認。一次資料の全文複製は行っていない。 https://www.boj.or.jp/about/copyright.htm"
+}
