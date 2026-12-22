@@ -1,0 +1,43 @@
+{
+  "as_of": "2026-12-23T08:05:51+09:00",
+  "status": "partial",
+  "previous": "data/analysis/jp_policy/20261222T220551Z-partial.json",
+  "sources_checked": [
+    {
+      "name": "日銀一覧",
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "coverage": "12月21〜22日掲載事項を確認。個別資料は未網羅。"
+    },
+    {
+      "name": "財務省国債一覧",
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "coverage": "一覧にアクセス。個別資料の全件照合は未了。"
+    },
+    {
+      "name": "日銀総裁会見",
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
+      "coverage": "14〜15ページの抽出テキストと注記を確認、既存補足に追加した。15ページ全体の視覚確認未完。"
+    },
+    {
+      "name": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "coverage": "一覧にアクセス。12月22日のオペ結果・国債補完供給XLSXは再取得を試みたがツールでアクセス不可。"
+    }
+  ],
+  "new_documents": [
+    "boj-governor-press-20261218-pages14-15-supplement-20261223"
+  ],
+  "missing": [
+    "直前回の残高・国庫短期証券XLSXは今回再試行していない。",
+    "総裁会見の全ページの視覚確認および他文書との完全な内容照合は未了。",
+    "各情報源の差分起点は未確認資料・公表時刻不明のため確定不可。",
+    "Mac通知は実機未確認。"
+  ],
+  "retry": [
+    "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+    "https://www.boj.or.jp/statistics/boj/other/tmei/release/2026/tmei261218.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261222.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "会見PDFの視覚確認および個別資料の網羅確認"
+  ]
+}
