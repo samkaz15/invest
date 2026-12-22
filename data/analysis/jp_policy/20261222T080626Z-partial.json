@@ -1,0 +1,51 @@
+{
+  "as_of": "2026-12-22T17:06:26+09:00",
+  "interval_jst": "2026-12-22T16:06:31+09:00/2026-12-22T17:06:26+09:00",
+  "status": "partial",
+  "document_ids": [
+    "mof-liquidity-auction-468-issued-securities-20261222"
+  ],
+  "facts": [
+    "財務省の第468回流動性供給入札の追加発行銘柄表を取得。30年債9銘柄、40年債3銘柄の額面合計2494億円で既存の募入決定額と一致。実際の決済・発行完了は別途未確認。公表時刻不明。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261222a.htm",
+      "status": "個別本文・表を確認、新JSON保存。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "入札結果・追加銘柄リンクを確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261222.xlsx",
+      "status": "再取得エラー。オファー・落札表未読。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "status": "一覧確認、個別資料の網羅確認未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/",
+      "status": "入口確認、個別資料の網羅確認未完。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "一覧確認、買戻しの個別資料の網羅確認未完。"
+    }
+  ],
+  "missing": [
+    "日銀12月22日のオファー・落札XLSXはアクセス不能、表は未読。12月21日オペと売現先銘柄表も未読。",
+    "日銀総裁会見PDF全15ページの網羅的な視覚確認と未読部分の要約は未完。",
+    "財務省買戻し・日銀政策決定や講演の個別一次資料と既存記録の全件照合は未完。",
+    "今回の追加銘柄表は既存一覧とファイル名を調べ一致なしだが、全JSON内容の完全照合は未完。"
+  ],
+  "retry": [
+    "日銀オペXLSXと売現先銘柄表",
+    "会見PDF残余ページ",
+    "財務省買戻し・決済の確認",
+    "全件重複照合"
+  ],
+  "github_record_commit": "64fef32012cec49c9a0287684af90d6aff8e654f",
+  "mac_notification": "実機未確認"
+}
