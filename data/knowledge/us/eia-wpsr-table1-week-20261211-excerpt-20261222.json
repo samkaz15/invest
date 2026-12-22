@@ -1,0 +1,31 @@
+{
+  "id": "eia-wpsr-table1-week-20261211-excerpt-20261222",
+  "source_url": "https://ir.eia.gov/wpsr/psw01.2.csv",
+  "title_en": "Weekly U.S. Petroleum Balance Sheet, selected rows",
+  "title_ja": "米EIA週間石油需給表：12月11日週の主要項目",
+  "published_at": null,
+  "published_date": "2026-12-16",
+  "observation_date": "2026-12-11",
+  "received_at": "2026-12-22T17:10:09+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "oil"
+  ],
+  "original_text": "Release_Date,Date,Description,Sourcekey,Frequency,Value,Units\n2026-12-16,2026-12-11,Weekly U.S. Ending Stocks excluding SPR of Crude Oil,WCESTUS1,Weekly,422481.0,thousand barrels\n2026-12-16,2026-12-11,Weekly U.S. Field Production of Crude Oil,WCRFPUS2,Weekly,14202.0,thousand barrels per day\n2026-12-16,2026-12-11,Weekly U.S. Imports of Crude Oil,WCRIMUS2,Weekly,5500.0,thousand barrels per day\n2026-12-16,2026-12-11,Weekly U.S. Exports of Crude Oil,WCREXUS2,Weekly,4284.0,thousand barrels per day",
+  "translation_ja": "公表日2026年12月16日、対象週2026年12月11日。米国の週末原油在庫（戦略石油備蓄を除く）は42万2481千バレル。国内原油生産は日量1万4202千バレル、原油輸入は日量5500千バレル、原油輸出は日量4284千バレル。",
+  "facts_ja": [
+    "EIAの週間石油需給表は12月11日終了週について商業原油在庫4億2248万1000バレル、国内原油生産日量1420万2000バレル、原油輸入日量550万バレル、原油輸出日量428万4000バレルと記載。",
+    "12月16日公表の過去資料を今回取得。既存の同週サマリーとは別の数値表であり、最新の新規公表ではない。公表時刻不明。"
+  ],
+  "inference_ja": [
+    "原油輸入・輸出と生産の水準は米国の供給構造を考える材料となるが、価格や通貨への影響は世界需給、製品貿易、市場の織り込みを含めて判断する必要がある。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "notification_eligible": false,
+  "missing_parts": [
+    "CSVの全168データ行のうち4行のみ保存・翻訳。他の行および週次PDF・地域別表は未収録。",
+    "公表実時刻不明。source_urlは期限付きリダイレクトの署名を含めない公開URLであり、取得時点の内容を別途完全固定する原本は未保存。",
+    "既存同週サマリー複数件の存在を確認。表との同一URL・内容ハッシュ全件照合は未完。"
+  ]
+}
