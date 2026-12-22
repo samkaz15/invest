@@ -1,0 +1,55 @@
+{
+  "run_id": "20261222T100551-jst",
+  "as_of": "2026-12-22T10:06:00+09:00",
+  "status": "partial",
+  "previous": "data/history/jp_policy/20261222T090550-jst-partial-check.json",
+  "coverage": "前回09:06から10:06 JSTまでの差分を対象に公式一覧を確認し、既存の欠損を再試行。最新情報と既存knowledge全件の照合は未了。",
+  "checks": [
+    {
+      "source": "財務省国債金利",
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "data_url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "published_at": null,
+      "published_date": "2026-12-22",
+      "retrieved_at": "2026-12-22T10:06:00+09:00",
+      "status": "新着一覧に12月21日分国債金利CSVの12月22日掲載を確認。CSV取得はアクセス不可で実数値・年限・公表時刻・前日比は未確認。更新の事実と金利の方向を区別する。",
+      "retry": true
+    },
+    {
+      "source": "日銀営業毎旬報告",
+      "url": "https://www.boj.or.jp/statistics/boj/other/acmai/index.htm",
+      "status": "公表予定では12月20日現在分を12月22日10時掲載予定。一覧から取得できた表示は12月10日現在分までで、新しい報告の本文・表は未取得。キャッシュ等の可能性もあり未公表とは断定しない。",
+      "retry": true
+    },
+    {
+      "source": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "status": "12月21日のオファー・落札結果XLSXへの再取得に失敗。オファー、実際の落札額、対象銘柄を未確認。",
+      "retry": true
+    },
+    {
+      "source": "財務省入札カレンダー",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "12月22日の流動性供給入札は予定欄を確認。結果欄に実績リンクはなく結果は未確認。",
+      "retry": true
+    },
+    {
+      "source": "財務省会合資料",
+      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214pd122.pdf",
+      "status": "PDFアクセス不可。17〜25ページを含む未読図表あり。",
+      "retry": true
+    },
+    {
+      "source": "日銀新着",
+      "url": "https://www.boj.or.jp/whatsnew",
+      "status": "一覧取得、先頭は12月21日の資料。キャッシュの可能性があり最新の網羅性は未確認。",
+      "retry": true
+    }
+  ],
+  "inference": "取得できたのは金利表の掲載情報であり、名目金利の上下や実質金利の変化を示さない。日米双方の資料不足のためドル円と金の方向は判断保留。",
+  "knowledge_records_created": 0,
+  "reason_no_new_record": "金利CSV本文が取得できず、公表内容と既存記録のURL・時刻・内容の完全照合が不可能。通知対象の資料本文は未確認のため再試行。",
+  "retry": true,
+  "notification": "Mac実機通知は未確認。",
+  "redistribution": "資料全文の再配布権は未確認。全文複製せず公式URLと取得範囲のみ記録。"
+}
