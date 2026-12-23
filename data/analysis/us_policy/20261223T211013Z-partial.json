@@ -1,0 +1,50 @@
+{
+  "as_of": "2026-12-23T21:10:13Z",
+  "document_ids": [],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "10情報源の一覧を開いたが、入札・買戻し・OFACの動的表、NY連銀実績、FEC州認証、CFIUS個別文書、全情報源の期間網羅は未確認",
+    "EIA表は先頭部分のみ確認、全文・他の表・PDF未確認",
+    "既存メールを含む全レコードと最新時刻の網羅的照合未完了",
+    "過去分析review_after未確認",
+    "為替両国の金利・景気資料不足",
+    "DB同期・Mac通知未確認"
+  ],
+  "facts": [
+    {
+      "source": "https://www.eia.gov/petroleum/supply/weekly/",
+      "fact_ja": "12月18日週の商業原油在庫は前週比80万バレル増の4億2330万バレル。日次生産1419.4万バレル。公表日12月23日、時刻未確認。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "原油在庫の変化が継続し供給余裕が広がればエネルギー価格の上昇圧力を緩和し得るが、単週在庫だけでは物価・金利の方向は決まらない。"
+  ],
+  "historical_comparisons": [
+    "1973年石油危機の初期ケースは供給制約を扱うが、今回の在庫増は供給危機を意味しない。初期インフレ、実質金利、流動性および当時のエネルギー構造は十分確認できず。後年解説は当時の情報ではない。"
+  ],
+  "scenarios": {
+    "days": "在庫増が継続し他の供給障害がなければ原油需給の逼迫が和らぐ可能性。",
+    "weeks": "輸入・生産・精製の変化次第で影響は反転し得る。",
+    "months": "持続的なエネルギー価格変化が物価に波及するか確認。USDJPY等の方向は両国資料不足で保留。"
+  },
+  "invalidations": [
+    "商業在庫の減少への転換",
+    "供給障害または需要の増加",
+    "エネルギー価格と物価の波及が確認できない場合"
+  ],
+  "review_after": null,
+  "review_status": "未設定: 対応する事後データと時点未確認",
+  "status": "partial"
+}
