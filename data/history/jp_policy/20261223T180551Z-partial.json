@@ -1,0 +1,34 @@
+{
+  "checked_at": "2026-12-24T03:05:51+09:00",
+  "status": "partial",
+  "previous": "data/history/jp_policy/20261223T170550Z-partial.json",
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "12月23日分のオファー・落札結果XLSXを掲載。ファイルへの取得を試行したがツールがアクセス不能と返し、内容・銘柄・金額は未読。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "result": "12月23日掲載の10月会合議事要旨を確認。既存boj-minutes-20261029-30-published-20261223-partialと同一資料。PDF未読ページは引き続き再試行。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/about/calendar/index.htm",
+      "result": "12月24日に植田総裁の経団連講演を予定、公表時刻未定。予定であり発言・政策決定ではない。",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "入札カレンダーを確認。既存第468回入札の通知・結果は前回重複確認済み。全資料の差分照合は未完。",
+      "retry": true
+    }
+  ],
+  "missing": [
+    "日銀12月23日オペXLSX内容",
+    "議事要旨PDFの未確認ページ・図表",
+    "既存資料全件のURL・内容照合および対象全分野の網羅確認",
+    "Mac実機通知"
+  ],
+  "retry": true
+}
