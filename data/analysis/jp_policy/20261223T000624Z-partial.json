@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-12-23T09:06:24+09:00",
+  "status": "partial",
+  "previous": "data/analysis/jp_policy/20261222T230551Z-partial.json",
+  "sources_checked": [
+    {
+      "name": "日銀新着",
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "coverage": "12月23日掲載の10月会合議事要旨を確認。"
+    },
+    {
+      "name": "日銀10月会合議事要旨",
+      "url": "https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "coverage": "27ページ中、表紙と4、17〜18、23〜24、26〜27ページ相当の抽出本文を部分確認。"
+    },
+    {
+      "name": "財務省国債新着",
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "coverage": "一覧アクセス。個別資料の全件確認は未完。"
+    },
+    {
+      "name": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "coverage": "一覧アクセス。個別資料は今回未読。"
+    }
+  ],
+  "new_documents": [
+    "boj-minutes-20261029-30-published-20261223-partial"
+  ],
+  "missing": [
+    "日銀保有残高と短期証券買入額のXLSX再取得に失敗。全表と注記は未読。",
+    "議事要旨の残りページ、図表・脚注・全体視覚確認は未完。",
+    "オペ結果・補完供給銘柄のXLSXは今回再試行せず、前回未取得のまま。",
+    "公表時刻不明な資料もあり差分期間の完全性および既存全レコードの内容照合は未確定。",
+    "Mac通知は実機未確認。"
+  ],
+  "retry": [
+    "https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+    "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+    "https://www.boj.or.jp/statistics/boj/other/tmei/release/2026/tmei261218.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261222.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+  ]
+}
