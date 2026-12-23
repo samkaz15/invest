@@ -1,0 +1,25 @@
+{
+  "id": "treasury-bill-rates-public-20261223-partial",
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_bill_rates&field_tdr_date_value=2026",
+  "title_en": "Treasury bill-rates rates data",
+  "title_ja": "米財務省bill-rates金利資料（部分取得）",
+  "published_at": null,
+  "received_at": "2026-12-24T05:58:38+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "treasuries"
+  ],
+  "original_text": "Daily Treasury Bill Rates: These rates are the daily secondary market quotations on the most recently auctioned Treasury Bills for each maturity tranche (4-week, 6-week, 8-week, 13-week, 17-week, 26-week, and 52-week) for which Treasury currently issues new bills. Market quotations are obtained at approximately 3:30 PM each business day by the Federal Reserve Bank of New York.",
+  "translation_ja": "日次短期国債金利は、財務省が現在発行する各満期区分の直近入札短期国債の二次市場における日次気配値である。ニューヨーク連銀が各営業日午後3時30分頃に市場気配を取得する。",
+  "facts_ja": [
+    "説明文は取得したが、更新された表の数値行・対象日を確認できない。"
+  ],
+  "inference_ja": [],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "notification_eligible": false,
+  "missing_parts": [
+    "表の全数値・対象日と残りの説明・脚注は未取得または未翻訳。",
+    "公表時刻不明。既存全件の内容照合未完、表の取得は再試行。"
+  ]
+}
