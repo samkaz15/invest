@@ -1,0 +1,5 @@
+# 財務省メール処理・同期状況
+
+2026年12月24日03:28:44 JST受信のステーブルコイン州規制に関する財務省メール本文と日本語訳をGitHubに保存。関連する最終規則PDFの取得は失敗し、未読・未翻訳として別JSONと日本語欠損記録に保存。国債等との間接関連はPDF取得後に再判定する。
+
+メールJSONのコミットに対応するUS knowledge database syncとUS mail Japanese artifactsはいずれもfailure。PostgreSQL反映は未確認、原因も未確認。GitHub保存とは区別し次回再試行する。朝6時のまとめへの提供とMac通知は未確認。
