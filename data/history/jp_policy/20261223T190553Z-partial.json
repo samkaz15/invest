@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-12-24T04:05:53+09:00",
+  "status": "partial",
+  "previous": "data/history/jp_policy/20261223T180551Z-partial.json",
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "result": "10月会合議事要旨のPDF原本再取得を試行したがアクセス不能。既存部分記録の未確認ページ・図表を補完できず。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "result": "日銀新着一覧を取得。個別資料の網羅的確認と既存記録全体の照合は未完。",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "国債入札カレンダー入口を取得。結果や買戻しの網羅的照合は未完。",
+      "retry": true
+    }
+  ],
+  "missing": [
+    "日銀10月会合PDFの未読ページと図表",
+    "日銀12月23日オペ結果XLSX",
+    "講演・会見・金融政策・入札・買戻しの対象期間の網羅照合",
+    "Mac通知の実機確認"
+  ],
+  "retry": true,
+  "notes": "未取得を新着なしとみなさない。既存部分記録は上書きせず、資料補完時は新IDとsupersedesを用いる。"
+}
