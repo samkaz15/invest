@@ -1,0 +1,105 @@
+{
+  "as_of": "2026-12-23T21:09:26+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2026-12-23T21:09:26+09:00",
+      "coverage": "入口を再取得。既存記録に基づく開始時刻・個別文書、表、PDFの網羅確認は未完。",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2026-12-23T21:09:26+09:00",
+      "coverage": "入口を再取得。既存記録に基づく開始時刻・個別文書、表、PDFの網羅確認は未完。",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2026-12-23T21:09:26+09:00",
+      "coverage": "入口を再取得。既存記録に基づく開始時刻・個別文書、表、PDFの網羅確認は未完。",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2026-12-23T21:09:26+09:00",
+      "coverage": "入口を再取得。既存記録に基づく開始時刻・個別文書、表、PDFの網羅確認は未完。",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2026-12-23T21:09:26+09:00",
+      "coverage": "入口を再取得。既存記録に基づく開始時刻・個別文書、表、PDFの網羅確認は未完。",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2026-12-23T21:09:26+09:00",
+      "coverage": "入口と無煙炭布告本文を取得、本文リンクから附属書2ページの抽出テキストを再取得。画像表示を試行したが確認できず、視覚確認・全文訳・既存記録照合は未完。",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2026-12-23T21:09:26+09:00",
+      "coverage": "入口を再取得。既存記録に基づく開始時刻・個別文書、表、PDFの網羅確認は未完。",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2026-12-23T21:09:26+09:00",
+      "coverage": "入口を再取得。既存記録に基づく開始時刻・個別文書、表、PDFの網羅確認は未完。",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2026-12-23T21:09:26+09:00",
+      "coverage": "入口を再取得。既存記録に基づく開始時刻・個別文書、表、PDFの網羅確認は未完。",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2026-12-23T21:09:26+09:00",
+      "coverage": "入口を再取得。既存記録に基づく開始時刻・個別文書、表、PDFの網羅確認は未完。",
+      "retry": true
+    }
+  ],
+  "missing_sources": [
+    "10情報源の個別本文、表、脚注、PDFの期間内網羅確認",
+    "既存米国知見・メール経路とのURL、公表時刻、内容ハッシュ照合および最新記録の公表時刻",
+    "data/history/us_policy の事例確認と到来済み事後レビュー",
+    "PostgreSQL同期、朝6時まとめへの反映、PC通知の状態",
+    "無煙炭布告の日本語全文訳・附属書2ページの表の視覚確認・既存知見およびメール経路との厳密な重複照合"
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+      "published_date": "2026-12-21",
+      "published_time": "不明",
+      "retrieved_at": "2026-12-23T19:09:27+09:00",
+      "summary_ja": "米大統領の布告は無煙炭輸入に原則100%の追加関税を規定。日本、韓国、台湾、スイス、リヒテンシュタイン、EU産は通常税率と追加税率の合計が15%、英国産は追加10%。適用は2027年1月11日午前0時01分米東部時間から。安全保障上の理由は政府の判断。",
+      "annex": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Anthracite-Coal-Annex-12.18-Staff-Sec.pdf",
+      "annex_status": "リンク経由で2ページの抽出文字を再取得。画像取得を試行したが確認できず、表の視覚確認・全訳未完。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "条件付き推論：対象炭の関税負担が実際に輸入価格や製鋼原価へ転嫁されれば、当該財の供給価格を押し上げ得る。規模、代替調達、吸収の程度が不明のため物価全体や金利への影響は判断保留。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "notes": "附属書PDFは布告本文からのリンクを経由して抽出文字を取得。既存記録との厳密照合と知見保存は未完。入口取得を新着なしとは扱わない。",
+  "previous": "data/analysis/us_policy/20261223T110926Z-partial.json"
+}
