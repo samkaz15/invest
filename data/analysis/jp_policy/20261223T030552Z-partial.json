@@ -1,0 +1,51 @@
+{
+  "as_of": "2026-12-23T12:05:52+09:00",
+  "status": "partial",
+  "previous": "data/analysis/jp_policy/20261223T020618Z-partial.json",
+  "period": "前回11:06 JSTから12:05 JSTを中心に差分照合。個別文書の完全照合・欠損分の遡及は未完。",
+  "sources_checked": [
+    {
+      "name": "日銀ニュース",
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "coverage": "一覧を取得。12月23日という文字列の検索では一致せず、日付表記・網羅性の確認は未完。"
+    },
+    {
+      "name": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "coverage": "12月23日オファー／落札結果XLSXの掲載を確認。ファイルの取得は失敗し内容未読。"
+    },
+    {
+      "name": "財務省国債新着",
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "coverage": "12月23日掲載の22日国債金利CSVへのリンクを確認。CSV取得失敗のため利回り不明。12月22日流動性供給関連は既存ファイル名で照合。"
+    },
+    {
+      "name": "財務省週間予定",
+      "url": "https://www.mof.go.jp/public_relations/weekly_schedule/",
+      "coverage": "予定を確認したが予定と実績を混同しない。"
+    }
+  ],
+  "new_documents": [],
+  "facts": [
+    "日銀一覧に12月23日分オファー／落札結果ファイルが掲載されている。内容は未取得。",
+    "財務省一覧には12月23日掲載の12月22日国債金利CSVがある。内容未取得。"
+  ],
+  "inferences": [
+    "実際のオペ・利回り・海外金利が未確認のため金やドル円への方向性は判断保留。"
+  ],
+  "missing": [
+    "2026年12月23日の日銀オペXLSXと財務省国債金利CSVは取得失敗。新着なしとは判定しない。",
+    "日銀10月会合議事要旨27ページの視覚確認・未読箇所は前回から未完。",
+    "日銀講演・会見・決定、財務省発行・買戻しの個別資料と既存JSONの完全照合は未完。",
+    "再配布権の詳細確認は未完。公式文書の全文は複製していない。",
+    "Mac通知は実機未確認。"
+  ],
+  "retry": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261223.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+    "https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261222.xlsx"
+  ],
+  "github_status": "本実行の分析保存試行。個別知識JSONは未作成。",
+  "mac_notification": "実機未確認"
+}
