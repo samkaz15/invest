@@ -1,0 +1,31 @@
+{
+  "checked_at": "2026-12-24T02:05:50+09:00",
+  "status": "partial",
+  "previous": "data/history/jp_policy/20261223T160551Z-partial.json",
+  "existing_inventory": "GitHub contents APIで148件の一覧を取得。全件本文の確認は未実施。",
+  "findings": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261222.htm",
+      "published_date": "2026-12-22",
+      "published_at": null,
+      "result": "入札実施通知は既存のmof-liquidity-auction-468-offer-20261222に同一URL・日付・内容で保存済み。重複保存せず。",
+      "verified_at": "2026-12-24T02:05:50+09:00"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261222.htm",
+      "published_date": "2026-12-22",
+      "published_at": null,
+      "result": "入札結果は既存のmof-liquidity-auction-468-result-20261222に同一URL・日付・応募額8990億円・募入決定額2494億円で保存済み。募入決定と実発行は別。",
+      "verified_at": "2026-12-24T02:05:50+09:00"
+    }
+  ],
+  "missing": [
+    "既存一覧全件のURL・本文照合",
+    "直近72時間の全対象資料と差分の網羅確認",
+    "日銀12月23日オペ結果XLSX本文",
+    "日銀10月会合議事要旨PDFの既存partialに記された未読ページの確認",
+    "Mac実機の通知確認"
+  ],
+  "retry": true,
+  "notes": "一覧取得不能だった前回の欠損の一部を解消。取得・照合未完を新着なしと扱わない。"
+}
