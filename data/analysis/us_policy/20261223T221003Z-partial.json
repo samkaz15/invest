@@ -1,0 +1,43 @@
+{
+  "as_of": "2026-12-23T22:10:03Z",
+  "document_ids": [],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "10入口の個別発表・表の確認未完",
+    "期間の開始時刻未確定",
+    "NY連銀データハブの買入表が表示されず",
+    "既存メールとの完全照合、PDFおよびreview_after未確認"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [
+    "前回確認された原油在庫増が持続すれば供給余裕・物価圧力に波及し得るが、単週では金利や相場方向を判断できない。"
+  ],
+  "historical_comparisons": [
+    "1973年石油供給制約とは原油在庫増という観測が異なる。当初の経済構造・実質金利・流動性は未確認。"
+  ],
+  "scenarios": {
+    "days": "供給障害の有無を確認",
+    "weeks": "輸入・生産・需要・在庫の持続性を確認",
+    "months": "エネルギー価格から物価・金融政策への波及を確認",
+    "currency_pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは資料不足で判断保留"
+  },
+  "invalidations": [
+    "在庫減少への転換",
+    "供給障害",
+    "需要増"
+  ],
+  "review_after": null,
+  "status": "partial"
+}
