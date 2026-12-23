@@ -1,0 +1,141 @@
+{
+  "as_of": "2026-12-23T15:09:26+09:00",
+  "status": "partial",
+  "previous": "data/analysis/us_policy/20261223T050926Z-partial.json",
+  "document_ids": [
+    "ofac-20261221-faq1224-131m-correction",
+    "nyfed-treasury-bill-purchase-20261221-summary"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2026-12-23T15:09:26+09:00",
+      "period": "前回14:09 JSTから15:09 JSTを中心に確認。最新公表時刻から24時間重複の網羅確認は未完。",
+      "coverage": "入口を取得。個別文書・表・PDFの全件確認は未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2026-12-23T15:09:26+09:00",
+      "period": "前回14:09 JSTから15:09 JSTを中心に確認。最新公表時刻から24時間重複の網羅確認は未完。",
+      "coverage": "入口を取得。個別文書・表・PDFの全件確認は未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2026-12-23T15:09:26+09:00",
+      "period": "前回14:09 JSTから15:09 JSTを中心に確認。最新公表時刻から24時間重複の網羅確認は未完。",
+      "coverage": "入口を取得。個別文書・表・PDFの全件確認は未完。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2026-12-23T15:09:26+09:00",
+      "period": "前回14:09 JSTから15:09 JSTを中心に確認。最新公表時刻から24時間重複の網羅確認は未完。",
+      "coverage": "入口を取得。個別文書・表・PDFの全件確認は未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2026-12-23T15:09:26+09:00",
+      "period": "前回14:09 JSTから15:09 JSTを中心に確認。最新公表時刻から24時間重複の網羅確認は未完。",
+      "coverage": "入口・直近5件集計API確認。12月21日買入額は既存と一致。銘柄別未取得。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2026-12-23T15:09:26+09:00",
+      "period": "前回14:09 JSTから15:09 JSTを中心に確認。最新公表時刻から24時間重複の網羅確認は未完。",
+      "coverage": "入口を取得。個別文書・表・PDFの全件確認は未完。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2026-12-23T15:09:26+09:00",
+      "period": "前回14:09 JSTから15:09 JSTを中心に確認。最新公表時刻から24時間重複の網羅確認は未完。",
+      "coverage": "入口およびFAQ1224本文を確認。FAQの期限は既存と一致。動的一覧の全件確認未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2026-12-23T15:09:26+09:00",
+      "period": "前回14:09 JSTから15:09 JSTを中心に確認。最新公表時刻から24時間重複の網羅確認は未完。",
+      "coverage": "入口を取得。個別文書・表・PDFの全件確認は未完。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2026-12-23T15:09:26+09:00",
+      "period": "前回14:09 JSTから15:09 JSTを中心に確認。最新公表時刻から24時間重複の網羅確認は未完。",
+      "coverage": "入口を取得。個別文書・表・PDFの全件確認は未完。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2026-12-23T15:09:26+09:00",
+      "period": "前回14:09 JSTから15:09 JSTを中心に確認。最新公表時刻から24時間重複の網羅確認は未完。",
+      "coverage": "入口を取得。個別文書・表・PDFの全件確認は未完。"
+    }
+  ],
+  "facts": [
+    {
+      "document_id": "ofac-20261221-faq1224-131m-correction",
+      "text": "12月21日更新FAQの条件付き契約期限2027年1月23日を再確認。既存記録と一致。実際の売却には別途許可が必要。更新時刻不明。",
+      "source_url": "https://ofac.treasury.gov/faqs/1224/"
+    },
+    {
+      "document_id": "nyfed-treasury-bill-purchase-20261221-summary",
+      "text": "12月21日の短期国債買入れ受入額面41億9900万ドル。既存記録と一致。",
+      "source_url": "https://markets.newyorkfed.org/api/tsy/all/results/summary/last/5.json"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 売却の成立や別許可は未確認。仮に事業継続・供給に変化が生じれば石油供給と価格を通じインフレ・景気、実質金利およびドル資金需要に波及し得る。反対に契約条件や物流が維持されれば影響は限定され得る。"
+  ],
+  "historical_comparisons": [
+    "1973年の禁輸・減産は現物供給制約、今回は契約交渉許可であり供給途絶の証拠ではない。1973年ケースは後年解説であり当時の予測情報としない。初期インフレ、実質金利、流動性、エネルギー輸出入の当時と現在の時系列未確認。",
+    "2020年3月のFRB買入れは市場機能支援、既存の2026年短期国債オペの目的・規模を同一視しない。対象ケースは初期要約でバックテスト未実施。"
+  ],
+  "scenarios": {
+    "days": "契約進捗・許可と物流の一次資料を確認。",
+    "weeks": "生産・輸送・在庫と政策の実施状況を確認。",
+    "months": "エネルギー供給、景気と実質金利の持続的変化を確認。",
+    "currency_pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDはいずれも両側の金利・景気資料不足につき判断保留。",
+    "gold": "実質金利と金需要の実測不足で判断保留。"
+  },
+  "invalidations": [
+    "資産の引渡し不成立または供給維持が確認されれば、売却交渉に伴う供給減少仮説は支持されない。",
+    "米ドルと相手通貨双方の金融・景気資料によって条件が逆転し得る。"
+  ],
+  "review_after": null,
+  "review_status": "期限到来分の全件確認未完。価格・時系列を取得した事後検証なし。",
+  "missing_sources": [
+    "財務省入札APIの12月22日分を再試行したが取得失敗。入札・買戻し表、PDF、NY連銀銘柄別明細は未取得。取得失敗を新着なしと扱わない。",
+    "10情報源の個別資料・表の全件照合、無煙炭布告の別表と未訳部分、メール経路との完全照合は未完。",
+    "全てのreview_after到来分の抽出・事後評価は未完。",
+    "DB同期は今回再照会せず、前回push実行0件。PostgreSQL反映・PC実機通知未確認。"
+  ],
+  "retry": [
+    "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=auction_date:eq:2026-12-22&page[size]=100",
+    "https://home.treasury.gov/news/press-releases",
+    "https://www.treasurydirect.gov/auctions/results/",
+    "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+    "https://www.whitehouse.gov/presidential-actions/",
+    "https://ofac.treasury.gov/recent-actions",
+    "https://www.eia.gov/petroleum/supply/weekly/",
+    "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+    "https://www.cfius.gov/",
+    "https://ofac.treasury.gov/faqs/1224/",
+    "https://ofac.treasury.gov/media/937436/download?inline=",
+    "https://markets.newyorkfed.org/api/tsy/all/results/summary/last/5.json",
+    "https://ir.eia.gov/wpsr/psw01.2.csv",
+    "既存レコードの発表時刻・内容ハッシュ照合、期限到来レビュー"
+  ],
+  "database_sync": "今回未照会。先行する知識JSONコミットのワークフロー照会は0件で、PostgreSQL反映未確認。",
+  "pc_notification": "実機未確認",
+  "github_status": "新規知識JSONは作成せず、分析・報告を保存。"
+}
