@@ -1,0 +1,31 @@
+{
+  "id": "nyfed-treasury-bill-purchase-20261221-summary",
+  "source_url": "https://markets.newyorkfed.org/api/tsy/all/results/summary/last/5.json",
+  "title_en": "Federal Reserve Bank of New York Treasury Securities Operation Summary: Outright Bill Purchase December 21, 2026",
+  "title_ja": "NY連銀、12月21日実施の短期国債買入れ集計",
+  "published_at": null,
+  "received_at": "2026-12-23T10:10:08+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "treasuries",
+    "monetary_policy"
+  ],
+  "original_text": "Operation type: Outright Bill Purchase. Operation date: 2026-12-21. Settlement date: 2026-12-22. Maturity range: 2027-01-21 to 2027-04-15. Auction method: Multiple Price. Total par amount submitted: 41356000000. Total par amount accepted: 4199000000. Release time: 09:00. Close time: 09:20. Last updated: 2026-12-21 09:20:46.",
+  "translation_ja": "オペの種類：短期国債のアウトライト買入れ。実施日：2026年12月21日。決済日：同22日。対象の満期範囲：2027年1月21日から4月15日。入札方式：複数価格方式。応募額面総額：413億5600万ドル。受入額面総額：41億9900万ドル。開始時刻：09:00。締切時刻：09:20。最終更新：2026年12月21日09:20:46。時刻のタイムゾーンはAPI本文で未確認。",
+  "facts_ja": [
+    "NY連銀の集計APIは12月21日実施の短期国債アウトライト買入れについて応募額面413億5600万ドル、受入額面41億9900万ドル、決済日12月22日と記載。",
+    "これは財務省による国債買戻しではなくNY連銀の買入オペである。"
+  ],
+  "inference_ja": [
+    "受入額は準備預金の純増を意味しない。他の資金吸収、償還、政府預金等によって影響は異なる。"
+  ],
+  "content_scope": "API上の対象1オペの集計フィールド抜粋",
+  "translation_status": "partial",
+  "notification_eligible": false,
+  "missing_parts": [
+    "API時刻のタイムゾーンと実際の公表時刻は未確認。",
+    "銘柄別明細、受入価格、脚注・他の履歴データは未取得。",
+    "既存の分析に同じ集計あり。知識JSONの名前一覧とコード検索では一致を確認できなかったが全本文の完全照合は未完。"
+  ],
+  "dedup_note": "20261222T201002Z-7e72eff6など既存分析と同じ事象につき再通知しない。"
+}
