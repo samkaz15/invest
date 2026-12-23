@@ -1,0 +1,73 @@
+{
+  "as_of": "2026-12-23T23:05:50+09:00",
+  "status": "partial",
+  "previous": "data/analysis/jp_policy/20261223T130551Z-partial.json",
+  "period": "前回22:05 JSTから23:05 JSTを中心に公式一覧を確認。過去の未取得期間と既存知見の照合は未完。",
+  "sources_checked": [
+    {
+      "name": "日銀新着",
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "coverage": "日銀新着一覧を取得し、10月会合議事要旨PDFをリンク経由で再取得。本文全体の精査・図表の視覚確認は未完。"
+    },
+    {
+      "name": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "coverage": "一覧取得、12月22日・23日オペおよび国債補完供給売却銘柄XLSXの再取得失敗。"
+    },
+    {
+      "name": "財務省国債新着",
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "coverage": "財務省の国債新着一覧を取得。金利CSVを再取得できず。"
+    },
+    {
+      "name": "財務省入札カレンダー",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "coverage": "一覧取得。個別資料の網羅確認は未完。"
+    }
+  ],
+  "new_documents": [],
+  "facts": [
+    {
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261222.htm",
+      "published_at": "2026-12-22 時刻不明 JST",
+      "retrieved_at": "2026-12-23T20:05:51+09:00",
+      "summary": "財務省の第468回流動性供給入札は応募額8990億円、募入決定額2494億円、平均利回格差+0.043％。発行日は12月23日。これは入札による国債の追加発行であり日銀の国債買入れではない。",
+      "dedup": "既存記録の厳密な照合は未完。新規と断定せず知見JSON未保存。"
+    },
+    {
+      "source_url": "https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "published_at": "2026-12-23T08:50:00+09:00",
+      "retrieved_at": "2026-12-23T21:05:51+09:00",
+      "summary": "2026年10月29・30日会合の議事要旨。採決では1.25％程度の議長案が8対1で決定され、高田委員の1.5％程度とする案は1対8で否決。これは当時の決定と個別委員の提案であり、現在の政策金利の断定ではない。",
+      "coverage": "27ページの抽出文字を取得、表紙・採決部分のみ確認。残りの本文・図表・全ページ視覚確認は未完。",
+      "rights": "商用転載・複製は事前相談とのPDF表紙の表示を確認し、全文は複製しない。",
+      "dedup": "既存JSONの網羅的照合未完につき新規性未確定。"
+    },
+    {
+      "source_url": "https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "published_at": "2026-12-23T08:50:00+09:00",
+      "retrieved_at": "2026-12-23T22:05:51+09:00",
+      "summary": "10月会合時の執行部報告では長期国債買入れは2026年9月に月間約2.5兆円、10月に計画に沿って約2,000億円減額し月間約2.3兆円。会合当時の報告であり現在の買入額ではない。",
+      "coverage": "PDF抽出テキストの当該箇所を確認。全文・図表の精査と視覚確認は未完。",
+      "dedup": "既存JSONとの網羅的照合未完。"
+    }
+  ],
+  "inferences": [
+    "未取得のオペ・金利や米国側資料があるため、金とドル円の方向は判断保留。"
+  ],
+  "missing": [
+    "日銀12月22・23日オペXLSX、国債補完供給売却銘柄XLSX、財務省12月22日金利CSVを再取得できず。議事要旨PDFは日銀一覧のリンクから抽出テキストを取得したが全ページの精査・視覚確認は未完。",
+    "議事要旨の未読部分および全ページ視覚確認は未完。",
+    "個別発表・表と既存JSONのURL・公表時刻・内容の全件照合は未完。",
+    "Mac実機通知は未確認。",
+    "GitHubのdata/knowledge/jp/ディレクトリ一覧の取得が失敗し、既存JSONとの重複照合を完了できなかった。"
+  ],
+  "retry": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261223.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261222.xlsx",
+    "https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf（残り本文・図表・視覚確認と既存JSON照合）"
+  ],
+  "mac_notification": "実機未確認"
+}
