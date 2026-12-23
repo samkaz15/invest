@@ -1,0 +1,43 @@
+{
+  "as_of": "2026-12-23T11:06:18+09:00",
+  "status": "partial",
+  "previous": "data/analysis/jp_policy/20261223T010553Z-partial.json",
+  "sources_checked": [
+    {
+      "name": "日銀新着",
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "coverage": "12月23日掲載の議事要旨を既存記録と照合。"
+    },
+    {
+      "name": "日銀10月会合議事要旨",
+      "url": "https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "coverage": "PDFを再取得、19ページ前後の抽出本文を追加確認。未確認部分と全体視覚確認は残る。"
+    },
+    {
+      "name": "財務省国債新着",
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "coverage": "一覧確認、個別資料は未網羅。"
+    },
+    {
+      "name": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "coverage": "一覧確認。12月22日オペ結果XLSXは再取得失敗。"
+    }
+  ],
+  "new_documents": [
+    "boj-minutes-20261029-30-published-20261223-neutral-rate-supplement"
+  ],
+  "missing": [
+    "議事要旨全27ページの視覚確認および残る未読部分は未完。",
+    "オペ結果XLSXは再取得失敗。残高・短期証券買入額・補完供給のXLSXは今回未試行。",
+    "全既存資料の本文・内容ハッシュ照合と各情報源の完全な差分期間は未確定。",
+    "Mac通知は実機未確認。"
+  ],
+  "retry": [
+    "https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261222.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+    "https://www.boj.or.jp/statistics/boj/other/tmei/release/2026/tmei261218.xlsx"
+  ]
+}
