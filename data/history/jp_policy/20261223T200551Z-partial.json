@@ -1,0 +1,34 @@
+{
+  "checked_at": "2026-12-24T05:05:51+09:00",
+  "status": "partial",
+  "previous": "data/history/jp_policy/20261223T190553Z-partial.json",
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "result": "12月23日の議事要旨は既存部分記録あり。12月22日の国債銘柄別保有残高と営業毎旬報告も既存記録あり。見出し確認のため未読資料・更新の網羅確認は未完。",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "result": "国債新着一覧を再取得。個別資料と既存記録の期間内網羅照合は未完。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "オペ一覧を再取得。12月23日オファー・落札XLSXの内容は今回未読、再試行。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "result": "PDF取得を試行したがツールがアクセス不能と返答。既存部分記録の未読ページは補完できず。",
+      "retry": true
+    }
+  ],
+  "missing": [
+    "12月23日オペ結果XLSX本文",
+    "10月会合議事要旨PDF未読ページと図表",
+    "各資料の公表時刻・内容の網羅照合",
+    "実機Mac通知確認"
+  ],
+  "retry": true
+}
