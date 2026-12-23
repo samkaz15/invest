@@ -1,0 +1,91 @@
+{
+  "as_of": "2026-12-23T18:09:26+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2026-12-23T18:09:26+09:00",
+      "coverage": "入口ページのみ取得。既存記録との比較期間を特定できず、期間内の個別文書・表・PDFの網羅確認は未完。",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2026-12-23T18:09:26+09:00",
+      "coverage": "入口ページのみ取得。既存記録との比較期間を特定できず、期間内の個別文書・表・PDFの網羅確認は未完。",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2026-12-23T18:09:26+09:00",
+      "coverage": "入口ページのみ取得。既存記録との比較期間を特定できず、期間内の個別文書・表・PDFの網羅確認は未完。",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2026-12-23T18:09:26+09:00",
+      "coverage": "入口ページのみ取得。既存記録との比較期間を特定できず、期間内の個別文書・表・PDFの網羅確認は未完。",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2026-12-23T18:09:26+09:00",
+      "coverage": "入口ページのみ取得。既存記録との比較期間を特定できず、期間内の個別文書・表・PDFの網羅確認は未完。",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2026-12-23T18:09:26+09:00",
+      "coverage": "入口ページのみ取得。既存記録との比較期間を特定できず、期間内の個別文書・表・PDFの網羅確認は未完。",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2026-12-23T18:09:26+09:00",
+      "coverage": "入口ページのみ取得。既存記録との比較期間を特定できず、期間内の個別文書・表・PDFの網羅確認は未完。",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2026-12-23T18:09:26+09:00",
+      "coverage": "入口ページのみ取得。既存記録との比較期間を特定できず、期間内の個別文書・表・PDFの網羅確認は未完。",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2026-12-23T18:09:26+09:00",
+      "coverage": "入口ページのみ取得。既存記録との比較期間を特定できず、期間内の個別文書・表・PDFの網羅確認は未完。",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2026-12-23T18:09:26+09:00",
+      "coverage": "入口ページのみ取得。既存記録との比較期間を特定できず、期間内の個別文書・表・PDFの網羅確認は未完。",
+      "retry": true
+    }
+  ],
+  "missing_sources": [
+    "10情報源の個別本文、表、脚注、PDFの期間内網羅確認",
+    "既存米国知見・メール経路とのURL、公表時刻、内容ハッシュ照合および最新記録の公表時刻",
+    "data/history/us_policy の事例確認と到来済み事後レビュー",
+    "PostgreSQL同期、朝6時まとめへの反映、PC通知の状態"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "notes": "入口取得を新着なしと解釈しない。動的な財務省買戻し表にはデータ行が表示されなかった。EIA入口の最新欄には対象週と公表日が表示されなかった。両通貨の根拠不足につき為替判断保留。"
+}
