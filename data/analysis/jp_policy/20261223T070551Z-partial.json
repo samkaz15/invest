@@ -1,0 +1,46 @@
+{
+  "as_of": "2026-12-23T16:05:51+09:00",
+  "status": "partial",
+  "previous": "data/analysis/jp_policy/20261223T060551Z-partial.json",
+  "period": "前回15:05 JSTから16:05 JSTを中心に確認。未取得分の遡及と既存記録全件の照合は未完。",
+  "sources_checked": [
+    {
+      "name": "日銀新着",
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "coverage": "入口取得。個別資料の網羅確認は未完。"
+    },
+    {
+      "name": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "coverage": "入口取得。12月23日結果XLSX再取得失敗。"
+    },
+    {
+      "name": "財務省国債新着",
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "coverage": "入口取得。12月22日国債金利CSV再取得失敗。"
+    },
+    {
+      "name": "財務省入札カレンダー",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "coverage": "入口取得。個別資料の網羅確認は未完。"
+    }
+  ],
+  "new_documents": [],
+  "facts": [],
+  "inferences": [
+    "取得できていないオペ・金利と米国側の資料を踏まえる必要があり、金とドル円の方向は判断保留。"
+  ],
+  "missing": [
+    "日銀12月23日オペXLSXと財務省12月22日国債金利CSVの再取得に失敗。新着なしと扱わない。",
+    "10月会合議事要旨の未読箇所・全ページの視覚確認は今回未試行。",
+    "個別発表の完全確認・既存JSONとのURL、時刻、内容ハッシュ照合は未完。",
+    "Mac実機通知は未確認。"
+  ],
+  "retry": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261223.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+    "https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261222.xlsx"
+  ],
+  "mac_notification": "実機未確認"
+}
