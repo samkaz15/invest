@@ -1,0 +1,35 @@
+{
+  "id": "treasury-genius-state-similarity-final-rule-20261223-mail",
+  "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4377ee9",
+  "title_en": "Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor",
+  "title_ja": "財務省、ステーブルコイン州規制の同等性と移行措置に関する最終規則を公表",
+  "published_at": null,
+  "published_date": "2026-12-23",
+  "received_at": "2026-12-24T03:28:44+09:00",
+  "topics": [
+    "other_us"
+  ],
+  "original_text": "WASHINGTON— Today, the U.S. Department of the Treasury published a final rule advancing the GENIUS Act’s goal of enabling stablecoin issuers to pursue a Federal or State regulatory pathway and ensuring a smooth transition for existing businesses.\n\nThe final rule establishes principles for determining whether State-level regulatory regimes are substantially similar to the Federal framework. It also allows existing State-licensed issuers to continue operations without disruption for up to twelve months while the State substantial similarity certification process moves forward.\n\nUnder the GENIUS Act, payment stablecoin issuers with a consolidated total outstanding issuance of up to $10 billion may opt for regulation under a State-level regulatory regime, if the State-level regulatory regime is “substantially similar” to the Federal regulatory framework under the GENIUS Act. The Act directs Treasury, through notice and comment rulemaking, to establish “broad-based principles for determining whether a State-level regulatory regime is substantially similar” to the Federal framework. A State reviews its regulatory regime according to these principles and then submits to the Stablecoin Certification Review Committee a certification that its regime is substantially similar to the Federal framework.\n\nTreasury will announce when the Stablecoin Certification Review Committee will begin accepting certifications. In the meantime, States are encouraged to review the principles finalized today and begin preparing certifications in accordance with the forms and procedures established pursuant to the Stablecoin Certification Review Committee’s interim final rule published on September 30, 2026, in the Federal Register at 91 FR 61688.",
+  "translation_ja": "ワシントン発―米財務省は本日、ステーブルコイン発行者が連邦または州の規制経路を選べるようにするというGENIUS法の目的を推進し、既存事業者の円滑な移行を確保する最終規則を公表した。\n\nこの最終規則は、州の規制制度が連邦の枠組みと実質的に同等であるかを判断する原則を定める。また、州の実質的同等性の認証手続きが進む間、既に州の免許を受けている発行者が最大12か月間、業務を中断せず継続することを認める。\n\nGENIUS法では、決済用ステーブルコインの連結発行残高総額が100億ドル以下の発行者は、州の制度が同法に基づく連邦規制枠組みと「実質的に同等」である場合、州の規制制度を選択できる。同法は財務省に対し、意見募集を伴う規則制定を通じ、州制度が連邦枠組みと実質的に同等かを判断するための「幅広い原則」を定めるよう求めている。州はこの原則に従って自らの規制制度を検討し、制度が連邦枠組みと実質的に同等である旨の認証をステーブルコイン認証審査委員会に提出する。\n\n財務省は、同委員会が認証の受け付けを開始する時期を発表する予定である。それまでの間、各州には、本日最終化された原則を検討し、2026年9月30日付官報（91 FR 61688）に掲載された委員会の暫定最終規則に基づく書式と手続きに従って、認証の準備を開始するよう促している。",
+  "facts_ja": [
+    "財務省メールによれば、州制度の連邦制度との実質的同等性に関する原則と最大12か月の移行措置を定めた。",
+    "新規最終規則PDFへのアクセスは失敗し、内容と発効日は一次文書で未確認。"
+  ],
+  "inference_ja": [
+    "規則原本の未取得部分を含む国債需要との関連性は判断保留。"
+  ],
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "notification_eligible": false,
+  "missing_parts": [
+    "最終規則PDFはアクセス不能。ページ数、原文、表、脚注、OCRおよび視覚確認は未実施。別文書として再取得・記録が必要。",
+    "出典の公開メール版もアクセス不可。公表時刻不明。",
+    "関連リンクの2026年9月暫定最終規則は一部確認のみ、全文・添付PDF未読。",
+    "米国債・金・原油・関税との間接的関連は規則原本の取得後に再判定。",
+    "既存ファイル名一覧の照合で該当名なし。全レコード本文の網羅照合は未完。"
+  ],
+  "related_source_urls": [
+    "https://content.govdelivery.com/attachments/USTREAS/2026/12/23/file_attachments/3908200/Treasury_State_Similarity_Final_Rule_12.23.26%20Posting.pdf",
+    "https://www.federalregister.gov/documents/2026/09/30/2026-19966/forms-and-procedures-for-review-of-state-certifications-by-the-stablecoin-certification-review"
+  ]
+}
