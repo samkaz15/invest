@@ -1,0 +1,25 @@
+{
+  "id": "treasury-real-yield-curve-public-20261223-partial",
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026",
+  "title_en": "Treasury real-yield-curve rates data",
+  "title_ja": "米財務省real-yield-curve金利資料（部分取得）",
+  "published_at": null,
+  "received_at": "2026-12-24T05:58:38+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "treasuries"
+  ],
+  "original_text": "Treasury Par Real Yield Curve Rates: These rates are commonly referred to as \"Real Constant Maturity Treasury\" rates, or R-CMTs. Par real yields on Treasury Inflation Protected Securities (TIPS) at \"constant maturity\" are interpolated by the U.S. Treasury from Treasury's daily par real yield curve. These par real yields are calculated from indicative secondary market quotations obtained by the Federal Reserve Bank of New York.",
+  "translation_ja": "財務省のパー実質利回り曲線金利は通常、実質固定満期国債金利（R-CMT）と呼ばれる。財務省が日次パー実質利回り曲線から固定満期の物価連動国債（TIPS）の実質パー利回りを補間する。計算にはニューヨーク連銀が取得した二次市場の参考気配を用いる。",
+  "facts_ja": [
+    "説明文は取得したが、更新された表の数値行・対象日を確認できない。"
+  ],
+  "inference_ja": [],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "notification_eligible": false,
+  "missing_parts": [
+    "表の全数値・対象日と残りの説明・脚注は未取得または未翻訳。",
+    "公表時刻不明。既存全件の内容照合未完、表の取得は再試行。"
+  ]
+}
