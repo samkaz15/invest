@@ -1,0 +1,50 @@
+{
+  "id": "treasury-genius-state-similarity-final-rule-20261223-pdf-p1",
+  "supersedes": "treasury-genius-state-similarity-final-rule-20261223-pdf-unavailable",
+  "source_url": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf",
+  "title_en": "GENIUS Act Broad-Based Principles for Determining Whether a State-level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor for Certain Existing State-Approved Issuers",
+  "title_ja": "州のステーブルコイン規制の同等性と移行措置に関する最終規則（1ページ抜粋）",
+  "published_at": null,
+  "published_date": "2026-12-23",
+  "received_at": "2026-12-24T05:09:26+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "other_us"
+  ],
+  "original_text": "ACTION: Final rule.\nSUMMARY: The Department of the Treasury (Treasury) is issuing a final rule to implement section 4(c) of the Guiding and Establishing National Innovation for U.S. Stablecoins (GENIUS) Act by establishing broad-based principles for determining when a State-level regulatory regime is substantially similar to the Federal regulatory framework. In addition, this final rule includes a related transitional safe harbor under section 3 of the GENIUS Act to ensure that certain existing State-licensed issuers can continue operations without disruption for up to 12 months while the State substantial similarity certification process is underway.",
+  "translation_ja": "措置：最終規則。\n概要：財務省は、米国ステーブルコインの国家イノベーションを導き確立する法律（GENIUS法）第4条(c)を実施するため、州の規制制度が連邦規制枠組みと実質的に同等である時を判断する幅広い原則を定める最終規則を発出する。さらに、州の実質的同等性の認証手続きが進む間、一定の既存の州免許保有発行者が最長12か月間中断なく業務を継続できるよう、GENIUS法第3条に基づく関連の経過的セーフハーバーを含む。",
+  "facts_ja": [
+    "財務省公開の提出用PDFは全247ページ。官報公示・掲載待ちであり、官報掲載版が正式文書と明記されている。",
+    "本文2ページに、経過的セーフハーバーの発効日を2027年1月18日と記載。他の部分は官報掲載日とされ、掲載日は未確認。"
+  ],
+  "inference_ja": [
+    "準備資産と国債需給への影響は関連規定の確認が必要であり判断保留。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "notification_eligible": false,
+  "missing_parts": [
+    "1ページはACTION・SUMMARYの抜粋のみ。2〜247ページの原文・全文訳・脚注と視覚確認は未完。",
+    "PDF原本は未保存。ハッシュ・メタデータ・再配布・プライバシー確認は未実施。",
+    "公表時刻と官報最終掲載日は不明。",
+    "米国債との関連を含む全文判定、既存記録全件の内容照合は未完。"
+  ],
+  "pdf": {
+    "sha256": null,
+    "page_count": 247,
+    "ocr_used": false,
+    "pages": [
+      {
+        "page": 1,
+        "original_text": "ACTION: Final rule.\nSUMMARY: The Department of the Treasury (Treasury) is issuing a final rule to implement section 4(c) of the Guiding and Establishing National Innovation for U.S. Stablecoins (GENIUS) Act by establishing broad-based principles for determining when a State-level regulatory regime is substantially similar to the Federal regulatory framework. In addition, this final rule includes a related transitional safe harbor under section 3 of the GENIUS Act to ensure that certain existing State-licensed issuers can continue operations without disruption for up to 12 months while the State substantial similarity certification process is underway.",
+        "extraction_status": "partial",
+        "translation_ja": "措置：最終規則。概要：財務省はGENIUS法第4条(c)の実施のため、州制度が連邦枠組みと実質的に同等かを判断する幅広い原則を定める。州の認証手続き中、一定の既存州免許発行者が最長12か月中断なく営業できるよう、同法第3条に基づく経過的セーフハーバーを設ける。",
+        "translation_status": "partial"
+      }
+    ],
+    "visual_review_complete": false,
+    "privacy_review_complete": false,
+    "saved": false,
+    "save_reason": "バイナリのメタデータ・再配布・個人情報未確認。"
+  }
+}
