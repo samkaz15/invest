@@ -1,0 +1,34 @@
+{
+  "id": "boj-20261224-ueda-ai-economy-speech-visual-supplement",
+  "title_ja": "植田総裁、AI需要と金融政策運営への影響を講演",
+  "summary_ja": "植田総裁はAI関連需要が物価を押し上げ得る一方、生産性向上は中長期の物価抑制につながり得ると述べました。",
+  "source_url": "https://www.boj.or.jp/about/press/koen_2026/ko261224a.htm",
+  "pdf_url": "https://www.boj.or.jp/about/press/koen_2026/data/ko261224a1.pdf",
+  "published_at": null,
+  "published_date": "2026-12-24",
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-24T14:06:54+09:00",
+  "notification_eligible": false,
+  "facts_ja": [
+    "植田総裁は、AI需要の拡大が日本の輸出や設備投資を支え、半導体価格の上昇などが耐久消費財を中心に物価上昇圧力として働いていると述べた。",
+    "経済・物価・金融情勢に応じて政策金利を引き上げ金融緩和度合いを調整する基本方針に言及し、AI動向を調整の時期・ペースを検討する点検項目の一つと位置付けた。",
+    "中長期の生産性向上は供給力を高め、物価上昇を抑える可能性があると述べた。講演の見解であり、新たな政策決定ではない。",
+    "PDFの図表は、半導体やAI関連輸出、企業景況感、メモリー・銅、設備投資、資金調達、AI利用と人手不足、ロボット利用を取り上げている。図表の細かな注記と数値の一部は判読できていない。"
+  ],
+  "inference_ja": "短期の需要・費用と長期の供給力は異なる方向に作用し得る。今後のデータや他国金利も必要で、金・ドル円の方向は判断保留。",
+  "missing_parts": [
+    "PDF 11〜18ページを画像で確認したが、図表の小さな出典・注記・数値には判読できない箇所がある。1〜10ページは本文抽出を中心に確認し、各ページの画像での照合は未完。",
+    "公表時刻不明。",
+    "日銀の利用案内は確認したが、PDFに含まれる第三者の図表を含め個別の再配布権は確認できていない。全文・図表は複製しない。"
+  ],
+  "pdf": {
+    "page_count": 18,
+    "pages_read_text": "1〜10ページ中心（抽出テキスト）、11〜12ページは画像確認",
+    "pages_visual_reviewed": "11〜18",
+    "visual_review_complete": false
+  },
+  "content_scope": "既存記録の講演要約を引き継ぎ、PDF 11〜18ページの画像確認結果を補足。細かな注記や1〜10ページ画像の確認は未完。",
+  "rights": "日銀の利用案内 https://www.boj.or.jp/about/abouthp.htm を確認。第三者資料を含むPDF全体の再配布権は未確認のため、要約と公式URLのみ記録。",
+  "dedup_note": "既存の同一URLの記録を supersedes で引き継いだ補完。追加通知は行わない。",
+  "supersedes": "boj-20261224-ueda-ai-economy-speech"
+}
