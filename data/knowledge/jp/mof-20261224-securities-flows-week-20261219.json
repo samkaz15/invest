@@ -1,0 +1,34 @@
+{
+  "id": "mof-20261224-securities-flows-week-20261219",
+  "title_ja": "週間の対外・対内証券投資、居住者は海外中長期債を売り越し",
+  "summary_ja": "財務省の週間統計で、居住者は海外中長期債を1兆3617億円売り越し、非居住者は国内中長期債を1980億円売り越しました。",
+  "source_url": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
+  "published_date": "2026-12-24",
+  "published_at": null,
+  "published_time_note": "公表時刻は文書に記載なし。8:50は公表予定時刻であり実績未確認。",
+  "retrieved_at": "2026-12-24T12:06:29+09:00",
+  "notification_eligible": true,
+  "observation_period": "2026-12-13/2026-12-19",
+  "facts_ja": [
+    "指定報告機関ベースで居住者の海外中長期債取引は1兆3617億円の処分超。前週は6217億円の取得超（修正値）。",
+    "非居住者の国内中長期債取引は1980億円の処分超、国内短期債取引は1兆318億円の取得超。",
+    "発行体の居住性で分類された証券売買契約の集計であり、中長期債を国債だけ、海外中長期債を米国債だけ、取引全体を為替転換の実績とみなせない。"
+  ],
+  "inference_ja": "証券需給や資金移動に影響し得るが、ヘッジ・通貨構成・その他の資金移動は不明で、名目金利・実質金利・金・ドル円の方向は判断できない。",
+  "pdf": {
+    "pages_total": 2,
+    "pages_checked": [
+      1,
+      2
+    ],
+    "visual_check": "2ページとも図表と要点を画像および抽出文字で確認",
+    "source_url_is_mutable": true
+  },
+  "missing_parts": [
+    "個別銘柄・通貨・投資家別内訳は本PDFでは確認できない。",
+    "発表時刻は不明。URLは週ごとに更新され得るため後日再取得時は内容に注意。"
+  ],
+  "content_scope": "2ページの表・要点と注記を確認し要約。全文複製なし。",
+  "rights": "財務省利用条件は権利表示がない場合に公共データ利用規約第1.0版を適用。出典を記載し全文を複製しない。https://www.mof.go.jp/about_mof/notice/index.html",
+  "dedup_note": "既存JPファイル名一覧とコード検索で対象週に該当する記録を確認できず。全既存本文と内容ハッシュの網羅照合は未完了。"
+}
