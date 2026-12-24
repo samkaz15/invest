@@ -1,0 +1,96 @@
+{
+  "as_of": "2026-12-24T02:10:30Z",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "window_requested": "2026-12-23 10:10 JST以降、24時間重複の照合は未完了",
+      "coverage": "入口のみ。個別文書・表の網羅性未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "window_requested": "2026-12-23 10:10 JST以降、24時間重複の照合は未完了",
+      "coverage": "入口のみ。個別文書・表の網羅性未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "window_requested": "2026-12-23 10:10 JST以降、24時間重複の照合は未完了",
+      "coverage": "入口のみ。個別文書・表の網羅性未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "window_requested": "2026-12-23 10:10 JST以降、24時間重複の照合は未完了",
+      "coverage": "入口のみ。個別文書・表の網羅性未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "window_requested": "2026-12-23 10:10 JST以降、24時間重複の照合は未完了",
+      "coverage": "入口のみ。個別文書・表の網羅性未確認"
+    },
+    {
+      "id": "white_house",
+      "window_requested": "2026-12-23 10:10 JST以降、24時間重複の照合は未完了",
+      "coverage": "入口のみ。個別文書・表の網羅性未確認"
+    },
+    {
+      "id": "ofac",
+      "window_requested": "2026-12-23 10:10 JST以降、24時間重複の照合は未完了",
+      "coverage": "入口のみ。個別文書・表の網羅性未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "window_requested": "2026-12-23 10:10 JST以降、24時間重複の照合は未完了",
+      "coverage": "入口のみ。個別文書・表の網羅性未確認"
+    },
+    {
+      "id": "fec_results",
+      "window_requested": "2026-12-23 10:10 JST以降、24時間重複の照合は未完了",
+      "coverage": "入口のみ。個別文書・表の網羅性未確認"
+    },
+    {
+      "id": "cfius",
+      "window_requested": "2026-12-23 10:10 JST以降、24時間重複の照合は未完了",
+      "coverage": "入口のみ。個別文書・表の網羅性未確認"
+    }
+  ],
+  "missing_sources": [
+    "入札・買戻し・NY連銀取引・OFAC・EIA表の個別データ",
+    "FEC先の各州認証",
+    "財務省GENIUS法規則原文と全文翻訳・メール重複照合",
+    "無煙炭附属書PDFのページ別訳と視覚確認",
+    "過去review_afterの全件確認"
+  ],
+  "facts": [
+    {
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0721/",
+      "published_date": "2026-12-23",
+      "published_at": null,
+      "retrieved_at": "2026-12-24T02:10:30Z",
+      "description_ja": "財務省はステーブルコインの州規制の連邦基準との実質的同等性と既存事業者への移行措置に関する最終規則を発表。原文規則未取得。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "仮説：規制の明確化が対象事業者の活動や準備資産需要に影響し得るが、発行額・準備資産構成・実施影響は未確認。物価、金利への伝達は判断保留。"
+  ],
+  "historical_comparisons": [
+    {
+      "case": "oil-shock-1973-1974",
+      "common": "供給制約が価格へ波及する可能性",
+      "difference": "無煙炭関税は広範な原油禁輸と異なり規模・代替手段未確認",
+      "missing": "当初のインフレ、実質金利、流動性、日米エネルギー構造の比較に必要な当時公表値は未取得。後年解説を当時利用情報としない。"
+    }
+  ],
+  "scenarios": {
+    "days": "施行・例外の確認を優先。",
+    "weeks": "取引数量と代替供給の確認が必要。",
+    "months": "価格転嫁と物価統計を確認。通貨ペア別方向は両側の資料不足で保留。"
+  },
+  "invalidations": [
+    "対象数量が小さい、代替調達が可能、価格転嫁が限定的なら供給制約からの物価波及仮説は弱まる。"
+  ],
+  "review_after": "2026-12-31T02:10:30Z",
+  "status": "partial",
+  "db_status": "直近確認できた同期ジョブ失敗。PostgreSQL反映未確認。",
+  "notification": "個別通知なし"
+}
