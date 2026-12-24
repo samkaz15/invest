@@ -1,0 +1,35 @@
+{
+  "as_of": "2026-12-25T03:09:28+09:00",
+  "document_ids": [
+    "eia-wpsr-summary-20261223-week-ending-20261218"
+  ],
+  "sources_checked": [
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/overview.pdf",
+      "scope": "2〜3ページ画像の一部を確認。全行・脚注未訳",
+      "published_at": null,
+      "retrieved_at": "2026-12-25T03:09:28+09:00"
+    }
+  ],
+  "missing_sources": [
+    "EIA全ページ原文・訳、PDF原本の権利・安全確認",
+    "他9情報源個別資料と確認期間",
+    "歴史ケース、期限到来レビュー、DB・PC通知"
+  ],
+  "facts": [
+    "12月18日週の原油処理量日量1,748万3千バレル、前週1,717万。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "他条件一定で処理量増が原油在庫を減らし得るが輸入・生産次第"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    "日・週・月、通貨ペアは資料不足につき保留"
+  ],
+  "invalidations": [
+    "輸入増、処理量減、予想との差"
+  ],
+  "review_after": null
+}
