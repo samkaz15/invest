@@ -1,0 +1,57 @@
+{
+  "as_of": "2026-12-24T17:09:27+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "米国債入札と財務省買戻しの個別取引表",
+    "NY連銀の動的実績表",
+    "OFACの動的一覧",
+    "EIA第2～9ページの確認・全ページ訳とPDF保存",
+    "24時間重複照合",
+    "事後レビュー",
+    "DB同期"
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "published_at": null,
+      "published_date": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:09:27+09:00",
+      "detail": "12月18日週のEIA需給表PDFの第1ページを画像で確認。前回抽出値の国内生産、輸入、輸出、精製投入の各行を照合。脚注19は対象の内訳説明、注記は丸めと未丸め値からの差分計算を説明する。",
+      "scope": "第1ページのみ画像確認。細かな注記の全訳未完。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "他条件一定なら輸入増と輸出減は国内在庫を支え得るが精製投入増も同時にあり、世界需給と事前予想不足のため方向は保留。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "未評価",
+      "reason": "当時と現在の物価、実質金利、流動性、エネルギー構造の資料不足"
+    }
+  ],
+  "scenarios": {
+    "day": "輸出入と供給障害を確認",
+    "week": "精製投入・在庫を確認",
+    "month": "物価と金融政策反応を確認。USDJPY、EURUSD、USDCHF、USDCAD、AUDUSDはいずれも両側資料不足で保留"
+  },
+  "invalidations": [
+    "輸入減・輸出増",
+    "需要変化",
+    "予想との差異"
+  ],
+  "review_after": "2026-12-31T17:00:00+09:00",
+  "status": "partial"
+}
