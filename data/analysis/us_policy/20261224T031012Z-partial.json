@@ -1,0 +1,110 @@
+{
+  "as_of": "2026-12-24T03:10:12Z",
+  "document_ids": [
+    "treasury-genius-state-similarity-final-rule-20261223-mail",
+    "treasury-genius-state-similarity-final-rule-20261223-pdf-p1"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "checked_at": "2026-12-24T12:09:42+09:00",
+      "window_requested": "前回11:10 JSTから12:10 JST。24時間重複照合未完",
+      "coverage": "発表本文と既存PDF冒頭のみ"
+    },
+    {
+      "id": "treasury_auctions",
+      "checked_at": "2026-12-24T12:09:42+09:00",
+      "window_requested": "前回11:10 JSTから12:10 JST。24時間重複照合未完",
+      "coverage": "入口のみ、個別文書・表の網羅性未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "checked_at": "2026-12-24T12:09:42+09:00",
+      "window_requested": "前回11:10 JSTから12:10 JST。24時間重複照合未完",
+      "coverage": "入口のみ、個別文書・表の網羅性未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "checked_at": "2026-12-24T12:09:42+09:00",
+      "window_requested": "前回11:10 JSTから12:10 JST。24時間重複照合未完",
+      "coverage": "入口のみ、個別文書・表の網羅性未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "checked_at": "2026-12-24T12:09:42+09:00",
+      "window_requested": "前回11:10 JSTから12:10 JST。24時間重複照合未完",
+      "coverage": "入口のみ、個別文書・表の網羅性未確認"
+    },
+    {
+      "id": "white_house",
+      "checked_at": "2026-12-24T12:09:42+09:00",
+      "window_requested": "前回11:10 JSTから12:10 JST。24時間重複照合未完",
+      "coverage": "入口のみ、個別文書・表の網羅性未確認"
+    },
+    {
+      "id": "ofac",
+      "checked_at": "2026-12-24T12:09:42+09:00",
+      "window_requested": "前回11:10 JSTから12:10 JST。24時間重複照合未完",
+      "coverage": "入口のみ、個別文書・表の網羅性未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "checked_at": "2026-12-24T12:09:42+09:00",
+      "window_requested": "前回11:10 JSTから12:10 JST。24時間重複照合未完",
+      "coverage": "入口のみ、個別文書・表の網羅性未確認"
+    },
+    {
+      "id": "fec_results",
+      "checked_at": "2026-12-24T12:09:42+09:00",
+      "window_requested": "前回11:10 JSTから12:10 JST。24時間重複照合未完",
+      "coverage": "入口のみ、個別文書・表の網羅性未確認"
+    },
+    {
+      "id": "cfius",
+      "checked_at": "2026-12-24T12:09:42+09:00",
+      "window_requested": "前回11:10 JSTから12:10 JST。24時間重複照合未完",
+      "coverage": "入口のみ、個別文書・表の網羅性未確認"
+    }
+  ],
+  "missing_sources": [
+    "入札、買戻し、NY連銀の取引表",
+    "OFAC対象の個別資料",
+    "EIA週報全表・PDF",
+    "FEC経由の州認証",
+    "GENIUS規則PDFの未訳部分と全ページ視覚確認",
+    "既存記録の全件ハッシュ照合",
+    "review_after到来分析の全件確認"
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "document_id": "treasury-genius-state-similarity-final-rule-20261223-pdf-p1",
+      "source": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf",
+      "summary": "247ページの財務省提出用原稿。経過措置は2027年1月18日施行、その他は官報掲載日と記載。官報掲載版が正式文書。前回の未保存との判断は誤り、メール経路の既存記録およびPDF部分記録を確認。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：制度の明確化はステーブルコイン発行や準備資産需要に影響し得るが、対象量や実際の準備資産への影響未確認。インフレ、実質金利、債券・為替方向は留保。"
+  ],
+  "historical_comparisons": [
+    {
+      "id": "oil-shock-1973-1974",
+      "common": "供給制約が価格に波及する可能性を検討",
+      "difference": "原油の禁輸と無煙炭への関税は規模・対象・代替可能性が異なる",
+      "missing": "当初のインフレ・金利・流動性・エネルギー構造を当時公表値で比較するデータなし。後年解説を当時の情報として扱わない。"
+    }
+  ],
+  "scenarios": {
+    "day": "適用日・例外の確認",
+    "week": "対象品の数量・代替供給を確認",
+    "month": "転嫁と実測物価を確認。ドル円、ユーロドル、ドルスイス、ドルカナダ、豪ドル米ドルは双方の金利・景気資料不足につき方向保留。"
+  },
+  "invalidations": [
+    "対象輸入規模が小さい、他の供給で補われる、最終価格に転嫁しない場合、物価経路の仮説は弱まる。"
+  ],
+  "review_after": "2026-12-31T03:10:12Z",
+  "status": "partial",
+  "database": "直近のUS knowledge database syncは失敗。PostgreSQL反映未確認。",
+  "mac_notification": "実機未確認"
+}
