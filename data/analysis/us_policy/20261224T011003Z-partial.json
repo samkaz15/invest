@@ -1,0 +1,47 @@
+{
+  "as_of": "2026-12-24T01:10:03Z",
+  "document_ids": [
+    "white-house-20261221-anthracite-proclamation-excerpt"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "各情報源の開始時刻・期間網羅は未確定",
+    "財務省入札とNY連銀APIアクセス不可",
+    "買戻し・OFAC動的表・州認証・EIA全表未確認",
+    "附属書2ページの訳文・視覚確認未完了",
+    "メール経路の完全照合と事後レビュー未完了"
+  ],
+  "facts": [
+    "無煙炭布告附属書PDFの抽出上、英国対象品は小分類税率に10％追加、一般対象は100％追加、日本等は15％と記載。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "関税→輸入コスト→製鋼費用→物価・政策の経路は条件付き。転嫁の程度は未確認。"
+  ],
+  "historical_comparisons": [
+    "1973年の原油供給制約は今回の関税と原因が異なる。当時の基礎経済指標は未確認。"
+  ],
+  "scenarios": {
+    "days": "適用前の告示を確認",
+    "weeks": "例外と代替を確認",
+    "months": "製鋼費用の価格転嫁を確認",
+    "pairs": "双方のデータ不足で保留"
+  },
+  "invalidations": [
+    "輸入量が僅少",
+    "代替供給または免除によりコスト増なし"
+  ],
+  "review_after": null,
+  "status": "partial"
+}
