@@ -1,0 +1,96 @@
+{
+  "id": "us-policy-20261224T201022Z-partial",
+  "created_at": "2026-12-25T05:10:22+09:00",
+  "status": "partial",
+  "previous_report": "docs/reports/us_policy/20261225T040929-jst-partial.md",
+  "scope": "前回記録からの差分確認。全情報源の網羅は未完。",
+  "sources": [
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/overview.pdf",
+      "publication_date": "2026-12-23",
+      "publication_time": "不明",
+      "retrieved_at": "2026-12-25T05:10:22+09:00",
+      "coverage": "9ページのPDFの5ページを今回画像で確認。表2の一部のみを読み、残る全セル・脚注・全ページの原文と訳文の完了は未確認。",
+      "facts": [
+        "12月18日週の全米留出燃料油在庫は1億1500万バレル、前週は1億1330万バレル。",
+        "同週の全米灯油型ジェット燃料在庫は4490万バレル、前週は4430万バレル。"
+      ],
+      "translation_scope": "上記対象2行の日本語訳のみ。PDF全文訳ではない。",
+      "retry": "表全体、脚注、全ページの目視確認と原文・翻訳補完。既存記録を照合し補完は新IDとsupersedes。"
+    }
+  ],
+  "other_configured_sources": [
+    {
+      "id": "treasury_news",
+      "coverage": "今回の個別資料・表の追加確認未完。前回記録参照。新着なしとは判断できない。",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "coverage": "今回の個別資料・表の追加確認未完。前回記録参照。新着なしとは判断できない。",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "coverage": "今回の個別資料・表の追加確認未完。前回記録参照。新着なしとは判断できない。",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "coverage": "今回の個別資料・表の追加確認未完。前回記録参照。新着なしとは判断できない。",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "coverage": "今回の個別資料・表の追加確認未完。前回記録参照。新着なしとは判断できない。",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "coverage": "今回の個別資料・表の追加確認未完。前回記録参照。新着なしとは判断できない。",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "coverage": "今回の個別資料・表の追加確認未完。前回記録参照。新着なしとは判断できない。",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "coverage": "今回の個別資料・表の追加確認未完。前回記録参照。新着なしとは判断できない。",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "coverage": "今回の個別資料・表の追加確認未完。前回記録参照。新着なしとは判断できない。",
+      "retry": true
+    }
+  ],
+  "interpretation": "在庫変化は供給・需要・輸出入の結果であり、単独では価格や為替の方向を決定できない。",
+  "scenarios": {
+    "days": "供給障害や需要増の確認があれば製品価格に上昇圧力が生じ得る。反証は供給増や需要減。",
+    "weeks": "製品高が持続して消費者物価に転嫁されれば実質所得と金融政策見通しを通じて金利に影響し得る。反証は価格低下や転嫁不足。",
+    "months": "供給力増強や代替が進めば圧力は緩和し得る。反証は供給障害の持続。"
+  },
+  "currency_pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDはいずれも双方の最新資料不足につき判断保留。",
+  "historical_comparison": "以前の史料付き3件は初期要約。1973年の供給制約とは検討軸に共通点があるが、対象・原因・規模が異なり、同時点のインフレ・金利・流動性・エネルギー構造比較は未完。後年の解説を当時の情報と扱わない。",
+  "review_after": "期限到来分の調査・事後レビュー未完。再試行。",
+  "dedup": "EIA週報は前回既出のため新規knowledge JSONを作らず、本文補完時に既存IDと照合。全記録のURL・時刻・ハッシュ照合は今回未完。",
+  "sync": {
+    "commit": "89474ae5c1c34f01ba94720289fb14c3a5555c4d",
+    "workflow_run": "https://github.com/samkaz15/invest/actions/runs/51657470595",
+    "result": "failure",
+    "postgresql": "反映未確認",
+    "japanese_artifacts": "https://github.com/samkaz15/invest/actions/runs/51657470596 は failure"
+  },
+  "morning_summary": "提供・実際の表示は未確認",
+  "mac_notification": "実機未確認",
+  "retry": [
+    "残る9情報源とEIA全ページの期間内差分",
+    "既存メール経路を含む重複照合",
+    "PDF原文・全文訳と脚注",
+    "史料比較・期限到来分レビュー",
+    "PostgreSQL同期・日本語成果物ワークフローの失敗確認"
+  ]
+}
