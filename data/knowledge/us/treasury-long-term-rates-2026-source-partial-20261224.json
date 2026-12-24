@@ -1,0 +1,24 @@
+{
+  "id": "treasury-long-term-rates-2026-source-partial-20261224",
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_long_term_rate&field_tdr_date_value=2026",
+  "title_en": "Treasury Long-Term Average Rate and Extrapolation Factors",
+  "title_ja": "米財務省長期金利統計の説明（対象日未取得）",
+  "published_at": null,
+  "received_at": "2026-12-25T04:56:30+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "treasuries"
+  ],
+  "original_text": "The Long-Term Composite Rate is the unweighted average of bid yields on all outstanding fixed-coupon bonds neither due nor callable in less than 10 years.",
+  "translation_ja": "長期総合金利は、償還または繰上償還までの期間が10年未満ではない、すべての既発固定利付債の買い気配利回りの単純平均です。",
+  "facts_ja": [
+    "公式ページの定義を確認した。対象日の日次表と数値は取得できていない。"
+  ],
+  "inference_ja": [],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "日次データ表の対象日、全数値と表全体、その他の説明文の全文訳、公表時刻。次回再取得。"
+  ],
+  "notification_eligible": false
+}
