@@ -1,0 +1,71 @@
+{
+  "as_of": "2026-12-24T19:09:27+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "white_house",
+      "scope": "入口と12月21日無煙炭輸入措置の本文",
+      "period": "2026-12-21公表分のみ"
+    },
+    {
+      "id": "ofac",
+      "scope": "入口は動的表示のみ",
+      "period": "差分未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "scope": "入口のみ、一覧動的",
+      "period": "差分未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "scope": "12月23日週報アーカイブ再取得エラー",
+      "period": "差分未確認"
+    }
+  ],
+  "missing_sources": [
+    "財務省ニュース・買戻し、FRB、NY連銀、FEC、CFIUSは今回未確認",
+    "入札・買戻し・FRB取引の個別表",
+    "OFACの個別発表",
+    "EIA資料2〜9ページの視覚確認・全訳",
+    "最新保存日時と24時間重複照合",
+    "歴史ケースと期限到来レビュー",
+    "DB同期状況"
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+      "published_date": "2026-12-21",
+      "published_at": null,
+      "retrieved_at": "2026-12-24T19:09:27+09:00",
+      "detail": "無煙炭輸入に原則100%の従価税率を定め、適用開始を2027年1月11日米東部午前0時01分とする布告。対象国別の規定と例外あり。新規文書か未照合。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "条件付き推論：対象製品の輸入コストが上昇し代替供給が不足すれば、鉄鋼等のコストや物価に波及し得る。対象量、代替可能性、市場織り込み未確認。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "未評価",
+      "reason": "史料・当初条件未確認"
+    }
+  ],
+  "scenarios": {
+    "day": "市場織り込みと措置対象の確認",
+    "week": "通関規則と対象国の動向を確認",
+    "month": "適用開始後の輸入数量・価格の確認。USDJPY等は両側の資料不足で方向保留"
+  },
+  "invalidations": [
+    "代替供給が十分で価格転嫁が生じない",
+    "措置の修正・停止"
+  ],
+  "review_after": null,
+  "status": "partial",
+  "retry": [
+    "全指定情報源の個別資料と既存文書照合",
+    "布告附属書の条文とPDF",
+    "EIA本文・表・PDFの欠損",
+    "DB・履歴・レビュー対象"
+  ]
+}
