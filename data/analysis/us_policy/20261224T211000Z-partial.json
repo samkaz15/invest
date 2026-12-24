@@ -1,0 +1,109 @@
+{
+  "as_of": "2026-12-25T06:10:00+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "status": "一覧取得、結果表未取得",
+      "coverage": "前回05:10 JSTから今回06:10 JSTまでの差分は未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/buy-backs/",
+      "status": "入口取得、個別結果未取得",
+      "coverage": "差分未確認"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "status": "入口取得、一覧未取得",
+      "coverage": "差分未確認"
+    },
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ32026.pdf",
+      "status": "旧暫定日程PDFの表を部分確認。個別の最新発表ではない",
+      "coverage": "12月24日分の最新個別発表は未確認"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "fed_fomc",
+      "coverage": "前回から今回の差分未確認",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "coverage": "前回から今回の差分未確認",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "coverage": "前回から今回の差分未確認",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "coverage": "前回から今回の差分未確認",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "coverage": "前回から今回の差分未確認",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "coverage": "前回から今回の差分未確認",
+      "retry": true
+    },
+    {
+      "id": "treasury_news individual",
+      "coverage": "前回から今回の差分未確認",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions individual",
+      "coverage": "前回から今回の差分未確認",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks individual",
+      "coverage": "前回から今回の差分未確認",
+      "retry": true
+    },
+    {
+      "id": "ofac individual",
+      "coverage": "前回から今回の差分未確認",
+      "retry": true
+    }
+  ],
+  "facts": [
+    "財務省の旧暫定日程では12月24日に発表予定の2年債と5年債の入札日はいずれも12月28日。暫定日程であり実際の発表や結果は未確認。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE：入札供給が市場の吸収能力を超過し他条件が同じなら利回り上昇圧力となり得る。反証は強い需要または供給減。結果と市場予想の未取得により今回の方向は保留。"
+  ],
+  "historical_comparisons": [
+    "前回記録の1973年事例は供給制約が共通の検討軸だが、石油と国債入札は対象・機序が異なる。同時点の物価・実質金利・流動性・エネルギー構造比較は未完。初期3件は全経済史ではない。"
+  ],
+  "scenarios": {
+    "day": "入札条件発表・需要見通しを確認。",
+    "week": "供給が市場の吸収能力を上回れば利回りに上昇圧力の可能性。反証は十分な需要。",
+    "month": "財政・償還・FRB保有の実績が揃ってから資金需給を評価。",
+    "currency": "USD/JPY EUR/USD USD/CHF USD/CAD AUD/USD は通貨双方の資料不足につき判断保留"
+  },
+  "invalidations": [
+    "入札供給減少、需要増加、政策や他国金利の変化"
+  ],
+  "review_after": null,
+  "review_status": "期限到来分未確認。再試行。",
+  "dedup": "個別新規一次文書を取得しておらず全件照合未完。",
+  "db": "以前のrun 51657470595 failure、現在のPostgreSQL反映は未確認",
+  "morning_summary": "提供状況未確認",
+  "pc_notification": "未確認",
+  "missing_pdf": "暫定日程PDFの全ページ目視・原文全文と翻訳未完。公表時刻不明、対象表取得2026-12-25 06:10 JST。",
+  "retry": "個別入札発表、PDF、全10情報源の差分、既存メールURL/時刻/ハッシュ照合、レビュー、同期失敗の確認"
+}
