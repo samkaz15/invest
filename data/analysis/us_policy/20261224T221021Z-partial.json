@@ -1,0 +1,147 @@
+{
+  "id": "us-policy-20261224T221021Z-partial",
+  "as_of": "2026-12-25T07:10:21+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period": "前回2026-12-25 06:10 JSTから今回07:10 JSTまで",
+      "status": "入口取得、対象期間の個別本文・表の網羅確認未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "前回2026-12-25 06:10 JSTから今回07:10 JSTまで",
+      "status": "入口取得、対象期間の個別本文・表の網羅確認未完"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "前回2026-12-25 06:10 JSTから今回07:10 JSTまで",
+      "status": "入口取得エラー"
+    },
+    {
+      "id": "fed_fomc",
+      "period": "前回2026-12-25 06:10 JSTから今回07:10 JSTまで",
+      "status": "入口取得、対象期間の個別本文・表の網羅確認未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "前回2026-12-25 06:10 JSTから今回07:10 JSTまで",
+      "status": "入口取得、対象期間の個別本文・表の網羅確認未完"
+    },
+    {
+      "id": "white_house",
+      "period": "前回2026-12-25 06:10 JSTから今回07:10 JSTまで",
+      "status": "入口取得、対象期間の個別本文・表の網羅確認未完"
+    },
+    {
+      "id": "ofac",
+      "period": "前回2026-12-25 06:10 JSTから今回07:10 JSTまで",
+      "status": "入口取得、対象期間の個別本文・表の網羅確認未完"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "前回2026-12-25 06:10 JSTから今回07:10 JSTまで",
+      "status": "入口と既出週報PDF6ページの一部を画像で確認"
+    },
+    {
+      "id": "fec_results",
+      "period": "前回2026-12-25 06:10 JSTから今回07:10 JSTまで",
+      "status": "入口取得、対象期間の個別本文・表の網羅確認未完"
+    },
+    {
+      "id": "cfius",
+      "period": "前回2026-12-25 06:10 JSTから今回07:10 JSTまで",
+      "status": "入口取得、対象期間の個別本文・表の網羅確認未完"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "period": "最新保存済み公表時刻から24時間重ねた期間から今回まで、網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "最新保存済み公表時刻から24時間重ねた期間から今回まで、網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "最新保存済み公表時刻から24時間重ねた期間から今回まで、網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "period": "最新保存済み公表時刻から24時間重ねた期間から今回まで、網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "最新保存済み公表時刻から24時間重ねた期間から今回まで、網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "period": "最新保存済み公表時刻から24時間重ねた期間から今回まで、網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "period": "最新保存済み公表時刻から24時間重ねた期間から今回まで、網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "最新保存済み公表時刻から24時間重ねた期間から今回まで、網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "period": "最新保存済み公表時刻から24時間重ねた期間から今回まで、網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "period": "最新保存済み公表時刻から24時間重ねた期間から今回まで、網羅照合未完",
+      "retry": true
+    }
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/overview.pdf",
+      "published_at": null,
+      "published_date": "2026-12-23",
+      "retrieved_at": "2026-12-25T07:10:21+09:00",
+      "content": "対象週12月18日の原油輸入（SPR含む）は日量645.3万バレル、前週550.0万バレル。プロパン・プロピレン在庫は9100万バレル、前週9720万バレル。",
+      "scope": "PDF6ページ表2の2行のみ画像確認・訳出。全セル・脚注・残ページ・全文訳は未完。再取得はエラー、既取得PDFの表示キャッシュを利用。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE：原油輸入・在庫は供給需要の一部。輸入増が供給制約を緩和すれば価格を抑える可能性があるが、製油需要・輸出・物流の変化は反証要因。単一週の数値で金利・金・為替の方向は判定不可。"
+  ],
+  "historical_comparisons": [
+    "1973年禁輸・減産は供給制約、今回の数値は輸入量と製品在庫であり性質・規模が異なる。初期3件は全経済史ではない。物価・金利・流動性・エネルギー構造の当時と現在の同時点比較は未完。史料は後年の解説であり当時の情報としない。"
+  ],
+  "scenarios": {
+    "days": "輸入増が続き需要や輸出が同程度なら供給制約緩和の可能性。反証は供給途絶・需要増。",
+    "weeks": "エネルギー価格の下落が持続・転嫁されれば物価圧力を緩め得る。反証は製品価格の上昇または転嫁不足。",
+    "months": "金融政策・実質金利・国債需給の反応を確認してから評価。",
+    "pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDはいずれも両側の資料不足につき判断保留。"
+  },
+  "invalidations": [
+    "輸入減少、需要急増、輸送制約、価格低下の非持続"
+  ],
+  "review_after": null,
+  "review_status": "過去分析の到来分未確認・再試行",
+  "dedup": "既出EIA週報につきknowledge JSONを新規作成しない。全URL・時刻・ハッシュ照合は未完。",
+  "db_status": "直近既知run 51657470595 failure、現在PostgreSQL反映未確認。",
+  "notification_status": "Mac実機未確認、朝のまとめへの提供・表示未確認。",
+  "retry": [
+    "10情報源の個別資料",
+    "PDFの全ページ・脚注・訳",
+    "既存知見との重複照合と補完はsupersedes",
+    "過去分析のレビュー",
+    "DB同期の確認"
+  ]
+}
