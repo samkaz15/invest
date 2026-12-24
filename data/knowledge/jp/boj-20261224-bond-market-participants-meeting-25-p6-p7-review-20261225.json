@@ -1,0 +1,64 @@
+{
+  "id": "boj-20261224-bond-market-participants-meeting-25-p6-p7-review-20261225",
+  "supersedes": "boj-20261224-bond-market-participants-meeting-25",
+  "title_ja": "日銀債券市場参加者会合資料の図表追加確認",
+  "summary_ja": "既存の会合資料について、市場機能度サーベイの説明と図表を追加確認しました。",
+  "notification_eligible": false,
+  "source_url": "https://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf",
+  "published_date": "2026-12-24",
+  "published_at": null,
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-25T08:07:09+09:00",
+  "facts_ja": [
+    "PDFの6ページでは債券市場サーベイの対象を77先、調査を四半期ごとと説明している。",
+    "7ページの図表1では債券市場の機能度判断DI（現状）が2026年8月のマイナス12から11月はマイナス8。11月調査の回答期間は11月2日から9日。",
+    "これは市場参加者の評価であり、日銀の政策決定や国債実売買の結果ではない。"
+  ],
+  "inference_ja": "需給の変化は市場機能に影響し得るが、この調査のみで名目・実質金利、金、ドル円の方向は決められない。",
+  "pdf": {
+    "page_count": 29,
+    "previously_reviewed_pages": [
+      1,
+      2,
+      3
+    ],
+    "newly_visually_reviewed_pages": [
+      6,
+      7
+    ],
+    "unreviewed_pages": [
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "visual_review_complete": false
+  },
+  "missing_parts": [
+    "PDFの4、5、8〜29ページの図表・注記の目視確認",
+    "公表時刻",
+    "既存全資料の完全な内容照合"
+  ],
+  "dedup_note": "市場機能度DIと調査対象77先は2026年12月1日の既存サーベイ記録で通知済み。今回は同一数値を再通知せず、既存会合資料の補完として保存。",
+  "rights": "https://www.boj.or.jp/about/copyright.htm 原文・図表を複製せず出典付き要約のみ記録。"
+}
