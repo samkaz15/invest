@@ -1,0 +1,25 @@
+{
+  "id": "treasury-source-real-long-term-2026-partial-20261225",
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_long_term&field_tdr_date_value=2026",
+  "title_en": "Daily Treasury Real Long-Term Rates methodology excerpt",
+  "title_ja": "米国債長期実質金利の統計説明（抜粋）",
+  "published_at": null,
+  "received_at": "2026-12-25T04:58:25+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "treasuries",
+    "monetary_policy"
+  ],
+  "original_text": "The Long-Term Real Rate Average is the unweighted average of bid real yields on all outstanding TIPS with remaining maturities of more than 10 years and is intended as a proxy for long-term real rates.",
+  "translation_ja": "長期実質金利平均は、残存期間が10年を超えるすべての既発TIPSの実質買い気配利回りの単純平均で、長期実質金利の代理指標です。",
+  "facts_ja": [
+    "財務省サイトの統計説明を部分確認。対象日の日次表と数値は未取得。"
+  ],
+  "inference_ja": [],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "対象日の日次表・全数値、その他の説明文と脚注の翻訳、公表時刻。次回再試行。"
+  ],
+  "notification_eligible": false
+}
