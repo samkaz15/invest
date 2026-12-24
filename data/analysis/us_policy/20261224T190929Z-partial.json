@@ -1,0 +1,50 @@
+{
+  "as_of": "2026-12-25T04:09:29+09:00",
+  "document_ids": [
+    "eia-wpsr-summary-20261223-week-ending-20261218"
+  ],
+  "sources_checked": [
+    {
+      "id": "eia",
+      "scope": "12月18日週のPDF 4ページを画像で部分確認",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/overview.pdf"
+    },
+    {
+      "id": "treasury_auctions",
+      "scope": "入口、結果行未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "scope": "入口と表見出し、取引行未取得"
+    },
+    {
+      "id": "nyfed_operations",
+      "scope": "入口のみ"
+    },
+    {
+      "id": "ofac",
+      "scope": "動的一覧を取得できず"
+    }
+  ],
+  "missing_sources": [
+    "EIA全頁訳と原本確認",
+    "他5情報源の個別資料",
+    "各情報源の差分期間と既存全記録照合",
+    "歴史比較・期限到来レビュー・DB"
+  ],
+  "facts": [
+    "EIA表は12月18日週の中西部商業原油在庫1億550万バレル、前週1億400万バレル。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "地域別需給や輸送の差を示す可能性、因果関係は未確認"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    "日週月・各通貨ペアは資料不足で保留"
+  ],
+  "invalidations": [
+    "地域生産、輸送、精製処理、輸入の確認"
+  ],
+  "review_after": null
+}
