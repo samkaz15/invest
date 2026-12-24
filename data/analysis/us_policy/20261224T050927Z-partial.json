@@ -1,0 +1,57 @@
+{
+  "as_of": "2026-12-24T14:09:27+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "10情報源とも差分全件の照合未了",
+    "財務省入札・買戻しとNY連銀の個別実績表",
+    "OFAC動的一覧",
+    "無煙炭布告のAnnex",
+    "FEC州認証",
+    "EIAの生産・輸出入・精製表とPDF",
+    "既存データ全件とURL・時刻・ハッシュ照合",
+    "review_after到来分"
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+      "text": "2026年12月21日付の大統領布告は、無煙炭輸入に対して原則100%の従価税を2027年1月11日米東部時間0時01分から適用する旨を定める。日本などには通常税率と追加税率の合計15%、英国は10%とする規定がある。附属書未確認。安全保障上の判断は米政府の主張。",
+      "published_at": null,
+      "published_date": "2026-12-21",
+      "retrieved_at": "2026-12-24T14:09:27+09:00",
+      "newness": "既存記録との照合未完"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 対象炭の輸入費用が上がり代替供給が不足すれば鉄鋼向け投入費用や物価への波及があり得る。対象数量と代替可能性が未確認のため規模や金利への影響は判定不能。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "未評価",
+      "reason": "史料付きケース及び同時点の物価・実質金利・流動性・エネルギー構造の再確認未完"
+    }
+  ],
+  "scenarios": {
+    "days": "適用前の例外と附属書確認",
+    "weeks": "調達先と価格への波及を確認",
+    "months": "生産・物価及び政策反応を確認。通貨ペアは両側の情報不足で保留"
+  },
+  "invalidations": [
+    "附属書や規則の例外、措置の修正・停止、調達代替、投入価格に波及しない実測"
+  ],
+  "review_after": "2027-01-12T00:00:00+09:00",
+  "status": "partial",
+  "retry": "不足資料と重複照合を再試行。"
+}
