@@ -1,0 +1,101 @@
+{
+  "as_of": "2026-12-24T04:10:04Z",
+  "document_ids": [
+    "eia-wpsr-summary-20261223-week-ending-20261218",
+    "treasury-genius-state-similarity-final-rule-20261223-pdf-p1"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "requested_period_jst": "2026-12-24T12:10/2026-12-24T13:10",
+      "coverage": "入口のみ。個別文書・取引表は今回未取得"
+    },
+    {
+      "id": "treasury_auctions",
+      "requested_period_jst": "2026-12-24T12:10/2026-12-24T13:10",
+      "coverage": "入口のみ。個別文書・取引表は今回未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "requested_period_jst": "2026-12-24T12:10/2026-12-24T13:10",
+      "coverage": "入口のみ。個別文書・取引表は今回未取得"
+    },
+    {
+      "id": "fed_fomc",
+      "requested_period_jst": "2026-12-24T12:10/2026-12-24T13:10",
+      "coverage": "入口のみ。個別文書・取引表は今回未取得"
+    },
+    {
+      "id": "nyfed_operations",
+      "requested_period_jst": "2026-12-24T12:10/2026-12-24T13:10",
+      "coverage": "入口のみ。個別文書・取引表は今回未取得"
+    },
+    {
+      "id": "white_house",
+      "requested_period_jst": "2026-12-24T12:10/2026-12-24T13:10",
+      "coverage": "入口のみ。個別文書・取引表は今回未取得"
+    },
+    {
+      "id": "ofac",
+      "requested_period_jst": "2026-12-24T12:10/2026-12-24T13:10",
+      "coverage": "入口のみ。個別文書・取引表は今回未取得"
+    },
+    {
+      "id": "eia_petroleum",
+      "requested_period_jst": "2026-12-24T12:10/2026-12-24T13:10",
+      "coverage": "EIA個別在庫表・注記を取得。既存週報と照合。"
+    },
+    {
+      "id": "fec_results",
+      "requested_period_jst": "2026-12-24T12:10/2026-12-24T13:10",
+      "coverage": "入口のみ。個別文書・取引表は今回未取得"
+    },
+    {
+      "id": "cfius",
+      "requested_period_jst": "2026-12-24T12:10/2026-12-24T13:10",
+      "coverage": "入口のみ。個別文書・取引表は今回未取得"
+    }
+  ],
+  "missing_sources": [
+    "24時間重複照合と10情報源全件",
+    "入札・買戻しの個別結果とNY連銀取引API",
+    "州選挙認証",
+    "EIA表の全文訳と他表・PDF",
+    "GENIUS法247ページPDFの未訳部分・視覚確認",
+    "review_after到来分の全件特定"
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "document_id": "eia-wpsr-summary-20261223-week-ending-20261218",
+      "source_url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "published_date": "2026-12-23",
+      "published_at": null,
+      "retrieved_at": "2026-12-24T13:10:04+09:00",
+      "value": "12月18日終了週、商業原油在庫423309千バレル、前週422481千バレル。EIA表の同一週在庫は既存知識と整合。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "推論：他条件が同じ場合に在庫増加は需給逼迫の緩和を示唆し得るが、輸出入・精製・市場予想・世界供給の影響が未確認で価格方向は保留。"
+  ],
+  "historical_comparisons": [
+    {
+      "id": "oil-shock-1973-1974",
+      "comparison": "1973年禁輸・減産と足元の在庫増は異なる現象。",
+      "missing": "同時点のインフレ、実質金利、流動性とエネルギー構造の定量比較は未確認。後年の解説を当時知り得た情報として扱わない。"
+    }
+  ],
+  "scenarios": {
+    "days": "供給・輸入の変化を確認",
+    "weeks": "在庫変化と製品需要の持続性を確認",
+    "months": "エネルギー価格の物価への波及を統計で確認。ドル円、ユーロドル、ドルスイス、ドルカナダ、豪ドル米ドルは両側の根拠不足により方向保留。"
+  },
+  "invalidations": [
+    "供給障害や需要急増で在庫増が反転する、または市場予想がより大幅な増加だった場合、需給の解釈は変わる。"
+  ],
+  "review_after": "2026-12-31T04:10:04Z",
+  "status": "partial",
+  "sync": "直近のUS knowledge database syncは失敗、PostgreSQL反映未確認",
+  "desktop_notification": "Mac実機未確認"
+}
