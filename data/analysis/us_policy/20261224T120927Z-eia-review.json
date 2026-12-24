@@ -1,0 +1,69 @@
+{
+  "as_of": "2026-12-24T21:09:27+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "eia_petroleum",
+      "scope": "12月23日公表、12月18日終了週の9ページPDFの2〜3ページ画像確認",
+      "period": "当該週のみ"
+    },
+    {
+      "id": "treasury_auctions",
+      "scope": "入口のみ動的結果未取得",
+      "period": "差分未確定"
+    },
+    {
+      "id": "ofac",
+      "scope": "入口のみ動的一覧未取得",
+      "period": "差分未確定"
+    },
+    {
+      "id": "fed_fomc",
+      "scope": "入口のみ",
+      "period": "差分未確定"
+    },
+    {
+      "id": "cfius",
+      "scope": "入口のみ",
+      "period": "差分未確定"
+    }
+  ],
+  "missing_sources": [
+    "他5情報源は今回未確認",
+    "最新保存公表時刻・24時間差分照合",
+    "EIA PDF 4〜9ページ画像と全表・脚注・訳",
+    "史料と事後レビュー",
+    "DB同期"
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/overview.pdf",
+      "published_at": null,
+      "published_date": "2026-12-23",
+      "retrieved_at": "2026-12-24T21:09:27+09:00",
+      "detail": "12月18日終了週の原油生産14194千バレル/日、原油投入17483千バレル/日、稼働率98.2%。表PDF2〜3ページの画像確認。脚注・全表の精査は未完。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "投入増は他条件一定なら原油需要を支え得るが輸入・生産・市場の織り込みも重要"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "未評価",
+      "reason": "史料・当初条件未取得"
+    }
+  ],
+  "scenarios": {
+    "days": "供給と市場織り込みを確認",
+    "weeks": "在庫・製油所需要を確認",
+    "months": "物価と金利を確認、各通貨ペアは資料不足で保留"
+  },
+  "invalidations": [
+    "投入減",
+    "他の供給増",
+    "既に市場が織り込み済み"
+  ],
+  "review_after": null,
+  "status": "partial"
+}
