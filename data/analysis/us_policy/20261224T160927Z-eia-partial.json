@@ -1,0 +1,32 @@
+{
+  "as_of": "2026-12-25T01:09:27+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/summary.txt",
+      "scope": "公式要約全文",
+      "published_at": null,
+      "publication_date": "2026-12-23",
+      "retrieved_at": "2026-12-25T01:09:27+09:00"
+    }
+  ],
+  "missing_sources": [
+    "EIA個別表CSV取得失敗、PDF・脚注未確認",
+    "残る9情報源の個別資料、既存レコード完全照合、史料ケース、過去レビュー、DB反映"
+  ],
+  "facts": [
+    "米国商業原油在庫は12月18日までの週に80万バレル増の4億2330万バレル。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "在庫や製油所処理は原油需給の一部だが世界需給と期待値不足"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    "日・週・月および通貨ペアは資料不足のため保留"
+  ],
+  "invalidations": [
+    "世界需給・市場予想・対相手国指標の確認"
+  ],
+  "review_after": null
+}
