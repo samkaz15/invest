@@ -1,0 +1,149 @@
+{
+  "id": "us-policy-20261224T231001Z-offshoring",
+  "as_of": "2026-12-25T08:10:01+09:00",
+  "document_ids": [
+    "white-house-20261224-white-collar-offshoring-memorandum"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period": "前回2026-12-25 07:10 JST以降から08:10 JSTまでを対象、24時間重複確認未完",
+      "status": "入口を確認、期間内個別本文・表の網羅は未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "前回2026-12-25 07:10 JST以降から08:10 JSTまでを対象、24時間重複確認未完",
+      "status": "入口を確認、期間内個別本文・表の網羅は未完"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "前回2026-12-25 07:10 JST以降から08:10 JSTまでを対象、24時間重複確認未完",
+      "status": "取得エラー"
+    },
+    {
+      "id": "fed_fomc",
+      "period": "前回2026-12-25 07:10 JST以降から08:10 JSTまでを対象、24時間重複確認未完",
+      "status": "入口を確認、期間内個別本文・表の網羅は未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "前回2026-12-25 07:10 JST以降から08:10 JSTまでを対象、24時間重複確認未完",
+      "status": "入口を確認、期間内個別本文・表の網羅は未完"
+    },
+    {
+      "id": "white_house",
+      "period": "前回2026-12-25 07:10 JST以降から08:10 JSTまでを対象、24時間重複確認未完",
+      "status": "個別覚書本文と既存ファイル名・検索結果を確認"
+    },
+    {
+      "id": "ofac",
+      "period": "前回2026-12-25 07:10 JST以降から08:10 JSTまでを対象、24時間重複確認未完",
+      "status": "入口を確認、期間内個別本文・表の網羅は未完"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "前回2026-12-25 07:10 JST以降から08:10 JSTまでを対象、24時間重複確認未完",
+      "status": "入口を確認、期間内個別本文・表の網羅は未完"
+    },
+    {
+      "id": "fec_results",
+      "period": "前回2026-12-25 07:10 JST以降から08:10 JSTまでを対象、24時間重複確認未完",
+      "status": "入口を確認、期間内個別本文・表の網羅は未完"
+    },
+    {
+      "id": "cfius",
+      "period": "前回2026-12-25 07:10 JST以降から08:10 JSTまでを対象、24時間重複確認未完",
+      "status": "入口を確認、期間内個別本文・表の網羅は未完"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "coverage": "最新保存記録から24時間重ねた対象期間の個別文書未網羅",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "coverage": "最新保存記録から24時間重ねた対象期間の個別文書未網羅",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "coverage": "最新保存記録から24時間重ねた対象期間の個別文書未網羅",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "coverage": "最新保存記録から24時間重ねた対象期間の個別文書未網羅",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "coverage": "最新保存記録から24時間重ねた対象期間の個別文書未網羅",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "coverage": "最新保存記録から24時間重ねた対象期間の個別文書未網羅",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "coverage": "最新保存記録から24時間重ねた対象期間の個別文書未網羅",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "coverage": "最新保存記録から24時間重ねた対象期間の個別文書未網羅",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "coverage": "最新保存記録から24時間重ねた対象期間の個別文書未網羅",
+      "retry": true
+    }
+  ],
+  "facts": [
+    {
+      "document_id": "white-house-20261224-white-collar-offshoring-memorandum",
+      "summary": "12月24日付覚書は雇用移転の経済評価を45日以内、連邦調達の影響・権限評価と勧告を90日以内に求める。直ちに委託を禁止する決定ではない。"
+    }
+  ],
+  "reported": [
+    "GCC数、雇用と個別企業人員削減は政府の主張で独立検証なし。"
+  ],
+  "causal_channels": [
+    "INFERENCE: 将来制限が採択され実効的なら企業の調達先や労働需要に影響し、費用・物価・景気を経由し政策金利と資金需要に波及する可能性。実施前の現段階で方向や規模は判定不可。"
+  ],
+  "historical_comparisons": [
+    "2007-09の金融・信用収縮は需要や流動性への波及という比較軸がある一方、今回の行政評価指示と危機の起点・規模は異なる。後年の公的回顧を当時の予測根拠に使わない。初期3件は全経済史ではない。初期の物価、実質金利、資金流動性、エネルギー構造の定量比較は未完。"
+  ],
+  "scenarios": {
+    "days": "報告期限まで実施措置は未確定。市場の実際の反応を確認する。",
+    "weeks": "具体策や対象業界が示され企業費用が上昇する場合は物価に波及し得る。何も採択されないか対象が限定されれば影響は小さくなり得る。",
+    "months": "施策が採択され雇用需要が国内へ移るなら賃金に影響し得るが、生産性や需要の変化も重要。",
+    "currency_pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは両側の金利・景気資料不足で判断保留。"
+  },
+  "invalidations": [
+    "制限策が採用されない",
+    "対象が限定される",
+    "費用・雇用に有意な変化が確認されない"
+  ],
+  "review_after": null,
+  "review_status": "期限到来分の一覧と実際の市場データ未確認、再試行。",
+  "dedup": "既存ファイル名845件と本文検索で一致なし。ただし全件内容ハッシュ・URL照合未完。",
+  "published_at": null,
+  "published_date": "2026-12-24",
+  "retrieved_at": "2026-12-25T08:10:01+09:00",
+  "translation": "docs/translations/us/white-house-20261224-white-collar-offshoring-memorandum.ja.md",
+  "sync": "今回knowledge保存コミットのDB同期run 51684078249 in_progress、反映未確認。日本語成果物workflow 51684078165 failure。前回DB同期51657470595 failure。",
+  "morning_summary": "提供・表示未確認",
+  "pc_notification": "実機未確認",
+  "retry": [
+    "他9情報源の個別資料",
+    "既存全記録のURL・公表時刻・原文ハッシュ照合",
+    "事後レビュー",
+    "DB同期・日本語成果物workflowの失敗確認",
+    "EIA週報PDF残ページ"
+  ]
+}
