@@ -1,0 +1,24 @@
+{
+  "id": "treasury-source-yield-curve-2026-partial-20261225",
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+  "title_en": "Daily Treasury Yield Curve Rates methodology excerpt",
+  "title_ja": "米国債利回り曲線の統計説明（抜粋）",
+  "published_at": null,
+  "received_at": "2026-12-25T04:58:25+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "treasuries"
+  ],
+  "original_text": "Yields are interpolated by the Treasury from the daily par yield curve.",
+  "translation_ja": "利回りは財務省が日次のパー利回り曲線から補間します。",
+  "facts_ja": [
+    "財務省サイトの統計説明を部分確認。対象日の日次表と数値は未取得。"
+  ],
+  "inference_ja": [],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "対象日の日次表・全数値、その他の説明文と脚注の翻訳、公表時刻。次回再試行。"
+  ],
+  "notification_eligible": false
+}
