@@ -1,0 +1,55 @@
+{
+  "as_of": "2026-12-24T15:09:27+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "10情報源の期間内全件確認",
+    "個別入札・買戻し・NY連銀実績表",
+    "OFAC動的一覧",
+    "PDF本文原文・全文訳JSONとPDFバイナリの保存と重複照合",
+    "史料比較",
+    "事後レビュー",
+    "DB同期結果"
+  ],
+  "facts": [
+    {
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Anthracite-Coal-Annex-12.18-Staff-Sec.pdf",
+      "detail": "無煙炭布告の付属書PDF全2ページの本文・表を画像で確認。英国産の一般・特恵税率欄は該当小項目の税率に10%を加算と明記。日本等は欄1の一般・特恵が15%、適用税率と追加税の合計が15%。前回の『英国10%』は追加税の説明が不足していた。",
+      "published_at": null,
+      "retrieved_at": "2026-12-24T15:09:27+09:00"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE：輸入費用が上昇し代替が限られるなら鉄鋼投入費用を押し上げ得るが、数量・転嫁・金利への影響は未確認。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "未評価",
+      "reason": "時点別インフレ・実質金利・流動性・エネルギー構造を確認できていない。"
+    }
+  ],
+  "scenarios": {
+    "days": "適用範囲と例外を確認",
+    "weeks": "調達・投入価格を確認",
+    "months": "生産・物価への波及を検証。USDJPY、EURUSD、USDCHF、USDCAD、AUDUSDは双方の資料不足で保留"
+  },
+  "invalidations": [
+    "免除や政策変更",
+    "調達先代替",
+    "投入費用に変化がない実測"
+  ],
+  "review_after": "2027-01-12T00:00:00+09:00",
+  "status": "partial"
+}
