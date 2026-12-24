@@ -1,0 +1,77 @@
+{
+  "as_of": "2026-12-25T00:09:26+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2026-12-25T00:09:26+09:00",
+      "scope": "入口のみ、差分期間および個別文書未確認"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2026-12-25T00:09:26+09:00",
+      "scope": "入口のみ、差分期間および個別文書未確認"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2026-12-25T00:09:26+09:00",
+      "scope": "入口のみ、差分期間および個別文書未確認"
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2026-12-25T00:09:26+09:00",
+      "scope": "入口のみ、差分期間および個別文書未確認"
+    },
+    {
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2026-12-25T00:09:26+09:00",
+      "scope": "入口のみ、差分期間および個別文書未確認"
+    },
+    {
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2026-12-25T00:09:26+09:00",
+      "scope": "入口のみ、差分期間および個別文書未確認"
+    },
+    {
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2026-12-25T00:09:26+09:00",
+      "scope": "入口のみ、差分期間および個別文書未確認"
+    },
+    {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2026-12-25T00:09:26+09:00",
+      "scope": "入口のみ、差分期間および個別文書未確認"
+    },
+    {
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2026-12-25T00:09:26+09:00",
+      "scope": "入口のみ、差分期間および個別文書未確認"
+    },
+    {
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2026-12-25T00:09:26+09:00",
+      "scope": "入口のみ、差分期間および個別文書未確認"
+    }
+  ],
+  "missing_sources": [
+    "10情報源全ての個別資料・表・脚注・PDF、各情報源の確認期間、既存レコードとの完全照合",
+    "履歴3件と過去分析のreview_after、通貨双方の一次資料、DB同期"
+  ],
+  "facts": [
+    "EIA週報入口には2026年12月23日号へのリンクがあるが本体・表は未確認。"
+  ],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "資料不足につき保留"
+    }
+  ],
+  "invalidations": [
+    "一次資料と両通貨の状況を確認後に判断"
+  ],
+  "review_after": null,
+  "notes": "取得失敗・未確認を新着なしと扱わない。GitHub保存とPostgreSQL反映、PC通知は別。"
+}
