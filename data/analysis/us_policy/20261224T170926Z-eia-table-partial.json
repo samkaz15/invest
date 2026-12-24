@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-12-25T02:09:26+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/overview.pdf",
+      "scope": "9ページ中1ページの表と脚注をテキストで部分確認。画像未確認",
+      "published_at": null,
+      "publication_date": "2026-12-23",
+      "retrieved_at": "2026-12-25T02:09:26+09:00"
+    }
+  ],
+  "missing_sources": [
+    "EIA PDF全9ページの視覚確認、2〜9ページ精査・全訳・PDF権利とプライバシー確認",
+    "EIA既存記録の網羅的重複照合",
+    "その他9情報源、情報源別期間、歴史ケース、事後レビュー、DB同期"
+  ],
+  "facts": [
+    "12月18日週の米国原油在庫は戦略備蓄を含め6億8280万バレル、前週比280万バレル減。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "商業在庫と戦略備蓄を区別。世界需給・予想不足につき方向保留。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    "日・週・月、通貨ペアは資料不足で判断保留"
+  ],
+  "invalidations": [
+    "在庫、備蓄運用、世界需給、対相手国資料を再確認"
+  ],
+  "review_after": null
+}
