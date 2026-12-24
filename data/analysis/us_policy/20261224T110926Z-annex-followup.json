@@ -1,0 +1,64 @@
+{
+  "as_of": "2026-12-24T20:09:26+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "white_house",
+      "scope": "布告附属書PDF抽出テキスト再確認、2026-12-21布告の附属書",
+      "period": "当該資料のみ"
+    },
+    {
+      "id": "eia_petroleum",
+      "scope": "12月23日公表週報アーカイブ入口",
+      "period": "12月18日終了週"
+    },
+    {
+      "id": "ofac",
+      "scope": "動的一覧未取得",
+      "period": "差分未確定"
+    },
+    {
+      "id": "treasury_auctions",
+      "scope": "動的な結果未取得",
+      "period": "差分未確定"
+    }
+  ],
+  "missing_sources": [
+    "他の6情報源今回未確認",
+    "24時間差分の網羅照合",
+    "附属書と本文の全文訳JSON・PDF原本安全確認",
+    "EIA残ページ",
+    "歴史比較・事後レビュー",
+    "DB同期"
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Anthracite-Coal-Annex-12.18-Staff-Sec.pdf",
+      "published_at": null,
+      "retrieved_at": "2026-12-24T20:09:26+09:00",
+      "detail": "英国産は該当小項目の税率に10%加算。日本等は通常税率と追加税の合計15%。既存分析で全2ページの画像確認済み。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "代替供給が限られ輸入費用が上昇する場合、鉄鋼費用や物価に波及し得るが市場織り込みは未確認"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "未評価",
+      "reason": "史料と当初条件未取得"
+    }
+  ],
+  "scenarios": {
+    "days": "対象と制度変更を確認",
+    "weeks": "調達価格と代替供給を確認",
+    "months": "物価転嫁と金利を確認。通貨ペアは双方の資料不足で保留"
+  },
+  "invalidations": [
+    "十分な代替",
+    "政策変更",
+    "費用転嫁が見られない実績"
+  ],
+  "review_after": null,
+  "status": "partial"
+}
