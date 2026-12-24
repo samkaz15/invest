@@ -1,0 +1,64 @@
+{
+  "as_of": "2026-12-24T23:09:28+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "eia_petroleum",
+      "period": "2026-12-18終了週、12月23日公表",
+      "scope": "全9ページ中7〜9を追加で画像確認。全行脚注・訳未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "差分未確定",
+      "scope": "動的一覧未取得"
+    },
+    {
+      "id": "ofac",
+      "period": "差分未確定",
+      "scope": "動的一覧未取得"
+    },
+    {
+      "id": "fed_fomc",
+      "period": "差分未確定",
+      "scope": "入口のみ"
+    }
+  ],
+  "missing_sources": [
+    "他6情報源は今回未確認",
+    "最新保存公表時刻と24時間差分照合",
+    "EIA全行・脚注・ページ別訳、PDF原本安全確認",
+    "歴史比較・事後レビュー",
+    "DB同期"
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/overview.pdf",
+      "published_at": null,
+      "published_date": "2026-12-23",
+      "retrieved_at": "2026-12-24T23:09:28+09:00",
+      "detail": "12月18日終了週速報：カナダからの原油輸入4086千バレル/日、前週3733。ベネズエラ588、前週234。表の掲載国は前年年間輸入量上位10か国、一部推計。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "他条件一定で輸入増が続けば国内在庫を支え得るが週次変動、需要や織り込みに注意"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "未評価",
+      "reason": "史料と当初条件未取得"
+    }
+  ],
+  "scenarios": {
+    "days": "輸入・供給の変化を確認",
+    "weeks": "需給・在庫の持続性を確認",
+    "months": "物価・金利を確認、通貨ペアは双方の資料不足で保留"
+  },
+  "invalidations": [
+    "輸入減",
+    "需要増",
+    "市場織り込み済み"
+  ],
+  "review_after": null,
+  "status": "partial"
+}
