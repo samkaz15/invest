@@ -1,0 +1,11 @@
+# 米国短期国債金利の更新案内
+
+発表時刻：不明。受信・取得：2026-12-25T04:56:21+09:00
+
+米財務省が短期国債金利の更新を案内、最新値と公表時刻は公式表で未確認のままです。
+
+米財務省の米国短期国債金利の日次情報について、最近更新され、閲覧可能になったとの配信登録者向け案内です。
+
+出典：https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_bill_rates&field_tdr_date_value=2026
+
+未取得：情報の公表時刻は不明。公式表の対象日と数値は未取得で再試行。
