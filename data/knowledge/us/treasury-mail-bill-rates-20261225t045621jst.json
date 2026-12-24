@@ -1,0 +1,25 @@
+{
+  "id": "treasury-mail-bill-rates-20261225t045621jst",
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_bill_rates&field_tdr_date_value=2026",
+  "title_en": "Daily Treasury Bill Rates Update",
+  "title_ja": "米国短期国債金利の更新案内",
+  "published_at": null,
+  "received_at": "2026-12-25T04:56:21+09:00",
+  "topics": [
+    "treasuries"
+  ],
+  "original_text": "You are subscribed to Daily Treasury Bill Rates for U.S. Department of the Treasury. This information has recently been updated, and is now available.",
+  "translation_ja": "米財務省の米国短期国債金利の日次情報について、最近更新され、閲覧可能になったとの配信登録者向け案内です。",
+  "facts_ja": [
+    "米財務省が該当する統計の更新を案内。",
+    "メールに金利の数値はなく、公式表の対象日・数値を取得できなかった。"
+  ],
+  "inference_ja": [],
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "情報の公表時刻は不明。公式表の対象日と数値は未取得で再試行。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米財務省が短期国債金利の更新を案内、最新値と公表時刻は公式表で未確認のままです。"
+}
