@@ -1,0 +1,32 @@
+{
+  "id": "white-house-20261221-anthracite-proclamation-excerpt",
+  "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+  "title_en": "Adjusting Imports of Anthracite Coal Into the United States",
+  "title_ja": "無煙炭輸入の調整に関する大統領布告",
+  "published_at": null,
+  "published_date_local": "2026-12-21",
+  "received_at": "2026-12-24T09:10:00+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "tariffs",
+    "other_us"
+  ],
+  "original_text": "Effective with respect to goods entered for consumption, or withdrawn from warehouse for consumption, on or after 12:01 a.m. eastern time on January 11, 2027, subchapter III of chapter 99 of the HTSUS is modified as provided in the Annex to this proclamation and the applicable ad valorem rate of duty for the import of anthracite coal shall be 100 percent, except as otherwise specified in this proclamation.",
+  "translation_ja": "2027年1月11日米東部時間午前0時1分以降に国内消費のために輸入申告され、または保税倉庫から引き取られる貨物について、本布告の附属書に従い米国統一関税表第99章第III副章を改正し、本布告に別段の定めがある場合を除き、無煙炭の輸入に適用される従価税率を100％とする。",
+  "facts_ja": [
+    "米国東部時間2027年1月11日00:01以降に適用予定。日本等の対象品には基本税率と追加関税の合計が15％となる規定がある。",
+    "英国対象品には本布告上10％と記載。"
+  ],
+  "inference_ja": [
+    "石炭の輸入費用を通じ製鋼などの投入コストに影響し得るが、実際の輸入構成・免除の適用次第であり、物価や為替の方向は判断できない。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "本布告の他の段落は原文と訳文を未保存。",
+    "附属書PDFは抽出本文を部分確認したが、ページごとの原文・訳文および視覚確認は未保存。",
+    "全文・ハッシュによる既存メール経路との完全な重複確認は未完了。",
+    "公表時刻不明。"
+  ],
+  "notification_eligible": false
+}
