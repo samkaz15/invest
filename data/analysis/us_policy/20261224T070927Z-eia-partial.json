@@ -1,0 +1,57 @@
+{
+  "as_of": "2026-12-24T16:09:27+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "全ソースの24時間重複と差分の網羅確認",
+    "入札・買戻し・FRB個別取引表",
+    "OFAC個別指定",
+    "EIA 9ページPDFの2〜9ページと全ページ画像・全文訳・原本保存",
+    "州認証",
+    "原文レコードの重複確認",
+    "歴史とreview_after"
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "published_date": "2026-12-23",
+      "published_at": null,
+      "retrieved_at": "2026-12-24T16:09:27+09:00",
+      "scope": "対象週12月18日。PDF第1ページ抽出テキストと公表要旨を確認。表画像未確認。既存週報と同一週のため新規扱いしない。",
+      "data": "原油生産14194千バレル/日、輸入6453千バレル/日、輸出3961千バレル/日、精製投入17483千バレル/日。前週はそれぞれ14202、5500、4284、17170千バレル/日。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE：輸入増や輸出減は他条件一定なら国内在庫を支え得るが、精製投入増も同時にあり、世界需給・予想との差が未取得のため価格・利回りへの方向は保留。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "未評価",
+      "reason": "当時と現時点の物価・実質金利・流動性・エネルギー構造を揃えていない"
+    }
+  ],
+  "scenarios": {
+    "day": "供給障害と輸入・輸出を確認",
+    "week": "製品在庫と精製稼働を確認",
+    "month": "物価と金融政策反応を確認。USDJPY・EURUSD・USDCHF・USDCAD・AUDUSDは両側の資料不足で保留"
+  },
+  "invalidations": [
+    "輸入減・輸出増",
+    "精製需要低下",
+    "市場予想と異なる反応"
+  ],
+  "review_after": "2026-12-31T16:00:00+09:00",
+  "status": "partial"
+}
