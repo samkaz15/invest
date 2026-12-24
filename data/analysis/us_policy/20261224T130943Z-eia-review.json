@@ -1,0 +1,69 @@
+{
+  "as_of": "2026-12-24T22:09:43+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "eia_petroleum",
+      "period": "2026-12-18終了週、12月23日公表",
+      "scope": "9ページ中4〜6ページ画像確認"
+    },
+    {
+      "id": "treasury_news",
+      "period": "差分未確定",
+      "scope": "入口部分確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "差分未確定",
+      "scope": "動的一覧未取得"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "差分未確定",
+      "scope": "入口部分確認"
+    },
+    {
+      "id": "ofac",
+      "period": "差分未確定",
+      "scope": "動的一覧未取得"
+    }
+  ],
+  "missing_sources": [
+    "財務省買戻し、FOMC、ホワイトハウス、FEC、CFIUSは今回未確認",
+    "最新公表時刻と24時間差分照合",
+    "EIA 7〜9ページ画像・脚注・全訳・原本安全確認",
+    "歴史比較・事後レビュー",
+    "DB同期"
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/overview.pdf",
+      "published_at": null,
+      "published_date": "2026-12-23",
+      "retrieved_at": "2026-12-24T22:09:43+09:00",
+      "detail": "12月18日終了週、商業原油423.3百万バレル（前週422.5）、ガソリン227.2（226.3）、留出油115.0（113.3）。表示は百万バレル単位に丸め。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "持続的な在庫増が需給緩和を示す場合エネルギー価格・物価への下押し圧力となり得るが季節性等未確認"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "未評価",
+      "reason": "史料と当初条件未確認"
+    }
+  ],
+  "scenarios": {
+    "days": "需給と織り込みを確認",
+    "weeks": "在庫と供給の持続性を確認",
+    "months": "物価と金利への転嫁を確認。通貨ペアは双方の資料不足で保留"
+  },
+  "invalidations": [
+    "在庫増が一時的",
+    "需給が再び逼迫",
+    "既に織り込み済み"
+  ],
+  "review_after": null,
+  "status": "partial"
+}
