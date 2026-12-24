@@ -1,0 +1,25 @@
+{
+  "id": "treasury-source-real-yield-curve-2026-partial-20261225",
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026",
+  "title_en": "Daily Treasury Real Yield Curve Rates methodology excerpt",
+  "title_ja": "米国債実質利回り曲線の統計説明（抜粋）",
+  "published_at": null,
+  "received_at": "2026-12-25T04:58:25+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "treasuries",
+    "monetary_policy"
+  ],
+  "original_text": "Par real yields on Treasury Inflation Protected Securities (TIPS) at \"constant maturity\" are interpolated by the U.S. Treasury from Treasury's daily par real yield curve.",
+  "translation_ja": "米財務省は物価連動国債（TIPS）の一定満期の実質パー利回りを、日次の実質パー利回り曲線から補間します。",
+  "facts_ja": [
+    "財務省サイトの統計説明を部分確認。対象日の日次表と数値は未取得。"
+  ],
+  "inference_ja": [],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "対象日の日次表・全数値、その他の説明文と脚注の翻訳、公表時刻。次回再試行。"
+  ],
+  "notification_eligible": false
+}
