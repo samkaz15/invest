@@ -1,0 +1,93 @@
+{
+  "as_of": "2026-12-24T18:09:26+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "入口のみ部分確認",
+      "coverage": "差分期間未確定、個別資料の網羅確認未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "入口のみ部分確認",
+      "coverage": "差分期間未確定、個別資料の網羅確認未完"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "入口のみ部分確認",
+      "coverage": "差分期間未確定、個別資料の網羅確認未完"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "入口のみ部分確認",
+      "coverage": "差分期間未確定、個別資料の網羅確認未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口のみ部分確認",
+      "coverage": "差分期間未確定、個別資料の網羅確認未完"
+    },
+    {
+      "id": "white_house",
+      "status": "入口のみ部分確認",
+      "coverage": "差分期間未確定、個別資料の網羅確認未完"
+    },
+    {
+      "id": "ofac",
+      "status": "入口のみ部分確認",
+      "coverage": "差分期間未確定、個別資料の網羅確認未完"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "入口のみ部分確認",
+      "coverage": "差分期間未確定、個別資料の網羅確認未完"
+    },
+    {
+      "id": "fec_results",
+      "status": "入口のみ部分確認",
+      "coverage": "差分期間未確定、個別資料の網羅確認未完"
+    },
+    {
+      "id": "cfius",
+      "status": "入口のみ部分確認",
+      "coverage": "差分期間未確定、個別資料の網羅確認未完"
+    }
+  ],
+  "missing_sources": [
+    "OFAC一覧は動的読み込みで未取得",
+    "EIA詳細PDF全ページ・脚注・図表未確認",
+    "既存US記録全件とメール経路の重複照合未完",
+    "歴史ケースと事後レビュー対象の取得未完",
+    "他通貨側の資料・市場織り込み未取得"
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/summary.txt",
+      "statement": "EIAは12月18日終了週の商業原油在庫が前週比80万バレル増の4億2330万バレルだったと公表。公表日12月23日、時刻不明。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "仮説：在庫増が継続し需要に比べ供給余剰を示す場合、エネルギー価格とインフレに下押し圧力を与え得る。需給や市場の事前織り込みが不明なため価格方向は判断できない。"
+  ],
+  "historical_comparisons": "史料未取得につき保留",
+  "scenarios": {
+    "days": "在庫の想定との差が不明で方向保留",
+    "weeks": "生産・輸入・製油所需要の継続性を確認",
+    "months": "世界需給と物価転嫁を確認"
+  },
+  "invalidations": [
+    "在庫増が一時的で需給ひっ迫が継続する場合",
+    "市場が既に織り込んでいた場合"
+  ],
+  "fx": "USD/JPY等は両国の金利・景気資料不足で保留",
+  "review_after": null,
+  "retry": [
+    "EIAの詳細表・PDFと既存知識記録の照合",
+    "他の9情報源の個別一次資料",
+    "史料とレビュー対象",
+    "DB同期状況"
+  ],
+  "db_status": "未確認",
+  "notification_status": "PC実機未確認"
+}
