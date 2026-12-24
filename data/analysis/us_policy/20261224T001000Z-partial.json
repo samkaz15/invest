@@ -1,0 +1,37 @@
+{
+  "as_of": "2026-12-24T00:10:00Z",
+  "document_ids": [
+    "white-house-20261221-anthracite-proclamation-excerpt"
+  ],
+  "sources_checked": [
+    "white_house"
+  ],
+  "missing_sources": [
+    "その他9情報源の当回個別資料・期間確認未完了",
+    "附属書PDFのページ別翻訳・視覚確認未完了",
+    "既存メール完全照合未完了",
+    "事後レビュー・DB・Mac未確認"
+  ],
+  "facts": [
+    "2027-01-11 00:01 ET以降、無煙炭の関税を規定する布告。日本等の対象品は基本税率と追加関税の合計15％。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "輸入費用→製鋼投入費用→物価・景気→政策・金利の経路は条件付きであり、量と転嫁は未確認。"
+  ],
+  "historical_comparisons": [
+    "1973年供給制約は政策関税と要因が異なる。初期の経済構造は未確認。"
+  ],
+  "scenarios": {
+    "days": "実施前の告示・対象を確認",
+    "weeks": "適用と代替供給を確認",
+    "months": "製造業価格への転嫁を確認",
+    "pairs": "双方の資料不足で保留"
+  },
+  "invalidations": [
+    "対象輸入量が僅少",
+    "免除または代替で費用増なし"
+  ],
+  "review_after": null,
+  "status": "partial"
+}
