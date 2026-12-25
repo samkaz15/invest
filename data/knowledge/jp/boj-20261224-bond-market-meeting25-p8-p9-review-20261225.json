@@ -1,0 +1,64 @@
+{
+  "id": "boj-20261224-bond-market-meeting25-p8-p9-review-20261225",
+  "supersedes": "boj-20261224-bond-market-participants-meeting-25-p6-p7-review-20261225",
+  "title_ja": "債券市場参加者会合資料の図表を追加確認",
+  "summary_ja": "会合資料の市場機能度と金利見通しの図表を追加確認しました。",
+  "source_url": "https://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf",
+  "published_date": "2026-12-24",
+  "published_at": null,
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-25T09:06:27+09:00",
+  "notification_eligible": false,
+  "facts_ja": [
+    "PDF8ページの図表2はスプレッド、注文量、取引頻度、取引相手数、価格・ロットのアベイラビリティ等の機能度・流動性判断DIを掲載している。",
+    "9ページ図表3は2026年11月調査の2年・5年・10年・20年・30年国債の将来利回り見通しについて中央値および四分位点を示す。",
+    "金利見通しは調査参加者の回答であり、金利の実績や日本銀行の政策決定ではない。"
+  ],
+  "inference_ja": "回答分布は市場見通しのばらつきを把握する資料だが、実際の名目・実質金利や金・ドル円の方向を保証しない。",
+  "pdf": {
+    "page_count": 29,
+    "previously_reviewed_pages": [
+      1,
+      2,
+      3,
+      6,
+      7
+    ],
+    "newly_visually_reviewed_pages": [
+      8,
+      9
+    ],
+    "unreviewed_pages": [
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "visual_review_complete": false
+  },
+  "missing_parts": [
+    "4、5、10〜29ページの図表・注記の視覚確認",
+    "図表2と3の数値全点の確認",
+    "公表時刻"
+  ],
+  "dedup_note": "既存の12月1日サーベイ資料で既に公表された図表を会合資料上で追加目視。再通知対象外。",
+  "rights": "https://www.boj.or.jp/about/copyright.htm 原文と図表を複製せず公式URL付き要約。"
+}
