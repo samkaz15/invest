@@ -1,0 +1,63 @@
+{
+  "id": "boj-20261224-bond-market-meeting25-p28-p29-review-20261225",
+  "supersedes": "boj-20261224-bond-market-meeting25-p26-p27-review-20261225",
+  "title_ja": "債券市場参加者会合資料の補完供給と日銀資産表を追加確認",
+  "summary_ja": "国債補完供給の既決措置と日銀バランスシートの図表を確認しました。",
+  "notification_eligible": false,
+  "source_url": "https://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf",
+  "published_date": "2026-12-24",
+  "published_at": null,
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-25T22:06:29+09:00",
+  "facts_ja": [
+    "PDF28ページは2026年6月16日公表の国債補完供給措置の抜粋。最低品貸料を0.25%から0.50%に引き上げ、同一先・同一銘柄の利付国債の連続利用上限を原則50営業日から30営業日に変更したと説明。延長可能性等の注記がある。",
+    "PDF29ページの表は2026年11月末の長期国債506.6兆円、当座預金408.1兆円、資産計627.5兆円と表示。",
+    "既出措置・過去時点の残高であり、新しい政策決定や売買実績そのものではない。"
+  ],
+  "inference_ja": "補完供給の利用条件や保有残高は国債需給・市場機能を考える資料だが、残高変化は償還等も含み得るため単独で売買額や実質金利・金・ドル円の方向を判断できない。",
+  "pdf": {
+    "page_count": 29,
+    "previously_reviewed_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "newly_visually_reviewed_pages": [
+      28,
+      29
+    ],
+    "unreviewed_pages": [],
+    "visual_review_complete": true
+  },
+  "missing_parts": [
+    "10・11・13〜20・22〜29ページの全データ点の精査",
+    "公表時刻",
+    "補完供給XLSX等の個別取引結果"
+  ],
+  "dedup_note": "既出資料の未読ページ補完として新IDとsupersedesで追記、旧記録を保持し再通知なし。",
+  "rights": "日本銀行利用条件 https://www.boj.or.jp/about/copyright.htm を参照し全文・図表を複製せず公式URLと要約を保存。"
+}
