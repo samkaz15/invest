@@ -1,0 +1,64 @@
+{
+  "id": "boj-20261224-bond-market-meeting25-p20-p21-review-20261225",
+  "supersedes": "boj-20261224-bond-market-meeting25-p18-p19-review-20261225",
+  "title_ja": "債券市場参加者会合資料のレポ市場図表を追加確認",
+  "summary_ja": "国債の銘柄別需給を示すレポ市場の図表を確認しました。",
+  "notification_eligible": false,
+  "source_url": "https://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf",
+  "published_date": "2026-12-24",
+  "published_at": null,
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-25T18:06:30+09:00",
+  "facts_ja": [
+    "PDF20ページの図表8は特定銘柄の希少性についてGC・SCレポ金利差とSCレポレートを示す。太線は後方10日移動平均、直近は10月末。",
+    "PDF21ページは「最近の市場動向と市場調節」の章扉。",
+    "過去の市場指標であり、新たな政策決定や国債オペの実売買結果ではない。"
+  ],
+  "inference_ja": "レポ金利差は銘柄別の需給逼迫を考える材料となるが、この図表だけでは名目・実質金利、金やドル円の方向は判断保留。",
+  "pdf": {
+    "page_count": 29,
+    "previously_reviewed_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "newly_visually_reviewed_pages": [
+      20,
+      21
+    ],
+    "unreviewed_pages": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "visual_review_complete": false
+  },
+  "missing_parts": [
+    "22〜29ページの図表・注記の視覚確認",
+    "10・11・13〜20ページの全データ点の精査",
+    "公表時刻"
+  ],
+  "dedup_note": "同一資料の未読ページ補完として新IDで保存し、旧記録を保持。新規通知なし。",
+  "rights": "日本銀行の利用条件 https://www.boj.or.jp/about/copyright.htm を参照し原文・図表を複製せず公式URLと要約を記録。"
+}
