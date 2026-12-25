@@ -1,0 +1,152 @@
+{
+  "id": "us-policy-20261225T030949Z-partial",
+  "as_of": "2026-12-25T12:09:49+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period": "2026-12-25 11:10〜12:09 JSTを中心。最新保存公表時刻から24時間の照合は未完",
+      "status": "入口確認、個別発表全件照合未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "2026-12-25 11:10〜12:09 JSTを中心。最新保存公表時刻から24時間の照合は未完",
+      "status": "入口確認、入札結果表の行未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "2026-12-25 11:10〜12:09 JSTを中心。最新保存公表時刻から24時間の照合は未完",
+      "status": "入口確認、結果表の行未表示"
+    },
+    {
+      "id": "fed_fomc",
+      "period": "2026-12-25 11:10〜12:09 JSTを中心。最新保存公表時刻から24時間の照合は未完",
+      "status": "入口確認、個別資料の全件照合未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "2026-12-25 11:10〜12:09 JSTを中心。最新保存公表時刻から24時間の照合は未完",
+      "status": "入口確認、実施オペ個別データ未確認"
+    },
+    {
+      "id": "white_house",
+      "period": "2026-12-25 11:10〜12:09 JSTを中心。最新保存公表時刻から24時間の照合は未完",
+      "status": "入口確認、個別資料全件照合未完"
+    },
+    {
+      "id": "ofac",
+      "period": "2026-12-25 11:10〜12:09 JSTを中心。最新保存公表時刻から24時間の照合は未完",
+      "status": "一覧はLoading actionsで取得できず"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "2026-12-25 11:10〜12:09 JSTを中心。最新保存公表時刻から24時間の照合は未完",
+      "status": "入口と既出12月23日公表の原油生産系列表を確認、週報PDF取得失敗"
+    },
+    {
+      "id": "fec_results",
+      "period": "2026-12-25 11:10〜12:09 JSTを中心。最新保存公表時刻から24時間の照合は未完",
+      "status": "入口確認、各州の認証差分未確認"
+    },
+    {
+      "id": "cfius",
+      "period": "2026-12-25 11:10〜12:09 JSTを中心。最新保存公表時刻から24時間の照合は未完",
+      "status": "入口確認、個別差分未確認"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "missing": "期間内の一次資料全件および既存URL・発表時刻・内容ハッシュの網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "missing": "期間内の一次資料全件および既存URL・発表時刻・内容ハッシュの網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "missing": "期間内の一次資料全件および既存URL・発表時刻・内容ハッシュの網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "missing": "期間内の一次資料全件および既存URL・発表時刻・内容ハッシュの網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "missing": "期間内の一次資料全件および既存URL・発表時刻・内容ハッシュの網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "missing": "期間内の一次資料全件および既存URL・発表時刻・内容ハッシュの網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "missing": "期間内の一次資料全件および既存URL・発表時刻・内容ハッシュの網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "missing": "期間内の一次資料全件および既存URL・発表時刻・内容ハッシュの網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "missing": "期間内の一次資料全件および既存URL・発表時刻・内容ハッシュの網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "missing": "期間内の一次資料全件および既存URL・発表時刻・内容ハッシュの網羅照合未完",
+      "retry": true
+    }
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCRFPUS2&f=W",
+      "published_date": "2026-12-23",
+      "published_at": null,
+      "retrieved_at": "2026-12-25T12:09:49+09:00",
+      "content": "EIAの週次米原油生産推計は12月18日週が日量14,194千バレル、12月11日週が14,202千バレル。",
+      "scope": "公開系列の該当2行と単位・発表日を確認。前回報告の既出週報に関連する情報であり同じ公表を新規保存しない。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 原油生産減が持続し他条件が同じなら供給制約を強め得るが、在庫・輸出入・需要で相殺され得る。石油価格が上がり転嫁すれば物価上昇、成長や政策金利・資金需給に影響する可能性。"
+  ],
+  "historical_comparisons": [
+    "1973年の禁輸・減産は供給制約の参考例。今回の週間生産変化は原因・規模が異なる。当時のインフレ・実質金利・流動性・エネルギー構造の同時点比較未完。史料は後年の回顧で当時利用可能な情報ではない。3件は初期要約で精度検証済みではない。"
+  ],
+  "scenarios": {
+    "days": "供給・在庫・輸出入の追加値を確認。",
+    "weeks": "生産低下が続き需要が一定なら供給を圧迫し得る。生産回復や需要減少は反証。",
+    "months": "価格が物価へ転嫁し政策金利・資金需給に及ぶか確認。転嫁不足は反証。",
+    "pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは通貨双方の資料不足で判断保留。"
+  },
+  "invalidations": [
+    "生産回復",
+    "需要減少",
+    "輸入増加",
+    "価格転嫁の不足"
+  ],
+  "review_after": null,
+  "review_status": "期限到来分の個別事後レビュー未完",
+  "dedup": "既出EIA週報系列を再保存しない。全件URL・時刻・ハッシュ照合未完。",
+  "sync": "最新のPostgreSQL反映は未確認。前回までの同期失敗記録あり。",
+  "morning_summary": "提供・表示未確認",
+  "pc_notification": "実機未確認",
+  "retry": [
+    "OFAC一覧",
+    "財務省入札・買戻し結果",
+    "NY連銀実施オペ",
+    "EIA週報PDF原文・図表・訳",
+    "期限到来分のレビュー",
+    "DB同期"
+  ]
+}
