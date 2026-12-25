@@ -1,0 +1,115 @@
+{
+  "as_of": "2026-12-25T21:10:05+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "period_attempted": "12月25日20:10〜21:10 JST、24時間重複期間の全件照合未完",
+      "status": "入口取得、個別資料・差分の網羅未確認",
+      "checked_at": "2026-12-25T21:10:05+09:00"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "period_attempted": "12月25日20:10〜21:10 JST、24時間重複期間の全件照合未完",
+      "status": "入口取得、個別資料・差分の網羅未確認",
+      "checked_at": "2026-12-25T21:10:05+09:00"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "period_attempted": "12月25日20:10〜21:10 JST、24時間重複期間の全件照合未完",
+      "status": "入口取得、結果表の個別行は未確認",
+      "checked_at": "2026-12-25T21:10:05+09:00"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "period_attempted": "12月25日20:10〜21:10 JST、24時間重複期間の全件照合未完",
+      "status": "入口取得、個別資料・差分の網羅未確認",
+      "checked_at": "2026-12-25T21:10:05+09:00"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "period_attempted": "12月25日20:10〜21:10 JST、24時間重複期間の全件照合未完",
+      "status": "入口・SOMA保有ページを確認、保有額表の表示内容は取得できず、個別売買結果未確認",
+      "checked_at": "2026-12-25T21:10:05+09:00"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "period_attempted": "12月25日20:10〜21:10 JST、24時間重複期間の全件照合未完",
+      "status": "入口取得、個別資料・差分の網羅未確認",
+      "checked_at": "2026-12-25T21:10:05+09:00"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period_attempted": "12月25日20:10〜21:10 JST、24時間重複期間の全件照合未完",
+      "status": "入口を取得したが一覧は読み込み中",
+      "checked_at": "2026-12-25T21:10:05+09:00"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "period_attempted": "12月25日20:10〜21:10 JST、24時間重複期間の全件照合未完",
+      "status": "入口取得、12月23日週報PDFの直接取得失敗",
+      "checked_at": "2026-12-25T21:10:05+09:00"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "period_attempted": "12月25日20:10〜21:10 JST、24時間重複期間の全件照合未完",
+      "status": "入口取得、個別資料・差分の網羅未確認",
+      "checked_at": "2026-12-25T21:10:05+09:00"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "period_attempted": "12月25日20:10〜21:10 JST、24時間重複期間の全件照合未完",
+      "status": "入口取得、個別資料・差分の網羅未確認",
+      "checked_at": "2026-12-25T21:10:05+09:00"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "判断保留",
+    "weeks": "判断保留",
+    "months": "判断保留",
+    "pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは両通貨側の資料不足により保留"
+  },
+  "invalidations": [
+    "必要な一次資料と各国比較の取得後に設定"
+  ],
+  "review_after": null,
+  "missing_parts": [
+    "各情報源の個別原文・表・24時間重複照合",
+    "OFAC一覧",
+    "財務省入札・買戻し結果",
+    "NY連銀の個別オペ・SOMA保有表",
+    "EIA週報PDFとページ別訳",
+    "州選挙認証の差分",
+    "履歴ケースの当初構造比較",
+    "期限到来した事後レビュー",
+    "既存メール経路とのハッシュ照合",
+    "PostgreSQL、朝まとめ、PC通知の確認"
+  ],
+  "retry": "取得失敗を新着なしとせず再試行。"
+}
