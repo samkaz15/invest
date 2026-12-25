@@ -1,0 +1,120 @@
+{
+  "as_of": "2026-12-25T20:10:06+09:00",
+  "document_ids": [
+    "white-house-20261224-white-collar-offshoring-memorandum"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "period_attempted": "2026-12-25 19:10〜20:10 JST、24時間重複の全件照合未完",
+      "status": "入口確認、個別発表と完全差分未確認",
+      "checked_at": "2026-12-25T20:10:06+09:00"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "period_attempted": "2026-12-25 19:10〜20:10 JST、24時間重複の全件照合未完",
+      "status": "入口確認、個別発表と完全差分未確認",
+      "checked_at": "2026-12-25T20:10:06+09:00"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "period_attempted": "2026-12-25 19:10〜20:10 JST、24時間重複の全件照合未完",
+      "status": "入口取得、個別結果表未確認",
+      "checked_at": "2026-12-25T20:10:06+09:00"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "period_attempted": "2026-12-25 19:10〜20:10 JST、24時間重複の全件照合未完",
+      "status": "入口確認、個別発表と完全差分未確認",
+      "checked_at": "2026-12-25T20:10:06+09:00"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "period_attempted": "2026-12-25 19:10〜20:10 JST、24時間重複の全件照合未完",
+      "status": "入口確認、個別発表と完全差分未確認",
+      "checked_at": "2026-12-25T20:10:06+09:00"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "period_attempted": "2026-12-25 19:10〜20:10 JST、24時間重複の全件照合未完",
+      "status": "入口と12月24日覚書本文を確認し既存JSONとURL照合",
+      "checked_at": "2026-12-25T20:10:06+09:00"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period_attempted": "2026-12-25 19:10〜20:10 JST、24時間重複の全件照合未完",
+      "status": "入口はLoading表示で一覧未取得",
+      "checked_at": "2026-12-25T20:10:06+09:00"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "period_attempted": "2026-12-25 19:10〜20:10 JST、24時間重複の全件照合未完",
+      "status": "入口確認、12月23日PDF直接取得失敗",
+      "checked_at": "2026-12-25T20:10:06+09:00"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "period_attempted": "2026-12-25 19:10〜20:10 JST、24時間重複の全件照合未完",
+      "status": "入口確認、個別発表と完全差分未確認",
+      "checked_at": "2026-12-25T20:10:06+09:00"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "period_attempted": "2026-12-25 19:10〜20:10 JST、24時間重複の全件照合未完",
+      "status": "入口確認、個別発表と完全差分未確認",
+      "checked_at": "2026-12-25T20:10:06+09:00"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "米大統領の12月24日付覚書はホワイトカラー職の海外移転に関し45日以内の経済評価、90日以内の連邦調達に関する評価・勧告を指示。事業者への禁止はその場で決定されていない。公表時刻・時差不明。",
+    "同覚書の企業別・雇用規模等の数字は政府の主張で独立検証していない。既存文書の本文・訳文を参照。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "規制が後に成立し対象企業の国内労働需要や事業費用が変化する場合、賃金・物価・政策金利へ波及し得る。規制不採用、適用範囲の限定、企業の代替調整は反証条件。"
+  ],
+  "historical_comparisons": [
+    "当時のインフレ、実質金利、流動性、エネルギー構造を含む史料付き比較は未実施。履歴3件は初期要約であり予測精度の検証ではない。"
+  ],
+  "scenarios": {
+    "days": "新規の実施規制がない段階では方向判断保留",
+    "weeks": "評価の具体化を確認、USD/JPY等は両側資料不足につき保留",
+    "months": "措置の成立・対象範囲と賃金・物価の実測次第、通貨ペアの方向は保留"
+  },
+  "invalidations": [
+    "勧告後も措置不採用、対象限定、コストや労働需要の変化が見られない場合"
+  ],
+  "review_after": null,
+  "missing_parts": [
+    "全情報源の個別資料・表と24時間重複照合",
+    "OFAC一覧",
+    "財務省買戻し結果",
+    "EIA PDF原本とページ別訳、脚注",
+    "既存メール経路の全件ハッシュ照合",
+    "史料付き歴史比較と期限到来分の事後レビュー",
+    "PostgreSQL、朝まとめ、PC通知確認"
+  ],
+  "retry": "取得失敗を新着なしとせず再試行。"
+}
