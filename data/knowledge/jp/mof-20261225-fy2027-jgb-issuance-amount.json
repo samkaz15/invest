@@ -1,0 +1,32 @@
+{
+  "source": "財務省",
+  "published_date": "2026-12-25",
+  "published_at": null,
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-25T11:07:13+09:00",
+  "notification_eligible": true,
+  "rights": "財務省の利用条件 https://www.mof.go.jp/about_mof/notice/index.html を確認。PDF・原文を複製せず、公式URLと要約を保存。",
+  "supersedes": null,
+  "id": "mof-20261225-fy2027-jgb-issuance-amount",
+  "title_ja": "財務省、2027年度の国債発行予定総額を公表",
+  "summary_ja": "財務省は2027年度の国債発行予定総額を189兆270億円、新規国債を39兆5120億円と公表しました。",
+  "source_url": "https://www.mof.go.jp/jgbs/issuance_plan/fy2027/issuanceplan261225.pdf",
+  "document_type": "国債発行予定額",
+  "facts_ja": [
+    "2027年度当初の国債発行予定総額は189兆270億円、新規国債は39兆5120億円、借換債は135兆4693億円。",
+    "2026年度当初の予定総額は180兆6920億円、2026年度第2次補正後は181兆9483億円。",
+    "市場からの買入消却は市場状況や参加者との意見交換を踏まえ必要に応じて実施すると記載。実施済み取引ではない。"
+  ],
+  "inference_ja": "予定額の変化が将来の国債需給に影響する可能性はあるが、実際の発行・投資家需要・日銀の買入れ・市場織り込みを確認できず、金利、金、ドル円の方向は判断保留。",
+  "content_scope": "1ページPDFの表と注記を画像で確認し、対象部分を要約。",
+  "missing_parts": [
+    "公表時刻不明。",
+    "関連する発行計画の概要PDF（7ページ）の2〜7ページと政府保証債PDF（2ページ）の詳細は未読。"
+  ],
+  "related_urls": [
+    "https://www.mof.go.jp/jgbs/issuance_plan/fy2027/20261225.html",
+    "https://www.mof.go.jp/jgbs/issuance_plan/fy2027/highlight261225.pdf",
+    "https://www.mof.go.jp/jgbs/issuance_plan/fy2027/jggb_issuanceplan261225.pdf"
+  ],
+  "dedup_note": "既存JPファイル名およびPDF URLのGitHub検索で一致なし。検索の網羅性と既存全レコードの内容ハッシュ照合は未確認。"
+}
