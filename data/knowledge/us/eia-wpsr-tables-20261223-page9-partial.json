@@ -1,0 +1,52 @@
+{
+  "id": "eia-wpsr-tables-20261223-page9-partial",
+  "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/overview.pdf",
+  "title_en": "Weekly Petroleum Status Report Tables: Preliminary Crude Imports by Country of Origin",
+  "title_ja": "EIA週間石油報告の原油輸入先別速報表（部分確認）",
+  "published_at": null,
+  "published_date": "2026-12-23",
+  "received_at": "2026-12-25T17:09:53+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "oil"
+  ],
+  "original_text": "Table 3. Preliminary Crude Imports by Country of Origin (thousand barrels per day). Current Week 12/18/26; Last Week 12/11/26. Canada: 4,086; 3,733. Venezuela: 588; 234. Preliminary data collected weekly. Some data estimated.",
+  "translation_ja": "表3：原油輸入の原産国別速報（日量千バレル）。今週は2026年12月18日終了週、前週は12月11日終了週。カナダ：4,086、3,733。ベネズエラ：588、234。週次収集の速報値で、一部は推計値。",
+  "facts_ja": [
+    "12月18日週のカナダからの原油輸入速報は日量408.6万バレル、前週373.3万バレル。",
+    "同じ週のベネズエラからの原油輸入速報は日量58.8万バレル、前週23.4万バレル。速報値で一部推計。"
+  ],
+  "inference_ja": [
+    "輸入先構成は供給・輸送・政策リスクの分析に役立つが、単週だけでは持続性や市場価格への影響は判断できない。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "PDF1〜8ページの全文・訳・全図表・脚注の確認未完。",
+    "9ページの上記2行以外の全数値・全脚注の訳は未完。",
+    "公表時刻不明。",
+    "PDF原本のプライバシー・再配布確認とSHA256未取得、原本はGitHub未保存。"
+  ],
+  "notification_eligible": false,
+  "supersedes": null,
+  "related_document_ids": [
+    "eia-wpsr-summary-20261223-week-ending-20261218"
+  ],
+  "dedup_note": "既存週報概要と別文書の表PDF。公開パス・日付とファイル一覧で同一PDFのJSONなし、全件内容ハッシュ照合未完。",
+  "pdf": {
+    "sha256": null,
+    "page_count": 9,
+    "ocr_used": false,
+    "pages": [
+      {
+        "page": 9,
+        "original_text": "Table 3. Preliminary Crude Imports by Country of Origin (thousand barrels per day). Canada: 12/18/26 4,086; 12/11/26 3,733. Venezuela: 12/18/26 588; 12/11/26 234.",
+        "translation_ja": "表3：原油輸入の原産国別速報（日量千バレル）。カナダは12月18日週4,086、11日週3,733。ベネズエラは18日週588、11日週234。",
+        "extraction_status": "partial",
+        "translation_status": "partial"
+      }
+    ],
+    "visual_review_complete": false,
+    "privacy_review_complete": false
+  }
+}
