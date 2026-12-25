@@ -1,0 +1,64 @@
+{
+  "id": "boj-20261224-bond-market-meeting25-p18-p19-review-20261225",
+  "supersedes": "boj-20261224-bond-market-meeting25-p16-p17-review-20261225",
+  "title_ja": "債券市場参加者会合資料の市場流動性図表を追加確認",
+  "summary_ja": "長期国債先物の市場の厚みと、国債の気配差と変動率の関係を示す図表を確認しました。",
+  "notification_eligible": false,
+  "source_url": "https://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf",
+  "published_date": "2026-12-24",
+  "published_at": null,
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-25T17:06:11+09:00",
+  "facts_ja": [
+    "PDF18ページ図表6は長期国債先物のベスト・アスク枚数と価格インパクト等を示し、注記では後方10日移動平均で直近は10月末。",
+    "PDF19ページ図表7は10年新発国債と長期国債先物について、ビッド・アスク・スプレッドとインプライド・ボラティリティの関係を示し、直近は2026年10月の月次平均。",
+    "過去の市場指標であり、新たな政策決定や国債オペ売買実績ではない。"
+  ],
+  "inference_ja": "市場の厚みやスプレッドと変動率の関係は流動性の分析材料だが、図表のみで名目・実質金利、金、ドル円の方向は判断できない。",
+  "pdf": {
+    "page_count": 29,
+    "previously_reviewed_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "newly_visually_reviewed_pages": [
+      18,
+      19
+    ],
+    "unreviewed_pages": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "visual_review_complete": false
+  },
+  "missing_parts": [
+    "20〜29ページの図表・注記の視覚確認",
+    "10・11・13〜19ページの全データ点の精査",
+    "公表時刻"
+  ],
+  "dedup_note": "同じ資料の未読ページ補完として新IDを作成、旧記録を保持。新規通知は行わない。",
+  "rights": "日本銀行 https://www.boj.or.jp/about/copyright.htm を参照し原文・図表を複製せず公式URLと要約を記録。"
+}
