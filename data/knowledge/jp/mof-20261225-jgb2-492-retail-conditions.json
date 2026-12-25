@@ -1,0 +1,29 @@
+{
+  "id": "mof-20261225-jgb2-492-retail-conditions",
+  "title_ja": "２年国債第492回の窓口販売条件を公表",
+  "summary_ja": "財務省は２年国債第492回の窓口販売について、表面利率年1.9％、募集価格100円08銭と発表しました。",
+  "source": "財務省",
+  "source_url": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/shinmado20261225.htm",
+  "published_date": "2026-12-25",
+  "published_at": null,
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-25T09:06:27+09:00",
+  "notification_eligible": true,
+  "document_type": "窓口販売の発行条件",
+  "facts_ja": [
+    "募集期間は2026年12月29日から2027年1月27日。",
+    "表面利率は年1.9％、募集価格は額面100円につき100円08銭。",
+    "申込単位は額面5万円から5万円単位、1回当たり上限は額面3億円。",
+    "発行日は2027年2月8日、償還期限は2029年1月1日。",
+    "窓口募集の条件であり、前日の価格競争入札結果や国債の流通市場売買とは別の公表文書。"
+  ],
+  "inference_ja": "募集条件は家計等の国債需要に関係し得るが、募集額・実際の申込額や市場予想は未確認のため需給、金利、金やドル円への方向は判断保留。",
+  "missing_parts": [
+    "公表時刻不明。",
+    "募集実績、応募者の実際の取引、既存ファイル全件の内容ハッシュ比較は未確認。"
+  ],
+  "content_scope": "本文・表の要約。PDFは当該ページで確認されず。",
+  "rights": "財務省利用条件 https://www.mof.go.jp/about_mof/notice/index.html を参照。原文全文を複製せず公式URLと要約を記録。",
+  "dedup_note": "既存JPディレクトリ159件のファイル名と公式URLのGitHub検索を確認。入札結果と窓口販売条件は別文書。GitHub検索の網羅性および全件本文ハッシュ照合は未確認。",
+  "supersedes": null
+}
