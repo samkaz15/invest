@@ -1,0 +1,26 @@
+{
+  "id": "mof-20261225-fy2027-jgb-outstanding-maturity-chart-review-20261226",
+  "source": "財務省",
+  "source_url": "https://www.mof.go.jp/jgbs/issuance_plan/fy2027/highlight261225.pdf",
+  "published_date": "2026-12-25",
+  "published_at": null,
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-26T01:09:40+09:00",
+  "title_ja": "2027年度国債発行計画概要の残高・償還年限を補足",
+  "summary_ja": "財務省は2027年度末の国債発行残高を1267.9兆円、平均償還年限を9年1か月と推計しました。",
+  "notification_eligible": false,
+  "supersedes": "mof-20261225-fy2027-jgb-issuance-amount",
+  "facts_ja": [
+    "発行計画概要6ページでは令和9年度末の国債発行残高を1267.9兆円とし、当初ベースの推計として示す。",
+    "7ページは令和9年度のカレンダーベース発行の平均償還年限を6年8か月、同年度末の普通国債残高ベースを9年1か月と推計。前者はフロー、後者はストックである。",
+    "令和7年度末まで実績、8年度末は2次補正後、9年度末は当初ベース。推計と実績を区別する。"
+  ],
+  "inference_ja": "発行構成と借換え期間は需給や調達リスクに関係し得るが、市場の織り込みと投資家需要は未確認のため、金利・金・ドル円の方向は保留。",
+  "missing_parts": [
+    "公表時刻不明。",
+    "PDF 2〜5ページの図表全データ点および画像の精査は未完。",
+    "既存全記録のURLと内容の完全照合は未完。"
+  ],
+  "content_scope": "PDF6・7ページの図表を画像確認し新情報を要約。",
+  "rights": "財務省利用条件 https://www.mof.go.jp/about_mof/notice/index.html を参照。原文と図表は複製しない。"
+}
