@@ -1,0 +1,120 @@
+{
+  "as_of": "2026-12-25T18:10:00+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2026-12-25T18:10:00+09:00",
+      "intended_period": "前回17:09 JST以降、24時間重複照合は未実施",
+      "status": "入口取得、個別資料と完全差分未確認",
+      "missing": "個別本文、表、差分の網羅未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2026-12-25T18:10:00+09:00",
+      "intended_period": "前回17:09 JST以降、24時間重複照合は未実施",
+      "status": "入口取得、個別資料と完全差分未確認",
+      "missing": "個別本文、表、差分の網羅未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2026-12-25T18:10:00+09:00",
+      "intended_period": "前回17:09 JST以降、24時間重複照合は未実施",
+      "status": "入口取得、個別資料と完全差分未確認",
+      "missing": "結果表の行が取得できない"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2026-12-25T18:10:00+09:00",
+      "intended_period": "前回17:09 JST以降、24時間重複照合は未実施",
+      "status": "入口取得、個別資料と完全差分未確認",
+      "missing": "個別本文、表、差分の網羅未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2026-12-25T18:10:00+09:00",
+      "intended_period": "前回17:09 JST以降、24時間重複照合は未実施",
+      "status": "入口取得、個別資料と完全差分未確認",
+      "missing": "個別本文、表、差分の網羅未確認"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2026-12-25T18:10:00+09:00",
+      "intended_period": "前回17:09 JST以降、24時間重複照合は未実施",
+      "status": "入口取得、個別資料と完全差分未確認",
+      "missing": "個別本文、表、差分の網羅未確認"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2026-12-25T18:10:00+09:00",
+      "intended_period": "前回17:09 JST以降、24時間重複照合は未実施",
+      "status": "入口取得、個別資料と完全差分未確認",
+      "missing": "一覧がLoading表示で取得不能"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2026-12-25T18:10:00+09:00",
+      "intended_period": "前回17:09 JST以降、24時間重複照合は未実施",
+      "status": "入口取得、個別資料と完全差分未確認",
+      "missing": "12月23日週報PDF直接取得失敗。前回取得済みの部分を参照"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2026-12-25T18:10:00+09:00",
+      "intended_period": "前回17:09 JST以降、24時間重複照合は未実施",
+      "status": "入口取得、個別資料と完全差分未確認",
+      "missing": "個別本文、表、差分の網羅未確認"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2026-12-25T18:10:00+09:00",
+      "intended_period": "前回17:09 JST以降、24時間重複照合は未実施",
+      "status": "入口取得、個別資料と完全差分未確認",
+      "missing": "個別本文、表、差分の網羅未確認"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "判断保留",
+    "weeks": "判断保留",
+    "months": "判断保留"
+  },
+  "invalidations": [
+    "一次資料と両通貨側の資料を取得後に検討"
+  ],
+  "review_after": null,
+  "missing_parts": [
+    "情報源別24時間重複照合",
+    "個別原文・表・PDFの取得と翻訳",
+    "履歴3件との同時点比較",
+    "期限到来した事後レビュー",
+    "PostgreSQL同期・朝のまとめ表示・PC通知"
+  ],
+  "retry": "欠損資料を次回再取得。取得失敗は新着なしではない。",
+  "previous_report": "docs/reports/us_policy/20261225T170953-jst-partial.md"
+}
