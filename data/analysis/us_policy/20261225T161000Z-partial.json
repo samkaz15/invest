@@ -1,0 +1,103 @@
+{
+  "as_of": "2026-12-26T01:10:00+09:00",
+  "document_ids": [
+    "eia-wpsr-tables-20261223-page9-supplement-20261226"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period": "2026-12-26T00:10:00+09:00/2026-12-26T01:10:00+09:00",
+      "coverage": "入口。個別資料全件は未確認",
+      "status": "partial"
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "2026-12-26T00:10:00+09:00/2026-12-26T01:10:00+09:00",
+      "coverage": "入口。個別資料全件は未確認",
+      "status": "partial"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "2026-12-26T00:10:00+09:00/2026-12-26T01:10:00+09:00",
+      "coverage": "入口。個別資料全件は未確認",
+      "status": "partial"
+    },
+    {
+      "id": "fed_fomc",
+      "period": "2026-12-26T00:10:00+09:00/2026-12-26T01:10:00+09:00",
+      "coverage": "入口。個別資料全件は未確認",
+      "status": "partial"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "2026-12-26T00:10:00+09:00/2026-12-26T01:10:00+09:00",
+      "coverage": "入口。個別資料全件は未確認",
+      "status": "partial"
+    },
+    {
+      "id": "white_house",
+      "period": "2026-12-26T00:10:00+09:00/2026-12-26T01:10:00+09:00",
+      "coverage": "入口。個別資料全件は未確認",
+      "status": "partial"
+    },
+    {
+      "id": "ofac",
+      "period": "2026-12-26T00:10:00+09:00/2026-12-26T01:10:00+09:00",
+      "coverage": "入口。個別資料全件は未確認",
+      "status": "一覧は動的読み込み中で未取得"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "2026-12-26T00:10:00+09:00/2026-12-26T01:10:00+09:00",
+      "coverage": "入口と12月23日週報のアーカイブ及び表PDFの一部",
+      "status": "partial"
+    },
+    {
+      "id": "fec_results",
+      "period": "2026-12-26T00:10:00+09:00/2026-12-26T01:10:00+09:00",
+      "coverage": "入口。個別資料全件は未確認",
+      "status": "partial"
+    },
+    {
+      "id": "cfius",
+      "period": "2026-12-26T00:10:00+09:00/2026-12-26T01:10:00+09:00",
+      "coverage": "入口。個別資料全件は未確認",
+      "status": "partial"
+    }
+  ],
+  "missing_sources": [
+    "24時間重複期間の全件・本文ハッシュ照合",
+    "OFAC措置一覧",
+    "財務省買戻し・入札・NY連銀個別オペ全件",
+    "EIA週報9ページの残り、PDF全9ページ全文・訳・脚注とPDF原本保存",
+    "州選挙認証",
+    "史料比較とreview_after到来分の事後レビュー"
+  ],
+  "facts": [
+    {
+      "document_id": "eia-wpsr-tables-20261223-page9-supplement-20261226",
+      "text": "12月18日週のメキシコからの原油輸入速報は日量21.7万バレル、前週17.4万バレル。サウジアラビアは同22.0万、前週22.4万。一部推計。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "type": "INFERENCE",
+      "text": "輸入構成が持続的に変化し供給が逼迫すれば燃料費・物価を通じ金利に影響し得る。単週では方向判断不可。"
+    }
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "pairs": "USD/JPY, EUR/USD, USD/CHF, USD/CAD, AUD/USD",
+      "assessment": "通貨双方の資料不足で判断保留"
+    }
+  ],
+  "invalidations": [
+    "供給の代替、輸入量変動の一時性、在庫・需要・価格の反応が小さい場合"
+  ],
+  "review_after": null,
+  "db_sync": "知見JSONコミットに対するUS knowledge database syncは確認時進行中。PostgreSQL反映未確認。",
+  "limitations": "歴史3件は初期要約、予測精度未検証。"
+}
