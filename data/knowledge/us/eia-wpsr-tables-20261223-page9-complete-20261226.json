@@ -1,0 +1,47 @@
+{
+  "id": "eia-wpsr-tables-20261223-page9-complete-20261226",
+  "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/overview.pdf",
+  "title_en": "Weekly Petroleum Status Report: Table 3 Preliminary Crude Imports by Country of Origin",
+  "title_ja": "EIA週間石油報告・原油輸入先別速報表",
+  "published_at": null,
+  "published_date": "2026-12-23",
+  "published_time_note": "公表時刻・タイムゾーン不明",
+  "received_at": "2026-12-26T02:10:00+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "oil"
+  ],
+  "original_text": "Table 3. Preliminary Crude Imports by Country of Origin (thousand barrels per day).\nColumns: PSA percentage; current week 12/18/26; last week 12/11/26; difference; year ago 12/19/25; percent change; two years ago 12/20/24; percent change; four-week averages 12/18/26 and 12/19/25; percent change.\nCanada | 63.4 | 4086 | 3733 | 353 | 3975 | 2.8 | 3919 | 4.3 | 4022 | 3962 | 1.5\nMexico | 6.2 | 217 | 174 | 43 | 254 | -14.6 | 397 | -45.3 | 152 | 247 | -38.5\nSaudi Arabia | 4.4 | 220 | 224 | -4 | 310 | -28.8 | 368 | -40.1 | 220 | 298 | -26.1\nGuyana | 3.4 | 224 | 238 | -14 | - | - | - | - | 233 | - | -\nBrazil | 3.2 | 220 | 276 | -55 | 50 | 340.6 | 248 | -11.1 | 216 | 157 | 37.9\nColombia | 3.1 | 155 | 184 | -29 | 122 | 27.1 | 276 | -43.7 | 186 | 124 | 49.7\nIraq | 2.9 | 46 | 43 | 3 | 181 | -74.6 | 229 | -79.9 | 45 | 249 | -81.8\nVenezuela | 2.3 | 588 | 234 | 354 | 171 | 243.2 | 120 | 391.1 | 333 | 170 | 96.2\nNigeria | 2.2 | 86 | 69 | 16 | 39 | 121.0 | 237 | -63.8 | 91 | 85 | 8.0\nArgentina | 2.1 | 151 | 91 | 61 | 148 | 2.4 | 115 | 32.0 | 171 | 259 | -33.9\n-- Not Applicable. - Data Not Available.\n1 Preliminary data collected weekly. See the Petroleum Supply Monthly for updated data or the Petroleum Supply Annual (PSA) for final data.\n2 Countries reported represent the top 10 countries based on annual import volumes from the PSA data as published on 9/1/2026 from the full prior year. Some data estimated.\n3 Calculated from annualized import data of each country as a percentage of the total imports from the last full calendar year of the PSA as published on 9/1/2026.\nNotes: Data may not add to total due to independent rounding. Differences and percent changes are calculated using unrounded numbers. Data source: https://www.eia.gov/petroleum/supply/weekly/pdf/sources.pdf",
+  "translation_ja": "表3 原産国別原油輸入速報（単位：日量千バレル）。\n列：PSA割合％、今週12月18日、前週12月11日、前週差、前年12月19日、前年比％、2年前12月20日、2年前比％、4週平均の今週・前年、前年比％。\nカナダ | 63.4 | 4086 | 3733 | 353 | 3975 | 2.8 | 3919 | 4.3 | 4022 | 3962 | 1.5\nメキシコ | 6.2 | 217 | 174 | 43 | 254 | -14.6 | 397 | -45.3 | 152 | 247 | -38.5\nサウジアラビア | 4.4 | 220 | 224 | -4 | 310 | -28.8 | 368 | -40.1 | 220 | 298 | -26.1\nガイアナ | 3.4 | 224 | 238 | -14 | - | - | - | - | 233 | - | -\nブラジル | 3.2 | 220 | 276 | -55 | 50 | 340.6 | 248 | -11.1 | 216 | 157 | 37.9\nコロンビア | 3.1 | 155 | 184 | -29 | 122 | 27.1 | 276 | -43.7 | 186 | 124 | 49.7\nイラク | 2.9 | 46 | 43 | 3 | 181 | -74.6 | 229 | -79.9 | 45 | 249 | -81.8\nベネズエラ | 2.3 | 588 | 234 | 354 | 171 | 243.2 | 120 | 391.1 | 333 | 170 | 96.2\nナイジェリア | 2.2 | 86 | 69 | 16 | 39 | 121.0 | 237 | -63.8 | 91 | 85 | 8.0\nアルゼンチン | 2.1 | 151 | 91 | 61 | 148 | 2.4 | 115 | 32.0 | 171 | 259 | -33.9\n「--」は該当なし、「-」はデータなし。\n注1：週次収集の速報値。更新値は月報、確定値は年報を参照。\n注2：掲載国は2026年9月1日公表のPSAにおける前年通年の年間輸入量上位10か国。一部は推計。\n注3：PSA割合は2026年9月1日公表のPSAにおける直近の暦年通年の国別年間輸入量を総輸入量で割った割合。\n注：独立した四捨五入により合計と一致しない場合がある。差と変化率は丸め前の数値から算出。出所：https://www.eia.gov/petroleum/supply/weekly/pdf/sources.pdf",
+  "facts_ja": [
+    "12月18日終了週の原油輸入はカナダから日量408.6万バレル、ベネズエラから58.8万バレル。週次速報で一部推計。"
+  ],
+  "inference_ja": [
+    "輸入先構成は供給リスク分析に役立つが、単週だけで持続性や価格方向は判断できない。"
+  ],
+  "content_scope": "page_excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "PDF1〜8ページの全原文・全文訳・全表・脚注の精査は未完。",
+    "PDF原本の再配布・プライバシーとメタデータ確認、SHA256取得、GitHub保存は未実施。",
+    "公表時刻・タイムゾーン不明。"
+  ],
+  "notification_eligible": false,
+  "supersedes": "eia-wpsr-tables-20261223-page9-supplement-20261226",
+  "pdf": {
+    "page_count": 9,
+    "sha256": null,
+    "visual_review_complete": false,
+    "privacy_review_complete": false,
+    "pages": [
+      {
+        "page": 9,
+        "original_text": "Table 3. Preliminary Crude Imports by Country of Origin (thousand barrels per day).\nColumns: PSA percentage; current week 12/18/26; last week 12/11/26; difference; year ago 12/19/25; percent change; two years ago 12/20/24; percent change; four-week averages 12/18/26 and 12/19/25; percent change.\nCanada | 63.4 | 4086 | 3733 | 353 | 3975 | 2.8 | 3919 | 4.3 | 4022 | 3962 | 1.5\nMexico | 6.2 | 217 | 174 | 43 | 254 | -14.6 | 397 | -45.3 | 152 | 247 | -38.5\nSaudi Arabia | 4.4 | 220 | 224 | -4 | 310 | -28.8 | 368 | -40.1 | 220 | 298 | -26.1\nGuyana | 3.4 | 224 | 238 | -14 | - | - | - | - | 233 | - | -\nBrazil | 3.2 | 220 | 276 | -55 | 50 | 340.6 | 248 | -11.1 | 216 | 157 | 37.9\nColombia | 3.1 | 155 | 184 | -29 | 122 | 27.1 | 276 | -43.7 | 186 | 124 | 49.7\nIraq | 2.9 | 46 | 43 | 3 | 181 | -74.6 | 229 | -79.9 | 45 | 249 | -81.8\nVenezuela | 2.3 | 588 | 234 | 354 | 171 | 243.2 | 120 | 391.1 | 333 | 170 | 96.2\nNigeria | 2.2 | 86 | 69 | 16 | 39 | 121.0 | 237 | -63.8 | 91 | 85 | 8.0\nArgentina | 2.1 | 151 | 91 | 61 | 148 | 2.4 | 115 | 32.0 | 171 | 259 | -33.9\n-- Not Applicable. - Data Not Available.\n1 Preliminary data collected weekly. See the Petroleum Supply Monthly for updated data or the Petroleum Supply Annual (PSA) for final data.\n2 Countries reported represent the top 10 countries based on annual import volumes from the PSA data as published on 9/1/2026 from the full prior year. Some data estimated.\n3 Calculated from annualized import data of each country as a percentage of the total imports from the last full calendar year of the PSA as published on 9/1/2026.\nNotes: Data may not add to total due to independent rounding. Differences and percent changes are calculated using unrounded numbers. Data source: https://www.eia.gov/petroleum/supply/weekly/pdf/sources.pdf",
+        "translation_ja": "表3 原産国別原油輸入速報（単位：日量千バレル）。\n列：PSA割合％、今週12月18日、前週12月11日、前週差、前年12月19日、前年比％、2年前12月20日、2年前比％、4週平均の今週・前年、前年比％。\nカナダ | 63.4 | 4086 | 3733 | 353 | 3975 | 2.8 | 3919 | 4.3 | 4022 | 3962 | 1.5\nメキシコ | 6.2 | 217 | 174 | 43 | 254 | -14.6 | 397 | -45.3 | 152 | 247 | -38.5\nサウジアラビア | 4.4 | 220 | 224 | -4 | 310 | -28.8 | 368 | -40.1 | 220 | 298 | -26.1\nガイアナ | 3.4 | 224 | 238 | -14 | - | - | - | - | 233 | - | -\nブラジル | 3.2 | 220 | 276 | -55 | 50 | 340.6 | 248 | -11.1 | 216 | 157 | 37.9\nコロンビア | 3.1 | 155 | 184 | -29 | 122 | 27.1 | 276 | -43.7 | 186 | 124 | 49.7\nイラク | 2.9 | 46 | 43 | 3 | 181 | -74.6 | 229 | -79.9 | 45 | 249 | -81.8\nベネズエラ | 2.3 | 588 | 234 | 354 | 171 | 243.2 | 120 | 391.1 | 333 | 170 | 96.2\nナイジェリア | 2.2 | 86 | 69 | 16 | 39 | 121.0 | 237 | -63.8 | 91 | 85 | 8.0\nアルゼンチン | 2.1 | 151 | 91 | 61 | 148 | 2.4 | 115 | 32.0 | 171 | 259 | -33.9\n「--」は該当なし、「-」はデータなし。\n注1：週次収集の速報値。更新値は月報、確定値は年報を参照。\n注2：掲載国は2026年9月1日公表のPSAにおける前年通年の年間輸入量上位10か国。一部は推計。\n注3：PSA割合は2026年9月1日公表のPSAにおける直近の暦年通年の国別年間輸入量を総輸入量で割った割合。\n注：独立した四捨五入により合計と一致しない場合がある。差と変化率は丸め前の数値から算出。出所：https://www.eia.gov/petroleum/supply/weekly/pdf/sources.pdf",
+        "extraction_status": "complete",
+        "translation_status": "complete",
+        "visual_reviewed": true
+      }
+    ]
+  }
+}
