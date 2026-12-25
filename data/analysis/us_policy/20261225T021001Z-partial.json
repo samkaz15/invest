@@ -1,0 +1,150 @@
+{
+  "id": "us-policy-20261225T021001Z-partial",
+  "as_of": "2026-12-25T11:10:01+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period": "2026-12-25 10:10〜11:10 JST中心。24時間重複期間の全件照合は未完",
+      "status": "入口確認、個別全文照合未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "2026-12-25 10:10〜11:10 JST中心。24時間重複期間の全件照合は未完",
+      "status": "入口確認、動的結果表取得未完"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "2026-12-25 10:10〜11:10 JST中心。24時間重複期間の全件照合は未完",
+      "status": "入口取得成功、結果表の行が表示されず"
+    },
+    {
+      "id": "fed_fomc",
+      "period": "2026-12-25 10:10〜11:10 JST中心。24時間重複期間の全件照合は未完",
+      "status": "入口確認、個別文書網羅未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "2026-12-25 10:10〜11:10 JST中心。24時間重複期間の全件照合は未完",
+      "status": "入口確認、実施取引データ未確認"
+    },
+    {
+      "id": "white_house",
+      "period": "2026-12-25 10:10〜11:10 JST中心。24時間重複期間の全件照合は未完",
+      "status": "入口と既存12月24日覚書本文を確認"
+    },
+    {
+      "id": "ofac",
+      "period": "2026-12-25 10:10〜11:10 JST中心。24時間重複期間の全件照合は未完",
+      "status": "入口はLoading actionsのまま、一覧取得失敗"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "2026-12-25 10:10〜11:10 JST中心。24時間重複期間の全件照合は未完",
+      "status": "入口と既出12月23日発表の在庫系列表を確認"
+    },
+    {
+      "id": "fec_results",
+      "period": "2026-12-25 10:10〜11:10 JST中心。24時間重複期間の全件照合は未完",
+      "status": "入口確認、各州認証の差分未確認"
+    },
+    {
+      "id": "cfius",
+      "period": "2026-12-25 10:10〜11:10 JST中心。24時間重複期間の全件照合は未完",
+      "status": "入口確認、個別差分未確認"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "missing": "対象期間の個別一次資料と既存URL・日時・内容ハッシュの網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "missing": "対象期間の個別一次資料と既存URL・日時・内容ハッシュの網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "missing": "対象期間の個別一次資料と既存URL・日時・内容ハッシュの網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "missing": "対象期間の個別一次資料と既存URL・日時・内容ハッシュの網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "missing": "対象期間の個別一次資料と既存URL・日時・内容ハッシュの網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "missing": "対象期間の個別一次資料と既存URL・日時・内容ハッシュの網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "missing": "対象期間の個別一次資料と既存URL・日時・内容ハッシュの網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "missing": "対象期間の個別一次資料と既存URL・日時・内容ハッシュの網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "missing": "対象期間の個別一次資料と既存URL・日時・内容ハッシュの網羅照合未完",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "missing": "対象期間の個別一次資料と既存URL・日時・内容ハッシュの網羅照合未完",
+      "retry": true
+    }
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_a_EPC0_SAX_mbbl_w.htm",
+      "published_date": "2026-12-23",
+      "published_at": null,
+      "retrieved_at": "2026-12-25T11:10:01+09:00",
+      "content": "12月18日週の米商業原油在庫は4億2330.9万バレル、前週は4億2248.1万バレル。単位は原表の千バレルから換算。",
+      "scope": "EIA系列表の米国行と注記を確認。既出週報の系列であり新規文書として重複保存しない。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 在庫の増加が持続し需要や供給障害が一定なら需給緩和を示し得る。原油価格への波及、物価、政策金利・実質金利は別途確認が必要。"
+  ],
+  "historical_comparisons": [
+    "1973年の禁輸と減産は供給制約の事例だが、今回の週間在庫増加は原因・規模が異なる。元史料は後年回顧で当時の情報ではない。インフレ、実質金利、流動性、エネルギー構造の当時値比較は未完。3件は初期要約であり検証済み予測ではない。"
+  ],
+  "scenarios": {
+    "days": "在庫・供給・需要の追加情報を確認。",
+    "weeks": "在庫増が続き需要が一定なら供給制約緩和の可能性。需要増や輸送障害は反証。",
+    "months": "エネルギー価格から物価・政策金利・資金需給への転嫁を確認。転嫁不足は反証。",
+    "pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは両側の十分な資料がなく判断保留。"
+  },
+  "invalidations": [
+    "需要増加",
+    "供給障害",
+    "価格転嫁不足"
+  ],
+  "review_after": null,
+  "review_status": "到来分の個別事後レビュー未完",
+  "dedup": "既出EIA週報とホワイトハウス覚書に新規JSONを追加せず。全件ハッシュ照合未完。",
+  "sync": "最新のDB同期確認要求は取得エラー。前回確認では失敗、現在のPostgreSQL反映は不明。",
+  "morning_summary": "提供・表示未確認",
+  "pc_notification": "実機未確認",
+  "retry": [
+    "OFAC一覧",
+    "財務省入札・買戻しの個別結果",
+    "既出EIA資料の残る本文・表・脚注・PDF訳",
+    "事後レビュー",
+    "DB同期結果"
+  ]
+}
