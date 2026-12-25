@@ -1,0 +1,151 @@
+{
+  "id": "us-policy-20261225T011000Z-partial",
+  "as_of": "2026-12-25T10:10:00+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period": "前回09:10から10:10 JSTまでを中心、既存公表時刻から24時間の重複確認は未完",
+      "status": "入口を取得、個別本文・表の期間内網羅未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "前回09:10から10:10 JSTまでを中心、既存公表時刻から24時間の重複確認は未完",
+      "status": "入口を取得、個別本文・表の期間内網羅未完"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "前回09:10から10:10 JSTまでを中心、既存公表時刻から24時間の重複確認は未完",
+      "status": "入口取得エラー"
+    },
+    {
+      "id": "fed_fomc",
+      "period": "前回09:10から10:10 JSTまでを中心、既存公表時刻から24時間の重複確認は未完",
+      "status": "入口を取得、個別本文・表の期間内網羅未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "前回09:10から10:10 JSTまでを中心、既存公表時刻から24時間の重複確認は未完",
+      "status": "入口を取得、個別本文・表の期間内網羅未完"
+    },
+    {
+      "id": "white_house",
+      "period": "前回09:10から10:10 JSTまでを中心、既存公表時刻から24時間の重複確認は未完",
+      "status": "入口を取得、個別本文・表の期間内網羅未完"
+    },
+    {
+      "id": "ofac",
+      "period": "前回09:10から10:10 JSTまでを中心、既存公表時刻から24時間の重複確認は未完",
+      "status": "入口を取得、個別本文・表の期間内網羅未完"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "前回09:10から10:10 JSTまでを中心、既存公表時刻から24時間の重複確認は未完",
+      "status": "入口と既出週報8ページ一部を画像確認"
+    },
+    {
+      "id": "fec_results",
+      "period": "前回09:10から10:10 JSTまでを中心、既存公表時刻から24時間の重複確認は未完",
+      "status": "入口を取得、個別本文・表の期間内網羅未完"
+    },
+    {
+      "id": "cfius",
+      "period": "前回09:10から10:10 JSTまでを中心、既存公表時刻から24時間の重複確認は未完",
+      "status": "入口を取得、個別本文・表の期間内網羅未完"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "missing": "対象期間の個別資料全件、既存URL/時刻/ハッシュ完全照合",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "missing": "対象期間の個別資料全件、既存URL/時刻/ハッシュ完全照合",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "missing": "対象期間の個別資料全件、既存URL/時刻/ハッシュ完全照合",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "missing": "対象期間の個別資料全件、既存URL/時刻/ハッシュ完全照合",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "missing": "対象期間の個別資料全件、既存URL/時刻/ハッシュ完全照合",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "missing": "対象期間の個別資料全件、既存URL/時刻/ハッシュ完全照合",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "missing": "対象期間の個別資料全件、既存URL/時刻/ハッシュ完全照合",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "missing": "対象期間の個別資料全件、既存URL/時刻/ハッシュ完全照合",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "missing": "対象期間の個別資料全件、既存URL/時刻/ハッシュ完全照合",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "missing": "対象期間の個別資料全件、既存URL/時刻/ハッシュ完全照合",
+      "retry": true
+    }
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/overview.pdf",
+      "published_date": "2026-12-23",
+      "published_at": null,
+      "retrieved_at": "2026-12-25T10:10:00+09:00",
+      "content": "12月18日週、米原油輸出は日量396.1万バレル、前週428.4万。原油純輸入は日量249.2万バレル、前週121.6万。石油製品を含む合計の純輸入はマイナス390.6万バレルで純輸出。",
+      "scope": "PDF8ページの表2から3行を画像確認・訳出。残るセル・脚注・全ページの原文/訳は未完。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE：原油純輸入増は国内供給を支える可能性があるが、生産・在庫・需要・輸出の変化で作用は異なる。需給逼迫・輸送障害は反証。金利・金・為替の方向は単週データから判定しない。"
+  ],
+  "historical_comparisons": [
+    "1973年の禁輸と比較すると供給・輸入依存が検討軸だが、今回の輸出入変動とは原因・規模が異なる。史料は後年の公的回顧で当時の情報ではない。インフレ・実質金利・流動性・エネルギー構造の同時点比較未完、3件は経済史全体ではない。"
+  ],
+  "scenarios": {
+    "days": "生産・輸出入・在庫の関連指標を確認",
+    "weeks": "輸入増が供給制約を緩和し需要が一定なら価格を抑える可能性。需要増や輸送障害は反証。",
+    "months": "価格が消費者物価へ転嫁され、金融政策・実質金利に影響するか確認。転嫁が弱ければ反証。",
+    "pairs": "USD/JPY EUR/USD USD/CHF USD/CAD AUD/USD は両側資料不足につき判断保留。"
+  },
+  "invalidations": [
+    "供給障害",
+    "需要増",
+    "生産変動",
+    "価格転嫁不足"
+  ],
+  "review_after": null,
+  "review_status": "期限到来分の調査と市場データの照合未完",
+  "dedup": "EIA既出週報の図表確認、重複JSONなし。全URL・時刻・ハッシュの網羅照合未完。",
+  "sync": "前回確認DB同期51684078249 failure、取込時None.replace例外。原因レコード未特定。日本語成果物51684078165 failure、既存翻訳ファイルとの不変衝突。現在のDB反映は未確認。",
+  "morning_summary": "提供・表示未確認",
+  "pc_notification": "未確認",
+  "retry": [
+    "10情報源の個別本文・表",
+    "既出PDFの残ページと全文訳",
+    "DB取込の日時欠損値処理",
+    "日本語成果物の不変衝突",
+    "期限到来分のレビュー"
+  ]
+}
