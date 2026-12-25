@@ -1,0 +1,154 @@
+{
+  "id": "us-policy-20261225T080953Z-partial",
+  "as_of": "2026-12-25T17:09:53+09:00",
+  "document_ids": [
+    "eia-wpsr-tables-20261223-page9-partial"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period": "2026-12-25 16:09〜17:09 JST中心。最新保存公表時刻からの24時間重複照合は未完。",
+      "status": "入口取得、個別文書網羅未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "2026-12-25 16:09〜17:09 JST中心。最新保存公表時刻からの24時間重複照合は未完。",
+      "status": "入口取得、結果の動的表未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "2026-12-25 16:09〜17:09 JST中心。最新保存公表時刻からの24時間重複照合は未完。",
+      "status": "入口取得、結果表の行未表示"
+    },
+    {
+      "id": "fed_fomc",
+      "period": "2026-12-25 16:09〜17:09 JST中心。最新保存公表時刻からの24時間重複照合は未完。",
+      "status": "入口取得、個別文書網羅未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "2026-12-25 16:09〜17:09 JST中心。最新保存公表時刻からの24時間重複照合は未完。",
+      "status": "入口取得、SOMA APIエラー・個別取引未確認"
+    },
+    {
+      "id": "white_house",
+      "period": "2026-12-25 16:09〜17:09 JST中心。最新保存公表時刻からの24時間重複照合は未完。",
+      "status": "入口取得、個別文書網羅未完"
+    },
+    {
+      "id": "ofac",
+      "period": "2026-12-25 16:09〜17:09 JST中心。最新保存公表時刻からの24時間重複照合は未完。",
+      "status": "一覧は読み込み中のままで未取得"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "2026-12-25 16:09〜17:09 JST中心。最新保存公表時刻からの24時間重複照合は未完。",
+      "status": "週報PDFをリンク経由で取得、9ページの表の2行を画像確認し部分訳"
+    },
+    {
+      "id": "fec_results",
+      "period": "2026-12-25 16:09〜17:09 JST中心。最新保存公表時刻からの24時間重複照合は未完。",
+      "status": "入口取得、州認証差分未確認"
+    },
+    {
+      "id": "cfius",
+      "period": "2026-12-25 16:09〜17:09 JST中心。最新保存公表時刻からの24時間重複照合は未完。",
+      "status": "入口取得、個別政策差分未確認"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "missing": "入口取得、個別文書網羅未完。対象期間の個別本文・表と既存URL・時刻・ハッシュの全件照合未完。",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "missing": "入口取得、結果の動的表未取得。対象期間の個別本文・表と既存URL・時刻・ハッシュの全件照合未完。",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "missing": "入口取得、結果表の行未表示。対象期間の個別本文・表と既存URL・時刻・ハッシュの全件照合未完。",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "missing": "入口取得、個別文書網羅未完。対象期間の個別本文・表と既存URL・時刻・ハッシュの全件照合未完。",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "missing": "入口取得、SOMA APIエラー・個別取引未確認。対象期間の個別本文・表と既存URL・時刻・ハッシュの全件照合未完。",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "missing": "入口取得、個別文書網羅未完。対象期間の個別本文・表と既存URL・時刻・ハッシュの全件照合未完。",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "missing": "一覧は読み込み中のままで未取得。対象期間の個別本文・表と既存URL・時刻・ハッシュの全件照合未完。",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "missing": "週報PDFをリンク経由で取得、9ページの表の2行を画像確認し部分訳。対象期間の個別本文・表と既存URL・時刻・ハッシュの全件照合未完。",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "missing": "入口取得、州認証差分未確認。対象期間の個別本文・表と既存URL・時刻・ハッシュの全件照合未完。",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "missing": "入口取得、個別政策差分未確認。対象期間の個別本文・表と既存URL・時刻・ハッシュの全件照合未完。",
+      "retry": true
+    }
+  ],
+  "facts": [
+    {
+      "document_id": "eia-wpsr-tables-20261223-page9-partial",
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/overview.pdf",
+      "published_date": "2026-12-23",
+      "published_at": null,
+      "retrieved_at": "2026-12-25T17:09:53+09:00",
+      "content": "12月18日週の原油輸入速報はカナダから日量408.6万バレル（前週373.3万）、ベネズエラから58.8万バレル（前週23.4万）。一部推計。",
+      "scope": "PDF9ページ表3の2行・注記の一部のみ。その他の行・脚注と1〜8ページ全文訳は未完。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE：輸入元の構成変化が持続すれば供給・輸送・制裁リスクへの感応度が変わり得る。単週変動は反証要因。原油供給と需要の変化が価格を通じ物価・景気に波及すれば政策・実質金利や資金需給にも影響し得る。"
+  ],
+  "historical_comparisons": [
+    "1973年の禁輸・減産は供給制約だが今回は輸入先別の週間速報で原因と規模は異なる。後年の回顧は当時の情報としない。両時期のインフレ・実質金利・流動性・エネルギー構造の同時点比較未完。初期3件は精度未検証。"
+  ],
+  "scenarios": {
+    "days": "国別輸入と供給・輸送情報を照合。",
+    "weeks": "輸入構成の変化が続き供給障害があれば供給制約につながり得る。継続せず他から補完されれば反証。",
+    "months": "原油価格の物価・景気への転嫁と政策・実質金利を確認。",
+    "pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは両側資料不足で判断保留。"
+  },
+  "invalidations": [
+    "単週の一時変動",
+    "代替供給の増加",
+    "価格・物価への転嫁不足"
+  ],
+  "review_after": null,
+  "review_status": "期限到来分の個別レビュー未完",
+  "dedup": "概要は既存JSON、表PDFは別文書。既存名とURLを確認、全レコードのハッシュ照合は未完。",
+  "sync": "PDF部分JSONのGitHub保存とPostgreSQL反映は別。同期結果未確認、以前の失敗記録あり。",
+  "morning_summary": "提供・表示未確認",
+  "pc_notification": "実機未確認",
+  "retry": [
+    "PDF1〜8ページと9ページ残数値・脚注の訳",
+    "財務省入札・買戻し",
+    "OFAC一覧",
+    "NY連銀SOMA API",
+    "事後レビュー",
+    "DB同期結果"
+  ]
+}
