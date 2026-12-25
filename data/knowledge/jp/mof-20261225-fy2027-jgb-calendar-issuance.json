@@ -1,0 +1,31 @@
+{
+  "source": "財務省",
+  "published_date": "2026-12-25",
+  "published_at": null,
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-25T11:07:13+09:00",
+  "notification_eligible": true,
+  "rights": "財務省の利用条件 https://www.mof.go.jp/about_mof/notice/index.html を確認。PDF・原文を複製せず、公式URLと要約を保存。",
+  "supersedes": null,
+  "id": "mof-20261225-fy2027-jgb-calendar-issuance",
+  "title_ja": "2027年度の国債市中発行計画、カレンダーベース168.5兆円",
+  "summary_ja": "財務省は2027年度のカレンダーベース市中発行を168.5兆円とし、２年債を31.2兆円としました。",
+  "source_url": "https://www.mof.go.jp/jgbs/issuance_plan/fy2027/calendar261225.pdf",
+  "document_type": "年限別カレンダーベース発行計画",
+  "facts_ja": [
+    "カレンダーベース市中発行予定額は168.5兆円で2026年度当初と同額、同年度第2次補正後の166.6兆円と比べ1.9兆円増。",
+    "2年債31.2兆円、5年債30.0兆円、10年債31.2兆円、20年債8.4兆円、30年債7.2兆円、40年債1.8兆円。",
+    "2年債は2026年度第2次補正後の33.2兆円より2.0兆円減、割引短期国債は40.2兆円から44.8兆円へ4.6兆円増。",
+    "市場環境と発行状況に応じて発行額を変更する可能性がある。これは予定であり入札結果や売買実績ではない。"
+  ],
+  "inference_ja": "年限別供給の構成は需給に関係し得るが、実際の入札需要、市場が織り込んだ想定、日銀オペおよび米国側の金利情報が不足しており、名目・実質金利、金、ドル円の方向は判断保留。",
+  "content_scope": "1ページPDFの表・注記を画像で確認し要約。",
+  "missing_parts": [
+    "公表時刻不明。",
+    "実際の入札・発行・流通売買は未発生または未確認。"
+  ],
+  "related_urls": [
+    "https://www.mof.go.jp/jgbs/issuance_plan/fy2027/20261225.html"
+  ],
+  "dedup_note": "既存JPファイル名およびPDF URLのGitHub検索で一致なし。検索の網羅性と既存全レコードの内容ハッシュ照合は未確認。"
+}
