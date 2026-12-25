@@ -1,0 +1,32 @@
+{
+  "id": "mof-20261225-retail-jgb-plus-product",
+  "title_ja": "財務省、個人向け国債の新商品と条件変更を公表",
+  "summary_ja": "財務省は個人向け国債の変動10年の条件変更と、複利10年・20年の導入予定を公表しました。",
+  "source": "財務省",
+  "source_url": "https://www.mof.go.jp/jgbs/issuance_plan/kojinmuke_new/kojinmuke_new.pdf",
+  "published_date": "2026-12-25",
+  "published_at": null,
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-25T12:06:11+09:00",
+  "notification_eligible": true,
+  "document_type": "個人向け国債の商品性に関する公表",
+  "facts_ja": [
+    "変動10年の基準金利に対する掛け目を0.66から0.76に見直し、購入単位を1万円から1千円に引き下げる。2027年10月募集分から適用し、購入単位は取扱金融機関によって異なる場合がある。",
+    "複利10年と複利20年の導入、中途換金禁止期間の1年から6か月への短縮は2029年1月募集分から適用する。",
+    "新型窓口販売国債は2027年10月募集分から取扱いを終了する。変更は適用開始日以降に発行される国債に適用され、それ以前の発行条件は変更されない。",
+    "新たな商品は固定金利の複利運用型で、1年複利の利子を満期一括で支払う。"
+  ],
+  "inference_ja": "商品の条件変更は個人投資家の需要と国債の保有構成に影響し得るが、実際の販売額や他資産からの資金移動は未確認で、金利・金・ドル円への方向は判断保留。発表は実際の販売・買戻し結果ではない。",
+  "related_urls": [
+    "https://www.mof.go.jp/jgbs/issuance_plan/kojinmuke_new/20261225.html"
+  ],
+  "content_scope": "公式告知本文と1ページPDFの図表・注記を画像で確認し要約。原文全文・PDFは複製しない。",
+  "missing_parts": [
+    "公表時刻不明。",
+    "実施後の募集実績と個人投資家の実際の資金移動は未確認。",
+    "既存全記録の内容ハッシュの完全照合は未完。"
+  ],
+  "rights": "財務省の利用条件 https://www.mof.go.jp/about_mof/notice/index.html を確認し、公式URLと要約のみ保存。",
+  "dedup_note": "JPディレクトリの2026年12月25日付ファイル名と公式HTML・PDF URLのGitHub検索では同一文書なし。検索の網羅性及び全件内容ハッシュ比較は未確認。",
+  "supersedes": null
+}
