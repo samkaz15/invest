@@ -1,0 +1,27 @@
+{
+  "id": "mof-20261225-fy2027-jgb-issuance-chart-review-20261226",
+  "source": "財務省",
+  "source_url": "https://www.mof.go.jp/jgbs/issuance_plan/fy2027/highlight261225.pdf",
+  "published_date": "2026-12-25",
+  "published_at": null,
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-26T02:06:22+09:00",
+  "title_ja": "2027年度国債発行計画の過去推移を補足",
+  "summary_ja": "財務省の発行計画概要は、2020年度の国債発行総額の実績を256.9兆円と示しました。",
+  "notification_eligible": false,
+  "supersedes": "mof-20261225-fy2027-jgb-outstanding-maturity-chart-review-20261226",
+  "facts_ja": [
+    "概要PDF4ページによる国債発行総額は、2020年度256.9兆円、2025年度182.1兆円で、いずれも実績。2026年度181.9兆円は2次補正後ベース、2027年度189.0兆円は当初計画ベース。",
+    "5ページのカレンダーベース市中発行額は、2026年度166.6兆円と2027年度168.5兆円。前者は最終補正ベース、後者は当初計画ベースであり、確定した入札・売買額ではない。",
+    "別の補完記録では2027年度末の残高と償還年限の推計を確認済み。"
+  ],
+  "inference_ja": "発行構成は将来の需給や調達条件に影響し得るが、投資家需要、実施額、市場の想定や日米実質金利を踏まえない単純な年次比較から金利・金・為替の方向は判断できない。",
+  "content_scope": "概要PDF4・5ページの図表を画像確認した部分要約。",
+  "missing_parts": [
+    "公表時刻不明。",
+    "概要PDF2・3ページの図表と全データ点の画像精査は未完。",
+    "日銀オペXLSX、財務省金利CSV未取得。",
+    "既存記録全件のURL・内容ハッシュ照合未完。"
+  ],
+  "rights": "財務省利用条件 https://www.mof.go.jp/about_mof/notice/index.html を参照し原文・図表の全文複製を避け要約。"
+}
