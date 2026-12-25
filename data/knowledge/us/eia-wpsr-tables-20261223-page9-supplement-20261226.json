@@ -1,0 +1,49 @@
+{
+  "id": "eia-wpsr-tables-20261223-page9-supplement-20261226",
+  "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/overview.pdf",
+  "title_en": "Weekly Petroleum Status Report: Preliminary Crude Imports by Country of Origin",
+  "title_ja": "EIA週間石油報告の原油輸入先別速報表の補足",
+  "published_at": null,
+  "published_date": "2026-12-23",
+  "published_time_note": "公表時刻・タイムゾーン不明",
+  "received_at": "2026-12-26T01:10:00+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "oil"
+  ],
+  "original_text": "Table 3. Preliminary Crude Imports by Country of Origin (thousand barrels per day). Current week ending 12/18/26; last week ending 12/11/26. Mexico: 217; 174. Saudi Arabia: 220; 224. Preliminary data collected weekly; some data estimated.",
+  "translation_ja": "表3：原産国別原油輸入速報（日量千バレル）。今週は2026年12月18日終了週、前週は12月11日終了週。メキシコ：217、174。サウジアラビア：220、224。週次収集の速報値で、一部は推計値。",
+  "facts_ja": [
+    "メキシコからの原油輸入は12月18日週に日量21.7万バレル、前週17.4万バレル。サウジアラビアからは同22.0万バレル、前週22.4万バレル。速報で一部推計。"
+  ],
+  "inference_ja": [
+    "単週の輸入先別数値のみでは価格方向や持続性を判断できない。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "PDF全9ページの全文・訳・表・脚注は未完。9ページは選択した2行以外と脚注の全訳未完。",
+    "PDF原本の再配布・個人情報・メタデータ確認およびSHA256未完、GitHubに原本未保存。",
+    "公表時刻・タイムゾーン不明。"
+  ],
+  "notification_eligible": false,
+  "supersedes": "eia-wpsr-tables-20261223-page9-partial",
+  "related_document_ids": [
+    "eia-wpsr-tables-20261223-page9-partial"
+  ],
+  "pdf": {
+    "page_count": 9,
+    "sha256": null,
+    "visual_review_complete": false,
+    "privacy_review_complete": false,
+    "pages": [
+      {
+        "page": 9,
+        "original_text": "Mexico: current week 217; last week 174. Saudi Arabia: current week 220; last week 224. Unit: thousand barrels per day.",
+        "translation_ja": "メキシコ：今週217、前週174。サウジアラビア：今週220、前週224。単位：日量千バレル。",
+        "extraction_status": "partial",
+        "translation_status": "partial"
+      }
+    ]
+  }
+}
