@@ -1,0 +1,106 @@
+{
+  "id": "us-policy-20261225T001026Z-partial",
+  "as_of": "2026-12-25T09:10:26+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period": "2026-12-25T08:10+09:00 から 09:10+09:00を中心。最新保存から24時間重複は未完。",
+      "status": "入口を確認、個別本文と表の期間内網羅は未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "2026-12-25T08:10+09:00 から 09:10+09:00を中心。最新保存から24時間重複は未完。",
+      "status": "入口を確認、個別本文と表の期間内網羅は未完"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "2026-12-25T08:10+09:00 から 09:10+09:00を中心。最新保存から24時間重複は未完。",
+      "status": "入口取得エラー"
+    },
+    {
+      "id": "fed_fomc",
+      "period": "2026-12-25T08:10+09:00 から 09:10+09:00を中心。最新保存から24時間重複は未完。",
+      "status": "入口を確認、個別本文と表の期間内網羅は未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "2026-12-25T08:10+09:00 から 09:10+09:00を中心。最新保存から24時間重複は未完。",
+      "status": "入口を確認、個別本文と表の期間内網羅は未完"
+    },
+    {
+      "id": "white_house",
+      "period": "2026-12-25T08:10+09:00 から 09:10+09:00を中心。最新保存から24時間重複は未完。",
+      "status": "入口を確認、個別本文と表の期間内網羅は未完"
+    },
+    {
+      "id": "ofac",
+      "period": "2026-12-25T08:10+09:00 から 09:10+09:00を中心。最新保存から24時間重複は未完。",
+      "status": "入口を確認、個別本文と表の期間内網羅は未完"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "2026-12-25T08:10+09:00 から 09:10+09:00を中心。最新保存から24時間重複は未完。",
+      "status": "入口と既出週報PDF7ページの2行を目視"
+    },
+    {
+      "id": "fec_results",
+      "period": "2026-12-25T08:10+09:00 から 09:10+09:00を中心。最新保存から24時間重複は未完。",
+      "status": "入口を確認、個別本文と表の期間内網羅は未完"
+    },
+    {
+      "id": "cfius",
+      "period": "2026-12-25T08:10+09:00 から 09:10+09:00を中心。最新保存から24時間重複は未完。",
+      "status": "入口を確認、個別本文と表の期間内網羅は未完"
+    }
+  ],
+  "missing_sources": [
+    "10情報源について前回からの個別本文・表の網羅",
+    "EIA PDF残るセル・脚注・ページの原文と訳",
+    "既存全件URL・日時・ハッシュ比較",
+    "過去分析の期限到来分と価格データ",
+    "米名目・実質金利データ表の検証"
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/overview.pdf",
+      "published_date": "2026-12-23",
+      "published_at": null,
+      "retrieved_at": "2026-12-25T09:10:26+09:00",
+      "scope": "PDF7ページ表2の2行を画像確認。PDF全体は未読あり。",
+      "ja": "12月18日週の留出燃料油輸入は日量11.1万バレル、前週15.9万バレル。ジェット燃料輸入は日量8.1万バレル、前週9.5万バレル。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 製品輸入減が続き国内供給・在庫が補わず需要が維持されれば製品価格を押し上げ得る。生産・在庫・需要変動で相殺されれば反証。金・ドル円の方向は判断保留。"
+  ],
+  "historical_comparisons": [
+    "1973年の禁輸・減産は供給制約の検討軸だが、今回の週次製品輸入減とは原因・規模が異なる。後年の解説を当時の情報としない。物価・実質金利・流動性・エネルギー構造の同時点比較は未完。"
+  ],
+  "scenarios": {
+    "days": "製品輸入、生産、在庫及び需要の追加値を確認。",
+    "weeks": "需給逼迫が持続し価格転嫁が起きれば物価に上昇圧力の可能性、需要減・国内生産増は反証。",
+    "months": "政策反応と実質金利・他国の景気を確認。",
+    "currency_pairs": "USD/JPY EUR/USD USD/CHF USD/CAD AUD/USDは両側資料不足で判断保留。"
+  },
+  "invalidations": [
+    "国内生産・在庫放出による補填",
+    "製品需要の低下",
+    "価格転嫁の不在"
+  ],
+  "review_after": null,
+  "review_status": "到来分の市場データ・評価は未完。",
+  "dedup": "EIA既出週報の確認のみ、JSON重複作成なし。",
+  "github_db_status": "run 51684078249 logs: import_us_knowledge.py line 38 calls replace on None; failed before import. Offending filename not printed; do not attribute to a specific record.",
+  "translation_workflow_status": "run 51684078165: immutable conflict at docs/translations/us/bls-20261113-oct-ppi-addendum-04fbfa15.ja.md. Existing file preserved, cause of discrepancy not determined.",
+  "retry": [
+    "日時NULL互換性の原因調査と安全な修正",
+    "不変翻訳の衝突原因調査",
+    "個別一次資料とハッシュ照合",
+    "EIA PDF残ページ",
+    "事後レビュー"
+  ],
+  "morning_summary": "提供・表示未確認",
+  "pc_notification": "実機未確認"
+}
