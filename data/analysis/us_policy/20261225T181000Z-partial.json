@@ -1,0 +1,103 @@
+{
+  "as_of": "2026-12-26T03:10:00+09:00",
+  "document_ids": [
+    "eia-wpsr-tables-20261223-page9-complete-20261226"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period": "2026-12-26T02:10:00+09:00/2026-12-26T03:10:00+09:00",
+      "coverage": "入口のみ。個別本文・表と期間全件の照合は未完",
+      "status": "partial"
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "2026-12-26T02:10:00+09:00/2026-12-26T03:10:00+09:00",
+      "coverage": "入口のみ。個別本文・表と期間全件の照合は未完",
+      "status": "partial"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "2026-12-26T02:10:00+09:00/2026-12-26T03:10:00+09:00",
+      "coverage": "入口のみ。個別本文・表と期間全件の照合は未完",
+      "status": "partial"
+    },
+    {
+      "id": "fed_fomc",
+      "period": "2026-12-26T02:10:00+09:00/2026-12-26T03:10:00+09:00",
+      "coverage": "入口のみ。個別本文・表と期間全件の照合は未完",
+      "status": "partial"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "2026-12-26T02:10:00+09:00/2026-12-26T03:10:00+09:00",
+      "coverage": "入口のみ。個別本文・表と期間全件の照合は未完",
+      "status": "partial"
+    },
+    {
+      "id": "white_house",
+      "period": "2026-12-26T02:10:00+09:00/2026-12-26T03:10:00+09:00",
+      "coverage": "入口のみ。個別本文・表と期間全件の照合は未完",
+      "status": "partial"
+    },
+    {
+      "id": "ofac",
+      "period": "2026-12-26T02:10:00+09:00/2026-12-26T03:10:00+09:00",
+      "coverage": "入口のみ。個別本文・表と期間全件の照合は未完",
+      "status": "一覧は読み込み中、項目未取得"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "2026-12-26T02:10:00+09:00/2026-12-26T03:10:00+09:00",
+      "coverage": "入口および12月23日公表の週報概要本文",
+      "status": "partial"
+    },
+    {
+      "id": "fec_results",
+      "period": "2026-12-26T02:10:00+09:00/2026-12-26T03:10:00+09:00",
+      "coverage": "入口のみ。個別本文・表と期間全件の照合は未完",
+      "status": "partial"
+    },
+    {
+      "id": "cfius",
+      "period": "2026-12-26T02:10:00+09:00/2026-12-26T03:10:00+09:00",
+      "coverage": "入口のみ。個別本文・表と期間全件の照合は未完",
+      "status": "partial"
+    }
+  ],
+  "missing_sources": [
+    "24時間重複期間と全記録のURL・内容ハッシュの完全照合",
+    "OFAC措置一覧",
+    "財務省国債入札・買戻し、NY連銀個別オペの全件",
+    "州選挙認証",
+    "EIA週報表PDF1〜8ページの全原文・訳・脚注、原本の安全性検査とGitHub保存",
+    "歴史ケースの比較とreview_after到来分のレビュー"
+  ],
+  "facts": [
+    {
+      "document_id": "eia-wpsr-tables-20261223-page9-complete-20261226",
+      "text": "EIAの12月18日終了週の原油輸入先別表は週次速報、一部推計。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "type": "INFERENCE",
+      "text": "原油供給が持続的に制約されればエネルギー物価を通じ政策金利に影響し得る。輸入の一週変化のみで市場方向を判断できない。"
+    }
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USD",
+      "assessment": "通貨双方の資料不足により方向判断保留"
+    }
+  ],
+  "invalidations": [
+    "供給代替が十分、輸入構成変化が一時的、物価への波及が小さい場合"
+  ],
+  "review_after": null,
+  "db_status": "EIA前回補完commit 91f5102c0d46bfb6f99091069dc71192a0736d93のUS knowledge database syncはfailure。ログ上はimport_us_knowledge.pyが日時のnullにreplaceを呼びAttributeError。該当レコードはログから不明。PostgreSQL反映未確認。",
+  "notes": "過去3ケースは初期要約で予測精度未検証。"
+}
