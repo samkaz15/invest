@@ -1,0 +1,151 @@
+{
+  "id": "us-policy-20261225T040954Z-partial",
+  "as_of": "2026-12-25T13:09:54+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period": "2026-12-25 12:09〜13:09 JSTを中心に入口を確認。直近保存済み公表時刻から24時間の重複確認は未完。",
+      "status": "入口取得、対象期間の個別資料照合未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "2026-12-25 12:09〜13:09 JSTを中心に入口を確認。直近保存済み公表時刻から24時間の重複確認は未完。",
+      "status": "入口取得、入札結果の動的表を未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "2026-12-25 12:09〜13:09 JSTを中心に入口を確認。直近保存済み公表時刻から24時間の重複確認は未完。",
+      "status": "入口取得、結果の動的表は行が表示されず"
+    },
+    {
+      "id": "fed_fomc",
+      "period": "2026-12-25 12:09〜13:09 JSTを中心に入口を確認。直近保存済み公表時刻から24時間の重複確認は未完。",
+      "status": "入口取得、個別声明等の差分未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "2026-12-25 12:09〜13:09 JSTを中心に入口を確認。直近保存済み公表時刻から24時間の重複確認は未完。",
+      "status": "入口とSOMA保有説明本文を確認、保有残高表とAPI取得失敗、個別売買未確認"
+    },
+    {
+      "id": "white_house",
+      "period": "2026-12-25 12:09〜13:09 JSTを中心に入口を確認。直近保存済み公表時刻から24時間の重複確認は未完。",
+      "status": "入口取得、個別資料の全件照合未完"
+    },
+    {
+      "id": "ofac",
+      "period": "2026-12-25 12:09〜13:09 JSTを中心に入口を確認。直近保存済み公表時刻から24時間の重複確認は未完。",
+      "status": "入口は読み込み中のまま一覧未取得"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "2026-12-25 12:09〜13:09 JSTを中心に入口を確認。直近保存済み公表時刻から24時間の重複確認は未完。",
+      "status": "入口取得、PDF全ページ未取得"
+    },
+    {
+      "id": "fec_results",
+      "period": "2026-12-25 12:09〜13:09 JSTを中心に入口を確認。直近保存済み公表時刻から24時間の重複確認は未完。",
+      "status": "入口取得、州認証差分未確認"
+    },
+    {
+      "id": "cfius",
+      "period": "2026-12-25 12:09〜13:09 JSTを中心に入口を確認。直近保存済み公表時刻から24時間の重複確認は未完。",
+      "status": "入口取得、個別政策差分未確認"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "missing": "入口取得、対象期間の個別資料照合未完。対象期間の個別一次資料・既存URL/公表時刻/内容ハッシュの網羅照合未完。",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "missing": "入口取得、入札結果の動的表を未取得。対象期間の個別一次資料・既存URL/公表時刻/内容ハッシュの網羅照合未完。",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "missing": "入口取得、結果の動的表は行が表示されず。対象期間の個別一次資料・既存URL/公表時刻/内容ハッシュの網羅照合未完。",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "missing": "入口取得、個別声明等の差分未完。対象期間の個別一次資料・既存URL/公表時刻/内容ハッシュの網羅照合未完。",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "missing": "入口とSOMA保有説明本文を確認、保有残高表とAPI取得失敗、個別売買未確認。対象期間の個別一次資料・既存URL/公表時刻/内容ハッシュの網羅照合未完。",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "missing": "入口取得、個別資料の全件照合未完。対象期間の個別一次資料・既存URL/公表時刻/内容ハッシュの網羅照合未完。",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "missing": "入口は読み込み中のまま一覧未取得。対象期間の個別一次資料・既存URL/公表時刻/内容ハッシュの網羅照合未完。",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "missing": "入口取得、PDF全ページ未取得。対象期間の個別一次資料・既存URL/公表時刻/内容ハッシュの網羅照合未完。",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "missing": "入口取得、州認証差分未確認。対象期間の個別一次資料・既存URL/公表時刻/内容ハッシュの網羅照合未完。",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "missing": "入口取得、個別政策差分未確認。対象期間の個別一次資料・既存URL/公表時刻/内容ハッシュの網羅照合未完。",
+      "retry": true
+    }
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.newyorkfed.org/markets/soma-holdings",
+      "published_at": null,
+      "retrieved_at": "2026-12-25T13:09:54+09:00",
+      "original_excerpt": "The New York Fed has been selected by the Federal Open Market Committee (FOMC) as the Reserve Bank that executes transactions for the SOMA.",
+      "translation_ja": "ニューヨーク連銀は、SOMAの取引を執行する連邦準備銀行として連邦公開市場委員会に選定されている。",
+      "scope": "公開説明本文の一文を確認。更新された保有額や個別取引の表は取得できず。既存の一般説明で新規発表ではない。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: FRB購入が実施され民間が保有する国債の供給が減れば需給や準備預金に影響し得る。償還や他主体需要の変化なども作用し、残高だけでは売買額を確定できない。"
+  ],
+  "historical_comparisons": [
+    "2020年3月15日のFRB発表は市場機能を支える国債・MBS保有増加方針を示した当時の一次資料。今回の個別売買データは未取得で、現在の購入と同一視できない。当時と現在のインフレ・実質金利・流動性・エネルギー構造の同時点値は未確認。3ケースは初期要約で予測精度未検証。"
+  ],
+  "scenarios": {
+    "days": "個別売買と決済額を確認。",
+    "weeks": "購入と償還、投資家需要が変化する場合の需給を比較する。",
+    "months": "資金供給から物価・景気・政策金利・実質金利への波及を資料で検証する。",
+    "pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは通貨双方の資料不足により判断保留。"
+  },
+  "invalidations": [
+    "償還・売却による残高減少",
+    "市場参加者需要の変化",
+    "政策反応または物価転嫁が想定と異なる"
+  ],
+  "review_after": null,
+  "review_status": "期限到来分の個別レビュー未完",
+  "dedup": "一般説明を再保存せず。既存メール経路を含む全件ハッシュ照合未完。",
+  "sync": "前回までにDB同期失敗記録あり。今回PostgreSQL反映未確認。",
+  "morning_summary": "提供・表示未確認",
+  "pc_notification": "未確認",
+  "retry": [
+    "買戻し・入札結果表",
+    "SOMA保有APIと個別売買",
+    "OFAC一覧",
+    "EIA PDF",
+    "事後レビュー",
+    "DB同期"
+  ]
+}
