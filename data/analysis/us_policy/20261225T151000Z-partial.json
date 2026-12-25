@@ -1,0 +1,102 @@
+{
+  "as_of": "2026-12-26T00:10:00+09:00",
+  "document_ids": [
+    "white-house-20261224-white-collar-offshoring-memorandum"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "checked_at": "2026-12-26T00:10:00+09:00",
+      "target_period": "2026-12-25T23:10:00+09:00/2026-12-26T00:10:00+09:00",
+      "coverage": "入口のみ。個別本文・表の期間全件は未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "checked_at": "2026-12-26T00:10:00+09:00",
+      "target_period": "2026-12-25T23:10:00+09:00/2026-12-26T00:10:00+09:00",
+      "coverage": "入口のみ。個別本文・表の期間全件は未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "checked_at": "2026-12-26T00:10:00+09:00",
+      "target_period": "2026-12-25T23:10:00+09:00/2026-12-26T00:10:00+09:00",
+      "coverage": "入口のみ。個別本文・表の期間全件は未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "checked_at": "2026-12-26T00:10:00+09:00",
+      "target_period": "2026-12-25T23:10:00+09:00/2026-12-26T00:10:00+09:00",
+      "coverage": "入口のみ。個別本文・表の期間全件は未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "checked_at": "2026-12-26T00:10:00+09:00",
+      "target_period": "2026-12-25T23:10:00+09:00/2026-12-26T00:10:00+09:00",
+      "coverage": "入口のみ。個別本文・表の期間全件は未確認"
+    },
+    {
+      "id": "white_house",
+      "checked_at": "2026-12-26T00:10:00+09:00",
+      "target_period": "2026-12-25T23:10:00+09:00/2026-12-26T00:10:00+09:00",
+      "coverage": "入口と既存12月24日覚書本文、重複URLを確認"
+    },
+    {
+      "id": "ofac",
+      "checked_at": "2026-12-26T00:10:00+09:00",
+      "target_period": "2026-12-25T23:10:00+09:00/2026-12-26T00:10:00+09:00",
+      "coverage": "入口のみ。個別本文・表の期間全件は未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "checked_at": "2026-12-26T00:10:00+09:00",
+      "target_period": "2026-12-25T23:10:00+09:00/2026-12-26T00:10:00+09:00",
+      "coverage": "入口のみ。個別本文・表の期間全件は未確認"
+    },
+    {
+      "id": "fec_results",
+      "checked_at": "2026-12-26T00:10:00+09:00",
+      "target_period": "2026-12-25T23:10:00+09:00/2026-12-26T00:10:00+09:00",
+      "coverage": "入口のみ。個別本文・表の期間全件は未確認"
+    },
+    {
+      "id": "cfius",
+      "checked_at": "2026-12-26T00:10:00+09:00",
+      "target_period": "2026-12-25T23:10:00+09:00/2026-12-26T00:10:00+09:00",
+      "coverage": "入口のみ。個別本文・表の期間全件は未確認"
+    }
+  ],
+  "missing_sources": [
+    "24時間重複期間の全件と内容ハッシュ照合",
+    "OFACはLoading actions表示で措置一覧未取得",
+    "Treasury入札・買戻しとNY連銀売買の個別結果の全件",
+    "EIA 12月23日overview.pdfの取得・全ページ表脚注翻訳",
+    "州認証",
+    "史料3件の比較と事後レビュー対象の確認"
+  ],
+  "facts": [
+    {
+      "document_id": "white-house-20261224-white-collar-offshoring-memorandum",
+      "fact": "大統領覚書は海外移転の影響評価を45日以内、連邦調達に関する評価と勧告を90日以内に求める。禁止自体を決定していない。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "type": "INFERENCE",
+      "text": "将来制限が実施され調達費用・国内労働需要が変化すれば物価や政策金利に波及し得る。"
+    }
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "pairs": "USD/JPY, EUR/USD, USD/CHF, USD/CAD, AUD/USD",
+      "assessment": "通貨双方の根拠不足で方向判断保留"
+    }
+  ],
+  "invalidations": [
+    "制限不採用、対象限定、企業の代替調整、労働需要や物価への影響が小さいこと"
+  ],
+  "review_after": null,
+  "notes": "政府の雇用に関する主張は独立検証未実施。新規知見JSONなし。PostgreSQL、朝まとめ提供、PC通知は未確認。"
+}
