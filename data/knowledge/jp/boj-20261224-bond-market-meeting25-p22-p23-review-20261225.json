@@ -1,0 +1,64 @@
+{
+  "id": "boj-20261224-bond-market-meeting25-p22-p23-review-20261225",
+  "supersedes": "boj-20261224-bond-market-meeting25-p20-p21-review-20261225",
+  "title_ja": "債券市場参加者会合資料の金利図表を追加確認",
+  "summary_ja": "短期金利、国庫短期証券利回りと国債利回り曲線の図表を確認しました。",
+  "notification_eligible": false,
+  "source_url": "https://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf",
+  "published_date": "2026-12-24",
+  "published_at": null,
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-25T19:06:21+09:00",
+  "facts_ja": [
+    "PDF22ページは無担保コールレート、GCレポレートおよび3か月・6か月・1年の国庫短期証券利回りを図示。",
+    "PDF23ページは2・5・10年、20・30・40年国債利回りと複数時点のイールドカーブを図示。図の期間や単利・複利の注記に注意。",
+    "会合資料に含まれる過去の名目金利図表であり、新たな政策決定や日銀の国債売買結果ではない。"
+  ],
+  "inference_ja": "国債利回り曲線は資金調達や需給の検討材料だが、この資料だけで実質金利・金・ドル円の方向は判断できない。",
+  "pdf": {
+    "page_count": 29,
+    "previously_reviewed_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "newly_visually_reviewed_pages": [
+      22,
+      23
+    ],
+    "unreviewed_pages": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "visual_review_complete": false
+  },
+  "missing_parts": [
+    "24〜29ページの図表・注記の視覚確認",
+    "10・11・13〜20・22〜23ページの全データ点の精査",
+    "公表時刻"
+  ],
+  "dedup_note": "既出資料の未読ページ補完として新IDで記録し旧記録を保持。再通知なし。",
+  "rights": "日本銀行利用条件 https://www.boj.or.jp/about/copyright.htm を参照し全文・図表を複製せず公式URLと要約を保存。"
+}
