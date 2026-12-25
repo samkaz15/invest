@@ -1,0 +1,65 @@
+{
+  "id": "boj-20261224-bond-market-meeting25-p24-p25-review-20261225",
+  "supersedes": "boj-20261224-bond-market-meeting25-p22-p23-review-20261225",
+  "title_ja": "債券市場参加者会合資料の国債買入れ図表を追加確認",
+  "summary_ja": "既決の国債買入れ計画と、期間別の買入れ予定額を示す図表を確認しました。",
+  "notification_eligible": false,
+  "source_url": "https://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf",
+  "published_date": "2026-12-24",
+  "published_at": null,
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-25T20:06:18+09:00",
+  "facts_ja": [
+    "PDF24ページは2026年6月決定の長期国債買入れ運営計画を掲載。2027年3月まで原則四半期ごとに2,000億円程度減額、2027年4月以降は月間2兆円程度の買入れを行う計画と説明。",
+    "長期金利が急激に上昇した場合は機動的な買入額の増額等を行い、必要に応じて会合で買入れペースを見直す柔軟性を説明。",
+    "PDF25ページは国債買入額の四半期推移と残存期間別の月間オファー額を掲載。2026年10〜12月には予定額を含み、買入れの実績額と同一ではない。",
+    "既決計画の説明であり、この図表自体は新たな政策決定ではない。"
+  ],
+  "inference_ja": "買入額が予定どおり減れば他の投資家による吸収が必要となり得るが、発行額・償還・民間需要や柔軟な追加買入れ次第で需給影響は変わる。金・ドル円の方向は判断保留。",
+  "pdf": {
+    "page_count": 29,
+    "previously_reviewed_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "newly_visually_reviewed_pages": [
+      24,
+      25
+    ],
+    "unreviewed_pages": [
+      26,
+      27,
+      28,
+      29
+    ],
+    "visual_review_complete": false
+  },
+  "missing_parts": [
+    "PDF26〜29ページの図表・注記の視覚確認",
+    "10・11・13〜20・22〜25ページの全データ点の精査",
+    "公表時刻"
+  ],
+  "dedup_note": "既出資料の未読ページ補完として新IDとsupersedesで保存、旧記録を保持し再通知しない。",
+  "rights": "日本銀行利用条件 https://www.boj.or.jp/about/copyright.htm を参照し全文・図表を複製せず公式URLと要約を保存。"
+}
