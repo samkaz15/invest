@@ -1,0 +1,50 @@
+{
+  "id": "treasury-genius-state-similarity-rule-pdf-20261223-partial-20261227",
+  "source_url": "https://content.govdelivery.com/attachments/USTREAS/2026/12/23/file_attachments/3908200/Treasury_State_Similarity_Final_Rule_12.23.26%20Posting.pdf",
+  "title_en": "GENIUS Act State Substantial Similarity Final Rule",
+  "title_ja": "財務省のステーブルコイン州規制原則：準備資産の部分補足",
+  "published_at": null,
+  "published_date": "2026-12-23",
+  "received_at": "2026-12-27T01:09:27+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "treasuries",
+    "other_us"
+  ],
+  "original_text": "Following careful consideration of the comments received, Treasury is finalizing the principle for reserve assets at paragraph 1521.4(a) as proposed, with certain clarifications. The final rule continues to provide that State-level regulatory regimes may allow reserve assets not listed in the GENIUS Act only if such reserve assets are approved by the OCC as similarly liquid Federal Government-issued assets in accordance with section 4(a)(1)(A)(vii) of the Act (12 U.S.C. 5903(a)(1)(A)(vii)).",
+  "translation_ja": "寄せられた意見を慎重に検討した結果、財務省は1521.4(a)の準備資産に関する原則を、一部を明確化したうえで提案どおり最終化する。最終規則は引き続き、州規制制度がGENIUS法に列挙されていない準備資産を認められるのは、それらが同法4(a)(1)(A)(vii)に従って同程度に流動性のある連邦政府発行資産として通貨監督庁（OCC）に承認された場合に限ると定めている。",
+  "facts_ja": [
+    "PDFの83ページの抜粋では、GENIUS法に列挙されない準備資産について、同程度に流動性のある連邦政府発行資産としてOCCの承認を条件とする州規制の原則が記述される。",
+    "官報掲載前文書であり、掲載版が正式文書。発効は未確認。"
+  ],
+  "inference_ja": [
+    "適格資産の範囲は保有資産の選択肢に関係し得るが、発行残高・現保有構成・規則全体は未確認のため米国債需要の方向・規模は判断保留。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "前回の1〜2ページ抜粋以外、今回確認した83ページの上記部分以外、および3〜82・84〜247ページは未読・未翻訳。",
+    "全ページの図表・脚注・画像の視覚確認、PDFハッシュ・プライバシー確認と原本保存は未実施。",
+    "正式官報版・発効日、準備資産規制全体は未確認。"
+  ],
+  "notification_eligible": false,
+  "supersedes": "treasury-genius-state-similarity-rule-pdf-20261223-partial-20261226",
+  "pdf": {
+    "sha256": null,
+    "page_count": 247,
+    "ocr_used": false,
+    "visual_review_complete": false,
+    "privacy_review_complete": false,
+    "original_saved": false,
+    "pages": [
+      {
+        "page": 83,
+        "original_text": "Following careful consideration of the comments received, Treasury is finalizing the principle for reserve assets at paragraph 1521.4(a) as proposed, with certain clarifications. The final rule continues to provide that State-level regulatory regimes may allow reserve assets not listed in the GENIUS Act only if such reserve assets are approved by the OCC as similarly liquid Federal Government-issued assets in accordance with section 4(a)(1)(A)(vii) of the Act (12 U.S.C. 5903(a)(1)(A)(vii)).",
+        "extraction_status": "partial_excerpt",
+        "translation_ja": "寄せられた意見を慎重に検討した結果、財務省は1521.4(a)の準備資産に関する原則を、一部を明確化したうえで提案どおり最終化する。最終規則は引き続き、州規制制度がGENIUS法に列挙されていない準備資産を認められるのは、それらが同法4(a)(1)(A)(vii)に従って同程度に流動性のある連邦政府発行資産として通貨監督庁（OCC）に承認された場合に限ると定めている。",
+        "translation_status": "partial"
+      }
+    ]
+  },
+  "dedup_note": "前回PDF部分記録の補完として新IDで保存。原文全体のハッシュ比較は未完。"
+}
