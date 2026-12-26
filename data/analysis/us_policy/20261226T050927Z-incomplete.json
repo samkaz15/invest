@@ -1,0 +1,102 @@
+{
+  "as_of": "2026-12-26T14:09:27+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "coverage": "入口ページ取得のみ、対象期間の確認未完了",
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "treasury_auctions",
+      "coverage": "入口ページ取得のみ、対象期間の確認未完了",
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "treasury_buybacks",
+      "coverage": "入口ページ取得のみ、対象期間の確認未完了",
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "fed_fomc",
+      "coverage": "入口ページ取得のみ、対象期間の確認未完了",
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "nyfed_operations",
+      "coverage": "入口ページ取得のみ、対象期間の確認未完了",
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "white_house",
+      "coverage": "入口ページ取得のみ、対象期間の確認未完了",
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "ofac",
+      "coverage": "入口ページ取得のみ、対象期間の確認未完了",
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "eia_petroleum",
+      "coverage": "入口ページ取得のみ、対象期間の確認未完了",
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "fec_results",
+      "coverage": "入口ページ取得のみ、対象期間の確認未完了",
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "cfius",
+      "coverage": "入口ページ取得のみ、対象期間の確認未完了",
+      "period_start": null,
+      "period_end": null
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "limitations": [
+    "各情報源の個別本文、表、PDFと既存レコードとの差分・ハッシュ照合が未完了。取得失敗または未確認を新着なしと扱わない。",
+    "史料付きケースおよび期限到来レビューは未確認。通貨ペア判断保留。",
+    "DB同期とPC通知は未確認。"
+  ],
+  "retry": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ]
+}
