@@ -1,0 +1,53 @@
+{
+  "as_of": "2026-12-26T22:09:26Z",
+  "document_ids": [
+    "eia-wpsr-summary-20261223-week-ending-20261218"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "全情報源の24時間重複期間の始点",
+    "入札・買戻し・NY連銀個別結果",
+    "OFAC一覧",
+    "EIA PDF全ページの訳・視覚確認と安全な原本保存",
+    "州選挙認証",
+    "全既存JSONのハッシュ照合",
+    "歴史史料・期限到来レビュー"
+  ],
+  "facts": [
+    {
+      "document_id": "eia-wpsr-summary-20261223-week-ending-20261218",
+      "text": "EIA表1のテキストでは12月18日終了週の原油輸入は日量645.3万バレル、輸出396.1万バレル。商業在庫は4億2330万バレル。PDF全9ページ。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 他の条件が一定なら輸入増・輸出減は国内供給を支え得るが、精製投入や世界需要・事前予想も影響する。価格方向は不明。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "需給と市場の織り込みを確認",
+    "weeks": "次週の在庫・輸出入を確認",
+    "months": "需要と物価・金利の反応を確認",
+    "fx": "両側の資料不足によりUSDJPY・EURUSD等は判断保留"
+  },
+  "invalidations": [
+    "輸入減・輸出増や精製需要の変化",
+    "市場の織り込みとの相違"
+  ],
+  "review_after": null,
+  "db_status": "既存EIA要約追加コミットのUS knowledge database syncはfailure。原因・その後の反映状況は未確認。",
+  "notification_status": "個別通知なし",
+  "morning_summary_status": "取り込み未確認",
+  "status": "partial"
+}
