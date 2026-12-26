@@ -1,0 +1,101 @@
+{
+  "as_of": "2026-12-26T11:09:47+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period": "2026-12-26T10:09:48+09:00/2026-12-26T11:09:47+09:00",
+      "status": "partial",
+      "coverage": "入口取得、個別本文・表と24時間重複照合未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "2026-12-26T10:09:48+09:00/2026-12-26T11:09:47+09:00",
+      "status": "partial",
+      "coverage": "入口取得、個別本文・表と24時間重複照合未完"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "2026-12-26T10:09:48+09:00/2026-12-26T11:09:47+09:00",
+      "status": "partial",
+      "coverage": "入口取得、個別本文・表と24時間重複照合未完"
+    },
+    {
+      "id": "fed_fomc",
+      "period": "2026-12-26T10:09:48+09:00/2026-12-26T11:09:47+09:00",
+      "status": "partial",
+      "coverage": "入口取得、個別本文・表と24時間重複照合未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "2026-12-26T10:09:48+09:00/2026-12-26T11:09:47+09:00",
+      "status": "partial",
+      "coverage": "入口取得、個別本文・表と24時間重複照合未完"
+    },
+    {
+      "id": "white_house",
+      "period": "2026-12-26T10:09:48+09:00/2026-12-26T11:09:47+09:00",
+      "status": "partial",
+      "coverage": "入口と12月24日覚書本文を再取得、既存全記録照合未完"
+    },
+    {
+      "id": "ofac",
+      "period": "2026-12-26T10:09:48+09:00/2026-12-26T11:09:47+09:00",
+      "status": "partial",
+      "coverage": "一覧読み込み中"
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "2026-12-26T10:09:48+09:00/2026-12-26T11:09:47+09:00",
+      "status": "partial",
+      "coverage": "入口取得、12月23日週報概要の直接取得失敗"
+    },
+    {
+      "id": "fec_results",
+      "period": "2026-12-26T10:09:48+09:00/2026-12-26T11:09:47+09:00",
+      "status": "partial",
+      "coverage": "入口取得、個別本文・表と24時間重複照合未完"
+    },
+    {
+      "id": "cfius",
+      "period": "2026-12-26T10:09:48+09:00/2026-12-26T11:09:47+09:00",
+      "status": "partial",
+      "coverage": "入口取得、個別本文・表と24時間重複照合未完"
+    }
+  ],
+  "missing_sources": [
+    "既存メール経路を含むURL・時刻・内容ハッシュの全件照合",
+    "OFAC一覧",
+    "財務省入札・買戻し・NY連銀個別オペ",
+    "EIA PDF1〜8ページの原文・訳・安全確認",
+    "州選挙認証",
+    "期日到来分の事後レビュー",
+    "通貨双方の金利・景気"
+  ],
+  "facts": [
+    {
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+      "published_date": "2026-12-24",
+      "published_at": null,
+      "retrieved_at": "2026-12-26T11:09:47+09:00",
+      "text": "海外業務移転の経済評価を45日以内、連邦調達の影響評価と提言を90日以内に指示。公表時刻不明。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "type": "INFERENCE",
+      "text": "将来調達制限が採用され企業費用に波及すれば、物価・景気を経て政策金利に影響し得る。実施と規模は未定。"
+    }
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDの日・週・月の方向は双方の資料不足で保留"
+  ],
+  "invalidations": [
+    "制限が不採用、または費用・物価への波及が限定的"
+  ],
+  "review_after": null,
+  "db_status": "前回記録のEIA関連コミットの同期失敗は今回再確認せず、PostgreSQL反映未確認。",
+  "notes": "既存全記録照合・史料比較未完。取得失敗は新着なしと扱わない。"
+}
