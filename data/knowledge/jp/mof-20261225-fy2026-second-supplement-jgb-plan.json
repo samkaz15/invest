@@ -1,0 +1,33 @@
+{
+  "id": "mof-20261225-fy2026-second-supplement-jgb-plan",
+  "title_ja": "財務省、2026年度第2次補正後の国債発行予定額を公表",
+  "summary_ja": "財務省は2026年度の第2次補正後の国債発行予定額を公表し、市中発行の計画を見直しました。",
+  "notification_eligible": true,
+  "source_url": "https://www.mof.go.jp/jgbs/issuance_plan/fy2026/issuanceplan261225.pdf",
+  "published_date": "2026-12-25",
+  "published_at": null,
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-27T07:05:50+09:00",
+  "facts_ja": [
+    "2026年度第2次補正後の国債発行総額は181兆9483億円。第1次補正後の183兆8055億円に比べ1兆8572億円減。",
+    "カレンダーベース市中発行予定額は168兆5000億円から166兆6000億円に減額。個人向け販売分は5兆9000億円から10兆5882億円に変更。",
+    "新規国債は32兆6975億円で第1次補正後と同額。これらは発行予定であり、発行や流通市場での実売買の実績ではない。",
+    "市中からの買入消却は市場状況や市場参加者との意見交換も踏まえ、必要に応じて実施すると記載。"
+  ],
+  "inference_ja": "発行方法や年限の構成は国債需給に影響し得るが、市場の織り込み、発行・買入れ実績や民間需要が不明で、金利・金・ドル円の方向は判断保留。",
+  "pdf": {
+    "page_count": 1,
+    "visually_reviewed_pages": [
+      1
+    ],
+    "visual_review_complete": true
+  },
+  "missing_parts": [
+    "公表時刻",
+    "全既存記録との内容ハッシュ照合",
+    "実際の発行・買入消却実績",
+    "市場予想"
+  ],
+  "dedup_note": "公開URLのGitHub検索・関連発行計画コミットを確認したが、検索索引および全JSONの照合は未検証。",
+  "rights": "財務省利用条件 https://www.mof.go.jp/about_mof/notice/index.html を参照し、図表および全文は転載せず要約と出典を記録。"
+}
