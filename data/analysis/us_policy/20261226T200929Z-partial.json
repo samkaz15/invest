@@ -1,0 +1,52 @@
+{
+  "as_of": "2026-12-26T20:09:29Z",
+  "document_ids": [
+    "white-house-20261224-white-collar-offshoring-memorandum",
+    "eia-wpsr-summary-20261223-week-ending-20261218"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "各情報源の最終保存時刻が未確定",
+    "入札・買戻しの動的結果表、NY連銀個別結果、OFAC一覧",
+    "EIA詳細表とPDF全ページ",
+    "州の選挙認証",
+    "既存全件の内容ハッシュ照合",
+    "歴史3件の原本と期限到来レビュー"
+  ],
+  "facts": [
+    {
+      "document_id": "white-house-20261224-white-collar-offshoring-memorandum",
+      "text": "12月24日付覚書は45日以内の経済評価及び90日以内の連邦調達への影響評価と勧告を要求。禁止自体は決定していない。既存JSONと全文訳あり。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "仮説：規制が採用され調達費用が転嫁されれば物価、財政支出、金利に波及する可能性。規制も転嫁も未確認。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "市場の織り込み未確認",
+    "weeks": "評価・提言待ち",
+    "months": "措置の有無と費用転嫁を確認",
+    "fx": "両通貨側の資料不足のためUSDJPY等は判断保留"
+  },
+  "invalidations": [
+    "規制不採用、対象限定、費用転嫁なし"
+  ],
+  "review_after": null,
+  "review_status": "過去分析の期限到来分は未抽出",
+  "db_status": "未確認",
+  "notification_status": "個別通知なし",
+  "morning_summary_status": "取り込み未確認"
+}
