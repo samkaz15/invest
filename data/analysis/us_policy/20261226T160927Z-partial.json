@@ -1,0 +1,143 @@
+{
+  "as_of": "2026-12-27T01:09:27+09:00",
+  "document_ids": [
+    "treasury-genius-state-similarity-rule-pdf-20261223-partial-20261227"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "start": null,
+      "end": "2026-12-27T01:09:27+09:00",
+      "coverage": "入口、規則PDF83ページ抜粋を確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "start": null,
+      "end": "2026-12-27T01:09:27+09:00",
+      "coverage": "入口のみ、個別資料未網羅"
+    },
+    {
+      "id": "treasury_buybacks",
+      "start": null,
+      "end": "2026-12-27T01:09:27+09:00",
+      "coverage": "入口のみ、個別資料未網羅"
+    },
+    {
+      "id": "fed_fomc",
+      "start": null,
+      "end": "2026-12-27T01:09:27+09:00",
+      "coverage": "入口のみ、個別資料未網羅"
+    },
+    {
+      "id": "nyfed_operations",
+      "start": null,
+      "end": "2026-12-27T01:09:27+09:00",
+      "coverage": "入口のみ、個別資料未網羅"
+    },
+    {
+      "id": "white_house",
+      "start": null,
+      "end": "2026-12-27T01:09:27+09:00",
+      "coverage": "入口のみ、個別資料未網羅"
+    },
+    {
+      "id": "ofac",
+      "start": null,
+      "end": "2026-12-27T01:09:27+09:00",
+      "coverage": "入口のみ、個別資料未網羅"
+    },
+    {
+      "id": "eia_petroleum",
+      "start": null,
+      "end": "2026-12-27T01:09:27+09:00",
+      "coverage": "入口のみ、個別資料未網羅"
+    },
+    {
+      "id": "fec_results",
+      "start": null,
+      "end": "2026-12-27T01:09:27+09:00",
+      "coverage": "入口のみ、個別資料未網羅"
+    },
+    {
+      "id": "cfius",
+      "start": null,
+      "end": "2026-12-27T01:09:27+09:00",
+      "coverage": "入口のみ、個別資料未網羅"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "reason": "保存済み公表時刻未確定、差分期間始点・個別本文・表・PDF未網羅"
+    },
+    {
+      "id": "treasury_auctions",
+      "reason": "保存済み公表時刻未確定、差分期間始点・個別本文・表・PDF未網羅"
+    },
+    {
+      "id": "treasury_buybacks",
+      "reason": "保存済み公表時刻未確定、差分期間始点・個別本文・表・PDF未網羅"
+    },
+    {
+      "id": "fed_fomc",
+      "reason": "保存済み公表時刻未確定、差分期間始点・個別本文・表・PDF未網羅"
+    },
+    {
+      "id": "nyfed_operations",
+      "reason": "保存済み公表時刻未確定、差分期間始点・個別本文・表・PDF未網羅"
+    },
+    {
+      "id": "white_house",
+      "reason": "保存済み公表時刻未確定、差分期間始点・個別本文・表・PDF未網羅"
+    },
+    {
+      "id": "ofac",
+      "reason": "保存済み公表時刻未確定、差分期間始点・個別本文・表・PDF未網羅"
+    },
+    {
+      "id": "eia_petroleum",
+      "reason": "保存済み公表時刻未確定、差分期間始点・個別本文・表・PDF未網羅"
+    },
+    {
+      "id": "fec_results",
+      "reason": "保存済み公表時刻未確定、差分期間始点・個別本文・表・PDF未網羅"
+    },
+    {
+      "id": "cfius",
+      "reason": "保存済み公表時刻未確定、差分期間始点・個別本文・表・PDF未網羅"
+    }
+  ],
+  "facts": [
+    "財務省の官報掲載前PDF83ページの準備資産原則抜粋を部分確認。正式官報版・発効は未確認。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 将来、適格準備資産の範囲や発行残高の変化が実際の保有構成を変えれば、短期国債を含む資産の需要に影響し得る。現保有構成、制度全体、発行残高が未確認のため方向・規模は保留。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "未完",
+      "reason": "史料付きケースの当初条件と照合未実施"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "日米双方の政策・実質金利等の不足でUSDJPYや金の方向は保留"
+    }
+  ],
+  "invalidations": [
+    "適格資産範囲や発行残高に変更がなく、保有構成も変化しない場合"
+  ],
+  "review_after": null,
+  "review_status": "期限到来分未確認",
+  "retry": [
+    "PDFの1〜2頁の既存抜粋と83頁抜粋以外、図表・脚注・視覚確認",
+    "正式官報版と発効日",
+    "各情報源の個別資料、メール・全既存記録との照合",
+    "歴史比較・事後レビュー・DB同期"
+  ],
+  "database_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "取込み未確認"
+}
