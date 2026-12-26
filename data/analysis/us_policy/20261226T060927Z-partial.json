@@ -1,0 +1,115 @@
+{
+  "as_of": "2026-12-26T15:09:27+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "coverage": "入口のみ（買戻し入口は取得失敗）",
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "treasury_auctions",
+      "coverage": "入口のみ（買戻し入口は取得失敗）",
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "treasury_buybacks",
+      "coverage": "入口のみ（買戻し入口は取得失敗）",
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "fed_fomc",
+      "coverage": "入口のみ（買戻し入口は取得失敗）",
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "nyfed_operations",
+      "coverage": "入口のみ（買戻し入口は取得失敗）",
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "white_house",
+      "coverage": "入口のみ（買戻し入口は取得失敗）",
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "ofac",
+      "coverage": "入口のみ（買戻し入口は取得失敗）",
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "eia_petroleum",
+      "coverage": "入口と週次PDFの一部の表を確認、全ページ未読",
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "fec_results",
+      "coverage": "入口のみ（買戻し入口は取得失敗）",
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "cfius",
+      "coverage": "入口のみ（買戻し入口は取得失敗）",
+      "period_start": null,
+      "period_end": null
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    {
+      "description": "EIA週次表の12月18日終了週、商業原油在庫は423.3百万バレル、前週422.5百万バレル。SPRは259.4百万バレル、前週263.1百万バレル。公表時刻不明。",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "status": "一部確認、重複照合未完了"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "type": "INFERENCE",
+      "description": "需給が継続的に緩めば物価上昇圧力が和らぐ可能性があるが、週次在庫だけでは供給・需要の原因や金利・為替の方向は判定できない。"
+    }
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "missing_parts": [
+    "EIA PDFの全ページ、脚注、視覚検査と翻訳",
+    "全情報源の期間内個別資料と差分",
+    "既存メール経路との重複照合",
+    "史料ケースおよび期限到来レビュー",
+    "DB同期・PC通知"
+  ],
+  "retry": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ]
+}
