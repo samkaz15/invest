@@ -1,0 +1,145 @@
+{
+  "as_of": "2026-12-26T21:09:27+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "window_start": null,
+      "window_end": "2026-12-26T21:09:27+09:00",
+      "coverage": "入口のみ、期間内個別資料の網羅は未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "window_start": null,
+      "window_end": "2026-12-26T21:09:27+09:00",
+      "coverage": "入口のみ、期間内個別資料の網羅は未完"
+    },
+    {
+      "id": "treasury_buybacks",
+      "window_start": null,
+      "window_end": "2026-12-26T21:09:27+09:00",
+      "coverage": "入口のみ、期間内個別資料の網羅は未完"
+    },
+    {
+      "id": "fed_fomc",
+      "window_start": null,
+      "window_end": "2026-12-26T21:09:27+09:00",
+      "coverage": "入口のみ、期間内個別資料の網羅は未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "window_start": null,
+      "window_end": "2026-12-26T21:09:27+09:00",
+      "coverage": "入口と最新5件APIを取得、12月21日の既存記録と前回履歴を照合"
+    },
+    {
+      "id": "white_house",
+      "window_start": null,
+      "window_end": "2026-12-26T21:09:27+09:00",
+      "coverage": "入口のみ、期間内個別資料の網羅は未完"
+    },
+    {
+      "id": "ofac",
+      "window_start": null,
+      "window_end": "2026-12-26T21:09:27+09:00",
+      "coverage": "入口のみ、期間内個別資料の網羅は未完"
+    },
+    {
+      "id": "eia_petroleum",
+      "window_start": null,
+      "window_end": "2026-12-26T21:09:27+09:00",
+      "coverage": "入口のみ、期間内個別資料の網羅は未完"
+    },
+    {
+      "id": "fec_results",
+      "window_start": null,
+      "window_end": "2026-12-26T21:09:27+09:00",
+      "coverage": "入口のみ、期間内個別資料の網羅は未完"
+    },
+    {
+      "id": "cfius",
+      "window_start": null,
+      "window_end": "2026-12-26T21:09:27+09:00",
+      "coverage": "入口のみ、期間内個別資料の網羅は未完"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "reason": "最終保存時刻未確定、差分の開始時刻と個別文書・表・PDFの網羅が未確認、再試行"
+    },
+    {
+      "id": "treasury_auctions",
+      "reason": "最終保存時刻未確定、差分の開始時刻と個別文書・表・PDFの網羅が未確認、再試行"
+    },
+    {
+      "id": "treasury_buybacks",
+      "reason": "最終保存時刻未確定、差分の開始時刻と個別文書・表・PDFの網羅が未確認、再試行"
+    },
+    {
+      "id": "fed_fomc",
+      "reason": "最終保存時刻未確定、差分の開始時刻と個別文書・表・PDFの網羅が未確認、再試行"
+    },
+    {
+      "id": "nyfed_operations",
+      "reason": "最終保存時刻未確定、差分の開始時刻と個別文書・表・PDFの網羅が未確認、再試行"
+    },
+    {
+      "id": "white_house",
+      "reason": "最終保存時刻未確定、差分の開始時刻と個別文書・表・PDFの網羅が未確認、再試行"
+    },
+    {
+      "id": "ofac",
+      "reason": "最終保存時刻未確定、差分の開始時刻と個別文書・表・PDFの網羅が未確認、再試行"
+    },
+    {
+      "id": "eia_petroleum",
+      "reason": "最終保存時刻未確定、差分の開始時刻と個別文書・表・PDFの網羅が未確認、再試行"
+    },
+    {
+      "id": "fec_results",
+      "reason": "最終保存時刻未確定、差分の開始時刻と個別文書・表・PDFの網羅が未確認、再試行"
+    },
+    {
+      "id": "cfius",
+      "reason": "最終保存時刻未確定、差分の開始時刻と個別文書・表・PDFの網羅が未確認、再試行"
+    }
+  ],
+  "facts": [
+    {
+      "source": "https://markets.newyorkfed.org/api/tsy/all/results/summary/last/5.json",
+      "text": "2026-12-21のNY連銀短期国債アウトライト買入れの応募額面413億5600万ドル、受入額面41億9900万ドル。決済日12月22日。APIの時刻帯・公表時刻未確認。前回履歴で既存記録と一致。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "条件付き推論：国債買入れは需給や準備預金に作用し得るが政府預金・償還等も影響し、純変化や為替方向は確定できない。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "未完",
+      "reason": "今回個別史料を確認できず比較保留。3ケースは初期要約で予測検証済みではない。"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "USDJPY等は相手通貨側と実質金利の資料不足で方向を保留"
+    }
+  ],
+  "invalidations": [
+    "オペ結果、償還・政府預金と各国金融政策、実質金利の追加確認が必要"
+  ],
+  "review_after": null,
+  "review_status": "期限到来分析の抽出と事後検証は未完",
+  "retry": [
+    "各資料の本文・表・PDF",
+    "メール経路とURL・公表時刻・原文ハッシュの全件照合",
+    "財務省名目・実質利回り数値",
+    "歴史ケースおよび事後検証",
+    "PostgreSQL同期"
+  ],
+  "database_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "取込み未確認"
+}
