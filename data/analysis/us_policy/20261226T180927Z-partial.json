@@ -1,0 +1,147 @@
+{
+  "as_of": "2026-12-27T03:09:27+09:00",
+  "document_ids": [
+    "white-house-20261221-anthracite-proclamation-excerpt"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "start": null,
+      "end": "2026-12-27T03:09:27+09:00",
+      "coverage": "入口のみ、個別本文・表・PDF未網羅"
+    },
+    {
+      "id": "treasury_auctions",
+      "start": null,
+      "end": "2026-12-27T03:09:27+09:00",
+      "coverage": "入口のみ、個別本文・表・PDF未網羅"
+    },
+    {
+      "id": "treasury_buybacks",
+      "start": null,
+      "end": "2026-12-27T03:09:27+09:00",
+      "coverage": "入口のみ、個別本文・表・PDF未網羅"
+    },
+    {
+      "id": "fed_fomc",
+      "start": null,
+      "end": "2026-12-27T03:09:27+09:00",
+      "coverage": "入口のみ、個別本文・表・PDF未網羅"
+    },
+    {
+      "id": "nyfed_operations",
+      "start": null,
+      "end": "2026-12-27T03:09:27+09:00",
+      "coverage": "入口のみ、個別本文・表・PDF未網羅"
+    },
+    {
+      "id": "white_house",
+      "start": null,
+      "end": "2026-12-27T03:09:27+09:00",
+      "coverage": "入口と12月21日付布告の一部を確認"
+    },
+    {
+      "id": "ofac",
+      "start": null,
+      "end": "2026-12-27T03:09:27+09:00",
+      "coverage": "入口のみ、個別本文・表・PDF未網羅"
+    },
+    {
+      "id": "eia_petroleum",
+      "start": null,
+      "end": "2026-12-27T03:09:27+09:00",
+      "coverage": "入口のみ、個別本文・表・PDF未網羅"
+    },
+    {
+      "id": "fec_results",
+      "start": null,
+      "end": "2026-12-27T03:09:27+09:00",
+      "coverage": "入口のみ、個別本文・表・PDF未網羅"
+    },
+    {
+      "id": "cfius",
+      "start": null,
+      "end": "2026-12-27T03:09:27+09:00",
+      "coverage": "入口のみ、個別本文・表・PDF未網羅"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "reason": "最新保存時刻未確定、差分期間始点および個別資料網羅は不明"
+    },
+    {
+      "id": "treasury_auctions",
+      "reason": "最新保存時刻未確定、差分期間始点および個別資料網羅は不明"
+    },
+    {
+      "id": "treasury_buybacks",
+      "reason": "最新保存時刻未確定、差分期間始点および個別資料網羅は不明"
+    },
+    {
+      "id": "fed_fomc",
+      "reason": "最新保存時刻未確定、差分期間始点および個別資料網羅は不明"
+    },
+    {
+      "id": "nyfed_operations",
+      "reason": "最新保存時刻未確定、差分期間始点および個別資料網羅は不明"
+    },
+    {
+      "id": "white_house",
+      "reason": "最新保存時刻未確定、差分期間始点および個別資料網羅は不明"
+    },
+    {
+      "id": "ofac",
+      "reason": "最新保存時刻未確定、差分期間始点および個別資料網羅は不明"
+    },
+    {
+      "id": "eia_petroleum",
+      "reason": "最新保存時刻未確定、差分期間始点および個別資料網羅は不明"
+    },
+    {
+      "id": "fec_results",
+      "reason": "最新保存時刻未確定、差分期間始点および個別資料網羅は不明"
+    },
+    {
+      "id": "cfius",
+      "reason": "最新保存時刻未確定、差分期間始点および個別資料網羅は不明"
+    }
+  ],
+  "facts": [
+    "12月21日付無煙炭布告は原則100%の従価税率を2027年1月11日米東部時間00:01以降の対象貨物に適用し、国別に別途規定を置く。発表時刻不明。"
+  ],
+  "reported": [
+    "国家安全保障に関する判断は米政府の評価であり独立検証していない。"
+  ],
+  "causal_channels": [
+    "INFERENCE: 実際の関税適用や価格転嫁が輸入炭の費用に影響し、製鋼費用や物価を通じて金利・資金需要に波及し得る。ただし規模と代替調達が未確認。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "部分",
+      "similarity": "1973年石油ショックと共通して供給条件が物価に作用し得る",
+      "difference": "対象、原因、規模が異なり同時点の物価・金利・流動性・エネルギー構造は未比較。後年の解説は当時の情報ではない。",
+      "reference": "docs/reports/us_policy/ の2026-12-24履歴に記載された比較。史料原本の再確認は未完。"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "通貨両側の経済と実質金利が不足し、USDJPY等の方向は保留"
+    }
+  ],
+  "invalidations": [
+    "税負担が転嫁されない、代替調達が進む、対象輸入量が小さい場合"
+  ],
+  "review_after": null,
+  "review_status": "期限到来分の抽出未完",
+  "retry": [
+    "附属書PDFの全ページ視覚確認・全文翻訳",
+    "10情報源の個別文書・表",
+    "全記録・メールとのURL・時刻・本文ハッシュ照合",
+    "歴史ケース実データ・事後レビュー・DB同期"
+  ],
+  "database_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "取込み未確認"
+}
