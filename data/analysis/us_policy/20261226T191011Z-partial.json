@@ -1,0 +1,61 @@
+{
+  "as_of": "2026-12-26T19:10:11Z",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "全10源の最終保存済み公表時刻が未確定、24時間重複開始点不明",
+    "入札と買戻しの動的な結果表",
+    "OFAC動的一覧",
+    "NY連銀オペ個別結果",
+    "州の認証情報",
+    "全既存US文書のURL・時刻・ハッシュ照合",
+    "12月24日覚書の全文訳と既存記録照合",
+    "EIAの12月23日報告の全表・PDF",
+    "歴史ケース原本とレビュー期限到来分"
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+      "published_date": "2026-12-24",
+      "published_at": null,
+      "statement": "大統領覚書はホワイトカラー業務の海外移転につき45日以内の経済評価と90日以内の政府調達への影響評価・提言を求める。禁止措置の実施決定とは区別する。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 調達規制が将来実施され国内人件費が増え、調達価格に転嫁された場合、財政支出や物価へ波及する可能性がある。規制の成立・対象・転嫁率は未確認。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "unavailable",
+      "reason": "史料付き3ケースの原本を確認できず、当初条件の比較は保留"
+    }
+  ],
+  "scenarios": {
+    "days": "資料と市場織り込みの取得待ち",
+    "weeks": "政府評価・提言の内容待ち",
+    "months": "実際の規制採用と費用転嫁の確認待ち",
+    "currency_pairs": "各通貨の両側の金利・景気情報が不足し判断保留"
+  },
+  "invalidations": [
+    "規制が採用されない、対象が限定される、又は価格転嫁が生じない場合、上記経路は弱まる"
+  ],
+  "review_after": null,
+  "review_status": "既存分析の期限到来分は未抽出",
+  "notification": "個別通知なし",
+  "github_status": "本分析ファイルの作成結果を別途確認",
+  "db_status": "未確認",
+  "morning_digest": "取り込み未確認"
+}
