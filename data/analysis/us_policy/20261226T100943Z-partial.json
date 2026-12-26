@@ -1,0 +1,99 @@
+{
+  "as_of": "2026-12-26T19:09:43+09:00",
+  "document_ids": [
+    "nyfed-treasury-bill-purchase-20261221-summary"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口のみ・期間内の個別資料未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口のみ・期間内の個別資料未完"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口のみ・期間内の個別資料未完"
+    },
+    {
+      "id": "fed_fomc",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口のみ・期間内の個別資料未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口と直近5件APIを取得、12月21日の既存記録と照合"
+    },
+    {
+      "id": "white_house",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口のみ・期間内の個別資料未完"
+    },
+    {
+      "id": "ofac",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口のみ・期間内の個別資料未完"
+    },
+    {
+      "id": "eia_petroleum",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口のみ・期間内の個別資料未完"
+    },
+    {
+      "id": "fec_results",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口のみ・期間内の個別資料未完"
+    },
+    {
+      "id": "cfius",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口のみ・期間内の個別資料未完"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "NY連銀APIの12月21日短期国債買入れの受入額面41億9900万ドルは既存記録と一致。公表時刻・タイムゾーン不明。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "買入れは国債保有と準備預金に影響し得るが、償還・政府預金など他要因があるため純増とは断定できない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "missing_parts": [
+    "最終公表時刻と対象期間",
+    "買戻し・入札の個別結果",
+    "各情報源の残りの個別本文・PDF",
+    "既存全件ハッシュ照合",
+    "歴史比較と事後レビュー",
+    "DB同期とPC通知"
+  ]
+}
