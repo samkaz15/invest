@@ -1,0 +1,142 @@
+{
+  "as_of": "2026-12-27T02:09:27+09:00",
+  "document_ids": [
+    "fed-fomc-20261209-projections-excerpt-september-notes"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "start": null,
+      "end": "2026-12-27T02:09:27+09:00",
+      "coverage": "入口のみ、個別文書未網羅"
+    },
+    {
+      "id": "treasury_auctions",
+      "start": null,
+      "end": "2026-12-27T02:09:27+09:00",
+      "coverage": "入口のみ、個別文書未網羅"
+    },
+    {
+      "id": "treasury_buybacks",
+      "start": null,
+      "end": "2026-12-27T02:09:27+09:00",
+      "coverage": "入口のみ、個別文書未網羅"
+    },
+    {
+      "id": "fed_fomc",
+      "start": null,
+      "end": "2026-12-27T02:09:27+09:00",
+      "coverage": "入口と既存の12月9日SEP HTMLの説明・表の一部を照合"
+    },
+    {
+      "id": "nyfed_operations",
+      "start": null,
+      "end": "2026-12-27T02:09:27+09:00",
+      "coverage": "入口のみ、個別文書未網羅"
+    },
+    {
+      "id": "white_house",
+      "start": null,
+      "end": "2026-12-27T02:09:27+09:00",
+      "coverage": "入口のみ、個別文書未網羅"
+    },
+    {
+      "id": "ofac",
+      "start": null,
+      "end": "2026-12-27T02:09:27+09:00",
+      "coverage": "入口のみ、個別文書未網羅"
+    },
+    {
+      "id": "eia_petroleum",
+      "start": null,
+      "end": "2026-12-27T02:09:27+09:00",
+      "coverage": "入口のみ、個別文書未網羅"
+    },
+    {
+      "id": "fec_results",
+      "start": null,
+      "end": "2026-12-27T02:09:27+09:00",
+      "coverage": "入口のみ、個別文書未網羅"
+    },
+    {
+      "id": "cfius",
+      "start": null,
+      "end": "2026-12-27T02:09:27+09:00",
+      "coverage": "入口のみ、個別文書未網羅"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "reason": "最終保存済み公表時刻不明で差分期間始点・個別資料未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "reason": "最終保存済み公表時刻不明で差分期間始点・個別資料未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "reason": "最終保存済み公表時刻不明で差分期間始点・個別資料未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "reason": "最終保存済み公表時刻不明で差分期間始点・個別資料未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "reason": "最終保存済み公表時刻不明で差分期間始点・個別資料未確認"
+    },
+    {
+      "id": "white_house",
+      "reason": "最終保存済み公表時刻不明で差分期間始点・個別資料未確認"
+    },
+    {
+      "id": "ofac",
+      "reason": "最終保存済み公表時刻不明で差分期間始点・個別資料未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "reason": "最終保存済み公表時刻不明で差分期間始点・個別資料未確認"
+    },
+    {
+      "id": "fec_results",
+      "reason": "最終保存済み公表時刻不明で差分期間始点・個別資料未確認"
+    },
+    {
+      "id": "cfius",
+      "reason": "最終保存済み公表時刻不明で差分期間始点・個別資料未確認"
+    }
+  ],
+  "facts": [
+    "FOMC参加者の12月9日の見通しは各参加者の適切な政策に関する判断を前提とした個別見通しであり、委員会の政策決定ではない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 将来の経済・物価が見通しと異なれば参加者の適切な政策判断が変化し、債券利回りや資金需給に波及し得る。市場織り込み・日米の実質金利は未確認。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "未完",
+      "reason": "史料付きケースの当初条件を確認していない"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "日米両通貨側の資料不足で方向は保留"
+    }
+  ],
+  "invalidations": [
+    "物価・景気の実績や新たな政策決定が参加者見通しと異なる場合"
+  ],
+  "review_after": null,
+  "review_status": "過去の期限到来分未抽出",
+  "retry": [
+    "10情報源の個別文書、表とPDF",
+    "メール経路を含む全既存記録の重複照合",
+    "歴史比較・事後レビュー・DB同期"
+  ],
+  "database_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "取込み未確認"
+}
