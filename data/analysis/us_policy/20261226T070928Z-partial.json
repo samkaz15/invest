@@ -1,0 +1,108 @@
+{
+  "as_of": "2026-12-26T16:09:28+09:00",
+  "document_ids": [
+    "eia-wpsr-summary-20261223-week-ending-20261218",
+    "eia-wpsr-tables-20261223-page9-complete-20261226",
+    "white-house-20261224-white-collar-offshoring-memorandum"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period_start": null,
+      "period_end": null,
+      "status": "入口取得、個別資料の網羅的確認未了"
+    },
+    {
+      "id": "treasury_auctions",
+      "period_start": null,
+      "period_end": null,
+      "status": "入口取得、個別資料の網羅的確認未了"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period_start": null,
+      "period_end": null,
+      "status": "入口取得、個別資料の網羅的確認未了"
+    },
+    {
+      "id": "fed_fomc",
+      "period_start": null,
+      "period_end": null,
+      "status": "入口取得、個別資料の網羅的確認未了"
+    },
+    {
+      "id": "nyfed_operations",
+      "period_start": null,
+      "period_end": null,
+      "status": "入口取得、個別資料の網羅的確認未了"
+    },
+    {
+      "id": "white_house",
+      "period_start": null,
+      "period_end": null,
+      "status": "入口と既存覚書の原文確認"
+    },
+    {
+      "id": "ofac",
+      "period_start": null,
+      "period_end": null,
+      "status": "入口取得、個別資料の網羅的確認未了"
+    },
+    {
+      "id": "eia_petroleum",
+      "period_start": null,
+      "period_end": null,
+      "status": "入口とsummary本文確認、archive PDF取得失敗"
+    },
+    {
+      "id": "fec_results",
+      "period_start": null,
+      "period_end": null,
+      "status": "入口取得、個別資料の網羅的確認未了"
+    },
+    {
+      "id": "cfius",
+      "period_start": null,
+      "period_end": null,
+      "status": "入口取得、個別資料の網羅的確認未了"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "EIA 12月18日終了週の商業原油在庫は前週比80万バレル増の4億2330万バレル。",
+    "12月24日付の米大統領覚書は海外移転に関する経済評価と連邦調達の検討を指示、禁止措置自体を決定していない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "条件付き: 調達制約が採用され費用が増えれば、物価や実体経済に波及し得る。単週の在庫増だけで価格方向を判定できない。"
+  ],
+  "historical_comparisons": [
+    {
+      "id": "oil-shock-1973-1974",
+      "note": "後年の公式解説。供給制約とインフレの接点はあるが、今回の週次在庫増は禁輸・減産を意味しない。当時と現在のインフレ、実質金利、流動性とエネルギー構造の比較データは未確認。"
+    }
+  ],
+  "scenarios": [],
+  "invalidations": [
+    "調達制約が採用されない、適用範囲が小さい、費用に転嫁されない場合、想定経路は弱まる。"
+  ],
+  "review_after": null,
+  "missing_parts": [
+    "期間全体の個別資料・表と既存全件の内容ハッシュ照合",
+    "EIA PDFの1〜8頁の原文・訳文・視覚確認",
+    "当時と現代の比較データ",
+    "review_afterの棚卸し",
+    "DB同期とPC通知"
+  ]
+}
