@@ -1,0 +1,149 @@
+{
+  "as_of": "2026-12-26T23:09:27+09:00",
+  "document_ids": [
+    "white-house-20261224-white-collar-offshoring-memorandum"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "start": null,
+      "end": "2026-12-26T23:09:27+09:00",
+      "coverage": "入口のみ、個別文書・表・PDFは未網羅"
+    },
+    {
+      "id": "treasury_auctions",
+      "start": null,
+      "end": "2026-12-26T23:09:27+09:00",
+      "coverage": "入口のみ、個別文書・表・PDFは未網羅"
+    },
+    {
+      "id": "treasury_buybacks",
+      "start": null,
+      "end": "2026-12-26T23:09:27+09:00",
+      "coverage": "入口のみ、個別文書・表・PDFは未網羅"
+    },
+    {
+      "id": "fed_fomc",
+      "start": null,
+      "end": "2026-12-26T23:09:27+09:00",
+      "coverage": "入口のみ、個別文書・表・PDFは未網羅"
+    },
+    {
+      "id": "nyfed_operations",
+      "start": null,
+      "end": "2026-12-26T23:09:27+09:00",
+      "coverage": "入口のみ、個別文書・表・PDFは未網羅"
+    },
+    {
+      "id": "white_house",
+      "start": null,
+      "end": "2026-12-26T23:09:27+09:00",
+      "coverage": "入口と12月24日付覚書本文を確認"
+    },
+    {
+      "id": "ofac",
+      "start": null,
+      "end": "2026-12-26T23:09:27+09:00",
+      "coverage": "入口のみ、個別文書・表・PDFは未網羅"
+    },
+    {
+      "id": "eia_petroleum",
+      "start": null,
+      "end": "2026-12-26T23:09:27+09:00",
+      "coverage": "入口のみ、個別文書・表・PDFは未網羅"
+    },
+    {
+      "id": "fec_results",
+      "start": null,
+      "end": "2026-12-26T23:09:27+09:00",
+      "coverage": "入口のみ、個別文書・表・PDFは未網羅"
+    },
+    {
+      "id": "cfius",
+      "start": null,
+      "end": "2026-12-26T23:09:27+09:00",
+      "coverage": "入口のみ、個別文書・表・PDFは未網羅"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "reason": "情報源別最終保存時刻未確定、差分期間と個別本文・表の網羅未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "reason": "情報源別最終保存時刻未確定、差分期間と個別本文・表の網羅未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "reason": "情報源別最終保存時刻未確定、差分期間と個別本文・表の網羅未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "reason": "情報源別最終保存時刻未確定、差分期間と個別本文・表の網羅未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "reason": "情報源別最終保存時刻未確定、差分期間と個別本文・表の網羅未確認"
+    },
+    {
+      "id": "white_house",
+      "reason": "情報源別最終保存時刻未確定、差分期間と個別本文・表の網羅未確認"
+    },
+    {
+      "id": "ofac",
+      "reason": "情報源別最終保存時刻未確定、差分期間と個別本文・表の網羅未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "reason": "情報源別最終保存時刻未確定、差分期間と個別本文・表の網羅未確認"
+    },
+    {
+      "id": "fec_results",
+      "reason": "情報源別最終保存時刻未確定、差分期間と個別本文・表の網羅未確認"
+    },
+    {
+      "id": "cfius",
+      "reason": "情報源別最終保存時刻未確定、差分期間と個別本文・表の網羅未確認"
+    }
+  ],
+  "facts": [
+    {
+      "document_id": "white-house-20261224-white-collar-offshoring-memorandum",
+      "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+      "text": "12月24日付覚書はホワイトカラー職の海外移転の経済評価を45日以内、連邦調達への影響と権限の評価・勧告を90日以内に求める。直ちに調達先の海外移転を禁止するものではない。公表時刻・タイムゾーン不明。"
+    }
+  ],
+  "reported": [
+    "企業の雇用削減や海外拠点の数は政府の主張で、今回独立検証していない。"
+  ],
+  "causal_channels": [
+    "将来調達制限が採用され実効的なら国内労働需要、調達費用、物価、政策金利や資金需給に影響し得るが、適用対象や企業の対応は不明。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "未完",
+      "reason": "史料付きケースとの比較と初期条件は未確認。"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "USDJPYほか両通貨側資料不足のため方向は保留。"
+    }
+  ],
+  "invalidations": [
+    "提案が採用されない、適用対象が限られる、企業が他の方法で調整する場合"
+  ],
+  "review_after": null,
+  "review_status": "期限到来レビュー未確認",
+  "retry": [
+    "10情報源の未読本文・表・PDF",
+    "既存メール経路と全件内容ハッシュの重複照合",
+    "歴史比較・事後レビュー",
+    "PostgreSQL同期"
+  ],
+  "database_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "取込み未確認"
+}
