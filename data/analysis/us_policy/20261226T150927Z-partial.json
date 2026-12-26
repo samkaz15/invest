@@ -1,0 +1,146 @@
+{
+  "as_of": "2026-12-27T00:09:27+09:00",
+  "document_ids": [
+    "treasury-genius-state-similarity-rule-pdf-20261223-partial-20261226"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "window_start": null,
+      "window_end": "2026-12-27T00:09:27+09:00",
+      "coverage": "入口と12月23日発表本文、関連PDFの1～2ページの抜粋を取得"
+    },
+    {
+      "id": "treasury_auctions",
+      "window_start": null,
+      "window_end": "2026-12-27T00:09:27+09:00",
+      "coverage": "入口のみ、個別本文・表・PDFの網羅未完"
+    },
+    {
+      "id": "treasury_buybacks",
+      "window_start": null,
+      "window_end": "2026-12-27T00:09:27+09:00",
+      "coverage": "入口のみ、個別本文・表・PDFの網羅未完"
+    },
+    {
+      "id": "fed_fomc",
+      "window_start": null,
+      "window_end": "2026-12-27T00:09:27+09:00",
+      "coverage": "入口のみ、個別本文・表・PDFの網羅未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "window_start": null,
+      "window_end": "2026-12-27T00:09:27+09:00",
+      "coverage": "入口のみ、個別本文・表・PDFの網羅未完"
+    },
+    {
+      "id": "white_house",
+      "window_start": null,
+      "window_end": "2026-12-27T00:09:27+09:00",
+      "coverage": "入口のみ、個別本文・表・PDFの網羅未完"
+    },
+    {
+      "id": "ofac",
+      "window_start": null,
+      "window_end": "2026-12-27T00:09:27+09:00",
+      "coverage": "入口のみ、個別本文・表・PDFの網羅未完"
+    },
+    {
+      "id": "eia_petroleum",
+      "window_start": null,
+      "window_end": "2026-12-27T00:09:27+09:00",
+      "coverage": "入口のみ、個別本文・表・PDFの網羅未完"
+    },
+    {
+      "id": "fec_results",
+      "window_start": null,
+      "window_end": "2026-12-27T00:09:27+09:00",
+      "coverage": "入口のみ、個別本文・表・PDFの網羅未完"
+    },
+    {
+      "id": "cfius",
+      "window_start": null,
+      "window_end": "2026-12-27T00:09:27+09:00",
+      "coverage": "入口のみ、個別本文・表・PDFの網羅未完"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "reason": "情報源別最新保存時刻が不明で差分期間の始点・個別資料の網羅未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "reason": "情報源別最新保存時刻が不明で差分期間の始点・個別資料の網羅未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "reason": "情報源別最新保存時刻が不明で差分期間の始点・個別資料の網羅未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "reason": "情報源別最新保存時刻が不明で差分期間の始点・個別資料の網羅未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "reason": "情報源別最新保存時刻が不明で差分期間の始点・個別資料の網羅未確認"
+    },
+    {
+      "id": "white_house",
+      "reason": "情報源別最新保存時刻が不明で差分期間の始点・個別資料の網羅未確認"
+    },
+    {
+      "id": "ofac",
+      "reason": "情報源別最新保存時刻が不明で差分期間の始点・個別資料の網羅未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "reason": "情報源別最新保存時刻が不明で差分期間の始点・個別資料の網羅未確認"
+    },
+    {
+      "id": "fec_results",
+      "reason": "情報源別最新保存時刻が不明で差分期間の始点・個別資料の網羅未確認"
+    },
+    {
+      "id": "cfius",
+      "reason": "情報源別最新保存時刻が不明で差分期間の始点・個別資料の網羅未確認"
+    }
+  ],
+  "facts": [
+    {
+      "source_url": "https://content.govdelivery.com/attachments/USTREAS/2026/12/23/file_attachments/3908200/Treasury_State_Similarity_Final_Rule_12.23.26%20Posting.pdf",
+      "text": "247ページPDFの冒頭は官報掲載版が正式と明記。日付欄は一般の発効日を官報掲載日とする未置換欄とし、限定的セーフハーバーに2027年1月18日の日付を記載。官報掲載・実際の発効は未確認。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "規則の準備資産条項・適用範囲、金融機関の対応は未確認で、国債需要や実質金利への影響は保留。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "未完",
+      "reason": "史料ケースと当初状況の照合未実施"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "政策詳細・双方通貨の金利と景気の不足により方向判断保留"
+    }
+  ],
+  "invalidations": [
+    "官報掲載版の条文・発効日と発行者の準備資産構成を確認"
+  ],
+  "review_after": null,
+  "review_status": "期限到来分の抽出・事後レビュー未完",
+  "retry": [
+    "PDF1～2ページのその他と3～247ページ、図表・脚注、翻訳と視覚確認",
+    "正式官報版の掲載・発効確認",
+    "全情報源の個別本文・表、既存メール経路との重複照合",
+    "歴史比較、事後レビュー、DB同期確認"
+  ],
+  "database_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "取込み未確認"
+}
