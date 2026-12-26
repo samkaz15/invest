@@ -1,0 +1,98 @@
+{
+  "as_of": "2026-12-26T18:09:25+09:00",
+  "document_ids": [
+    "treasury-genius-state-similarity-final-rule-20261223-mail",
+    "treasury-genius-state-similarity-final-rule-20261223-pdf-p1"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口と個別発表・PDFの一部"
+    },
+    {
+      "id": "treasury_auctions",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口のみ、対象期間の個別資料未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口のみ、対象期間の個別資料未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口のみ、対象期間の個別資料未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口のみ、対象期間の個別資料未確認"
+    },
+    {
+      "id": "white_house",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口のみ、対象期間の個別資料未確認"
+    },
+    {
+      "id": "ofac",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口のみ、対象期間の個別資料未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口のみ、対象期間の個別資料未確認"
+    },
+    {
+      "id": "fec_results",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口のみ、対象期間の個別資料未確認"
+    },
+    {
+      "id": "cfius",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口のみ、対象期間の個別資料未確認"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "財務省は州制度の同等性に関する最終規則の提出用PDFを公開。原稿は247ページで、官報掲載版が正式版と明記。PDFでは経過措置の発効日を2027年1月18日と記載。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "国債需要に与える影響は準備資産規定の全体と実際の資産構成を確認するまで判断保留。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "missing_parts": [
+    "PDF全247ページの原文・翻訳・図表・視覚確認未完",
+    "各情報源の期間全体の個別資料と既存レコードの全件ハッシュ照合",
+    "歴史比較・期限到来レビュー",
+    "PostgreSQL同期・PC通知"
+  ]
+}
