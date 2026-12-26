@@ -1,0 +1,32 @@
+{
+  "id": "mof-20261225-fy2026-second-supplement-calendar-issuance",
+  "title_ja": "財務省、2026年度の市中国債発行予定を年限別に変更",
+  "summary_ja": "財務省は2026年度の市中国債発行計画を見直し、2年債や流動性供給入札などを減額しました。",
+  "notification_eligible": true,
+  "source_url": "https://www.mof.go.jp/jgbs/issuance_plan/fy2026/calendar261225.pdf",
+  "published_date": "2026-12-25",
+  "published_at": null,
+  "published_time_note": "公表時刻不明",
+  "retrieved_at": "2026-12-27T08:05:51+09:00",
+  "facts_ja": [
+    "第2次補正後のカレンダーベース市中発行予定額は166.6兆円で、当初・第1次補正後の168.5兆円から1.9兆円減。",
+    "2年債は33.6兆円から33.2兆円、割引短期国債は40.8兆円から40.2兆円、流動性供給入札は13.5兆円から12.6兆円に変更。",
+    "10年債は31.2兆円、20年債は8.4兆円、30年債は7.2兆円、40年債は1.8兆円で表の比較欄は変更なし。",
+    "市場環境や発行状況により額を変更する可能性があるとの注記。数値は発行計画であり、入札結果・発行・売買実績ではない。"
+  ],
+  "inference_ja": "年限別の供給見通しは需給に関係し得るが、市場の織り込み、実発行、日銀買入れおよび民間需要が不明のため、金利・金・ドル円の方向は判断保留。",
+  "pdf": {
+    "page_count": 1,
+    "visually_reviewed_pages": [
+      1
+    ],
+    "visual_review_complete": true
+  },
+  "missing_parts": [
+    "公表時刻",
+    "全既存記録との内容ハッシュ照合",
+    "市場予想と実発行額"
+  ],
+  "dedup_note": "公開URL検索および関連する発行計画コミットを確認、検索索引と全レコードの網羅性は未検証。発行総額PDFとは別の年限別表。",
+  "rights": "財務省ウェブサイト利用条件 https://www.mof.go.jp/about_mof/notice/index.html を参照し、全文・表を転載せず出典と要約を記載。"
+}
