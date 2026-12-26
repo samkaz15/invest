@@ -1,0 +1,42 @@
+{
+  "as_of": "2026-12-26T21:09:27Z",
+  "document_ids": [],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "全情報源の最終保存時刻と差分期間の始点",
+    "入札・買戻し個別結果の全件",
+    "NY連銀の動的オペ表",
+    "OFAC動的一覧",
+    "EIA詳細表PDF",
+    "州の選挙認証",
+    "既存全件内容ハッシュ照合",
+    "史料の当初条件と過去分析の期限到来レビュー"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": {
+    "days": "個別資料・市場の織り込み未取得",
+    "weeks": "資料不足につき判断保留",
+    "months": "資料不足につき判断保留",
+    "fx": "通貨両側の資料不足につき判断保留"
+  },
+  "invalidations": [],
+  "review_after": null,
+  "review_status": "過去分析の期限到来分は未抽出",
+  "status": "partial",
+  "db_status": "未確認",
+  "morning_summary_status": "取り込み未確認"
+}
