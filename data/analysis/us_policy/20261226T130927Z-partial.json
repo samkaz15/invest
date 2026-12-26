@@ -1,0 +1,148 @@
+{
+  "as_of": "2026-12-26T22:09:27+09:00",
+  "document_ids": [
+    "eia-wpsr-summary-20261223-week-ending-20261218"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period_start": null,
+      "period_end": "2026-12-26T22:09:27+09:00",
+      "coverage": "入口のみ、個別資料未網羅"
+    },
+    {
+      "id": "treasury_auctions",
+      "period_start": null,
+      "period_end": "2026-12-26T22:09:27+09:00",
+      "coverage": "入口のみ、個別資料未網羅"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period_start": null,
+      "period_end": "2026-12-26T22:09:27+09:00",
+      "coverage": "入口のみ、個別資料未網羅"
+    },
+    {
+      "id": "fed_fomc",
+      "period_start": null,
+      "period_end": "2026-12-26T22:09:27+09:00",
+      "coverage": "入口のみ、個別資料未網羅"
+    },
+    {
+      "id": "nyfed_operations",
+      "period_start": null,
+      "period_end": "2026-12-26T22:09:27+09:00",
+      "coverage": "入口のみ、個別資料未網羅"
+    },
+    {
+      "id": "white_house",
+      "period_start": null,
+      "period_end": "2026-12-26T22:09:27+09:00",
+      "coverage": "入口のみ、個別資料未網羅"
+    },
+    {
+      "id": "ofac",
+      "period_start": null,
+      "period_end": "2026-12-26T22:09:27+09:00",
+      "coverage": "入口のみ、個別資料未網羅"
+    },
+    {
+      "id": "eia_petroleum",
+      "period_start": null,
+      "period_end": "2026-12-26T22:09:27+09:00",
+      "coverage": "入口、12月23日週報要約本文と表1 CSVの在庫行を確認"
+    },
+    {
+      "id": "fec_results",
+      "period_start": null,
+      "period_end": "2026-12-26T22:09:27+09:00",
+      "coverage": "入口のみ、個別資料未網羅"
+    },
+    {
+      "id": "cfius",
+      "period_start": null,
+      "period_end": "2026-12-26T22:09:27+09:00",
+      "coverage": "入口のみ、個別資料未網羅"
+    }
+  ],
+  "missing_sources": [
+    {
+      "id": "treasury_news",
+      "reason": "最終保存済み公表時刻が不明。差分期間の始点、個別文書・表・PDFの網羅未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "reason": "最終保存済み公表時刻が不明。差分期間の始点、個別文書・表・PDFの網羅未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "reason": "最終保存済み公表時刻が不明。差分期間の始点、個別文書・表・PDFの網羅未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "reason": "最終保存済み公表時刻が不明。差分期間の始点、個別文書・表・PDFの網羅未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "reason": "最終保存済み公表時刻が不明。差分期間の始点、個別文書・表・PDFの網羅未確認"
+    },
+    {
+      "id": "white_house",
+      "reason": "最終保存済み公表時刻が不明。差分期間の始点、個別文書・表・PDFの網羅未確認"
+    },
+    {
+      "id": "ofac",
+      "reason": "最終保存済み公表時刻が不明。差分期間の始点、個別文書・表・PDFの網羅未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "reason": "最終保存済み公表時刻が不明。差分期間の始点、個別文書・表・PDFの網羅未確認"
+    },
+    {
+      "id": "fec_results",
+      "reason": "最終保存済み公表時刻が不明。差分期間の始点、個別文書・表・PDFの網羅未確認"
+    },
+    {
+      "id": "cfius",
+      "reason": "最終保存済み公表時刻が不明。差分期間の始点、個別文書・表・PDFの網羅未確認"
+    }
+  ],
+  "facts": [
+    {
+      "document_id": "eia-wpsr-summary-20261223-week-ending-20261218",
+      "text": "12月18日終了週の米商業原油在庫は前週比80万バレル増の4億2330万バレル。表1 CSVでは4億2330万9000バレル。12月23日公表、時刻不明。",
+      "source_url": "https://ir.eia.gov/wpsr/summary.txt"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 輸入や製油所処理量と需要が在庫に作用し、原油需給と物価を通じて金利に影響し得るが、事前予想や世界需給を確認しておらず価格方向は保留。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "未完",
+      "reason": "歴史資料との比較未実施。既存3件は初期要約で検証済み予測ではない。"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "日米双方の資料不足により通貨ペアの方向を保留"
+    }
+  ],
+  "invalidations": [
+    "在庫変動が予想と一致、他地域の供給途絶、需要や実質金利変化等により仮説が変わり得る"
+  ],
+  "review_after": null,
+  "review_status": "期限到来レビュー抽出未完",
+  "retry": [
+    "10情報源の個別本文と表・PDF",
+    "EIA表1全行・他の表とPDF",
+    "全既存レコード・メール経路の重複照合",
+    "名目・実質金利、歴史比較、事後レビュー",
+    "PostgreSQL同期確認"
+  ],
+  "database_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "取込み未確認"
+}
