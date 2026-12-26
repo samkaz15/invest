@@ -1,0 +1,60 @@
+{
+  "as_of": "2026-12-26T23:09:26Z",
+  "document_ids": [
+    "eia-wpsr-summary-20261223-week-ending-20261218"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "全情報源の最新保存時刻と24時間重複始点",
+    "入札・財務省買戻し・NY連銀個別結果",
+    "OFAC一覧",
+    "州選挙認証",
+    "EIA詳細PDF全ページ翻訳・図表確認・原本保存",
+    "既存レコードの内容ハッシュ全件照合",
+    "歴史事例の当初の物価・実質金利・流動性とエネルギー構造",
+    "期限到来レビュー"
+  ],
+  "facts": [
+    {
+      "document_id": "eia-wpsr-summary-20261223-week-ending-20261218",
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/overview.pdf",
+      "text": "12月18日終了週の商業原油在庫は4億2330万バレル、輸入は日量645.3万、輸出は396.1万バレル。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 原油供給が需要に比べて持続的に不足すれば価格、物価、景気や政策金利に波及し得るが、週間実績のみでは方向は判定不可。"
+  ],
+  "historical_comparisons": [
+    {
+      "case": "oil-shock-1973-1974",
+      "similarity": "供給と物価の経路を比較できる",
+      "difference": "1973年の禁輸・減産と週間在庫統計は異なる事象。後年解説を当時情報としない。",
+      "missing": "当初の実質金利・流動性・輸入構造"
+    }
+  ],
+  "scenarios": {
+    "days": "供給・市場織込みの確認",
+    "weeks": "次の在庫と輸出入の確認",
+    "months": "価格転嫁と政策反応の確認",
+    "fx": "USDJPY EURUSD USDCHF USDCAD AUDUSDはいずれも両側資料不足で方向保留"
+  },
+  "invalidations": [
+    "供給代替・需要減や市場予想が実績と異なる場合"
+  ],
+  "review_after": null,
+  "review_status": "過去分析の期限到来分の一覧未取得",
+  "db_status": "EIA要約追加時のsync failure、後続反映未確認",
+  "status": "partial"
+}
