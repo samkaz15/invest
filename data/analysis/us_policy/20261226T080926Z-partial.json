@@ -1,0 +1,92 @@
+{
+  "as_of": "2026-12-26T17:09:26+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口取得、期間内の個別資料と表の確認未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口取得、期間内の個別資料と表の確認未完"
+    },
+    {
+      "id": "treasury_buybacks",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口取得、動的結果テーブルの行が取得できず"
+    },
+    {
+      "id": "fed_fomc",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口取得、期間内の個別資料と表の確認未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口取得、期間内の個別資料と表の確認未完"
+    },
+    {
+      "id": "white_house",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口取得、期間内の個別資料と表の確認未完"
+    },
+    {
+      "id": "ofac",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口取得、期間内の個別資料と表の確認未完"
+    },
+    {
+      "id": "eia_petroleum",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口取得、期間内の個別資料と表の確認未完"
+    },
+    {
+      "id": "fec_results",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口取得、期間内の個別資料と表の確認未完"
+    },
+    {
+      "id": "cfius",
+      "period_start": null,
+      "period_end": null,
+      "coverage": "入口取得、期間内の個別資料と表の確認未完"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "missing_parts": [
+    "買戻し結果テーブルの行が表示されず、個別操作結果未取得",
+    "全情報源の個別資料、PDF、既存レコード全件のハッシュ照合",
+    "期限到来レビュー",
+    "通貨両側の市場資料",
+    "DB同期及びPC通知"
+  ]
+}
