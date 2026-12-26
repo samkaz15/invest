@@ -1,0 +1,59 @@
+{
+  "id": "treasury-genius-state-similarity-rule-pdf-20261223-partial-20261226",
+  "source_url": "https://content.govdelivery.com/attachments/USTREAS/2026/12/23/file_attachments/3908200/Treasury_State_Similarity_Final_Rule_12.23.26%20Posting.pdf",
+  "title_en": "GENIUS Act Broad-Based Principles and Limited Transitional Safe Harbor",
+  "title_ja": "ステーブルコイン州規制の同等性と移行措置に関する最終規則案内PDF（部分）",
+  "published_at": null,
+  "published_date": "2026-12-23",
+  "published_time_note": "財務省発表の日付。PDFの公表時刻・タイムゾーン不明。",
+  "received_at": "2026-12-27T00:09:27+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "other_us",
+    "investment_policy"
+  ],
+  "original_text": "This document is being submitted to the Office of the Federal Register (FR) for publication and is pending placement on public display at the FR and publication in the Federal Register. The document may vary slightly from the published document if minor editorial changes have been made during the FR review process. Upon publication in the Federal Register, the regulation can be found at www.federalregister.gov and at www.treasury.gov. The document published in the Federal Register is the official document.\n\nDATES: The final rule is effective on [INSERT DATE OF PUBLICATION IN THE FEDERAL REGISTER], except with respect to the safe harbor to be codified at 12 CFR 1523.4, which is effective on January 18, 2027.",
+  "translation_ja": "この文書は官報への掲載のため提出中で、官報での公開・掲載を待っています。官報の審査で軽微な編集が行われた場合、掲載文書と若干異なることがあります。官報への掲載後は連邦官報および財務省のウェブサイトで規則を確認できます。官報掲載文書が正式な文書です。\n\n日付：最終規則は［官報掲載日を挿入］に発効します。ただし、連邦規則集第12編1523.4に収載されるセーフハーバーは2027年1月18日に発効します。",
+  "facts_ja": [
+    "取得したPDFは247ページ。官報掲載前の文書で、官報掲載文書が正式と明記。",
+    "日付欄は一般の発効日を官報掲載日とする未置換欄とし、セーフハーバーについて2027年1月18日を記載。官報掲載と発効は未確認。"
+  ],
+  "inference_ja": [
+    "準備資産規定の内容・適用範囲の十分な読解が未了であり、米国債需要への影響は判断保留。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "本文はPDF 1～2ページの冒頭・日付欄のみ抜粋し翻訳。両ページのその他の記載、3～247ページの本文、表、脚注は未読・未翻訳。",
+    "全ページの視覚確認・OCR・PDFハッシュ・再配布とメタデータの安全確認は未実施。PDF原本は保存していない。",
+    "官報正式版との照合、正式な掲載日と発効日は未確認。"
+  ],
+  "notification_eligible": false,
+  "pdf": {
+    "sha256": null,
+    "page_count": 247,
+    "ocr_used": false,
+    "visual_review_complete": false,
+    "privacy_review_complete": false,
+    "original_saved": false,
+    "original_not_saved_reason": "原本バイナリの安全性・再配布・メタデータ未確認。",
+    "pages": [
+      {
+        "page": 1,
+        "original_text": "This document is being submitted to the Office of the Federal Register (FR) for publication and is pending placement on public display at the FR and publication in the Federal Register. The document may vary slightly from the published document if minor editorial changes have been made during the FR review process. Upon publication in the Federal Register, the regulation can be found at www.federalregister.gov and at www.treasury.gov. The document published in the Federal Register is the official document.",
+        "extraction_status": "partial_excerpt",
+        "translation_ja": "この文書は官報への掲載のため提出中で、官報での公開・掲載を待っています。官報の審査で軽微な編集が行われた場合、掲載文書と若干異なることがあります。官報への掲載後は連邦官報および財務省のウェブサイトで規則を確認できます。官報掲載文書が正式な文書です。",
+        "translation_status": "partial"
+      },
+      {
+        "page": 2,
+        "original_text": "DATES: The final rule is effective on [INSERT DATE OF PUBLICATION IN THE FEDERAL REGISTER], except with respect to the safe harbor to be codified at 12 CFR 1523.4, which is effective on January 18, 2027.",
+        "extraction_status": "partial_excerpt",
+        "translation_ja": "日付：最終規則は［官報掲載日を挿入］に発効します。ただし、連邦規則集第12編1523.4に収載されるセーフハーバーは2027年1月18日に発効します。",
+        "translation_status": "partial"
+      }
+    ]
+  },
+  "related_document_id": "treasury-genius-state-similarity-final-rule-20261223-mail",
+  "dedup_note": "既存メールはプレスリリースであり、本PDFは別の一次文書。既存PDFの全記録と内容ハッシュの網羅照合は未完。"
+}
