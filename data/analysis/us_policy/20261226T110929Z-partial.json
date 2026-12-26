@@ -1,0 +1,64 @@
+{
+  "run_id": "20261226T110929Z",
+  "run_at": "2026-12-26T20:09:29+09:00",
+  "status": "partial",
+  "scope": "前回2026-12-26 19:09 JSTの履歴を確認。情報源別の最終保存済み公表時刻が確定できず差分期間の始点・終点は不明。",
+  "source_coverage": [
+    {
+      "source": "財務省発表",
+      "coverage": "入口取得、期間内の個別本文・表は未網羅"
+    },
+    {
+      "source": "財務省国債入札",
+      "coverage": "入口取得、個別結果未網羅"
+    },
+    {
+      "source": "財務省買戻し",
+      "coverage": "入口取得、個別実績未網羅"
+    },
+    {
+      "source": "FOMC",
+      "coverage": "入口取得、個別発表未網羅"
+    },
+    {
+      "source": "NY連銀",
+      "coverage": "入口取得、前回確認した12月21日の国債購入は既存記録と一致。今回全件未照合"
+    },
+    {
+      "source": "ホワイトハウス",
+      "coverage": "入口取得、個別本文・戦況の独立検証未了"
+    },
+    {
+      "source": "OFAC",
+      "coverage": "入口取得、個別制裁文書未網羅"
+    },
+    {
+      "source": "EIA",
+      "coverage": "入口取得、PDF本文・図表未網羅"
+    },
+    {
+      "source": "FEC",
+      "coverage": "入口取得、州認証と速報の照合未了"
+    },
+    {
+      "source": "CFIUS",
+      "coverage": "入口取得、個別文書未網羅"
+    }
+  ],
+  "treasury_yield_check": {
+    "nominal_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+    "real_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026",
+    "result": "取得した両ページは表示データ行0で数値未取得。名目・実質利回りとも結論を保留。",
+    "publication_time": null,
+    "retry": true
+  },
+  "new_knowledge_saved": 0,
+  "deduplication": "全件のURL・公表時刻・内容ハッシュとメール経路の照合は未完。新着なしと判定しない。",
+  "inference": "観測可能な当期の需給・実質金利および相手通貨の一次資料が不足。日・週・月の通貨ペア別方向は判断保留。",
+  "historical_comparison": "今回未完。3件の既存史料は初期要約であり、全経済史の学習や予測精度検証を意味しない。",
+  "review_after": "期限到来の全件抽出およびレビュー未完、再試行。",
+  "retry": "10情報源の期間別個別本文・表・PDF、名目・実質利回り表、既存メール照合、歴史比較、事後レビュー、DB同期確認を再試行。",
+  "database_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "本履歴からの取り込みは未確認"
+}
