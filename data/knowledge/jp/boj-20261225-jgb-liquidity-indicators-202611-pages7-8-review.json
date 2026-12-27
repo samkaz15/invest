@@ -1,0 +1,19 @@
+{
+  "id": "boj-20261225-jgb-liquidity-indicators-202611-pages7-8-review",
+  "supersedes": "boj-20261225-jgb-liquidity-indicators-202611-pages5-6-review",
+  "notification_eligible": false,
+  "title_ja": "日銀の国債市場の流動性指標：図表6・7の確認補足",
+  "summary_ja": "日本銀行の国債市場の流動性指標について、業者間の売買気配差と両建て気配の提示時間を示す図表を追加確認しました。",
+  "source": "日本銀行",
+  "source_url": "https://www.boj.or.jp/paym/bond/ryudo.pdf",
+  "published_date": "2026-12-25",
+  "published_at_jst": null,
+  "retrieved_at_jst": "2026-12-28T01:05:51+09:00",
+  "facts_ja": [
+    "PDF 7ページの図表6は5年・10年・20年国債のディーラー間ビッド・アスク・スプレッド。双方の気配がある時のみ1秒ごとに算出して平均し、後方10日移動平均、直近は11月末。",
+    "8ページの図表7は双方の気配が提示されていた時間の取引時間に占める割合。後方10日移動平均、直近は11月末。2018年8月に取引時間が変更され、その前後の移動平均の比較には注意が必要。"
+  ],
+  "conditional_inference_ja": "スプレッドと提示時間は流動性を検討する材料。図から厳密な値を抽出しておらず、金利・金・ドル円の方向は判断保留。",
+  "coverage_ja": "今回7〜8ページを目視確認。先行記録で2〜6ページを確認済み。1ページと9〜12ページは目視未確認。関連Excel未取得。",
+  "rights_ja": "第三者データを含むため図表や全文を複製せず要約と公式URLを保存。"
+}
