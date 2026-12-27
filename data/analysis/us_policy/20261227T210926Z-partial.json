@@ -1,0 +1,64 @@
+{
+  "as_of": "2026-12-28T06:09:26+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "partial_index"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "partial_index"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "partial_index_results_unavailable"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "partial_calendar"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "partial_index"
+    },
+    {
+      "id": "white_house",
+      "status": "partial_index"
+    },
+    {
+      "id": "ofac",
+      "status": "failed_loading"
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "partial_index"
+    },
+    {
+      "id": "fec_results",
+      "status": "partial_index"
+    },
+    {
+      "id": "cfius",
+      "status": "partial_index"
+    }
+  ],
+  "missing_sources": [
+    "全10情報源について個別本文・表または差分期間の網羅確認が未了"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [
+    "入札・買戻し・FRB売買は区別する。対象期間の実績未確認のため需給と市場方向は保留。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "missing": [
+    "OFAC一覧は読み込み中表示で取得できず。その他入口のみで、各情報源の最終記録以後の確認期間を確定できない。",
+    "既存メール経路・URL/時刻/ハッシュの全件照合、歴史ケース比較、review_after到来分、両通貨資料未確認。",
+    "DB同期、朝6時まとめへの反映、PC通知未確認。"
+  ],
+  "status": "partial_retry_required"
+}
