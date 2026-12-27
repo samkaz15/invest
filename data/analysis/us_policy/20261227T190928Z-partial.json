@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-12-28T04:09:28+09:00",
+  "document_ids": [
+    "white-house-20261224-white-collar-offshoring-memorandum"
+  ],
+  "sources_checked": [
+    {
+      "id": "white_house",
+      "status": "partial",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+      "details": "既存覚書の本文と主要内容を再照合。公開時刻・JST日付は不明。全発表の網羅調査未実施。"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "12月24日付覚書はホワイトカラー職の海外移転について45日以内の経済評価と90日以内の調達上の権限評価・勧告を指示。禁止そのものは決定していない。"
+  ],
+  "reported": [
+    "覚書中の企業別・雇用数は政府の記述であり独立検証していない。"
+  ],
+  "causal_channels": [
+    "仮に将来制限が実施され広範な対象に及べば、調達コストや労働需要を経て物価・景気に影響し得る。実施有無・範囲と日米等の資料不足で方向判断保留。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [
+    "制度が採用されないか限定的で、影響が相殺される場合。"
+  ],
+  "review_after": null,
+  "missing": [
+    "既存メール経路を含む全件ハッシュ照合、他9情報源、当該記録以後の差分、史料比較と期限到来レビューは未確認。",
+    "DB同期、朝まとめ反映、PC通知は未確認。"
+  ],
+  "status": "partial_retry_required"
+}
