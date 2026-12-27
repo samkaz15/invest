@@ -1,0 +1,56 @@
+{
+  "as_of": "2026-12-28T01:09:28+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_auctions",
+      "status": "partial",
+      "detail": "入口のみ、個別結果未取得"
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "failed_table",
+      "detail": "表見出しのみ、結果行取得できず"
+    },
+    {
+      "id": "fed_fomc",
+      "status": "partial",
+      "detail": "会合一覧のみ、個別資料未確認"
+    },
+    {
+      "id": "white_house",
+      "status": "partial",
+      "detail": "入口のみ"
+    },
+    {
+      "id": "fec_results",
+      "status": "partial",
+      "detail": "入口のみ、州認証未確認"
+    },
+    {
+      "id": "cfius",
+      "status": "partial",
+      "detail": "入口のみ"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "nyfed_operations",
+    "ofac",
+    "eia_petroleum"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [
+    "実施された財務省買戻しとFRBの国債購入を区別する。具体的な実行額を確認できず、債券需給への影響は判断保留。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "missing": [
+    "個別文書・表・PDF、公表時刻、既存記録とメール経路の重複、各ソースの既存記録以後の全期間、歴史3事例、レビュー対象、相手通貨側資料は未確認。新着なしと断定しない。",
+    "DB同期、朝まとめ反映、PC通知は未確認。"
+  ],
+  "status": "partial_retry_required"
+}
