@@ -1,0 +1,101 @@
+{
+  "as_of": "2026-12-27T13:09:26+09:00",
+  "document_ids": [
+    "white-house-20261221-anthracite-annex-complete-20261227"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "start": null,
+      "end": "2026-12-27T13:09:26+09:00",
+      "coverage": "入口のみ、個別資料は未網羅"
+    },
+    {
+      "id": "treasury_auctions",
+      "start": null,
+      "end": "2026-12-27T13:09:26+09:00",
+      "coverage": "入口のみ、個別資料は未網羅"
+    },
+    {
+      "id": "treasury_buybacks",
+      "start": null,
+      "end": "2026-12-27T13:09:26+09:00",
+      "coverage": "入口のみ、個別資料は未網羅"
+    },
+    {
+      "id": "fed_fomc",
+      "start": null,
+      "end": "2026-12-27T13:09:26+09:00",
+      "coverage": "入口のみ、個別資料は未網羅"
+    },
+    {
+      "id": "nyfed_operations",
+      "start": null,
+      "end": "2026-12-27T13:09:26+09:00",
+      "coverage": "入口のみ、個別資料は未網羅"
+    },
+    {
+      "id": "white_house",
+      "start": null,
+      "end": "2026-12-27T13:09:26+09:00",
+      "coverage": "入口・既存附属書の全文を取得、表は前回視覚確認"
+    },
+    {
+      "id": "ofac",
+      "start": null,
+      "end": "2026-12-27T13:09:26+09:00",
+      "coverage": "入口のみ、個別資料は未網羅"
+    },
+    {
+      "id": "eia_petroleum",
+      "start": null,
+      "end": "2026-12-27T13:09:26+09:00",
+      "coverage": "入口のみ、個別資料は未網羅"
+    },
+    {
+      "id": "fec_results",
+      "start": null,
+      "end": "2026-12-27T13:09:26+09:00",
+      "coverage": "入口のみ、個別資料は未網羅"
+    },
+    {
+      "id": "cfius",
+      "start": null,
+      "end": "2026-12-27T13:09:26+09:00",
+      "coverage": "入口のみ、個別資料は未網羅"
+    }
+  ],
+  "missing_sources": [
+    "各源の最新保存日時と差分始点",
+    "財務省入札・買戻し、NY連銀動的オペ、OFAC、州選挙認証",
+    "親布告の未保存原文・訳",
+    "EIA週報PDF2〜9頁",
+    "メール経路全件のハッシュ照合"
+  ],
+  "facts": [
+    "附属書全2ページを訳出。無煙炭の原則税率、日本・EU等と英国産の別の表を記載。適用予定は2027年1月11日米東部時間00:01。"
+  ],
+  "reported": [
+    "政府の安全保障に関する評価は独立検証していない"
+  ],
+  "causal_channels": [
+    "関税と価格転嫁が実施されれば製鋼費用から物価・需要・金利期待に波及し得るが、規模・事前織込みは不明"
+  ],
+  "historical_comparisons": [
+    "1973年の石油ショックと供給条件の共通点があるが、無煙炭関税と対象・原因・規模が異なる。初期インフレ・実質金利・流動性・エネルギー構造の比較不足。後年の解説を当時の情報として使わない。"
+  ],
+  "scenarios": {
+    "days": "適用の変更と市場織込みを確認",
+    "weeks": "輸入構成と対象量を確認",
+    "months": "代替調達と価格転嫁を確認",
+    "fx": "USDJPY、EURUSD、USDCHF、USDCAD、AUDUSDは両通貨側の資料不足で方向保留"
+  },
+  "invalidations": [
+    "措置の延期・変更",
+    "輸入対象の規模が小さい",
+    "代替調達・価格転嫁が進まない"
+  ],
+  "review_after": null,
+  "review_status": "過去到来分の抽出と事後評価は未完",
+  "db_status": "今回のDB反映・PC通知・朝のまとめ取込みは未確認。過去EIA同期失敗の後続状況未確認"
+}
