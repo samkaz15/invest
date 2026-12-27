@@ -1,0 +1,35 @@
+{
+  "as_of": "2026-12-27T17:09:30+09:00",
+  "document_ids": [
+    "fed-fomc-20261209-statement"
+  ],
+  "sources_checked": [
+    "treasury_auctions:入口",
+    "nyfed_operations:入口",
+    "fed_fomc:入口および12月9日声明",
+    "fec_results:入口",
+    "cfius:入口"
+  ],
+  "missing_sources": [
+    "EIA入口は取得エラー",
+    "その他情報源の個別資料・表・前回時点からの完全差分",
+    "直近発表日時と既存メール経路のURL・ハッシュ完全照合",
+    "歴史ケースと事後レビュー、通貨の両側の資料"
+  ],
+  "facts": [
+    "12月9日FOMC声明は金利目標を4〜4.25％へ0.25ポイント引き上げると発表。過去の決定であり新着ではない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "実質金利と市場期待の変化は金に影響しうるが、今回の声明だけでは金・ドル円の方向は判断できない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    "日・週・月：両国の金利、景気、市場織り込み不足のため判断保留"
+  ],
+  "invalidations": [
+    "実質金利や市場期待、相手国の金利が想定と逆方向に動く場合"
+  ],
+  "review_after": null,
+  "status": "incomplete_retry"
+}
