@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-12-27T15:09:29+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "coverage": "各入口ページ取得のみ。個別本文・表及び期間別網羅性未確認。",
+  "missing_sources": [
+    "全10情報源の個別本文・表と前回時点からの24時間重複差分",
+    "既存文書・メール経路とのURL時刻ハッシュ照合",
+    "史料ケースと到来済みレビュー",
+    "米国以外の通貨側資料",
+    "DB同期とPC配信状態"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "status": "incomplete_retry",
+  "note": "取得不足は新着なしを意味しない。"
+}
