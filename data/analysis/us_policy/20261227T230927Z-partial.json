@@ -1,0 +1,52 @@
+{
+  "as_of": "2026-12-28T08:09:27+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "partial_search",
+      "details": "公開一覧の検索表示を確認。最新の個別記事一覧と時刻の網羅性未確認。"
+    },
+    {
+      "id": "ofac",
+      "status": "partial_search",
+      "details": "検索結果に過去の一覧表示、現在の動的一覧・個別告知は未確認。"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "partial_search",
+      "details": "ダッシュボード検索結果のみ、個別売買結果・分類未確認。"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "partial_schedule",
+      "details": "過去の暫定入札予定表を検索で確認。実行結果ではない。"
+    },
+    {
+      "id": "white_house",
+      "status": "partial_search",
+      "details": "一覧の検索結果は古く最新性を確認できず。"
+    }
+  ],
+  "missing_sources": [
+    "treasury_buybacks",
+    "fed_fomc",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [
+    "暫定予定・保有残高・オペ実績は異なる。個別実績未取得のため需給及び金利・通貨・金への方向判断保留。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "missing": [
+    "各情報源の既存記録以後の期間、個別原文と表、既存メール経路との重複照合、履歴ケース比較、期限到来レビューを未確認。",
+    "GitHubとPostgreSQL同期、朝まとめ、PC通知は別であり後者は未確認。"
+  ],
+  "status": "partial_retry_required"
+}
