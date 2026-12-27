@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-12-27T18:09:28+09:00",
+  "document_ids": [
+    "eia-wpsr-summary-20261223-week-ending-20261218"
+  ],
+  "sources_checked": [
+    "eia_petroleum:入口、12月23日公表週報概要及び表1冒頭",
+    "ofac:入口、動的一覧は読み込み未完",
+    "treasury_buybacks:入口取得失敗"
+  ],
+  "missing_sources": [
+    "週報表1の全行と詳細表・脚注・公表時刻",
+    "残る情報源の個別資料及び24時間重複差分",
+    "既存メール経路とのハッシュ全件照合",
+    "歴史比較とレビュー・両通貨側の資料"
+  ],
+  "facts": [
+    "12月18日終了週の商業原油在庫は4億2330万バレル、前週比80万バレル増（EIA概要）。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE：在庫増が供給過剰を示し持続すれば原油価格とエネルギー物価に下押し圧力。ただし需要・輸入・市場予想に依存。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    "日・週・月と各通貨ペア・金の方向は市場予想と相手通貨の資料不足で保留"
+  ],
+  "invalidations": [
+    "在庫増の反転、需要の回復、供給障害"
+  ],
+  "review_after": null,
+  "status": "incomplete_retry"
+}
