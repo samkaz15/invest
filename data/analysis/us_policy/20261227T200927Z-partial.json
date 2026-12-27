@@ -1,0 +1,46 @@
+{
+  "as_of": "2026-12-28T05:09:27+09:00",
+  "document_ids": [
+    "eia-wpsr-summary-20261223-week-ending-20261218"
+  ],
+  "sources_checked": [
+    {
+      "id": "eia_petroleum",
+      "status": "partial",
+      "url": "https://www.eia.gov/dnav/pet/PET_SUM_SNDW_DCUS_NUS_W.htm",
+      "detail": "12月23日公表・12月18日終了週の米全国週間需給表を再確認。既存週報サマリーと在庫主要値が整合。他の詳細表・PDF未確認。"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "12月18日終了週の商業原油在庫は423,309千バレル、前週422,481千バレル。米国内原油生産推計は日量14,194千バレル。原油純輸入は日量2,492千バレル、原油・製品合計の純輸入はマイナス3,906千バレル。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "在庫増は需給評価の一材料だが、輸出入・稼働・需要・事前予想が必要。原油価格・物価・実質金利・ドル円・金への方向は判断保留。"
+  ],
+  "historical_comparisons": [
+    {
+      "case_id": "oil-shock-1973-1974",
+      "note": "後年のFRB史による初期要約は供給制約と政策の難しさを記す。当時vintage、比較可能なインフレ・実質金利・ドル資金需要・エネルギー構造および現在との相違は未取得。価格反応を複写しない。"
+    }
+  ],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "missing": [
+    "週報の他の詳細表とPDF・注記全体、他9ソース、既存記録以降の差分、内容ハッシュとメール経路、到来レビュー、日米双方資料が未確認。",
+    "DB同期、朝6時まとめの反映、PC通知は未確認。"
+  ],
+  "status": "partial_retry_required"
+}
