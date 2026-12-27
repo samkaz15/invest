@@ -1,0 +1,52 @@
+{
+  "as_of": "2026-12-28T00:09:25+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "eia_petroleum",
+      "status": "partial",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/wpsr_2026_12_23.php",
+      "details": "12月23日版の対象週が12月18日終了と確認。原油在庫等の表・PDFは未取得。"
+    },
+    {
+      "id": "ofac",
+      "status": "failed_dynamic_listing",
+      "details": "一覧はLoading actions表示のみ。"
+    },
+    {
+      "id": "treasury_news",
+      "status": "partial",
+      "details": "入口のみ。"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "partial",
+      "details": "入口のみ。個別結果未確認。"
+    }
+  ],
+  "missing_sources": [
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "white_house",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "EIA週報アーカイブは2026年12月23日発表分の対象週を12月18日終了と表示。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "在庫・生産・輸出入の数値未取得につき原油需給やインフレ・金利への影響は判断保留。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "missing": [
+    "対象週報は今回の時点の直近72時間より前。既存記録との差分、メール重複、歴史事例、レビュー期限、対通貨資料未確認。",
+    "未取得項目は新着なしと扱わず再試行。",
+    "DB同期・朝のまとめ・PC通知は未確認。"
+  ],
+  "status": "partial_retry_required"
+}
