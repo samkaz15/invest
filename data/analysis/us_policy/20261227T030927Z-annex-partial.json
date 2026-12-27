@@ -1,0 +1,101 @@
+{
+  "as_of": "2026-12-27T12:09:27+09:00",
+  "document_ids": [
+    "white-house-20261221-anthracite-annex-supplement-20261227"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "start": null,
+      "end": "2026-12-27T12:09:27+09:00",
+      "coverage": "入口、個別資料未網羅"
+    },
+    {
+      "id": "treasury_auctions",
+      "start": null,
+      "end": "2026-12-27T12:09:27+09:00",
+      "coverage": "入口、個別資料未網羅"
+    },
+    {
+      "id": "treasury_buybacks",
+      "start": null,
+      "end": "2026-12-27T12:09:27+09:00",
+      "coverage": "入口、個別資料未網羅"
+    },
+    {
+      "id": "fed_fomc",
+      "start": null,
+      "end": "2026-12-27T12:09:27+09:00",
+      "coverage": "入口、個別資料未網羅"
+    },
+    {
+      "id": "nyfed_operations",
+      "start": null,
+      "end": "2026-12-27T12:09:27+09:00",
+      "coverage": "入口、個別資料未網羅"
+    },
+    {
+      "id": "white_house",
+      "start": null,
+      "end": "2026-12-27T12:09:27+09:00",
+      "coverage": "既存布告の附属PDF2ページを視覚確認。部分翻訳"
+    },
+    {
+      "id": "ofac",
+      "start": null,
+      "end": "2026-12-27T12:09:27+09:00",
+      "coverage": "入口、個別資料未網羅"
+    },
+    {
+      "id": "eia_petroleum",
+      "start": null,
+      "end": "2026-12-27T12:09:27+09:00",
+      "coverage": "入口、個別資料未網羅"
+    },
+    {
+      "id": "fec_results",
+      "start": null,
+      "end": "2026-12-27T12:09:27+09:00",
+      "coverage": "入口、個別資料未網羅"
+    },
+    {
+      "id": "cfius",
+      "start": null,
+      "end": "2026-12-27T12:09:27+09:00",
+      "coverage": "入口、個別資料未網羅"
+    }
+  ],
+  "missing_sources": [
+    "全10情報源の最新公表記録、差分下限、個別資料の網羅",
+    "入札・買戻し・NY連銀の動的結果、OFAC、州選挙認証",
+    "附属PDF原文・訳の全文",
+    "EIA週報PDF2〜9頁",
+    "メール経路との全件ハッシュ照合"
+  ],
+  "facts": [
+    "布告附属書のHTSUS 9903.82.67は日本・EU等について第1欄一般・特別を15％、第2欄を変更なしと表記する。英国产は一般・特別で該当税率に10％加算、第2欄変更なし。"
+  ],
+  "reported": [
+    "政府の安全保障評価は未検証"
+  ],
+  "causal_channels": [
+    "制限が対象輸入価格を上げ、製鋼費用・需要・物価・金利期待に伝わる可能性。実施と転嫁の規模は不明。"
+  ],
+  "historical_comparisons": [
+    "1973年の石油制約は後年の解説に基づく初期要約で、今回の無煙炭関税とは対象・規模・原因が異なる。当初のインフレ・金利・流動性・エネルギー構造の比較は不足。"
+  ],
+  "scenarios": {
+    "days": "適用の変更や織込みを確認",
+    "weeks": "対象の輸入構成を確認",
+    "months": "代替調達・転嫁を確認",
+    "fx": "USDJPY EURUSD USDCHF USDCAD AUDUSDは両通貨側の資料不足で判断保留"
+  },
+  "invalidations": [
+    "措置変更・延期",
+    "対象輸入が小さい",
+    "代替調達・転嫁不足"
+  ],
+  "review_after": null,
+  "review_status": "過去到来分の抽出未完",
+  "db": "今回のGitHub追加のPostgreSQL反映未確認、過去のEIA同期失敗後も未確認。PC通知・朝6時まとめの取込み未確認"
+}
