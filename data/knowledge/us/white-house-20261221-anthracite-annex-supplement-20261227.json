@@ -1,0 +1,51 @@
+{
+  "id": "white-house-20261221-anthracite-annex-supplement-20261227",
+  "supersedes": "white-house-20261221-anthracite-proclamation-excerpt",
+  "source_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Anthracite-Coal-Annex-12.18-Staff-Sec.pdf",
+  "parent_source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+  "title_ja": "無煙炭関税布告の附属書：関税表の補足",
+  "published_at": null,
+  "published_date_local": "2026-12-21",
+  "published_time_note": "布告の日付。附属書の独立した公表時刻は不明。",
+  "received_at": "2026-12-27T12:09:27+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "tariffs",
+    "other_us"
+  ],
+  "original_text": "For products provided for in heading 9903.82.67, the sum of the applicable column 1 rate of duty and the additional ad valorem rate of duty pursuant to heading 9903.82.67 is 15 percent.",
+  "translation_ja": "品目番号9903.82.67の対象品については、適用される第1欄の関税率と同番号に基づく追加従価税率の合計は15％とする。",
+  "content_scope": "附属書1ページの一文を抜粋して訳出。2ページの表を視覚確認し、要点を別途記録。原文・訳文の全文保存は未完。",
+  "translation_status": "partial",
+  "facts_ja": [
+    "附属書は全2ページ。対象の無煙炭は2701.11.00に区分される。",
+    "表の9903.82.65は特例の66・67を除く対象に該当する税率に100％を加算する。9903.82.66の英国産は一般・特別欄で該当税率に10％加算、第2欄は変更なし。",
+    "9903.82.67の日本、EU加盟国、韓国、スイス、リヒテンシュタイン、台湾の産品は一般・特別欄15％、第2欄は変更なし。",
+    "2027年1月11日米東部時間00:01以降の指定貨物に適用予定。"
+  ],
+  "pdf": {
+    "page_count": 2,
+    "text_extracted_pages": [
+      1,
+      2
+    ],
+    "visually_reviewed_pages": [
+      1,
+      2
+    ],
+    "translation_pages_complete": [],
+    "original_pages_complete": []
+  },
+  "missing_parts": [
+    "附属書2ページの原文全文・完全な訳文は未保存。",
+    "元布告の他の段落は旧記録で未保存。",
+    "附属書の独立した公表時刻は不明。",
+    "既存メール経路を含む全件ハッシュ照合は未完。"
+  ],
+  "inference_ja": [
+    "適用・価格転嫁が実現すれば製鋼費用に影響する可能性があるが、対象量と代替調達が不明で金利・為替の方向は保留。"
+  ],
+  "notification_eligible": false,
+  "rights": "米政府公表の附属書。原文は一文のみ引用し、全文再配布は行っていない。",
+  "dedup_note": "附属書URLのGitHub検索および関連コミットを確認したが全件・メール本文ハッシュ照合未完。旧記録は保持。"
+}
