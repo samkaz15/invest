@@ -1,0 +1,40 @@
+{
+  "as_of": "2026-12-27T23:09:26+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/soma-holdings",
+      "status": "partial",
+      "details": "SOMA説明本文のみ取得。保有表は本文表示に含まれず、前週比較・取引を検証できず。検索結果に12月24日更新の表示があるが、実表は未検証。"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "ニューヨーク連銀のSOMA説明によると同勘定には公開市場操作で取得したドル建て資産が含まれ、ニューヨーク連銀が取引を執行する。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "米国債の保有残高と実際の購入・売却、財務省による買戻しは異なる。実施結果がないため需給変化を判定できない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "missing": [
+    "前回の取得範囲および全情報源の差分、既存メール経路との重複、個別表、歴史3事例、期限到来レビュー、相手通貨側データを未確認。再試行対象。",
+    "全体の新着有無は判断不能。",
+    "DB同期、朝6時まとめへの反映、PC通知は未確認。"
+  ],
+  "status": "partial_retry_required"
+}
