@@ -1,0 +1,51 @@
+{
+  "as_of": "2026-12-28T02:09:27+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_buybacks",
+      "status": "partial",
+      "detail": "11月4日公表の暫定予定PDFを確認。12月22日の次の予定は1月6日。予定であり実行結果ではない。現在の変更と実績未確認。"
+    },
+    {
+      "id": "treasury_news",
+      "status": "partial",
+      "detail": "入口のみ"
+    },
+    {
+      "id": "ofac",
+      "status": "failed_dynamic_listing",
+      "detail": "一覧がLoading表示"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "partial",
+      "detail": "検索結果のみ。取引明細未確認。"
+    }
+  ],
+  "missing_sources": [
+    "treasury_auctions",
+    "fed_fomc",
+    "white_house",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "財務省の2026年11月4日公表の暫定買戻し予定表では、12月22日の次の予定は2027年1月6日。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "予定と実績は別であり、実際の買戻し・国債需給への影響は判断保留。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "missing": [
+    "個別結果・予定変更・各情報源の差分、既存メール重複、歴史事例、レビュー、相手通貨資料未確認。",
+    "新着なしと断定しない。",
+    "DB同期、朝まとめ反映、PC通知未確認。"
+  ],
+  "status": "partial_retry_required"
+}
