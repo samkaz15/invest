@@ -1,0 +1,27 @@
+{
+  "as_of": "2026-12-27T20:09:27+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    "nyfed_operations:国債オペ説明本文",
+    "ofac:入口"
+  ],
+  "missing_sources": [
+    "OFAC動的一覧・個別資料",
+    "NY連銀の個別売買結果",
+    "その他8情報源と保存済み記録からの24時間重複差分",
+    "既存メール経路とのURL・時刻・ハッシュの照合",
+    "歴史ケース、到来済みレビュー、両通貨のデータ"
+  ],
+  "facts": [
+    "NY連銀はFOMC指示に基づきSOMA向け国債の市場購入・売却を実施する役割を説明。個別オペの実績は未確認。"
+  ],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [
+    "日・週・月のドル円や金は必要な相対金利と市場期待が不足し判断保留"
+  ],
+  "invalidations": [],
+  "review_after": null,
+  "status": "incomplete_retry"
+}
