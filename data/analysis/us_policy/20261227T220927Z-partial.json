@@ -1,0 +1,42 @@
+{
+  "as_of": "2026-12-28T07:09:27+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "partial_cached",
+      "details": "財務省利回り表の検索インデックスに12月24日行。ページを直接開くと表は表示されず、現行性・改定の再確認未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "partial",
+      "details": "個別入札未確認。"
+    }
+  ],
+  "missing_sources": [
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [],
+  "reported": [
+    "検索インデックスに表示された財務省表では12月24日の10年名目CMT 5.04%、10年実質CMT 2.87%。直接開いたページでは表が表示されず、最新値・改定を検証できないため暫定的な表示情報。"
+  ],
+  "causal_channels": [
+    "CMTは指標気配からの補間値で実取引でない。実質金利は金の機会費用の一材料だがドル・期待インフレ・他要因も重要。通貨両側の情報不足で方向判断保留。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "missing": [
+    "直接表示による表確認、データ最終改定時刻、既存メール経路の重複、個別原文、各ソースの差分期間、歴史比較とレビューが未確認。",
+    "DB同期、朝のまとめ反映、PC通知未確認。"
+  ],
+  "status": "partial_retry_required"
+}
