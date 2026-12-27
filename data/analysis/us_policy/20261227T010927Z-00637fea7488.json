@@ -1,0 +1,51 @@
+{
+  "as_of": "2026-12-27T10:09:27+09:00",
+  "document_ids": [
+    "white-house-20261224-white-collar-offshoring-memorandum"
+  ],
+  "sources_checked": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "missing_sources": [
+    "全源の差分下限・個別資料と表の網羅、既存メール経路とのハッシュ照合",
+    "財務省入札・買戻し、NY連銀オペの動的結果、OFAC制裁一覧、州選挙認証",
+    "EIA週報PDF第2〜9ページ",
+    "政府の雇用統計主張の独立検証",
+    "通貨双方の金利・景気・期待"
+  ],
+  "facts": [
+    "12月24日付の大統領覚書は雇用海外移転の経済評価を45日以内、連邦調達の影響と権限評価・勧告を90日以内に求める。公表時刻・JST日付は不明。既存原文訳に一致し重複保存せず。"
+  ],
+  "reported": [
+    "覚書にあるGCCと企業の数値は政府の主張で独立検証されていない。"
+  ],
+  "causal_channels": [
+    "将来制限が導入され実効的なら国内の労働需要や調達費用を変え、物価・景気と金利期待に波及する可能性がある。実施と波及の規模は未確認。"
+  ],
+  "historical_comparisons": [
+    "1973石油供給制約、2007〜09信用収縮は後年の解説で、今回の調達検討とは起点が異なる。2020年FRBの市場機能支援は当時の一次発表であり今回の行政調査とは異なる。インフレ・実質金利・流動性・エネルギー輸出入・政策余地の同時点比較は不足。3件は初期要約、バックテストなし。"
+  ],
+  "scenarios": {
+    "days": "具体的な措置・市場の織込みを確認",
+    "weeks": "45日評価の進捗と事業者の対応を確認",
+    "months": "90日評価・勧告と措置の有無、調達費用・雇用を確認",
+    "fx": "USDJPY EURUSD USDCHF USDCAD AUDUSDは両側の材料不足で方向保留"
+  },
+  "invalidations": [
+    "規制の不採用または対象限定",
+    "企業の代替調整",
+    "費用・雇用への影響が観測されない"
+  ],
+  "review_after": "2027-03-25T00:00:00+09:00",
+  "review_note": "期限到来分の抽出・検証は未完、価格検証なし",
+  "persistence": "GitHub分析を作成。PostgreSQL・PC通知・朝6時取り込みは未確認。EIA記録の過去のDB同期失敗について後続状況未確認。"
+}
