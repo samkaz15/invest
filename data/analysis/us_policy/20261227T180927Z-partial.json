@@ -1,0 +1,43 @@
+{
+  "as_of": "2026-12-28T03:09:27+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "partial",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "details": "名目・実質のCMT算出方法は本文取得。12月24日の表は動的読み込みで0行、実数値未取得。"
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "partial",
+      "details": "検索の入口のみ。個別購入・売却結果は未取得。"
+    }
+  ],
+  "missing_sources": [
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    "米財務省は名目CMTを参考買い気配から推計し、実際の約定そのものではないと説明。実質CMTはTIPSの二次市場気配から推計。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "気配由来の名目・実質利回りは価格・資金調達条件の分析材料だが、数値と相手通貨側を取得できないため金・USDJPYを判断保留。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "missing": [
+    "利回り表12月24日分0行で取得失敗。直近保存記録との差分、既存メール重複、個別発表、歴史比較、review_after未確認。",
+    "新着なしと断定しない。DB同期・朝まとめ反映・PC通知未確認。"
+  ],
+  "status": "partial_retry_required"
+}
