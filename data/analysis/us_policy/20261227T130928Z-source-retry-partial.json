@@ -1,0 +1,26 @@
+{
+  "as_of": "2026-12-27T22:09:28+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    "treasury_rates:入口、CSVリンクの再試行",
+    "treasury_auctions:入口",
+    "white_house:入口",
+    "eia_petroleum:入口"
+  ],
+  "missing_sources": [
+    "財務省利回り表CSVから実数値未取得",
+    "入札・国債買戻し・FRB購入売却の個別結果",
+    "全10情報源の24時間重複差分と既存メール・内容ハッシュの全照合",
+    "史料ケース、期限到来レビュー、通貨両側の資料"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [
+    "日・週・月の通貨ペアおよび金の方向は実数値・市場期待・両通貨資料不足により保留"
+  ],
+  "invalidations": [],
+  "review_after": null,
+  "status": "incomplete_retry"
+}
