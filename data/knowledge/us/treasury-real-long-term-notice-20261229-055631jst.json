@@ -1,0 +1,31 @@
+{
+  "id": "treasury-real-long-term-notice-20261229-055631jst",
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_long_term&field_tdr_date_value=2026",
+  "title_en": "Daily Treasury Real Long-Term Rates Update",
+  "title_ja": "米財務省、長期実質金利の更新を通知",
+  "published_at": null,
+  "received_at": "2026-12-29T05:56:31+09:00",
+  "topics": [
+    "treasuries",
+    "gold"
+  ],
+  "original_text": "You are subscribed to Daily Treasury Real Long-Term Rates for U.S. Department of the Treasury. This information has recently been updated, and is now available.",
+  "translation_ja": "米国財務省の日次長期実質金利情報を購読されています。この情報は最近更新され、閲覧できるようになりました。",
+  "facts_ja": [
+    "財務省の長期実質金利情報が更新された旨のメールを受信。公式ページの数値表は読み込めず、更新された利回りや変化幅は未確認。",
+    "メールの日付は2026年12月29日05:56:31日本時間。リンク先データの公表時刻は不明。"
+  ],
+  "inference_ja": "長期実質金利の変化は金の保有機会費用や債券評価に影響し得るが、数値未確認のため方向は判断できない。",
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "メールの実質本文は訳出済み。リンク先は動的な利回り表を取得できず、個別数値と最新更新時刻は未確認。公式資料自体の原文・訳文は別途未保存で再取得する。",
+    "既存記録との完全な内容ハッシュ照合は未了。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米財務省が長期実質金利の更新を通知、利回りの数値は未確認のため再取得が必要です。",
+  "supersedes": null,
+  "dedup_status": "名称一覧と一部検索で同じ受信時刻の既存記録は見つからなかったが検索結果は不完全。",
+  "source_type": "email_notice",
+  "received_at_kind": "email_received"
+}
