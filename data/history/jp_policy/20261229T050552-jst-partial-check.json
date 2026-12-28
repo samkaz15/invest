@@ -1,0 +1,43 @@
+{
+  "as_of_jst": "2026-12-29T05:05:52+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261229T040551-jst-partial-check.json",
+  "contracts_read": [
+    "docs/CONSTITUTION.md",
+    "docs/agents/jp-policy-mac-notifications.md"
+  ],
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "status": "入口取得。12月28日会合の主な意見は既存 boj-20261228-mpm-summary-opinions-20261217-18.json と照合済み。発言者別の意見であり新たな組織決定ではない。全期間の全資料確認は未了。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "入口取得。全個別資料の差分確認は未了。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+      "status": "再取得時Internal Error。オファー・落札結果の表未取得。",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx",
+      "status": "再取得時Internal Error。2027年1月の償還予定額と内訳未取得。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "status": "前回取得失敗。今回は再取得を実施していない。",
+      "retry": true
+    }
+  ],
+  "dedup": "日銀会合意見の既存JSONのURL・公表日時・内容を確認。他資料の内容ハッシュ照合は未完了。",
+  "new_knowledge_records": 0,
+  "inference": "日米の実質金利、入札需要、実際のオペ・償還データが不十分なため金・ドル円・金利方向は保留。",
+  "missing": [
+    "日銀オペ・銘柄ファイル、財務省償還予定ファイル",
+    "全資料の重複照合とPDF・図表の網羅確認"
+  ],
+  "mac_notification": "実機未確認",
+  "continuation": "未取得は新着なしとせず再試行する。"
+}
