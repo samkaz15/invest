@@ -1,0 +1,98 @@
+{
+  "as_of": "2026-12-29T03:09:27+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/summary.txt",
+      "published_date": "2026-12-23",
+      "published_at": null,
+      "retrieved_at": "2026-12-29T03:09:27+09:00",
+      "coverage_start": null,
+      "coverage_end": "2026-12-29T03:09:27+09:00",
+      "scope": "12月18日終了週の12月23日公表テキスト全7行を確認。遡及資料で新着と扱わない。表1 CSVはInternal Error、PDF・他の表未確認。",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "scope": "結果入口を確認、動的結果と12月28日個別結果を未取得。",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "scope": "新着画面がLoading actionsのまま、個別発表未取得。",
+      "retry": true
+    },
+    {
+      "id": "treasury_news",
+      "scope": "入口確認、個別本文未確認。",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "scope": "入口確認、個別本文未確認。",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "scope": "今回個別資料未確認、前回以降の差分未確定",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "scope": "今回個別資料未確認、前回以降の差分未確定",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "scope": "今回個別資料未確認、前回以降の差分未確定",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "scope": "今回個別資料未確認、前回以降の差分未確定",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "scope": "今回個別資料未確認、前回以降の差分未確定",
+      "retry": true
+    }
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "source": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/summary.txt",
+      "fact": "12月18日終了週の米商業原油在庫（戦略備蓄除く）は前週比80万バレル増の4億2330万バレル。公表は12月23日、時間不明。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE：在庫増が他の条件一定で供給余力の拡大を示す場合、原油価格の上昇圧力を弱め得る。ただし需要や供給見通し、既存織り込みを未確認で価格反応は断定不可。"
+  ],
+  "historical_comparisons": [
+    "1973年石油危機の履歴は後年の解説であり、当時情報ではない。現在のエネルギー輸出入構造、インフレと金利の比較は未取得で類似性の判定保留。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "実質金利・相手国側データ不足のためUSD/JPYや他通貨ペアは判断保留。"
+    }
+  ],
+  "invalidations": [
+    "在庫変動を上回る需要、供給途絶または生産変化と市場織り込みの確認"
+  ],
+  "missing_sources": [
+    "EIA数値表・PDF",
+    "入札個別結果、NY連銀の動的データ、OFACの一覧",
+    "他指定情報源の個別一次資料",
+    "確認開始時刻と全対象期間、既存メール経路との内容ハッシュ照合",
+    "過去review_after到来分と市場データ"
+  ],
+  "review_after": null,
+  "notes": [
+    "GitHub保存、DB反映、PC通知、朝まとめの引渡しは別。後三者未確認。",
+    "取得できなかった資料は新着なしとしない。"
+  ]
+}
