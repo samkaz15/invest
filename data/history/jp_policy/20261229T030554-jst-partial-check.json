@@ -1,0 +1,42 @@
+{
+  "as_of_jst": "2026-12-29T03:05:54+09:00",
+  "status": "partial",
+  "prior_run": "data/history/jp_policy/20261229T020552-jst-partial-check.json",
+  "contracts_read": [
+    "docs/CONSTITUTION.md",
+    "docs/agents/jp-policy-mac-notifications.md"
+  ],
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "coverage": "新着一覧の12月28日を確認。12月17・18日開催会合の主な意見が掲載され、既存 boj-20261228-mpm-summary-opinions-20261217-18.json あり。個々の意見は組織の決定ではない。",
+      "status": "部分確認"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "coverage": "12月28日の日次オファー・落札結果と国債補完供給のXLSXへのリンクを確認。両ファイル取得はInternal Error。結果と銘柄は未確認。",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "coverage": "12月28日掲載の国債予定と2027年1月の国債償還予定額を発見。関連の10年・30年・国庫短期証券の既存記録は前回一覧で確認。",
+      "status": "部分確認"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx",
+      "published_date": "2026-12-28",
+      "published_at": null,
+      "retrieved_at_jst": "2026-12-29T03:05:54+09:00",
+      "coverage": "財務省一覧が1月の国債償還予定額のXLSXを掲載していることを確認。XLSX取得はInternal Error。金額・内訳未確認、既存の全レコードのURL照合は未了。新規性および通知対象は未判定。",
+      "retry": true
+    }
+  ],
+  "inference": "償還額と新規発行額の双方が確認できれば国債需給の把握に役立つが、予定だけでは実際の需給、名目・実質金利、金やドル円の方向は判定できない。",
+  "missing": [
+    "日銀日次オペ2ファイルと財務省償還予定XLSX、全既存記録とのURL・内容照合",
+    "調査期間の全講演・会見・売買とPDF・図表の網羅確認"
+  ],
+  "new_records": 0,
+  "mac_notification": "実機未確認",
+  "continuation": "未取得を再試行し、新着なしとは断定しない。"
+}
