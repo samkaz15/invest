@@ -1,0 +1,95 @@
+{
+  "as_of": "2026-12-29T01:09:28+09:00",
+  "status": "incomplete",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "status": "入口ページ取得、個別資料・表の確認未完了",
+      "coverage_start": null,
+      "coverage_end": "2026-12-29T01:09:28+09:00",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "status": "入口ページ取得、個別資料・表の確認未完了",
+      "coverage_start": null,
+      "coverage_end": "2026-12-29T01:09:28+09:00",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "status": "入口ページ取得、個別資料・表の確認未完了",
+      "coverage_start": null,
+      "coverage_end": "2026-12-29T01:09:28+09:00",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "status": "入口ページ取得、個別資料・表の確認未完了",
+      "coverage_start": null,
+      "coverage_end": "2026-12-29T01:09:28+09:00",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "status": "入口ページ取得、個別資料・表の確認未完了",
+      "coverage_start": null,
+      "coverage_end": "2026-12-29T01:09:28+09:00",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "status": "入口ページ取得、個別資料・表の確認未完了",
+      "coverage_start": null,
+      "coverage_end": "2026-12-29T01:09:28+09:00",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "status": "入口ページ取得、個別資料・表の確認未完了",
+      "coverage_start": null,
+      "coverage_end": "2026-12-29T01:09:28+09:00",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "status": "入口ページ取得、個別資料・表の確認未完了",
+      "coverage_start": null,
+      "coverage_end": "2026-12-29T01:09:28+09:00",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "status": "入口ページ取得、個別資料・表の確認未完了",
+      "coverage_start": null,
+      "coverage_end": "2026-12-29T01:09:28+09:00",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "status": "入口ページ取得、個別資料・表の確認未完了",
+      "coverage_start": null,
+      "coverage_end": "2026-12-29T01:09:28+09:00",
+      "retry": true
+    }
+  ],
+  "missing_sources": [
+    "全10情報源の個別一次文書と表、過去の確認期間の確定",
+    "既存メールレコードとのURL・公表日時・ハッシュ照合",
+    "歴史3ケースの本文と事後レビュー対象",
+    "各通貨両側の資料"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "notes": [
+    "入口ページ取得は全期間の確認や新着なしを意味しない。",
+    "GitHubのディレクトリ取得は1,000件制限の可能性があり既存資料の全件照合未了。",
+    "PostgreSQL同期・PC通知・朝のまとめへの引渡しは未確認。"
+  ]
+}
