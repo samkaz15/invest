@@ -1,0 +1,57 @@
+{
+  "run_id": "20261228T230552-jst",
+  "started_at": "2026-12-28T23:05:52+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261228T220552-jst-partial-check.json",
+  "checks": [
+    {
+      "source_url": "https://www.mof.go.jp/jgbs/issuance_plan/fy2027/calendar261225.pdf",
+      "published_date": "2026-12-25",
+      "published_at": null,
+      "retrieved_at": "2026-12-28T23:05:52+09:00",
+      "status": "PDF全1ページの表と注記を画像で確認。",
+      "fact": "2027年度当初のカレンダーベース市中発行予定額は168.5兆円、2026年度2次補正後の166.6兆円に比べ1.9兆円増。2年債は33.2兆円から31.2兆円に減り、割引短期国債は40.2兆円から44.8兆円に増える計画。予定であり実発行額ではない。",
+      "unread_pages": [],
+      "retry": true
+    },
+    {
+      "source_url": "https://www.mof.go.jp/jgbs/issuance_plan/fy2027/20261225.html",
+      "status": "公式資料一覧と対象PDFを確認。ほかにリンクされた発行予定額・概要・政府保証債のPDFは今回未読。",
+      "retry": true
+    },
+    {
+      "source_url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "status": "一覧確認。個別オペ実績は未取得。",
+      "retry": true
+    },
+    {
+      "source_url": "https://www.boj.or.jp/whatsnew/",
+      "status": "一覧確認。対象文書全体の差分未確定。",
+      "retry": true
+    },
+    {
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228a.htm",
+      "status": "個別本文取得がInternal Error。",
+      "retry": true
+    },
+    {
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228b.htm",
+      "status": "個別本文取得がInternal Error。",
+      "retry": true
+    }
+  ],
+  "inference": "他条件が等しければ発行予定構成の変更は年限別の供給を変え得るが、償還、日銀買入、民間需要と織り込みにも依存し金利・為替・金の方向は決定できない。",
+  "dedup": "data/knowledge/jpの一覧取得をGitHub fetch_fileで再試行したがAction failed（UNKNOWN）。既存全件とのURL・時刻・内容照合は未完で、通知対象JSONの作成を保留。",
+  "knowledge_records_created": 0,
+  "missing": [
+    "既存knowledge全件照合と通知候補の保存",
+    "2027年度発行計画の他の3つのリンク先PDF",
+    "日銀オペ個別結果",
+    "10年・30年発行予定ページの今回の取得",
+    "情報源の対象期間の網羅",
+    "原文の再配布条件"
+  ],
+  "rights": "原文の全文複製は行わず要約と公式URLを記録。",
+  "mac_notification": "実機未確認",
+  "retry_required": true
+}
