@@ -1,0 +1,49 @@
+{
+  "as_of_jst": "2026-12-29T08:05:51+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261229T070618-jst-partial-check.json",
+  "contracts_read": [
+    "docs/CONSTITUTION.md",
+    "docs/agents/jp-policy-mac-notifications.md"
+  ],
+  "source_checks": [
+    {
+      "url": "https://www.boj.or.jp/about/calendar/index.htm",
+      "result": "12月29日08:50に11月の貸出約定平均金利の公表予定。確認時点では予定時刻前。",
+      "retrieved_at_jst": "2026-12-29T08:05:51+09:00"
+    },
+    {
+      "url": "https://www.boj.or.jp/",
+      "result": "トップの掲載に12月28日主な意見、12月25日四半期長期国債買入れ予定。個別資料全件の差分確認は未完了。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "入札カレンダーを確認。過去の保存済み情報との全件照合は未完了。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+      "result": "Internal Error、オペの表は未取得。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "result": "Internal Error、国債補完供給の表は未取得。",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx",
+      "result": "Internal Error、償還予定表は未取得。",
+      "retry": true
+    }
+  ],
+  "dedup": "前回記録で12月28日の会合意見および発行予定が保存済みとされる。全資料のURL・公表時刻・内容照合は未完了。",
+  "new_knowledge_records": 0,
+  "missing": [
+    "日銀2件と財務省1件のExcel表",
+    "全個別資料、PDF・図表の差分と重複照合",
+    "再配布条件の個別確認"
+  ],
+  "inference_ja": "日米の実質金利と需給の資料不足により金・ドル円の方向は判断保留。",
+  "mac_notification": "実機未確認",
+  "retry": "未取得資料を再試行。取得失敗を新着なしとは扱わない。"
+}
