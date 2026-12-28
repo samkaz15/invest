@@ -1,0 +1,135 @@
+{
+  "id": "20261228T120927Z-partial",
+  "as_of": "2026-12-28T21:09:27+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2026-12-28T21:09:27+09:00",
+      "period_start": "情報源別の前回網羅到達時刻を特定できず",
+      "period_end": "2026-12-28T21:09:27+09:00",
+      "status": "partial",
+      "missing": "個別一次文書、表、PDFの期間網羅未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2026-12-28T21:09:27+09:00",
+      "period_start": "情報源別の前回網羅到達時刻を特定できず",
+      "period_end": "2026-12-28T21:09:27+09:00",
+      "status": "partial",
+      "missing": "個別一次文書、表、PDFの期間網羅未完"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2026-12-28T21:09:27+09:00",
+      "period_start": "情報源別の前回網羅到達時刻を特定できず",
+      "period_end": "2026-12-28T21:09:27+09:00",
+      "status": "partial",
+      "missing": "買戻しの動的結果表の実績行未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2026-12-28T21:09:27+09:00",
+      "period_start": "情報源別の前回網羅到達時刻を特定できず",
+      "period_end": "2026-12-28T21:09:27+09:00",
+      "status": "partial",
+      "missing": "個別一次文書、表、PDFの期間網羅未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2026-12-28T21:09:27+09:00",
+      "period_start": "情報源別の前回網羅到達時刻を特定できず",
+      "period_end": "2026-12-28T21:09:27+09:00",
+      "status": "partial",
+      "missing": "データハブの国債貸付表は確認、現物国債売買の個別実績と期間網羅は未完"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2026-12-28T21:09:27+09:00",
+      "period_start": "情報源別の前回網羅到達時刻を特定できず",
+      "period_end": "2026-12-28T21:09:27+09:00",
+      "status": "partial",
+      "missing": "個別一次文書、表、PDFの期間網羅未完"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2026-12-28T21:09:27+09:00",
+      "period_start": "情報源別の前回網羅到達時刻を特定できず",
+      "period_end": "2026-12-28T21:09:27+09:00",
+      "status": "partial",
+      "missing": "動的一覧の全取得未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2026-12-28T21:09:27+09:00",
+      "period_start": "情報源別の前回網羅到達時刻を特定できず",
+      "period_end": "2026-12-28T21:09:27+09:00",
+      "status": "partial",
+      "missing": "個別一次文書、表、PDFの期間網羅未完"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2026-12-28T21:09:27+09:00",
+      "period_start": "情報源別の前回網羅到達時刻を特定できず",
+      "period_end": "2026-12-28T21:09:27+09:00",
+      "status": "partial",
+      "missing": "個別一次文書、表、PDFの期間網羅未完"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2026-12-28T21:09:27+09:00",
+      "period_start": "情報源別の前回網羅到達時刻を特定できず",
+      "period_end": "2026-12-28T21:09:27+09:00",
+      "status": "partial",
+      "missing": "個別一次文書、表、PDFの期間網羅未完"
+    }
+  ],
+  "missing_sources": [
+    "情報源別の網羅確認期間と最新保存公表時刻",
+    "各機関の対象期間内の個別本文・表・PDF",
+    "NY連銀の現物国債売買・財務省買戻し実績",
+    "既存メール経路との全件重複照合",
+    "期限到来のレビュー対象全件と市場データ",
+    "歴史との物価・金利・流動性・エネルギー構造の定量照合"
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.newyorkfed.org/markets/data-hub",
+      "operation_date": "2026-12-24",
+      "published_at": null,
+      "retrieved_at": "2026-12-28T21:09:27+09:00",
+      "summary": "NY連銀のデータハブには12月24日の証券貸付オペについて、応募額面379億3000万ドル、受入額面359億4300万ドル、満期12月28日と記載。証券貸付は国債の現物買入・売却や財務省の買戻しではない。公表時刻と既存記録との全件照合は未確認。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE：証券貸付は借り手が対象証券を調達する経路であり、需給や市場機能に影響し得る。残高や貸付実績のみから利回りや価格の方向を断定しない。"
+  ],
+  "historical_comparisons": [
+    "1973年の供給制約は初期比較例であり、今回の証券貸付オペと同一事象ではない。インフレ、実質金利、流動性、エネルギー構造の数量照合は未実施。3件の初期要約は予測精度を検証したものではない。"
+  ],
+  "scenarios": {
+    "day": "担保証券の逼迫が実証されれば貸付需要が増える可能性がある。",
+    "week": "市場での証券供給が改善すれば貸付需要が緩和し得る。",
+    "month": "発行・償還、FRB運営、民間需要の変化により国債需給は変わり得る。",
+    "fx": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは双方の資料不足のため判断保留。"
+  },
+  "invalidations": [
+    "担保証券の逼迫が確認されない",
+    "貸付額の変動が運営条件や他の要因で説明される"
+  ],
+  "review_after": "2026-12-29T21:09:27+09:00",
+  "sync_status": "過去Actions 52200786675は失敗、最新のPostgreSQL反映は未確認。",
+  "pc_notification": "未確認",
+  "retry_required": true
+}
