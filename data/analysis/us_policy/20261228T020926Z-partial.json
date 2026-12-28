@@ -1,0 +1,109 @@
+{
+  "as_of": "2026-12-28T11:09:26+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2026-12-28T11:09:26+09:00",
+      "period": "前回記録から24時間重複を狙うが開始時刻未確定",
+      "status": "入口確認、個別本文・表の網羅確認未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2026-12-28T11:09:26+09:00",
+      "period": "前回記録から24時間重複を狙うが開始時刻未確定",
+      "status": "入口確認、個別本文・表の網羅確認未完"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2026-12-28T11:09:26+09:00",
+      "period": "前回記録から24時間重複を狙うが開始時刻未確定",
+      "status": "入口確認、個別本文・表の網羅確認未完"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2026-12-28T11:09:26+09:00",
+      "period": "前回記録から24時間重複を狙うが開始時刻未確定",
+      "status": "入口確認、個別本文・表の網羅確認未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2026-12-28T11:09:26+09:00",
+      "period": "前回記録から24時間重複を狙うが開始時刻未確定",
+      "status": "入口確認、個別本文・表の網羅確認未完"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2026-12-28T11:09:26+09:00",
+      "period": "前回記録から24時間重複を狙うが開始時刻未確定",
+      "status": "入口確認、個別本文・表の網羅確認未完"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2026-12-28T11:09:26+09:00",
+      "period": "前回記録から24時間重複を狙うが開始時刻未確定",
+      "status": "入口確認、個別本文・表の網羅確認未完"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2026-12-28T11:09:26+09:00",
+      "period": "前回記録から24時間重複を狙うが開始時刻未確定",
+      "status": "入口確認、個別本文・表の網羅確認未完"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2026-12-28T11:09:26+09:00",
+      "period": "前回記録から24時間重複を狙うが開始時刻未確定",
+      "status": "入口確認、個別本文・表の網羅確認未完"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2026-12-28T11:09:26+09:00",
+      "period": "前回記録から24時間重複を狙うが開始時刻未確定",
+      "status": "入口確認、個別本文・表の網羅確認未完"
+    }
+  ],
+  "missing_sources": [
+    "各情報源の前回保存済み最新公表時刻未確定",
+    "財務省入札・買戻し、NY連銀購入売却、OFAC、EIA、州選挙認証、CFIUSの個別資料・表の差分網羅未完",
+    "SOMA保有残高ページの表示テーブルが取得結果に現れず検索結果の数値は未採用",
+    "メール経路の原文ハッシュ照合未完",
+    "過去分析の期限到来分の網羅照合未完",
+    "長文PDF未翻訳箇所は既存記録に従う",
+    "PostgreSQL同期・PC通知未確認"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [
+    "今回新規個別発表の内容が確定しておらず、イベント固有の影響は保留。"
+  ],
+  "historical_comparisons": [
+    {
+      "id": "oil-shock-1973-1974",
+      "comparison": "供給ショック史料の初期要約。現在との当初インフレ・実質金利・流動性・エネルギー構造の同時点比較は未取得。"
+    }
+  ],
+  "scenarios": {
+    "days": "個別発表と市場織込みの確認待ち",
+    "weeks": "資金需給・インフレ見通しを確認",
+    "months": "実施状況・需給構造を確認",
+    "currency_pairs": "両側資料不足によりUSD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは保留"
+  },
+  "invalidations": [
+    "発表内容、適用状況、供給需要が前提と異なることを示す一次資料"
+  ],
+  "review_after": "2026-12-29T11:09:26+09:00",
+  "retry": "未取得箇所・全件照合を次回再試行",
+  "database_sync": "未確認",
+  "pc_notification": "未確認"
+}
