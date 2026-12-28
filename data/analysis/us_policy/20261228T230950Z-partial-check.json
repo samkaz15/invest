@@ -1,0 +1,85 @@
+{
+  "as_of": "2026-12-29T08:09:50+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261228T220926Z-partial-source-check.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2026-12-29T08:09:50+09:00",
+      "coverage": "入口ページを再取得。個別資料・表・脚注・PDFの差分照合未完了",
+      "missing": null
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2026-12-29T08:09:50+09:00",
+      "coverage": "入口ページを再取得。個別資料・表・脚注・PDFの差分照合未完了",
+      "missing": "入札結果表"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2026-12-29T08:09:50+09:00",
+      "coverage": "入口ページを再取得。個別資料・表・脚注・PDFの差分照合未完了",
+      "missing": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2026-12-29T08:09:50+09:00",
+      "coverage": "入口ページを再取得。個別資料・表・脚注・PDFの差分照合未完了",
+      "missing": null
+    },
+    {
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2026-12-29T08:09:50+09:00",
+      "coverage": "入口ページを再取得。個別資料・表・脚注・PDFの差分照合未完了",
+      "missing": null
+    },
+    {
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2026-12-29T08:09:50+09:00",
+      "coverage": "入口ページを再取得。個別資料・表・脚注・PDFの差分照合未完了",
+      "missing": null
+    },
+    {
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2026-12-29T08:09:50+09:00",
+      "coverage": "入口ページを再取得。個別資料・表・脚注・PDFの差分照合未完了",
+      "missing": "OFAC動的一覧"
+    },
+    {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2026-12-29T08:09:50+09:00",
+      "coverage": "入口ページを再取得。個別資料・表・脚注・PDFの差分照合未完了",
+      "missing": null
+    },
+    {
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2026-12-29T08:09:50+09:00",
+      "coverage": "入口ページを再取得。個別資料・表・脚注・PDFの差分照合未完了",
+      "missing": null
+    },
+    {
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2026-12-29T08:09:50+09:00",
+      "coverage": "入口ページを再取得。個別資料・表・脚注・PDFの差分照合未完了",
+      "missing": null
+    }
+  ],
+  "missing_sources": [
+    "10情報源の差分確認と個別一次資料",
+    "NY連銀レポの検索結果は見えたが公開ページで個別結果表が取得できず、数値の一次検証未完了",
+    "メール経路の完全な重複照合",
+    "史料と過去review_after対象の確認",
+    "両通貨のデータとPostgreSQL同期"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "retry": "個別文書・表と既存レコードを再取得。取得失敗を新着なしとしない。",
+  "database_sync": "未確認",
+  "pc_notification": "未確認"
+}
