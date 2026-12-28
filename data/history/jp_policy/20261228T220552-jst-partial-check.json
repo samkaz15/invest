@@ -1,0 +1,68 @@
+{
+  "run_id": "20261228T220552-jst",
+  "started_at": "2026-12-28T22:05:52+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261228T210551-jst-partial-check.json",
+  "checks": [
+    {
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261228a.htm",
+      "published_date": "2026-12-28",
+      "published_at": null,
+      "retrieved_at": "2026-12-28T22:05:52+09:00",
+      "fact": "国庫短期証券第1428回の入札予定日は2027-01-05、発行予定額は額面3兆1000億円程度。入札結果や実際の発行額ではない。",
+      "status": "公式本文と表を確認、既存記録との重複未確定",
+      "retry": true
+    },
+    {
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261228b.htm",
+      "published_date": "2026-12-28",
+      "published_at": null,
+      "retrieved_at": "2026-12-28T22:05:52+09:00",
+      "fact": "国庫短期証券第1429回の入札予定日は2027-01-07、発行予定額は額面3兆円程度。入札結果や実際の発行額ではない。",
+      "status": "公式本文と表を確認、既存記録との重複未確定",
+      "retry": true
+    },
+    {
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261228c.htm",
+      "published_date": "2026-12-28",
+      "published_at": null,
+      "retrieved_at": "2026-12-28T22:05:52+09:00",
+      "fact": "国庫短期証券第1430回の入札予定日は2027-01-08、発行予定額は額面3兆1000億円程度。入札結果や実際の発行額ではない。",
+      "status": "公式本文と表を確認、既存記録との重複未確定",
+      "retry": true
+    },
+    {
+      "source_url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "12月28日一覧を確認。全記載の個別本文・表の網羅は未完。",
+      "retry": true
+    },
+    {
+      "source_url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "status": "一覧取得、個別国債オペ実績は未確認。",
+      "retry": true
+    },
+    {
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228a.htm",
+      "status": "本文再取得でInternal Error。前回の取得済み内容は従前の履歴参照。",
+      "retry": true
+    },
+    {
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228b.htm",
+      "status": "本文再取得でInternal Error。",
+      "retry": true
+    }
+  ],
+  "inference": "短期証券の発行は資金需給に影響し得るが、償還、銀行・投資家需要、金融調節などによって変わり、金利やドル円の方向を決定できない。",
+  "dedup": "GitHub fetch_fileでdata/knowledge/jpのディレクトリ取得を再試行したがAction failed。過去のURL、公表時刻、内容を全件照合できず通知対象JSONの登録を保留。",
+  "knowledge_records_created": 0,
+  "missing": [
+    "既存日本knowledge全件一覧・差分と対象通知JSON",
+    "日銀オペ実績",
+    "10年・30年債個別ページの再取得",
+    "対象情報源の全期間・PDF・図表の網羅",
+    "原文再配布許諾の個別確認"
+  ],
+  "rights": "原文の全文複製は行わず、要約と公式URLを記載。",
+  "mac_notification": "実機未確認",
+  "retry_required": true
+}
