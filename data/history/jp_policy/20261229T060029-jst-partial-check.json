@@ -1,0 +1,43 @@
+{
+  "as_of_jst": "2026-12-29T06:00:29+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261229T050552-jst-partial-check.json",
+  "contracts_read": [
+    "docs/CONSTITUTION.md",
+    "docs/agents/jp-policy-mac-notifications.md"
+  ],
+  "source_checks": [
+    {
+      "url": "https://www.boj.or.jp/about/calendar/index.htm",
+      "result": "日銀の公表予定上、12月29日08:50に11月の貸出約定平均金利を公表予定。公表予定であり実績ではない。",
+      "retrieved_at_jst": "2026-12-29T06:00:29+09:00"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+      "result": "再取得時Internal Error。オファー・落札結果未確認。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "result": "再取得時Internal Error。国債補完供給の銘柄未確認。",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx",
+      "result": "再取得時Internal Error。2027年1月償還予定の金額未確認。",
+      "retry": true
+    }
+  ],
+  "dedup": "前回保存済みの12月28日会合意見と国債発行予定を参照。今回、全資料のURL・公表時刻・内容ハッシュ照合は実施していない。",
+  "facts_ja": [
+    "日銀の貸出約定平均金利は予定であり未公表時点。"
+  ],
+  "inference_ja": "日米の実質金利、実際の需給や投資家需要が不足し、金・ドル円の方向は判断保留。",
+  "missing": [
+    "日銀2件と財務省1件のExcel表",
+    "個別資料、PDF・図表の全差分と重複照合"
+  ],
+  "new_knowledge_records": 0,
+  "mac_notification": "実機未確認",
+  "retry": "未取得を再試行し、新着なしとは扱わない。"
+}
