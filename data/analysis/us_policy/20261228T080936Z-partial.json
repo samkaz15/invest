@@ -1,0 +1,133 @@
+{
+  "id": "20261228T080936Z-partial",
+  "as_of": "2026-12-28T17:09:36+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2026-12-28T17:09:36+09:00",
+      "period_start": "未確定（情報源別の最後の網羅到達時刻が不明）",
+      "period_end": "2026-12-28T17:09:36+09:00",
+      "status": "partial",
+      "missing": "入口を確認、個別の対象期間の資料・表の網羅は未完了"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2026-12-28T17:09:36+09:00",
+      "period_start": "未確定（情報源別の最後の網羅到達時刻が不明）",
+      "period_end": "2026-12-28T17:09:36+09:00",
+      "status": "partial",
+      "missing": "入口を確認、個別の対象期間の資料・表の網羅は未完了"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2026-12-28T17:09:36+09:00",
+      "period_start": "未確定（情報源別の最後の網羅到達時刻が不明）",
+      "period_end": "2026-12-28T17:09:36+09:00",
+      "status": "partial",
+      "missing": "入口を確認、個別の対象期間の資料・表の網羅は未完了"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2026-12-28T17:09:36+09:00",
+      "period_start": "未確定（情報源別の最後の網羅到達時刻が不明）",
+      "period_end": "2026-12-28T17:09:36+09:00",
+      "status": "partial",
+      "missing": "入口を確認、個別の対象期間の資料・表の網羅は未完了"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2026-12-28T17:09:36+09:00",
+      "period_start": "未確定（情報源別の最後の網羅到達時刻が不明）",
+      "period_end": "2026-12-28T17:09:36+09:00",
+      "status": "partial",
+      "missing": "入口を確認、個別の対象期間の資料・表の網羅は未完了"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2026-12-28T17:09:36+09:00",
+      "period_start": "未確定（情報源別の最後の網羅到達時刻が不明）",
+      "period_end": "2026-12-28T17:09:36+09:00",
+      "status": "partial",
+      "missing": "入口を確認、個別の対象期間の資料・表の網羅は未完了"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2026-12-28T17:09:36+09:00",
+      "period_start": "未確定（情報源別の最後の網羅到達時刻が不明）",
+      "period_end": "2026-12-28T17:09:36+09:00",
+      "status": "partial",
+      "missing": "入口を確認、個別の対象期間の資料・表の網羅は未完了"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2026-12-28T17:09:36+09:00",
+      "period_start": "未確定（情報源別の最後の網羅到達時刻が不明）",
+      "period_end": "2026-12-28T17:09:36+09:00",
+      "status": "partial",
+      "missing": "入口を確認、個別の対象期間の資料・表の網羅は未完了"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2026-12-28T17:09:36+09:00",
+      "period_start": "未確定（情報源別の最後の網羅到達時刻が不明）",
+      "period_end": "2026-12-28T17:09:36+09:00",
+      "status": "partial",
+      "missing": "入口を確認、個別の対象期間の資料・表の網羅は未完了"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2026-12-28T17:09:36+09:00",
+      "period_start": "未確定（情報源別の最後の網羅到達時刻が不明）",
+      "period_end": "2026-12-28T17:09:36+09:00",
+      "status": "partial",
+      "missing": "入口を確認、個別の対象期間の資料・表の網羅は未完了"
+    }
+  ],
+  "missing_sources": [
+    "情報源ごとの前回最終公表時刻と24時間重複期間の確定",
+    "10情報源の対象期間内の個別一次資料、表、脚注、PDFの完全取得",
+    "NY連銀SOMA操作結果、OFAC動的一覧、各州の認証",
+    "既存メール経路とのURL・公表時刻・内容ハッシュによる全件照合",
+    "review_after到来分の全件特定と事後評価",
+    "歴史ケースとの定量的な構造比較"
+  ],
+  "facts": [
+    {
+      "source": "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ32026.pdf",
+      "claim": "暫定日程表には2026年12月28日の5年債入札予定が記載されている。入札結果を確認したものではない。",
+      "published_at": null,
+      "retrieved_at": "2026-12-28T17:09:36+09:00"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 発行による民間消化額は資金需給に影響し得るが、償還・買戻し・FRB売買・需要に左右される。"
+  ],
+  "historical_comparisons": [
+    "1973年の供給制約との比較に必要な当初インフレ、実質金利、流動性、エネルギー構造の新たな照合は未完了。歴史3件は初期要約であり精度検証済みではない。"
+  ],
+  "scenarios": {
+    "day": "供給制約が確認されればエネルギー価格に上昇圧力が生じ得る。",
+    "week": "需要減や供給回復なら上昇圧力は弱まり得る。",
+    "month": "物価・景気・政策金利への波及は持続性と金融政策次第。",
+    "fx": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは両側の資料が不足し判断保留。"
+  },
+  "invalidations": [
+    "供給障害が確認されない場合、供給回復・需要減が相殺する場合。"
+  ],
+  "review_after": "2026-12-29T17:09:36+09:00",
+  "sync_status": "前回確認時のGitHub Actions run 52200786675は失敗。今回の最新状態・PostgreSQL反映は未確認。",
+  "pc_notification": "実機未確認",
+  "retry_required": true
+}
