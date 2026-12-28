@@ -1,0 +1,52 @@
+{
+  "run_id": "20261228T190555-jst",
+  "started_at": "2026-12-28T19:05:55+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261228T180550-jst-partial-check.json",
+  "checks": [
+    {
+      "source_url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+      "published_at": null,
+      "published_date": "2026-12-25",
+      "retrieved_at": "2026-12-28T19:05:55+09:00",
+      "fact": "2027年1月の月間オファー予定は2兆1000億円。実際の買入額ではない。全1ページの表と注記は前回画像確認、今回抽出テキストを再確認。",
+      "unread_pages": []
+    },
+    {
+      "source_url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
+      "published_at": null,
+      "published_date": "2026-11-30",
+      "retrieved_at": "2026-12-28T19:05:55+09:00",
+      "fact": "10〜12月四半期予定の月間オファー額は2兆3000億円。1月予定との差2000億円は予定値同士の比較で、実績差ではない。2027年1〜3月予定の公表時刻は12月25日17時と予定されていたが、実際の公表時刻を独立確認していない。",
+      "unread_pages": []
+    },
+    {
+      "source_url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "status": "一覧確認、個別オペ実績表は未取得",
+      "retry": true
+    },
+    {
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "入札一覧を確認、対象期間の全件照合は未了",
+      "retry": true
+    },
+    {
+      "source_url": "https://www.boj.or.jp/whatsnew/",
+      "status": "一覧確認、すべての本文・PDFは未読",
+      "retry": true
+    }
+  ],
+  "inference": "日銀の予定買入額が減れば他の条件が等しい場合、市場が消化する国債の量が増える可能性がある。ただし財務省発行、償還、民間需要、実際のオペが影響し、金利、実質金利、ドル円、金の方向は断定できない。",
+  "dedup": "前回一覧取得はAction failed。今回も全記録一覧・URL時刻内容の照合を完了できず、該当候補の通知JSON保存を保留して再試行。",
+  "knowledge_records_created": 0,
+  "missing": [
+    "過去の完全なknowledge一覧と候補資料の重複照合",
+    "日銀オペの個別実績と未取得表",
+    "対象期間の講演・会見・会合・発行・入札・買戻しの完全な差分",
+    "原文再配布条件の個別確認",
+    "予定公表時刻の実績確認"
+  ],
+  "rights": "原文全文は複製せず公式URLと要約を保存。",
+  "mac_notification": "実機未確認",
+  "retry_required": true
+}
