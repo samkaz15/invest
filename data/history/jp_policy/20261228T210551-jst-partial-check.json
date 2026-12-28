@@ -1,0 +1,49 @@
+{
+  "run_id": "20261228T210551-jst",
+  "started_at": "2026-12-28T21:05:51+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261228T200553-jst-partial-check.json",
+  "checks": [
+    {
+      "source_url": "https://www.mof.go.jp/jgbs/issuance_plan/fy2026/issuanceplan261225.pdf",
+      "published_date": "2026-12-25",
+      "published_at": null,
+      "retrieved_at": "2026-12-28T21:05:51+09:00",
+      "fact": "前回ページ数未確定だった発行予定額PDFは全1ページ。画像で表と注記を確認。2次補正後の国債発行総額は181兆9483億円で1次補正後比1兆8572億円減。新規国債は32兆6975億円で1次補正後と同額。金額は予定であり実際の発行額ではない。",
+      "unread_pages": []
+    },
+    {
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228a.htm",
+      "status": "個別本文の再取得はInternal Error。検索結果に1月10年債予定額があるが新たな本文確認ではない。",
+      "retry": true
+    },
+    {
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228b.htm",
+      "status": "個別本文の再取得はInternal Error。",
+      "retry": true
+    },
+    {
+      "source_url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "status": "一覧を再確認。日次国債オペの個別実績表は未取得。",
+      "retry": true
+    },
+    {
+      "source_url": "https://www.boj.or.jp/whatsnew/",
+      "status": "一覧を取得。個別本文全件と対象期間の網羅は未完。",
+      "retry": true
+    }
+  ],
+  "inference": "国債発行計画の減額は、償還や日銀・民間需要等が一定なら需給を緩和し得るが、価格や名目・実質金利、ドル円、金の方向を断定できない。",
+  "dedup": "data/knowledge/jpディレクトリをGitHub fetch_fileで再取得したがAction failed（UNKNOWN）。全件のURL、公表時刻、内容照合ができず通知対象候補の登録を保留。",
+  "knowledge_records_created": 0,
+  "missing": [
+    "既存knowledge一覧の完全取得・候補の重複照合と保存",
+    "財務省の10年・30年債個別ページの再取得",
+    "日銀オペ個別実績",
+    "全対象情報源の差分網羅",
+    "日本語原文再配布条件"
+  ],
+  "rights": "原文全文は複製せず要約と公式URLを記録。",
+  "mac_notification": "実機未確認",
+  "retry_required": true
+}
