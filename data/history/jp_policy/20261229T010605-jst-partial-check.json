@@ -1,0 +1,54 @@
+{
+  "run_id": "20261229T010605-jst-partial-check",
+  "executed_at_jst": "2026-12-29T01:06:05+09:00",
+  "recorded_at_jst": "2026-12-29T01:06:47+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261229T000556-jst-partial-check.json",
+  "contract_documents_read": [
+    "docs/CONSTITUTION.md",
+    "docs/agents/jp-policy-mac-notifications.md"
+  ],
+  "results": [
+    {
+      "source": "財務省",
+      "url": "https://www.mof.go.jp/jgbs/issuance_plan/fy2027/jggb_issuanceplan261225.pdf",
+      "published_date_jst": "2026-12-25",
+      "published_time_jst": "不明",
+      "retrieved_at_jst": "2026-12-29T01:06:05+09:00",
+      "document": "令和9年度政府保証債発行計画",
+      "facts": "PDF本文抽出の1ページ目では政府保証債の発行予定額合計は116,214億円、令和8年度当初計画143,487億円。国内債16,864億円、外債99,350億円。計画は変更・中止され得る。政府保証債であり日本国債の実際の発行・売買ではない。",
+      "inference": "需給や為替への影響は実際の発行額・通貨・投資家需要などに依存する。方向は判断保留。",
+      "coverage": "2ページのPDF。1ページ目のテキストを確認。2ページ目は部分的な抽出にとどまり、図表の画像確認と全内容の確認は未完了。",
+      "notification_eligible": "未判定：既存記録との照合未完了"
+    },
+    {
+      "source": "財務省",
+      "url": "https://www.mof.go.jp/jgbs/issuance_plan/fy2027/highlight261225.pdf",
+      "published_date_jst": "2026-12-25",
+      "published_time_jst": "不明",
+      "document": "令和9年度国債発行計画の概要",
+      "coverage": "7ページ中1ページ目のみ本文抽出を確認。残りと図表を未確認。再取得対象。"
+    }
+  ],
+  "failures": [
+    {
+      "target": "data/knowledge/jp/",
+      "error": "GitHub fetch_file でディレクトリ取得を試み Action failed (UNKNOWN)。一覧未取得につきURL、公表時刻、内容に基づく重複照合は未完了。",
+      "retry": true
+    },
+    {
+      "target": "日本銀行の当日オペ",
+      "error": "前回記録で取得できず、完全性を確認できていない。",
+      "retry": true
+    },
+    {
+      "target": "財務省 10年債・30年債の関連ページ",
+      "error": "再確認で内部エラー。",
+      "retry": true
+    }
+  ],
+  "knowledge_saved": false,
+  "reason": "通知対象の新規性を確認できずJSONを新規作成していない。取得失敗を新着なしとは扱わない。",
+  "mac_notification": "実機で未確認",
+  "continuation": "次回は欠損資料と既存JP記録の一覧・重複照合を再試行する。既存タスクは変更しない。"
+}
