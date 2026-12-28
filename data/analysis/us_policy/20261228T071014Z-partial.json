@@ -1,0 +1,128 @@
+{
+  "id": "20261228T071014Z-partial",
+  "as_of": "2026-12-28T16:10:14+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "name": "米財務省",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2026-12-28T16:10:14+09:00",
+      "period_start": "未確定：前回の情報源別到達時刻を確定できず",
+      "period_end": "2026-12-28T16:10:14+09:00",
+      "status": "partial",
+      "detail": "一覧を取得。個別資料の本文と期間網羅は未確認。"
+    },
+    {
+      "name": "TreasuryDirect 入札",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2026-12-28T16:10:14+09:00",
+      "period_start": "未確定：前回の情報源別到達時刻を確定できず",
+      "period_end": "2026-12-28T16:10:14+09:00",
+      "status": "partial",
+      "detail": "一覧を取得。個別入札結果の表と期間網羅は未確認。"
+    },
+    {
+      "name": "TreasuryDirect 買戻し",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2026-12-28T16:10:14+09:00",
+      "period_start": "未確定：前回の情報源別到達時刻を確定できず",
+      "period_end": "2026-12-28T16:10:14+09:00",
+      "status": "partial",
+      "detail": "一覧を取得。個別買戻し結果表と期間網羅は未確認。"
+    },
+    {
+      "name": "FRB FOMC",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2026-12-28T16:10:14+09:00",
+      "period_start": "未確定：前回の情報源別到達時刻を確定できず",
+      "period_end": "2026-12-28T16:10:14+09:00",
+      "status": "partial",
+      "detail": "会合カレンダーを取得。新規個別資料の網羅は未確認。"
+    },
+    {
+      "name": "NY連銀 国債オペ",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2026-12-28T16:10:14+09:00",
+      "period_start": "未確定：前回の情報源別到達時刻を確定できず",
+      "period_end": "2026-12-28T16:10:14+09:00",
+      "status": "partial",
+      "detail": "案内ページを取得。SOMA APIの操作結果は取得できず再試行。"
+    },
+    {
+      "name": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2026-12-28T16:10:14+09:00",
+      "period_start": "未確定：前回の情報源別到達時刻を確定できず",
+      "period_end": "2026-12-28T16:10:14+09:00",
+      "status": "partial",
+      "detail": "一覧を取得。個別資料の本文と期間網羅は未確認。"
+    },
+    {
+      "name": "OFAC",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2026-12-28T16:10:14+09:00",
+      "period_start": "未確定：前回の情報源別到達時刻を確定できず",
+      "period_end": "2026-12-28T16:10:14+09:00",
+      "status": "partial",
+      "detail": "動的な一覧は Loading actions のまま。対象期間の差分を再取得。"
+    },
+    {
+      "name": "EIA",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2026-12-28T16:10:14+09:00",
+      "period_start": "未確定：前回の情報源別到達時刻を確定できず",
+      "period_end": "2026-12-28T16:10:14+09:00",
+      "status": "partial",
+      "detail": "週報一覧で12月23日版を確認。既存記録あり。今回全表・PDFは未読。"
+    },
+    {
+      "name": "FEC",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2026-12-28T16:10:14+09:00",
+      "period_start": "未確定：前回の情報源別到達時刻を確定できず",
+      "period_end": "2026-12-28T16:10:14+09:00",
+      "status": "partial",
+      "detail": "案内ページを取得。個別州認証と対象期間は未確認。"
+    },
+    {
+      "name": "CFIUS",
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2026-12-28T16:10:14+09:00",
+      "period_start": "未確定：前回の情報源別到達時刻を確定できず",
+      "period_end": "2026-12-28T16:10:14+09:00",
+      "status": "partial",
+      "detail": "案内ページを取得。個別資料と対象期間の網羅は未確認。"
+    }
+  ],
+  "missing_sources": [
+    "指定10情報源の個別本文・表を網羅できていない。前回到達時点と対象期間の確定を再試行。",
+    "NY連銀SOMA API、OFAC動的一覧、個別PDF・ページ別翻訳の取得を再試行。",
+    "既存メール経路との全件URL・公表時刻・内容ハッシュ照合、期限到来レビューの全件特定は未完了。"
+  ],
+  "facts": [
+    "EIA週報一覧は2026年12月23日版を掲載しており、同版の既存レコードがある。今回、一覧掲載のみの確認で新たな数値を検証していない。",
+    "US knowledge database sync の GitHub Actions run 52200786675 は失敗。import_us_knowledge.py のジョブログに AttributeError: 'NoneType' object has no attribute 'replace' と終了コード1を確認。PostgreSQL反映は確認できない。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "条件付き推論：石油供給の減少が需要を上回ればエネルギー価格と物価を押し上げ得るが、景気や政策金利への影響は需要と政策対応にも依存する。",
+    "国債発行・買戻しとFRBの売買は別の需給経路であり、対象期間の実績表が不足するため方向は保留。"
+  ],
+  "historical_comparisons": [
+    "1973年の石油ショックは供給制約の比較例だが、当時と現在のインフレ、金利、流動性、エネルギー構造を今回定量照合していない。歴史的な値動きを現在に転用しない。既存3件は初期要約であり予測精度は検証していない。"
+  ],
+  "scenarios": {
+    "day": "条件付き：予期しない供給停止が確認されればエネルギー価格に上昇圧力が生じ得る。",
+    "week": "供給回復や需要低下が確認されれば圧力は緩和し得る。",
+    "month": "物価への波及と金融政策の反応は持続性と景気次第。",
+    "fx": "ドル円・ユーロドル等は両通貨側の資料が不足し判断保留。"
+  },
+  "invalidations": [
+    "供給障害が実証されない、在庫・生産の増加が影響を相殺する、需要減が優勢となる場合。"
+  ],
+  "review_after": "2026-12-29T16:10:14+09:00",
+  "sync_status": "失敗：上記Actionsジョブ。GitHubへの記録保存とDB反映は別。",
+  "pc_notification": "実機未確認",
+  "retry_required": true
+}
