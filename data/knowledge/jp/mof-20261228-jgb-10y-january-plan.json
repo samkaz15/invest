@@ -1,0 +1,25 @@
+{
+  "id": "mof-20261228-jgb-10y-january-plan",
+  "notification_eligible": true,
+  "title_ja": "10年利付国債1月債の発行予定",
+  "summary_ja": "財務省は1月5日入札予定の10年利付国債について、発行予定額を約2兆6000億円と公表しました。",
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228a.htm",
+  "published_at": null,
+  "published_date": "2026-12-28",
+  "published_time_note": "本文に時刻の明記なし。財務省週間予定の10:20または10:30は予定時刻であり実公表時刻と区別。",
+  "retrieved_at": "2026-12-28T11:05:51+09:00",
+  "facts_ja": [
+    "入札予定日 2027-01-05、発行予定日 2027-01-06、償還予定日 2036-12-20、発行予定額 2兆6000億円程度。",
+    "予定であり、入札結果や実際の発行・売買ではない。"
+  ],
+  "conditional_inference_ja": "実際の発行額、償還額、投資家需要や日銀オペが揃えば国債需給の評価に資する。これだけでは金利・金・ドル円の方向を判断できない。",
+  "coverage": {
+    "html_body_and_table": "確認済み",
+    "unobtained_pages": [],
+    "unobtained_figures": [],
+    "unobtained_pdf": "対象資料にリンクされたPDFは確認していない"
+  },
+  "rights": "財務省サイトの利用条件を確認し、原文全文を複製せず要約と出典を保存。",
+  "rights_url": "https://www.mof.go.jp/about_mof/notice/index.html",
+  "supersedes": null
+}
