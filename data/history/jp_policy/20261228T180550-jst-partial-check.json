@@ -1,0 +1,52 @@
+{
+  "run_id": "20261228T180550-jst",
+  "started_at": "2026-12-28T18:05:50+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261228T170550-jst-partial-check.json",
+  "checks": [
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+      "published_at": "2026-12-25 時刻不明 JST",
+      "retrieved_at": "2026-12-28T18:05:50+09:00",
+      "status": "PDF全1ページ、表と脚注を画像で確認",
+      "fact": "2027年1月の日銀長期国債買入れオファー月間予定額は計2兆1000億円。内訳は1年以下1000億円、1年超3年以下5900億円、3年超5年以下5300億円、5年超10年以下5500億円、10年超25年以下1500億円、25年超1500億円、物価連動債300億円。予定額は目安で、実際の通知を確認する必要がある。",
+      "unread_pages": []
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "published_at": "2026-12-28T08:50:00+09:00",
+      "retrieved_at": "2026-12-28T18:05:50+09:00",
+      "status": "PDF全5ページの抽出テキストを確認、前回未読だった5ページを含む",
+      "fact": "5ページには財務省と内閣府の意見が記され、政策趣旨の説明や影響の点検への期待がある。政府の意見であり日銀の新たな決定ではない。",
+      "unread_pages": []
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "status": "一覧確認、個別国債オペの実績表は未確認",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228a.htm",
+      "status": "前回取得した発行予定額情報の候補",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228b.htm",
+      "status": "前回取得した発行予定額情報の候補",
+      "retry": true
+    }
+  ],
+  "inference": "オファー予定額は国債需要を判断する手掛かりだが、実際の買入額とは異なる。価格や金利への影響は民間需要、発行・償還等にも依存する。",
+  "dedup": "GitHubファイル取得ツールによるdata/knowledge/jp/一覧取得はAction failed。コード検索は対象URL断片で結果なしだが全件不存在の証拠にはならず、URL・公表時刻・内容照合は未完。",
+  "knowledge_records_created": 0,
+  "missing": [
+    "既存knowledgeの完全な一覧と差分照合",
+    "候補通知レコードの保存",
+    "対象情報源全般の期間網羅",
+    "国債買入・売却オペ個別実績",
+    "日本語原文の再配布許諾の個別確認"
+  ],
+  "rights": "原文全文は複製せず要約と公式URLのみ。",
+  "mac_notification": "実機未確認",
+  "retry_required": true
+}
