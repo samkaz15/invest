@@ -1,0 +1,125 @@
+{
+  "as_of": "2026-12-29T06:09:26+09:00",
+  "status": "partial",
+  "previous_analysis": "data/analysis/us_policy/20261228T200927Z-partial.json",
+  "document_ids": [
+    "treasury-bill-notice-20261229-055618jst",
+    "treasury-yield-curve-notice-20261229-055623jst",
+    "treasury-real-long-term-notice-20261229-055631jst",
+    "treasury-real-yield-curve-notice-20261229-055633jst",
+    "treasury-long-term-notice-20261229-055638jst"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "指定入口を取得。個別本文・表と対象期間の網羅的な確認は未完了。",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "指定入口を取得。個別本文・表と対象期間の網羅的な確認は未完了。",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "指定入口を取得。個別本文・表と対象期間の網羅的な確認は未完了。",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "指定入口を取得。個別本文・表と対象期間の網羅的な確認は未完了。",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "指定入口を取得。個別本文・表と対象期間の網羅的な確認は未完了。",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "指定入口を取得。個別本文・表と対象期間の網羅的な確認は未完了。",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "指定入口を取得。個別本文・表と対象期間の網羅的な確認は未完了。",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "指定入口を取得。個別本文・表と対象期間の網羅的な確認は未完了。",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "指定入口を取得。個別本文・表と対象期間の網羅的な確認は未完了。",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "指定入口を取得。個別本文・表と対象期間の網羅的な確認は未完了。",
+      "retry": true
+    }
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "document_ids": [
+        "treasury-bill-notice-20261229-055618jst",
+        "treasury-yield-curve-notice-20261229-055623jst",
+        "treasury-real-long-term-notice-20261229-055631jst",
+        "treasury-real-yield-curve-notice-20261229-055633jst",
+        "treasury-long-term-notice-20261229-055638jst"
+      ],
+      "statement": "米財務省の短期債・名目利回り曲線・長期実質・実質利回り曲線・長期債の情報更新通知が12月29日05:56 JSTに受信された。具体的な利回りは未確認。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE：実質金利の変化は金の保有機会費用に影響し得るが、実際の値・方向は未取得。名目金利はインフレ期待と実質金利の双方を含む。"
+  ],
+  "historical_comparisons": [
+    "2020年3月FRBのゼロ近傍への利下げ・買入れ方針は当時の中央銀行措置であり、今回の財務省の利回り更新通知と性質が異なる。当初のインフレ・実質金利・流動性・エネルギー構造の比較値は未取得。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "日米双方の金利・景気・市場織り込みが不足しておりUSD/JPY・金の方向は保留。"
+    }
+  ],
+  "invalidations": [
+    "財務省公式の数値表と米国・相手国の実質金利、需給を確認する。"
+  ],
+  "missing_sources": [
+    "財務省の利回り表と日付別数値・更新時刻：XML取得試行はInternal Error、URLパラメータ妥当性未検証。",
+    "各情報源の個別原文・表・PDF、期間の確認",
+    "メール経路を含むURL・公表時刻・内容ハッシュの完全照合",
+    "過去のreview_afterと事後データ"
+  ],
+  "review_after": null,
+  "notes": [
+    "表示のメール本文は既存記録から。原文と訳は各記録参照。",
+    "実際の入札・買戻し・FRB売買は今回未確認。政府主張を戦況事実と混同せず、州の認証も未確認。",
+    "DB反映・Mac通知・朝まとめへの引渡しは未確認。"
+  ]
+}
