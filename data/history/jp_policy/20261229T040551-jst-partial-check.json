@@ -1,0 +1,52 @@
+{
+  "as_of_jst": "2026-12-29T04:05:51+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261229T030554-jst-partial-check.json",
+  "contract_documents_read": [
+    "docs/CONSTITUTION.md",
+    "docs/agents/jp-policy-mac-notifications.md"
+  ],
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "status": "入口再確認。個別資料の全差分は未確認。",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "status": "入口再確認。個別資料の全差分は未確認。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+      "published_date": "2026-12-28",
+      "published_at": null,
+      "status": "取得再試行でInternal Error。日次オファーと落札内容は未取得。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "published_date": "2026-12-28",
+      "published_at": null,
+      "status": "取得再試行でInternal Error。国債補完供給銘柄は未取得。",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx",
+      "published_date": "2026-12-28",
+      "published_at": null,
+      "status": "取得再試行でInternal Error。2027年1月償還予定額の中身未取得。",
+      "retry": true
+    }
+  ],
+  "dedup": "data/knowledge/jp の193件のファイルを読み出し、対象3 URLの文字列一致は見つからなかった。ただし個別取得の成功数や別URL・内容ハッシュによる一致は未検証。",
+  "inference": "償還予定と実際の発行・日銀オペ・投資家需要が不明なため金利・金・ドル円の方向は判断保留。",
+  "new_knowledge_records": 0,
+  "missing": [
+    "対象Excel三件の本文・表",
+    "取得失敗を含む記録全件の厳密な重複照合",
+    "個別PDFと日銀・財務省の発表の網羅確認"
+  ],
+  "mac_notification": "実機未確認",
+  "retry": "次回再取得。新着なしと断定しない。"
+}
