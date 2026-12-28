@@ -1,0 +1,114 @@
+{
+  "as_of": "2026-12-28T10:09:26+09:00",
+  "document_ids": [
+    "eia-wpsr-summary-20261223-week-ending-20261218",
+    "white-house-20261224-white-collar-offshoring-memorandum"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "checked_at": "2026-12-28T10:09:26+09:00",
+      "period": "既存記録から24時間重複を含む差分を意図、各開始時刻は未確定",
+      "status": "入口のみ、個別資料の網羅性未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "checked_at": "2026-12-28T10:09:26+09:00",
+      "period": "既存記録から24時間重複を含む差分を意図、各開始時刻は未確定",
+      "status": "入口のみ、個別資料の網羅性未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "checked_at": "2026-12-28T10:09:26+09:00",
+      "period": "既存記録から24時間重複を含む差分を意図、各開始時刻は未確定",
+      "status": "入口のみ、個別資料の網羅性未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "checked_at": "2026-12-28T10:09:26+09:00",
+      "period": "既存記録から24時間重複を含む差分を意図、各開始時刻は未確定",
+      "status": "入口のみ、個別資料の網羅性未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "checked_at": "2026-12-28T10:09:26+09:00",
+      "period": "既存記録から24時間重複を含む差分を意図、各開始時刻は未確定",
+      "status": "入口のみ、個別資料の網羅性未確認"
+    },
+    {
+      "id": "white_house",
+      "checked_at": "2026-12-28T10:09:26+09:00",
+      "period": "既存記録から24時間重複を含む差分を意図、各開始時刻は未確定",
+      "status": "入口・12/24覚書本文を確認"
+    },
+    {
+      "id": "ofac",
+      "checked_at": "2026-12-28T10:09:26+09:00",
+      "period": "既存記録から24時間重複を含む差分を意図、各開始時刻は未確定",
+      "status": "入口のみ、個別資料の網羅性未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "checked_at": "2026-12-28T10:09:26+09:00",
+      "period": "既存記録から24時間重複を含む差分を意図、各開始時刻は未確定",
+      "status": "入口・12/23週報要約および週間表を確認"
+    },
+    {
+      "id": "fec_results",
+      "checked_at": "2026-12-28T10:09:26+09:00",
+      "period": "既存記録から24時間重複を含む差分を意図、各開始時刻は未確定",
+      "status": "入口のみ、個別資料の網羅性未確認"
+    },
+    {
+      "id": "cfius",
+      "checked_at": "2026-12-28T10:09:26+09:00",
+      "period": "既存記録から24時間重複を含む差分を意図、各開始時刻は未確定",
+      "status": "入口のみ、個別資料の網羅性未確認"
+    }
+  ],
+  "missing_sources": [
+    "各情報源別の保存済み最新公表時刻を特定できず差分期間確定不可",
+    "米財務省入札・買戻し・NY連銀売買の個別資料と表、OFAC個別資料、州認証等の照合未完",
+    "EIA週報全詳細表・PDF全文翻訳は未完",
+    "メール経路を含む全記録との本文ハッシュ照合未完",
+    "期限到来レビュー全体の探索未完",
+    "DB同期とPC配信は未確認"
+  ],
+  "facts": [
+    {
+      "document_id": "eia-wpsr-summary-20261223-week-ending-20261218",
+      "text": "12月18日終了週の商業原油在庫は前週比80万バレル増の4億2330万バレル。12月23日公表、時刻不明。今回参照は保存済み要約と公式表。",
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/wpsr_2026_12_23.php"
+    },
+    {
+      "document_id": "white-house-20261224-white-collar-offshoring-memorandum",
+      "text": "12月24日付覚書は雇用移転の経済評価と調達上の権限評価を指示。禁止の施行決定ではない。",
+      "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "在庫増が継続し需要・輸入・製油所処理との関係から供給余裕を示せば、原油価格・物価・政策金利期待を抑える可能性があるが、この一週のみでは方向判断できない。"
+  ],
+  "historical_comparisons": [
+    {
+      "id": "oil-shock-1973-1974",
+      "comparison": "双方はエネルギー需給を重視するが、1973年禁輸・供給制約と週間在庫増は異なる。初期インフレ・実質金利・流動性・米国エネルギー構造の当時値は未確認。後年の解説は当時の情報として用いない。"
+    }
+  ],
+  "scenarios": {
+    "days": "新しい在庫・輸入と市場織込みが揃うまで保留。",
+    "weeks": "需給と製品在庫が持続的に緩むか確認。",
+    "months": "供給障害・需要動向と政策の変化を確認。",
+    "currency_pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは両側の金利と経済情報不足につき判断保留。"
+  },
+  "invalidations": [
+    "供給障害や製品需要上昇で需給が引き締まる",
+    "在庫増が一時的または事前織込みにとどまる"
+  ],
+  "review_after": "2026-12-29T10:09:26+09:00",
+  "review_status": "未評価",
+  "database_sync": "未確認",
+  "pc_notification": "未確認",
+  "retry": "未確認の各資料・表と履歴を次回再試行。"
+}
