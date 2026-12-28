@@ -1,0 +1,57 @@
+{
+  "run_id": "20261229T020552-jst-partial-check",
+  "as_of_jst": "2026-12-29T02:05:52+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261229T010605-jst-partial-check.json",
+  "contracts_read": [
+    "docs/CONSTITUTION.md",
+    "docs/agents/jp-policy-mac-notifications.md",
+    "ops/watch_jp_policy_mac.js"
+  ],
+  "existing_records": "GitHub contents APIで193件のファイル名を取得。前回ディレクトリ取得失敗を解消。全193件の本文・内容ハッシュ照合は未了。",
+  "checked": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228a.htm",
+      "retrieved_at_jst": "2026-12-29T02:05:52+09:00",
+      "published_date": "2026-12-28",
+      "published_time": "不明",
+      "facts": "1月5日入札予定の10年国債、発行予定額2兆6000億円程度。入札・発行実績ではない。",
+      "duplicate": "mof-20261228-jgb-10y-january-plan.json",
+      "coverage": "HTMLの本文と表を確認、PDF未確認"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228b.htm",
+      "retrieved_at_jst": "2026-12-29T02:05:52+09:00",
+      "published_date": "2026-12-28",
+      "published_time": "不明",
+      "facts": "1月7日入札予定の30年国債、発行予定額6000億円程度。入札・発行実績ではない。",
+      "duplicate": "mof-20261228-jgb-30y-january-plan.json",
+      "coverage": "HTMLの本文と表を確認、PDF未確認"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/issuance_plan/fy2027/jggb_issuanceplan261225.pdf",
+      "status": "前回未照合を解消。mof-20261225-fy2027-government-guaranteed-bonds.json に同一URL、公表日と内容が存在。既存記録はPDF2ページ確認済みと記載。今回はPDF画像を再確認していない。"
+    }
+  ],
+  "conditional_inference": "供給予定だけでは投資家需要、実際の発行、日銀買入れ、日米の名目・実質金利が不明で金利・金・ドル円の方向は保留。",
+  "failures": [
+    {
+      "target": "日銀新着一覧",
+      "status": "取得時 Internal Error。日銀の講演・会見・決定の差分の網羅確認は未了",
+      "retry": true
+    },
+    {
+      "target": "日銀日次オペ",
+      "status": "日銀オペ入口は取得。日次表および12月28日掲載国債補完供給XLSXの銘柄・結果は未取得。実売買内容は不明。",
+      "retry": true
+    },
+    {
+      "target": "財務省国債一覧",
+      "status": "対象日掲載分の全リンクの本文と既存193件の内容ハッシュ照合は未了。",
+      "retry": true
+    }
+  ],
+  "new_knowledge": 0,
+  "mac_notification": "実機未確認",
+  "note": "新着なしとは断定しない。既存タスクや他の業務は変更しない。"
+}
