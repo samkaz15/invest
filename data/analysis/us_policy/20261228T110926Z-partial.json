@@ -1,0 +1,135 @@
+{
+  "id": "20261228T110926Z-partial",
+  "as_of": "2026-12-28T20:09:26+09:00",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2026-12-28T20:09:26+09:00",
+      "period_start": "前回情報源別の網羅到達時刻は未確定",
+      "period_end": "2026-12-28T20:09:26+09:00",
+      "status": "partial",
+      "missing": "期間内の個別本文・表・PDFの網羅は未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2026-12-28T20:09:26+09:00",
+      "period_start": "前回情報源別の網羅到達時刻は未確定",
+      "period_end": "2026-12-28T20:09:26+09:00",
+      "status": "partial",
+      "missing": "期間内の個別本文・表・PDFの網羅は未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2026-12-28T20:09:26+09:00",
+      "period_start": "前回情報源別の網羅到達時刻は未確定",
+      "period_end": "2026-12-28T20:09:26+09:00",
+      "status": "partial",
+      "missing": "動的な個別結果表の取得未確認"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2026-12-28T20:09:26+09:00",
+      "period_start": "前回情報源別の網羅到達時刻は未確定",
+      "period_end": "2026-12-28T20:09:26+09:00",
+      "status": "partial",
+      "missing": "期間内の個別本文・表・PDFの網羅は未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2026-12-28T20:09:26+09:00",
+      "period_start": "前回情報源別の網羅到達時刻は未確定",
+      "period_end": "2026-12-28T20:09:26+09:00",
+      "status": "partial",
+      "missing": "SOMA保有集計はデータハブで確認。個別売買と対象期間全体は未確認"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2026-12-28T20:09:26+09:00",
+      "period_start": "前回情報源別の網羅到達時刻は未確定",
+      "period_end": "2026-12-28T20:09:26+09:00",
+      "status": "partial",
+      "missing": "期間内の個別本文・表・PDFの網羅は未確認"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2026-12-28T20:09:26+09:00",
+      "period_start": "前回情報源別の網羅到達時刻は未確定",
+      "period_end": "2026-12-28T20:09:26+09:00",
+      "status": "partial",
+      "missing": "動的一覧の完全な取得未確認"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2026-12-28T20:09:26+09:00",
+      "period_start": "前回情報源別の網羅到達時刻は未確定",
+      "period_end": "2026-12-28T20:09:26+09:00",
+      "status": "partial",
+      "missing": "期間内の個別本文・表・PDFの網羅は未確認"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2026-12-28T20:09:26+09:00",
+      "period_start": "前回情報源別の網羅到達時刻は未確定",
+      "period_end": "2026-12-28T20:09:26+09:00",
+      "status": "partial",
+      "missing": "期間内の個別本文・表・PDFの網羅は未確認"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2026-12-28T20:09:26+09:00",
+      "period_start": "前回情報源別の網羅到達時刻は未確定",
+      "period_end": "2026-12-28T20:09:26+09:00",
+      "status": "partial",
+      "missing": "期間内の個別本文・表・PDFの網羅は未確認"
+    }
+  ],
+  "missing_sources": [
+    "情報源別の最終網羅時刻と重複期間",
+    "国債入札・財務省買戻し・FRB個別オペの期間内実績",
+    "OFAC動的一覧、各州選挙認証",
+    "メールを含む既存knowledgeの全件照合",
+    "期限到来レビューの全件特定と市場データ",
+    "歴史ケースと現在の物価・金利・流動性・エネルギー構造の数量比較"
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.newyorkfed.org/markets/data-hub",
+      "released_date": "2026-12-24",
+      "published_at": null,
+      "retrieved_at": "2026-12-28T20:09:26+09:00",
+      "summary": "NY連銀データハブの12月24日公表のSOMA保有集計では米国債ビル605,904,926.7千ドル、米国債ノート・ボンド3,595,906,194.6千ドル。保有残高であり当該期間の買入・売却額ではない。",
+      "classification": "公的集計の参照。knowledgeの既存全件照合は未完で新規性は未確定。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE：国債の実質的な民間供給は発行、償還、財務省買戻し、FRB保有変化、民間需要に依存。保有残高だけから取引主体や純購入額を断定できない。"
+  ],
+  "historical_comparisons": [
+    "1973年の供給制約と比較する初期史料はあるが、当時と現在のインフレ、実質金利、流動性、エネルギー構造の定量照合は今回未実施。既存3件は予測精度を検証したものではない。"
+  ],
+  "scenarios": {
+    "day": "実需や流動性の変化が確認されれば短期的な需給に影響し得る。",
+    "week": "財務省発行額が需要を上回れば消化負担となり得る。",
+    "month": "金融政策や償還・再投資の実績次第で資金需給は変わり得る。",
+    "fx": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは両通貨側の資料不足で判断保留。"
+  },
+  "invalidations": [
+    "償還・買戻しまたは民間需要が増加して発行の影響を相殺する場合"
+  ],
+  "review_after": "2026-12-29T20:09:26+09:00",
+  "sync_status": "過去run 52200786675は失敗。直近レポートのpushに紐づくCIは成功したがDB同期の成功を意味しない。最新のDB同期結果・PostgreSQL反映は未確認。",
+  "pc_notification": "未確認",
+  "retry_required": true
+}
