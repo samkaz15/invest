@@ -1,0 +1,56 @@
+{
+  "run_id": "20261228T200553-jst",
+  "started_at": "2026-12-28T20:05:53+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261228T190555-jst-partial-check.json",
+  "checks": [
+    {
+      "source_url": "https://www.mof.go.jp/jgbs/issuance_plan/fy2026/20261225.html",
+      "published_date": "2026-12-25",
+      "published_at": null,
+      "retrieved_at": "2026-12-28T20:05:53+09:00",
+      "fact": "財務省は2次補正予算に基づき2026年度国債発行計画を変更したと公表。",
+      "pdfs": [
+        "https://www.mof.go.jp/jgbs/issuance_plan/fy2026/issuanceplan261225.pdf",
+        "https://www.mof.go.jp/jgbs/issuance_plan/fy2026/calendar261225.pdf"
+      ],
+      "details": "前者は抽出テキストの表と注記、後者は全1ページを画像で確認。カレンダーベース市中発行額は当初・1次補正後の168.5兆円から2次補正後166.6兆円へ1.9兆円減。内訳は2年債0.4兆円減、割引短期国債0.6兆円減、流動性供給入札0.9兆円減。予定であり実発行額ではない。",
+      "unread_pages": "発行予定額PDFのページ数と画像全ページ確認は未了、表の抽出部分のみ確認。カレンダーPDFは1ページ全体を画像確認。",
+      "retry": true
+    },
+    {
+      "source_url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "status": "一覧取得、個別オペ実績表未取得",
+      "retry": true
+    },
+    {
+      "source_url": "https://www.boj.or.jp/whatsnew/",
+      "status": "一覧確認、個別資料全件未確認",
+      "retry": true
+    },
+    {
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228a.htm",
+      "status": "検索結果は存在を示すが今回の個別ページ取得はInternal Error。前回取得内容は前回履歴参照。",
+      "retry": true
+    },
+    {
+      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228b.htm",
+      "status": "検索結果は存在を示すが今回の個別ページ取得はInternal Error。",
+      "retry": true
+    }
+  ],
+  "inference": "市中発行予定額の減少は他の条件が等しければ市場で消化する国債供給を抑える要因になり得るが、満期償還、日銀買入れ、民間需要や既織込みも重要で、金利・為替・金の方向は断定できない。",
+  "dedup": "前回のknowledge一覧取得失敗が未解決。全件URL・公表時刻・内容照合を完了できず候補通知JSONの登録を保留。再試行する。",
+  "knowledge_records_created": 0,
+  "missing": [
+    "既存日本knowledge一覧と全件重複照合",
+    "発行予定額PDFのページ数・画像の完全確認",
+    "今回アクセス失敗した財務省個別2資料",
+    "日銀オペ個別実績",
+    "対象情報源の差分全体",
+    "個別原文の再配布条件"
+  ],
+  "rights": "原文全文を複製せず要約と公式URLを記録。",
+  "mac_notification": "実機未確認",
+  "retry_required": true
+}
