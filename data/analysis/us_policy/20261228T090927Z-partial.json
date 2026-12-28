@@ -1,0 +1,138 @@
+{
+  "id": "20261228T090927Z-partial",
+  "as_of": "2026-12-28T18:09:27+09:00",
+  "document_ids": [
+    "eia-wpsr-summary-20261223-week-ending-20261218"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2026-12-28T18:09:27+09:00",
+      "period_start": "前回の網羅到達時刻が不明",
+      "period_end": "2026-12-28T18:09:27+09:00",
+      "status": "partial",
+      "missing": "個別資料・表と対象期間の網羅は未確認"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2026-12-28T18:09:27+09:00",
+      "period_start": "前回の網羅到達時刻が不明",
+      "period_end": "2026-12-28T18:09:27+09:00",
+      "status": "partial",
+      "missing": "個別資料・表と対象期間の網羅は未確認"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2026-12-28T18:09:27+09:00",
+      "period_start": "前回の網羅到達時刻が不明",
+      "period_end": "2026-12-28T18:09:27+09:00",
+      "status": "partial",
+      "missing": "結果表のデータ行が表示されず"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2026-12-28T18:09:27+09:00",
+      "period_start": "前回の網羅到達時刻が不明",
+      "period_end": "2026-12-28T18:09:27+09:00",
+      "status": "partial",
+      "missing": "個別資料・表と対象期間の網羅は未確認"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2026-12-28T18:09:27+09:00",
+      "period_start": "前回の網羅到達時刻が不明",
+      "period_end": "2026-12-28T18:09:27+09:00",
+      "status": "partial",
+      "missing": "個別資料・表と対象期間の網羅は未確認"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2026-12-28T18:09:27+09:00",
+      "period_start": "前回の網羅到達時刻が不明",
+      "period_end": "2026-12-28T18:09:27+09:00",
+      "status": "partial",
+      "missing": "個別資料・表と対象期間の網羅は未確認"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2026-12-28T18:09:27+09:00",
+      "period_start": "前回の網羅到達時刻が不明",
+      "period_end": "2026-12-28T18:09:27+09:00",
+      "status": "partial",
+      "missing": "動的一覧がLoadingのまま"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2026-12-28T18:09:27+09:00",
+      "period_start": "前回の網羅到達時刻が不明",
+      "period_end": "2026-12-28T18:09:27+09:00",
+      "status": "partial",
+      "missing": "12/23要約を確認。詳細表・脚注は未網羅"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2026-12-28T18:09:27+09:00",
+      "period_start": "前回の網羅到達時刻が不明",
+      "period_end": "2026-12-28T18:09:27+09:00",
+      "status": "partial",
+      "missing": "個別資料・表と対象期間の網羅は未確認"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2026-12-28T18:09:27+09:00",
+      "period_start": "前回の網羅到達時刻が不明",
+      "period_end": "2026-12-28T18:09:27+09:00",
+      "status": "partial",
+      "missing": "個別資料・表と対象期間の網羅は未確認"
+    }
+  ],
+  "missing_sources": [
+    "前回の情報源別到達時刻と重複期間の確定",
+    "個別資料・表・PDFの網羅",
+    "NY連銀SOMA結果、OFAC動的一覧、各州認証",
+    "メール経路を含む全件ハッシュ照合",
+    "期限到来レビューの全件特定と時系列検証",
+    "1973年との当初インフレ・金利・流動性・エネルギー構造の数量照合"
+  ],
+  "facts": [
+    {
+      "document_id": "eia-wpsr-summary-20261223-week-ending-20261218",
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/summary.txt",
+      "published_date": "2026-12-23",
+      "published_at": null,
+      "retrieved_at": "2026-12-28T18:09:27+09:00",
+      "summary": "12月18日終了週の商業原油在庫は前週比80万バレル増の4億2330万バレル。製油所稼働率は98.2%。既存レコードに原文と全訳あり。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 原油供給・輸入の増加が需要を上回り続ければ在庫が積み上がり、価格上昇圧力を抑え得る。輸送・需要・地政学と市場織り込みも影響し、金利・実質金利やドルの反応は確定できない。"
+  ],
+  "historical_comparisons": [
+    "1973年は供給制約を比較する初期史料ケース。今回の観測は米国商業在庫の週間増で、当時の供給制約そのものではない。物価、金利、流動性と米国輸出入構造の数量照合は未完。初期3件は予測精度を検証していない。"
+  ],
+  "scenarios": {
+    "day": "需給の不足が確認されるならエネルギー価格に上昇圧力があり得る。",
+    "week": "在庫増が持続し需要が弱ければ圧力を抑え得る。",
+    "month": "物価・成長・政策金利への波及は持続性と政策反応次第。",
+    "fx": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは双方の資料不足で判断保留。"
+  },
+  "invalidations": [
+    "在庫増が輸入・週次変動による一時的なものとなる場合",
+    "供給障害や需要増が在庫増の効果を上回る場合"
+  ],
+  "review_after": "2026-12-29T18:09:27+09:00",
+  "sync_status": "前回確認したActions run 52200786675は失敗。今回の最新DB同期状態は未確認。",
+  "pc_notification": "未確認",
+  "retry_required": true
+}
