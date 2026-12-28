@@ -1,0 +1,111 @@
+{
+  "as_of": "2026-12-29T04:09:27+09:00",
+  "status": "partial",
+  "previous_analysis": "data/analysis/us_policy/20261228T180927Z-partial.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_auctions",
+      "coverage_start": null,
+      "coverage_end": "2026-12-29T04:09:27+09:00",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "status": "入口取得、動的結果未取得。12月28日を指定したTA_WS照会はInternal Error。日付引数の妥当性も未確認。",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "coverage_start": null,
+      "coverage_end": "2026-12-29T04:09:27+09:00",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "status": "入口表示はLoading actions、個別更新を未取得。",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "coverage_start": null,
+      "coverage_end": "2026-12-29T04:09:27+09:00",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "status": "入口取得、個別売買結果未取得。",
+      "retry": true
+    },
+    {
+      "id": "treasury_news",
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "今回の個別資料未確認、前回以降の差分は未確定",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "今回の個別資料未確認、前回以降の差分は未確定",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "今回の個別資料未確認、前回以降の差分は未確定",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "今回の個別資料未確認、前回以降の差分は未確定",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "今回の個別資料未確認、前回以降の差分は未確定",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "今回の個別資料未確認、前回以降の差分は未確定",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "coverage_start": null,
+      "coverage_end": null,
+      "status": "今回の個別資料未確認、前回以降の差分は未確定",
+      "retry": true
+    }
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 国債の実際の発行・償還・購入需要が揃えば資金需給を評価できるが、未確認のため方向は保留。"
+  ],
+  "historical_comparisons": [
+    "既存の2020年FRB対応は中央銀行の購入・政策金利であり財務省の入札とは主体と目的が異なる。現時点の比較データは未確認。"
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "両国の名目・実質金利と景気資料不足によりUSD/JPY等は判断保留。"
+    }
+  ],
+  "invalidations": [
+    "落札結果・償還額・資金需要・日米実質金利を確認"
+  ],
+  "missing_sources": [
+    "12月28日個別入札結果",
+    "OFAC個別制裁情報",
+    "FRB国債オペ結果",
+    "他7情報源の個別原文・表・PDF",
+    "既存メール経路を含むURL・公表時刻・ハッシュ照合",
+    "到来した事後レビュー対象と市場観測値"
+  ],
+  "review_after": null,
+  "notes": [
+    "未取得は新着なしではない。新規知識JSONは未保存。",
+    "PostgreSQL、PC通知および朝のまとめへの引渡し未確認。"
+  ]
+}
