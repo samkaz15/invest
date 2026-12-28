@@ -1,0 +1,53 @@
+{
+  "run_id": "20261228T170550-jst",
+  "started_at": "2026-12-28T17:05:50+09:00",
+  "status": "partial",
+  "coverage_note": "前回の到達時刻と既存knowledge全件を確認できず、差分・重複は未確定。新着なしと判定しない。",
+  "checks": [
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228a.htm",
+      "published": "2026-12-28 時刻不明 JST",
+      "summary": "10年債の1月5日入札予定、発行予定額2兆6000億円程度。入札結果ではない。",
+      "status": "本文表確認",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228b.htm",
+      "published": "2026-12-28 時刻不明 JST",
+      "summary": "30年債の1月7日入札予定、発行予定額6000億円程度。入札結果ではない。",
+      "status": "本文表確認",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "published": "2026-12-28T08:50:00+09:00",
+      "status": "5ページ中1〜4ページを抽出内容で部分確認、5ページ未読",
+      "summary": "利上げ適切との意見と、影響の見極めのため現状維持を求める意見がある。個別意見であり新たな決定ではない。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+      "status": "存在と1ページのPDFを確認、本文・表未読",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "status": "一覧のみ、個別オペ結果・図表未取得",
+      "retry": true
+    }
+  ],
+  "inference": "発行予定額は債券供給を把握する材料となるが、落札結果や流通市場での実売買ではなく金利・ドル円・金の方向は断定できない。",
+  "knowledge_records_created": 0,
+  "dedup": "既存記録一覧取得ができずURL・公表時刻・内容の全件照合は未完。候補資料の登録を再試行。",
+  "missing": [
+    "前回記録からの完全な差分期間",
+    "日銀国債オペ個別実績",
+    "主な意見PDF 5ページ",
+    "四半期予定PDF本文・表",
+    "全件重複照合",
+    "日銀・財務省の対象全一覧",
+    "原文の再配布条件の個別確認"
+  ],
+  "mac_notification": "実機未確認",
+  "retry_required": true
+}
