@@ -1,0 +1,102 @@
+{
+  "as_of": "2026-12-29T02:09:27+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_auctions",
+      "url": "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ32026.pdf",
+      "scope": "過去公表の暫定入札日程PDFの12月該当表を確認。その他のページ・図表は全て未読。個別の12月28日入札結果と発表時刻は未取得。",
+      "coverage_start": null,
+      "coverage_end": "2026-12-29T02:09:27+09:00",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/data-hub",
+      "scope": "ダッシュボードは動的表示で本文取得できず。検索結果に12月24日リバースレポ結果が表示されたが、個別原文の検証は未完。",
+      "retry": true
+    },
+    {
+      "id": "treasury_news",
+      "scope": "今回個別資料未確認。前回の入口確認以降の差分未確認",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "scope": "今回個別資料未確認。前回の入口確認以降の差分未確認",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "scope": "今回個別資料未確認。前回の入口確認以降の差分未確認",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "scope": "今回個別資料未確認。前回の入口確認以降の差分未確認",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "scope": "今回個別資料未確認。前回の入口確認以降の差分未確認",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "scope": "今回個別資料未確認。前回の入口確認以降の差分未確認",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "scope": "今回個別資料未確認。前回の入口確認以降の差分未確認",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "scope": "今回個別資料未確認。前回の入口確認以降の差分未確認",
+      "retry": true
+    }
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "url": "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ32026.pdf",
+      "published_at": null,
+      "retrieved_at": "2026-12-29T02:09:27+09:00",
+      "text": "財務省の暫定日程表は12月28日に13週・26週短期債、2年・5年国債の入札を予定。暫定予定であり入札実績を示さない。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 実発行と償還、購入需要や準備預金が判明すれば資金需給への影響を評価できる。予定のみでは利回りや為替の方向を判定できない。"
+  ],
+  "historical_comparisons": [
+    {
+      "case": "fed-response-2020-03-15",
+      "comparison": "2020年のFRB資料は金利引下げと資産購入方針を示す。今回確認したものは財務省の暫定入札日程で主体と性質が異なる。インフレ、実質金利、流動性、財政・エネルギー構造と織り込みの比較値は未取得。"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "assessment": "米国と相手通貨の金利・景気資料が未確認のためUSD/JPY等の方向は保留。"
+    }
+  ],
+  "invalidations": [
+    "実際の入札条件・落札結果、償還、投資家需要、日米実質金利、その他政策の確認が必要"
+  ],
+  "missing_sources": [
+    "各ソースの確認開始時刻および未確認期間",
+    "入札結果、買戻し、FRB売買、制裁、原油、州認証など個別資料と添付PDF",
+    "既存メール経路を含むURL・公表時刻・内容ハッシュ照合",
+    "歴史ケースの当時のインフレ・金利・流動性・エネルギーの比較データ",
+    "到来済みreview_afterの特定・事後データ"
+  ],
+  "review_after": null,
+  "notes": [
+    "新規文書保存なし。入札予定を入札結果と混同しない。",
+    "歴史3件は初期要約で予測精度検証なし。",
+    "PostgreSQL同期・PC通知・朝まとめへの引渡しは未確認。"
+  ]
+}
