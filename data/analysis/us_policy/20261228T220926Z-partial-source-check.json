@@ -1,0 +1,85 @@
+{
+  "as_of": "2026-12-29T07:09:26+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2026-12-29T07:09:26+09:00",
+      "coverage": "入口ページのみ。前回以降の個別資料・表の照合未完了",
+      "detail": null
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2026-12-29T07:09:26+09:00",
+      "coverage": "入口ページのみ。前回以降の個別資料・表の照合未完了",
+      "detail": "入札結果表を取得できず"
+    },
+    {
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2026-12-29T07:09:26+09:00",
+      "coverage": "入口ページのみ。前回以降の個別資料・表の照合未完了",
+      "detail": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2026-12-29T07:09:26+09:00",
+      "coverage": "入口ページのみ。前回以降の個別資料・表の照合未完了",
+      "detail": null
+    },
+    {
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2026-12-29T07:09:26+09:00",
+      "coverage": "入口ページのみ。前回以降の個別資料・表の照合未完了",
+      "detail": null
+    },
+    {
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2026-12-29T07:09:26+09:00",
+      "coverage": "入口ページのみ。前回以降の個別資料・表の照合未完了",
+      "detail": null
+    },
+    {
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2026-12-29T07:09:26+09:00",
+      "coverage": "入口ページのみ。前回以降の個別資料・表の照合未完了",
+      "detail": "一覧が Loading actions と表示され取得できず"
+    },
+    {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2026-12-29T07:09:26+09:00",
+      "coverage": "入口ページのみ。前回以降の個別資料・表の照合未完了",
+      "detail": null
+    },
+    {
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2026-12-29T07:09:26+09:00",
+      "coverage": "入口ページのみ。前回以降の個別資料・表の照合未完了",
+      "detail": null
+    },
+    {
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2026-12-29T07:09:26+09:00",
+      "coverage": "入口ページのみ。前回以降の個別資料・表の照合未完了",
+      "detail": null
+    }
+  ],
+  "missing_sources": [
+    "10情報源の個別一次資料・表・脚注・PDFの差分",
+    "既存メール経路を含むURL・公表日時・ハッシュの完全な照合",
+    "過去分析のreview_after確認と市場データ",
+    "史料付き歴史ケースおよび両通貨の比較",
+    "PostgreSQL同期結果"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "retry": "各資料の本文と表、既存記録、過去分析を再取得する。取得不能は新着なしと扱わない。",
+  "github": "この分析の保存とは別にknowledge新規保存なし",
+  "database_sync": "未確認",
+  "pc_notification": "未確認"
+}
