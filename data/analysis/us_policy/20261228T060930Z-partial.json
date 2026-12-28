@@ -1,0 +1,116 @@
+{
+  "as_of": "2026-12-28T15:09:30+09:00",
+  "document_ids": [
+    "ofac-mail-20261218-sdn-iran-ii-russia-131m"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "checked_at": "2026-12-28T15:09:30+09:00",
+      "period": "前回確認以降、24時間重複の起点未確定",
+      "status": "入口確認、個別資料・表の網羅照合未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "checked_at": "2026-12-28T15:09:30+09:00",
+      "period": "前回確認以降、24時間重複の起点未確定",
+      "status": "入口確認、個別資料・表の網羅照合未完"
+    },
+    {
+      "id": "treasury_buybacks",
+      "checked_at": "2026-12-28T15:09:30+09:00",
+      "period": "前回確認以降、24時間重複の起点未確定",
+      "status": "入口確認、個別資料・表の網羅照合未完"
+    },
+    {
+      "id": "fed_fomc",
+      "checked_at": "2026-12-28T15:09:30+09:00",
+      "period": "前回確認以降、24時間重複の起点未確定",
+      "status": "入口確認、個別資料・表の網羅照合未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "checked_at": "2026-12-28T15:09:30+09:00",
+      "period": "前回確認以降、24時間重複の起点未確定",
+      "status": "入口確認、個別資料・表の網羅照合未完"
+    },
+    {
+      "id": "white_house",
+      "checked_at": "2026-12-28T15:09:30+09:00",
+      "period": "前回確認以降、24時間重複の起点未確定",
+      "status": "入口確認、個別資料・表の網羅照合未完"
+    },
+    {
+      "id": "ofac",
+      "checked_at": "2026-12-28T15:09:30+09:00",
+      "period": "前回確認以降、24時間重複の起点未確定",
+      "status": "入口と12月18日付個別アクションを確認、既存記録あり。全件未照合"
+    },
+    {
+      "id": "eia_petroleum",
+      "checked_at": "2026-12-28T15:09:30+09:00",
+      "period": "前回確認以降、24時間重複の起点未確定",
+      "status": "入口確認、個別資料・表の網羅照合未完"
+    },
+    {
+      "id": "fec_results",
+      "checked_at": "2026-12-28T15:09:30+09:00",
+      "period": "前回確認以降、24時間重複の起点未確定",
+      "status": "入口確認、個別資料・表の網羅照合未完"
+    },
+    {
+      "id": "cfius",
+      "checked_at": "2026-12-28T15:09:30+09:00",
+      "period": "前回確認以降、24時間重複の起点未確定",
+      "status": "入口確認、個別資料・表の網羅照合未完"
+    }
+  ],
+  "missing_sources": [
+    "情報源ごとの最新保存時刻と重複範囲",
+    "財務省入札・買戻しとFRB国債取引の個別資料・表",
+    "制裁・州選挙認証・原油・投資資料の全件照合",
+    "全既存メール経路の本文ハッシュ照合",
+    "期限到来レビュー全件抽出",
+    "未取得PDFと未翻訳ページ",
+    "2026-12-28 10:14:45 JST開始のUS knowledge database syncが失敗、原因未確認",
+    "PC通知結果未確認"
+  ],
+  "facts": [
+    {
+      "document_id": "ofac-mail-20261218-sdn-iran-ii-russia-131m",
+      "source_url": "https://ofac.treasury.gov/recent-actions/20261218/",
+      "text": "OFACは12月18日付でイラン関連一般許可IIとロシア関連一般許可131Mを発行。既存記録を確認、今回の新着ではない。個人情報は保存しない。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "許可の適用範囲・取引の実現・原油供給や価格への波及は別途検証が必要で、発表のみから価格や為替を断定しない。"
+  ],
+  "historical_comparisons": [
+    {
+      "id": "oil-shock-1973-1974",
+      "comparison": "エネルギー供給リスクが共通軸だが、1973年の禁輸と個別一般許可は制度・対象・規模が異なる。インフレ・実質金利・流動性・エネルギー構造の当時値未確認。"
+    }
+  ],
+  "scenarios": {
+    "days": "適用条件と実際の取引を確認",
+    "weeks": "原油供給・製品需要・在庫を照合",
+    "months": "制裁運用と物価・実質金利を確認",
+    "currency_pairs": "USD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは双方の資料不足で保留"
+  },
+  "invalidations": [
+    "取引が許可対象に当たらない",
+    "供給増減が確認されない",
+    "他の需給要因が支配的"
+  ],
+  "review_after": "2026-12-29T15:09:30+09:00",
+  "sync_run": {
+    "url": "https://github.com/samkaz15/invest/actions/runs/52200786675",
+    "status": "failure",
+    "started_at": "2026-12-28T10:14:45+09:00",
+    "failed_step": "python ops/import_us_knowledge.py",
+    "cause": "未確認。GitHub保存状況とは別。"
+  },
+  "pc_notification": "未確認",
+  "retry": "同期原因の調査と未取得資料の再確認"
+}
