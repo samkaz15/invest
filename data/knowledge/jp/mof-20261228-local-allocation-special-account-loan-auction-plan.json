@@ -1,0 +1,27 @@
+{
+  "id": "mof-20261228-local-allocation-special-account-loan-auction-plan",
+  "title_ja": "交付税特別会計の借入入札予定",
+  "summary_ja": "財務省は交付税及び譲与税配付金特別会計について、1月6日に約1兆2000億円の借入入札を予定しています。",
+  "notification_eligible": true,
+  "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/kari-offer261228.htm",
+  "published_at": null,
+  "published_date": "2026-12-28",
+  "published_time_note": "本文に時刻記載なし。週間予定の10:30は予定時刻であり実公表時刻は不明。",
+  "retrieved_at": "2026-12-28T12:05:51+09:00",
+  "facts_ja": [
+    "財務省は交付税及び譲与税配付金特別会計の借入金につき、2027年1月6日の入札、1月15日の借入、7月16日の一括償還、約1兆2000億円の借入を予定。",
+    "借入利率競争入札はコンベンショナル方式。非競争入札の募入限度額は借入予定額の10%。",
+    "これは国債発行ではなく特別会計借入金の入札予定であり、入札結果や借入実績ではない。"
+  ],
+  "conditional_inference_ja": "借入が実施されれば短期資金需要に関わるが、資金繰り・市場流動性・他の調達や償還が不明で、金利や為替の方向は判断できない。",
+  "coverage": {
+    "html_text": "本文・表を確認",
+    "missing_pages": [],
+    "missing_figures": [],
+    "missing_pdf": "個別PDFのリンクは確認されない"
+  },
+  "rights": "財務省の利用条件を確認し、原文全文を複製せず要約と出典を記録。",
+  "rights_url": "https://www.mof.go.jp/about_mof/notice/index.html",
+  "dedup_note": "既存JP一覧に当該名称は見当たらず。全件の本文ハッシュ照合は未完。",
+  "supersedes": null
+}
