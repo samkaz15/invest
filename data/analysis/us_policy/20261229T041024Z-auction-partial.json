@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-12-29T13:10:24+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261229T031048Z-auctions-partial.json",
+  "document_ids": [
+    "us_treasury_auction_20261228_91282csd4_partial"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261228_4.pdf",
+      "result": "12月28日5年債入札のPDF全1ページの表と脚注を視覚確認。主要項目のみ原文・訳文を保存、残り未収録。発表時刻不明。"
+    },
+    {
+      "id": "other_nine",
+      "result": "入口確認のみ、各個別資料・表・期間の差分は未完了"
+    }
+  ],
+  "facts": [
+    "5年債の募集額700億ドル、最高落札利回り4.888％、応札倍率2.26倍。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 入札の需要と供給は金利・資金需給に影響し得るが、織り込みや他国の金利は未確認。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    "日・週・月の金・通貨ペアの方向は情報不足で判断保留。"
+  ],
+  "invalidations": [
+    "市場予想と入札需要の乖離や他国金利が異なれば評価を見直す。"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "5年債を含む4件の原文・訳文の表内訳・脚注とPDFハッシュ",
+    "既存メール経路全件との重複照合",
+    "残り9情報源の個別資料・表",
+    "史料比較と期限到来分レビュー"
+  ],
+  "database_sync": "前回コミットdfae299のUS knowledge database syncはfailure。ログは日時値nullにreplaceを実行してAttributeError。現mainにはpublished_at nullを許す分岐が存在するが再実行結果未確認。今回の保存コミットに同期runは確認されず。",
+  "translation_workflow": "前回US mail Japanese artifactsは既存翻訳ファイルのimmutable conflictで失敗。今回の手動部分訳はGitHub保存済み。",
+  "pc_notification": "実機未確認",
+  "retry": "同期と翻訳ワークフローの再確認、資料の残りを新ID+supersedesで補完。"
+}
