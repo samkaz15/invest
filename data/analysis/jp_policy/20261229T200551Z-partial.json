@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-12-30T05:05:51+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261229T190553Z-partial.json",
+  "period": "前回2026-12-30 04:05:53 JST以降および未取得分",
+  "sources": [
+    {
+      "source": "財務省2年利付国債第492回窓口販売",
+      "url": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/shinmado20261225.htm",
+      "published_date": "2026-12-25",
+      "published_at": null,
+      "retrieved_at": "2026-12-30T05:05:51+09:00",
+      "result": "本文・表を確認。募集期間12月29日〜1月27日、表面利率1.9%、募集価格100円08銭は既存mof-20261225-jgb2-492-retail-conditionsと一致。発行条件であり実売買や入札結果ではない。",
+      "dedup": "既存記録のURL・公表日・主要内容が一致。全文ハッシュ未照合。",
+      "retry": false
+    },
+    {
+      "source": "日銀12月29日オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+      "result": "再取得失敗。本文、表、公表時刻未確認。",
+      "retry": true
+    },
+    {
+      "source": "財務省2027年1月償還予定",
+      "url": "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx",
+      "result": "再取得失敗。表と内訳未確認。",
+      "retry": true
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "今回未取得の2件と前回未取得の12月28日オペ、12月国債補完供給XLSX",
+    "講演・会見・会合・入札の完全差分",
+    "Mac実機通知"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx"
+  ],
+  "pc_notification": "実機未確認",
+  "retry": "未取得資料と未照合期間を次回再試行。取得失敗を新着なしと扱わない。"
+}
