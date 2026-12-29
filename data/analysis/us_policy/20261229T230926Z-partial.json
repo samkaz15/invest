@@ -1,0 +1,125 @@
+{
+  "as_of": "2026-12-30T08:09:26+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261229T220926Z-partial.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "period": "最新保存済み公表時刻の全件照合が未完了につき起点不明",
+      "status": "入口確認。個別資料・表の網羅は未確認",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "period": "最新保存済み公表時刻の全件照合が未完了につき起点不明",
+      "status": "入口確認。個別資料・表の網羅は未確認",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "period": "最新保存済み公表時刻の全件照合が未完了につき起点不明",
+      "status": "入口確認。個別資料・表の網羅は未確認",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "period": "最新保存済み公表時刻の全件照合が未完了につき起点不明",
+      "status": "入口確認。個別資料・表の網羅は未確認",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "period": "最新保存済み公表時刻の全件照合が未完了につき起点不明",
+      "status": "入口確認。個別資料・表の網羅は未確認",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "period": "最新保存済み公表時刻の全件照合が未完了につき起点不明",
+      "status": "入口と個別ファクトシートの取得を試行。政府の主張として区別",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period": "最新保存済み公表時刻の全件照合が未完了につき起点不明",
+      "status": "入口確認。個別資料・表の網羅は未確認",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "period": "最新保存済み公表時刻の全件照合が未完了につき起点不明",
+      "status": "入口確認。個別資料・表の網羅は未確認",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "period": "最新保存済み公表時刻の全件照合が未完了につき起点不明",
+      "status": "入口確認。個別資料・表の網羅は未確認",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "period": "最新保存済み公表時刻の全件照合が未完了につき起点不明",
+      "status": "入口確認。個別資料・表の網羅は未確認",
+      "retry": true
+    }
+  ],
+  "missing_sources": [
+    "一次資料10源の完全差分と既存メール経路のURL・公表時刻・ハッシュ照合",
+    "上記ホワイトハウス資料の独立検証と完全な翻訳・JSON化",
+    "個別入札・買戻し・FRBオペ・OFAC・EIA数値表",
+    "PDFページ単位の確認",
+    "履歴比較用の現状指標およびreview_after到来分",
+    "PostgreSQL・PC通知・朝まとめ取込"
+  ],
+  "facts": [
+    {
+      "type": "FACT",
+      "source_url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
+      "published_date": "2026-12-28",
+      "published_at": null,
+      "retrieved_at": "2026-12-30T08:09:26+09:00",
+      "text": "ホワイトハウスはハバナ港の軍事施設・造船所に米軍が攻撃を実施したと主張。攻撃の結果や脅威の程度は独立検証していない。原油施設・航路への脅威についても政府の主張。",
+      "content_scope": "公式本文の取得範囲を確認、翻訳・保存未了"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "条件付き推論：実際に航路や石油供給の途絶が確認された場合、供給制約が輸送費・物価に波及し得る。波及の有無と規模は未確認で、名目・実質金利および為替方向は決められない。"
+  ],
+  "historical_comparisons": [
+    {
+      "cases": [
+        "oil-shock-1973-1974",
+        "great-recession-2007-2009",
+        "fed-response-2020-03-15"
+      ],
+      "status": "前回確認した初期要約。共通点・差異と当初のインフレ・金利・流動性・エネルギー構造の検証は未了。"
+    }
+  ],
+  "scenarios": {
+    "days": "供給・航路の実測確認待ち",
+    "weeks": "継続的な途絶が確認された場合の影響を再評価",
+    "months": "価格転嫁・金融政策反応を確認後に判断",
+    "pairs": "双方の資料不足につき判断保留"
+  },
+  "invalidations": [
+    "航路・供給途絶が確認されないこと、輸送費やエネルギー価格への波及が見られないこと"
+  ],
+  "review_after": null,
+  "retry": "資料の全文訳、既存レコード照合、独立検証、10源の個別資料、期限到来レビューを再試行。取得不備は新着なしではない。",
+  "db_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "取込未確認"
+}
