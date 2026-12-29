@@ -1,0 +1,42 @@
+{
+  "as_of": "2026-12-30T07:06:15+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261229T210645Z-partial.json",
+  "period": "2026-12-30T06:06:45+09:00以降および過去未取得分",
+  "sources": [
+    {
+      "source": "日銀12月17・18日会合の主な意見",
+      "url": "https://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "published_at": "2026-12-28T08:50:00+09:00",
+      "retrieved_at": "2026-12-30T07:06:15+09:00",
+      "result": "PDFの抽出本文を確認。政策金利引上げを適切とする意見と据置きを望む意見がある。個々の意見であり新たな決定ではない。既存記録のURL・公表時刻・主要内容と一致し重複を回避。全文ハッシュ未照合。",
+      "existing_id": "boj-20261228-mpm-summary-opinions-20261217-18",
+      "missing": "PDF画像・図表の改めての視覚確認は未実施"
+    },
+    {
+      "source": "日銀オペ一覧・財務省入札カレンダー・日銀公表予定",
+      "urls": [
+        "https://www.boj.or.jp/statistics/boj/fm/ope/",
+        "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+        "https://www.boj.or.jp/about/calendar/index.htm"
+      ],
+      "retrieved_at": "2026-12-30T07:06:15+09:00",
+      "result": "一覧と検索結果を確認。個別発表の完全な差分確認には未到達。"
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "未取得4件のXLSX本文と表",
+    "講演・会見・決定・入札・買戻し・オペの全件差分",
+    "Mac実機通知"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx"
+  ],
+  "retry": "4件はウェブ取得ツールでアクセス不能。対象資料と未照合期間を次回再試行する。取得失敗を新着なしとは判定しない。",
+  "rights": "原文の全文複製なし",
+  "pc_notification": "実機未確認"
+}
