@@ -1,0 +1,91 @@
+{
+  "as_of": "2026-12-29T23:09:29+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "coverage": "公式入口を確認。直近24時間重複を含む個別一次資料の網羅照合未了。",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "coverage": "公式入口を確認。直近24時間重複を含む個別一次資料の網羅照合未了。",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "coverage": "公式入口を確認。直近24時間重複を含む個別一次資料の網羅照合未了。",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "coverage": "公式入口を確認。直近24時間重複を含む個別一次資料の網羅照合未了。",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "coverage": "公式入口を確認。直近24時間重複を含む個別一次資料の網羅照合未了。",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "coverage": "公式入口を確認。直近24時間重複を含む個別一次資料の網羅照合未了。",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "coverage": "公式入口を確認。直近24時間重複を含む個別一次資料の網羅照合未了。",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "coverage": "公式入口を確認。直近24時間重複を含む個別一次資料の網羅照合未了。",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "coverage": "公式入口を確認。直近24時間重複を含む個別一次資料の網羅照合未了。",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "coverage": "公式入口を確認。直近24時間重複を含む個別一次資料の網羅照合未了。",
+      "retry": true
+    }
+  ],
+  "missing_sources": [
+    "国債入札結果・財務省買戻し結果・NY連銀売買の動的テーブルと個別本文",
+    "OFAC動的一覧、一般許可、個別文書",
+    "FECから各州の認証結果、CFIUSの個別政策文書",
+    "EIA 12月23日公表の全表・脚注・PDF",
+    "既存メール経路との全件URL・時刻・内容ハッシュ照合、前回調査基点、歴史ケース原典、review_after到来分"
+  ],
+  "facts": [
+    {
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/wpsr_2026_12_23.php",
+      "text": "EIAアーカイブは2026年12月23日公表資料の対象週を12月18日終了週と記載。表・PDFの中身は未取得。",
+      "published_at": null,
+      "retrieved_at": "2026-12-29T23:09:29+09:00"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "原油供給制約が続く場合、価格とインフレに影響し金利・資金需給に波及し得るが、今回は新たな供給変化を確認できず。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "判断保留。米国および相手国の実測・政策資料不足。"
+    }
+  ],
+  "invalidations": [
+    "原油需給、相手国金利、米国債需給の新たな一次資料を確認して仮説を再評価。"
+  ],
+  "review_after": null,
+  "retry": "全10情報源の個別資料・未確認期間と既存記録照合を再試行。取得失敗を新着なしと見なさない。",
+  "github": "分析および日本語報告を個別保存。",
+  "database": "PostgreSQL同期未確認。新規知識文書なし。",
+  "pc_notification": "実機未確認"
+}
