@@ -1,0 +1,48 @@
+{
+  "as_of": "2026-12-30T08:06:17+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261229T220615Z-partial.json",
+  "period": "2026-12-30T07:06:15+09:00以降および過去の未取得資料",
+  "sources": [
+    {
+      "source": "財務省10年・30年利付国債1月債発行予定",
+      "urls": [
+        "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228a.htm",
+        "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228b.htm"
+      ],
+      "published_date": "2026-12-28",
+      "published_at": null,
+      "retrieved_at": "2026-12-30T08:06:17+09:00",
+      "result": "公式本文・表と既存2件のURL、発表日、主要内容を照合し一致。10年約2兆6000億円、30年約6000億円はいずれも発行予定で、入札結果や実売買ではない。全文ハッシュは未照合。",
+      "existing_ids": [
+        "mof-20261228-jgb-10y-january-plan",
+        "mof-20261228-jgb-30y-january-plan"
+      ]
+    },
+    {
+      "source": "日銀ホーム・オペ一覧、財務省入札カレンダー",
+      "urls": [
+        "https://www.boj.or.jp/",
+        "https://www.boj.or.jp/statistics/boj/fm/ope/",
+        "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm"
+      ],
+      "retrieved_at": "2026-12-30T08:06:17+09:00",
+      "result": "一覧と検索を確認。個別資料の完全な差分は未確認。"
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "4件のXLSXの本文・表",
+    "講演・会見・政策決定・オペ・入札・買戻しの完全な差分",
+    "Mac実機通知"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx"
+  ],
+  "retry": "4件はウェブ取得ツールで再取得できず。未照合期間とともに再試行。取得失敗は新着なしを意味しない。",
+  "rights": "今回全文複製なし",
+  "pc_notification": "実機未確認"
+}
