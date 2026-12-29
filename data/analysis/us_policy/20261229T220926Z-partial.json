@@ -1,0 +1,87 @@
+{
+  "as_of": "2026-12-30T07:09:26+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261229T210927Z-partial.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases/sb0722/",
+      "period": "2026年12月29日付の個別発表",
+      "published_at": null,
+      "retrieved_at": "2026-12-30T07:09:26+09:00",
+      "status": "個別HTML本文を確認。公益団体によるfiscal sponsorshipの報告要件についての規則案。今回の優先対象（国債・原油・制裁等）との直接関係は確認できない。最終規則として扱わない。Federal Registerの規則案本文は未読。",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "period": "起点未確認",
+      "status": "入口のみ。個別結果表は取得できず",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period": "起点未確認",
+      "status": "一覧はLoading actionsと表示され、最新個別案件が取得できず",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "period": "起点未確認",
+      "status": "最新週の数値欄は空表示、個別表未取得",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/repo",
+      "period": "起点未確認",
+      "status": "レポ業務説明を確認したが結果表未表示。国債の最終買切りとは区別",
+      "retry": true
+    }
+  ],
+  "missing_sources": [
+    "財務省買戻し、FOMC、NY連銀国債買切り、大統領令、FEC、CFIUSの今回の入口および個別差分",
+    "個別入札・買戻し・オペの本文と表、PDF",
+    "最新保存済み記録とメール経路の全件照合。各情報源の差分起点",
+    "履歴比較の現状データとreview_after到来対象",
+    "DB同期、PC通知及び朝まとめへの反映確認"
+  ],
+  "facts": [
+    {
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0722/",
+      "text": "2026年12月29日付で財務省とIRSが財政スポンサーに関する報告規則を提案。実施済みの最終規則ではない。",
+      "published_at": null
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "優先対象に関する個別事実と比較材料が不足し判断保留"
+  ],
+  "historical_comparisons": [
+    {
+      "cases": [
+        "oil-shock-1973-1974",
+        "great-recession-2007-2009",
+        "fed-response-2020-03-15"
+      ],
+      "status": "前回は3件を参照。今回の再読と当初物価・金利・流動性・エネルギー構造との比較は未実施。"
+    }
+  ],
+  "scenarios": {
+    "days": "判断保留",
+    "weeks": "判断保留",
+    "months": "判断保留",
+    "currency_pairs": "双方の資料不足のため判断保留"
+  },
+  "invalidations": [
+    "一次資料と通貨双方の金利・景気を確認して再評価"
+  ],
+  "review_after": null,
+  "retry": "未取得・未照合資料は次回再試行し、新着なしと区別する。",
+  "db_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "取り込み未確認"
+}
