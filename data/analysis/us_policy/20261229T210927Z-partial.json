@@ -1,0 +1,134 @@
+{
+  "as_of": "2026-12-30T06:09:27+09:00",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2026-12-30T06:09:27+09:00",
+      "period": "最新保存済み公表時刻から24時間重複：起点未確認",
+      "status": "入口確認のみ、個別本文・表の網羅未確認",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2026-12-30T06:09:27+09:00",
+      "period": "最新保存済み公表時刻から24時間重複：起点未確認",
+      "status": "入口確認のみ、個別本文・表の網羅未確認",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2026-12-30T06:09:27+09:00",
+      "period": "最新保存済み公表時刻から24時間重複：起点未確認",
+      "status": "入口確認のみ、個別本文・表の網羅未確認",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2026-12-30T06:09:27+09:00",
+      "period": "最新保存済み公表時刻から24時間重複：起点未確認",
+      "status": "入口確認のみ、個別本文・表の網羅未確認",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2026-12-30T06:09:27+09:00",
+      "period": "最新保存済み公表時刻から24時間重複：起点未確認",
+      "status": "入口確認のみ、個別本文・表の網羅未確認",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2026-12-30T06:09:27+09:00",
+      "period": "最新保存済み公表時刻から24時間重複：起点未確認",
+      "status": "入口確認のみ、個別本文・表の網羅未確認",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2026-12-30T06:09:27+09:00",
+      "period": "最新保存済み公表時刻から24時間重複：起点未確認",
+      "status": "入口確認のみ、個別本文・表の網羅未確認",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2026-12-30T06:09:27+09:00",
+      "period": "最新保存済み公表時刻から24時間重複：起点未確認",
+      "status": "入口確認のみ、個別本文・表の網羅未確認",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2026-12-30T06:09:27+09:00",
+      "period": "最新保存済み公表時刻から24時間重複：起点未確認",
+      "status": "入口確認のみ、個別本文・表の網羅未確認",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2026-12-30T06:09:27+09:00",
+      "period": "最新保存済み公表時刻から24時間重複：起点未確認",
+      "status": "入口確認のみ、個別本文・表の網羅未確認",
+      "retry": true
+    }
+  ],
+  "missing_sources": [
+    "全10情報源の個別文書・表を網羅した差分",
+    "最新分析及び知識ディレクトリ全件（GitHub一覧1000件制限）",
+    "既存メール経路とのURL・発表時刻・内容ハッシュ全件照合",
+    "EIA最新表の数値、PDFのページ単位確認",
+    "通貨ペア双方の最新資料",
+    "review_after対象の網羅と評価データ",
+    "DB同期・PC通知・朝まとめ側での反映"
+  ],
+  "facts": [
+    {
+      "text": "EIAの週報入口では最新週の表示欄が空で、過去号として12月23日号へのリンクがある。",
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/"
+    },
+    {
+      "text": "財務省の一覧は12月29日付のfiscal sponsorship報告規則案を掲載。本文・市場関連性は未検証。",
+      "source_url": "https://home.treasury.gov/news/press-releases"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "資料不足のため新規事象に基づく因果分析は保留"
+  ],
+  "historical_comparisons": [
+    {
+      "cases": [
+        "oil-shock-1973-1974",
+        "great-recession-2007-2009",
+        "fed-response-2020-03-15"
+      ],
+      "note": "初期要約3件を確認。前二者は後年の解説であり当時利用可能な情報ではない。2020年事例は当時のFRB発表。現状との比較に必要な初期物価、実質金利、エネルギー、流動性等は未照合。"
+    }
+  ],
+  "scenarios": {
+    "days": "判断保留",
+    "weeks": "判断保留",
+    "months": "判断保留",
+    "currency_pairs": "両側の資料不足につき判断保留"
+  },
+  "invalidations": [
+    "個別一次資料と両通貨の金利・景気情報の取得後に再評価"
+  ],
+  "review_after": null,
+  "retry": "未確認の全資料・保存済み記録と期限到来レビューを次回再試行。取得失敗は新着なしではない。",
+  "db_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "レポート保存を試行、まとめへの取込は未確認"
+}
