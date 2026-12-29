@@ -1,0 +1,70 @@
+{
+  "as_of": "2026-12-30T01:09:27+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261229T150927Z-partial.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "coverage": "運営詳細の月次計画表を取得。計画公表時刻・個別実績・既存文書の完全照合未確認。",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口取得。個別入札結果は未取得。",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/buy-backs/",
+      "coverage": "ページ取得失敗。",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "一覧が読み込み中で個別制裁未確認。",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/wpsr_2026_12_23.php",
+      "coverage": "再取得失敗。本文・表・PDF未確認。",
+      "retry": true
+    }
+  ],
+  "missing_sources": [
+    "財務省ニュース、FOMC、ホワイトハウス、FEC、CFIUSの今回の個別文書",
+    "全10情報源の24時間重複期間における個別発表と既存メール経路の完全照合",
+    "NY連銀の個別オペ結果、歴史ケースと事後レビュー"
+  ],
+  "facts": [
+    {
+      "classification": "FACT",
+      "source_url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "published_at": null,
+      "retrieved_at": "2026-12-30T01:09:27+09:00",
+      "text": "12月14日から1月14日の月次計画は再投資買入れ約124億ドルと準備管理買入れ約100億ドル。実績ではなく予定、公表時刻と新規性は未確認。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 実際のFRB買入れが実施されれば民間の国債保有需給や準備預金に影響し得るが、財務省買戻しは別取引。期間中の実績と他要因未確認につき金利や為替方向は判断保留。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "両通貨圏の資料不足につき判断保留"
+    }
+  ],
+  "invalidations": [
+    "実際の買入れ規模、発行・償還、各国金利の確認で需給仮説を再評価"
+  ],
+  "review_after": null,
+  "retry": "未取得と未照合期間を再試行。",
+  "database": "新規知識文書なし。同期未確認。",
+  "pc_notification": "実機未確認"
+}
