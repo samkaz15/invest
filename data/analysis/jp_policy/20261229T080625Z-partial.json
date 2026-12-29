@@ -1,0 +1,40 @@
+{
+  "as_of": "2026-12-29T17:06:25+09:00",
+  "status": "partial",
+  "period": "前回16時台確認以降を対象、完全に網羅された起点は不明",
+  "checked": [
+    {
+      "source": "日銀 主な意見",
+      "url": "https://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "published_at": "2026-12-28T08:50:00+09:00",
+      "result": "公式PDF全5頁の抽出本文を再確認。利上げ支持と据置きを求める異なる意見がある。決定ではない。既存 boj-20261228-mpm-summary-opinions-20261217-18 とURL・公表時刻・内容一致し新規記録を作成せず。図表なし。",
+      "retry": false
+    },
+    {
+      "source": "日銀 講演・会見",
+      "url": "https://www.boj.or.jp/about/press/index.htm",
+      "result": "検索結果の一覧は12月24日まで。ページ取得結果の更新時刻と完全な差分は未確認。",
+      "retry": true
+    },
+    {
+      "source": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "検索結果は12月25日まで。12月28・29日のXLSXを取得・表照合できず、新着なしとは判定しない。",
+      "retry": true
+    },
+    {
+      "source": "財務省 国債入札・買入消却",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "12月カレンダーを検索結果で確認。直近の個別結果と表、2027年1月分差分は未完了。10年債1月発行予定の既存JSONを確認。",
+      "retry": true
+    }
+  ],
+  "missing": [
+    "日銀オペの最新XLSX・全表、日銀講演・会見の完全差分、財務省入札・買入消却の最新個別資料とPDF",
+    "既存資料全件のURL・日時・内容照合",
+    "Mac実機通知の成否"
+  ],
+  "notification_eligible_new_count": 0,
+  "pc_notification": "実機未確認",
+  "retry": "未取得資料と既存記録を次回照合する。取得失敗は新着なしと扱わない。"
+}
