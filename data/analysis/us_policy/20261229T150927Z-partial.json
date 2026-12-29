@@ -1,0 +1,55 @@
+{
+  "as_of": "2026-12-30T00:09:27+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261229T140929Z-partial.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口取得。個別入札本文・表は未取得",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "動的リストが読み込み中のまま。個別制裁未確認",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "一覧取得。12月23日公表分のアーカイブ再取得失敗、本文・表・PDF未確認",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "coverage": "検索結果のみ。個別売買表は未確認",
+      "retry": true
+    }
+  ],
+  "missing_sources": [
+    "財務省発表・買戻し、FRB、ホワイトハウス、FEC、CFIUSは今回個別確認未了",
+    "各情報源の前回記録基点と24時間の重複差分",
+    "入札・買戻し・NY連銀オペの個別表、OFAC一覧・原油報告PDF",
+    "既存メール経路とのURL・時刻・ハッシュ照合、歴史ケースと事後レビュー"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "米国および各相手国の一次資料が不足し判断保留"
+    }
+  ],
+  "invalidations": [
+    "原油需給・日米金利・国債需給を個別一次資料に基づいて再評価"
+  ],
+  "review_after": null,
+  "retry": "未確認10情報源と未取得文書を再試行。取得失敗は新着なしと区別。",
+  "database": "新規知識文書なし、同期未確認",
+  "pc_notification": "実機未確認"
+}
