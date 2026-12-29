@@ -1,0 +1,47 @@
+{
+  "id": "us_treasury_auction_20261228_912797xp7_partial",
+  "source_url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261228_2.pdf",
+  "title_en": "26-Week Bill Treasury Auction Results",
+  "title_ja": "米国26週物短期国債入札結果",
+  "published_at": null,
+  "published_date_local": "2026-12-28",
+  "published_time_unknown": true,
+  "received_at": "2026-12-29T12:09:27+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "treasuries"
+  ],
+  "original_text": "Security Description: 26-Week Bill; CUSIP: 912797XP7; Offering Amount ($): 82,000,000,000; High rate (%): 4.510; Investment rate (%): 4.679; Bid-to-Cover Ratio: 3.02.",
+  "translation_ja": "証券：26週物短期国債。CUSIP：912797XP7。募集額：820億ドル。最高落札割引率：4.510％。投資利回り：4.679％。応札倍率：3.02倍。",
+  "facts_ja": [
+    "証券：26週物短期国債。CUSIP：912797XP7。募集額：820億ドル。最高落札割引率：4.510％。投資利回り：4.679％。応札倍率：3.02倍。"
+  ],
+  "inference_ja": "入札結果は国債需給の一観測であり、他国金利や市場予想が不足するため為替と金の方向は判断保留。間接入札者を外国投資家とは断定しない。",
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "表の応募・落札の内訳、発行日・償還日、価格、脚注の原文と訳文を未収録",
+    "PDF原本のハッシュ・埋込情報の安全確認",
+    "既存メール経路全件とのURL・公表時刻・内容ハッシュ照合"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米国財務省の26週間物入札は最高割引率4.510％、応札倍率は3.02倍だった。",
+  "pdf": {
+    "page_count": 1,
+    "visual_review_complete": true,
+    "privacy_review_complete": false,
+    "sha256": null,
+    "pages": [
+      {
+        "page": 1,
+        "original_text": "Security Description: 26-Week Bill; CUSIP: 912797XP7; Offering Amount ($): 82,000,000,000; High rate (%): 4.510; Investment rate (%): 4.679; Bid-to-Cover Ratio: 3.02.",
+        "translation_ja": "証券：26週物短期国債。CUSIP：912797XP7。募集額：820億ドル。最高落札割引率：4.510％。投資利回り：4.679％。応札倍率：3.02倍。",
+        "extraction_status": "partial",
+        "translation_status": "partial"
+      }
+    ],
+    "original_saved": false,
+    "reason": "原本のSHA256および埋込メタデータを確認できない"
+  },
+  "dedup": "コード検索で一部確認、全件照合未了。"
+}
