@@ -1,0 +1,43 @@
+{
+  "as_of_jst": "2026-12-29T10:05:51+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261229T090632-jst-partial-check.json",
+  "contracts_read": [
+    "docs/CONSTITUTION.md",
+    "docs/agents/jp-policy-mac-notifications.md"
+  ],
+  "source_checks": [
+    {
+      "url": "https://www.boj.or.jp/about/press/index.htm",
+      "result": "講演・会見一覧を確認。各資料と既存レコードの全差分は未照合。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "入札カレンダーを確認。個別資料と結果の全差分は未照合。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+      "result": "Internal Error、日銀オファー・落札表を取得できず。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "result": "Internal Error、補完供給の表を取得できず。",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx",
+      "result": "Internal Error、償還予定表を取得できず。",
+      "retry": true
+    }
+  ],
+  "new_documents": [],
+  "dedup": "前回の11月貸出金利の保存を参照。全レコードと資料の照合は未完了。",
+  "missing": [
+    "Excel3件",
+    "個別資料・PDFの全差分と既存知識の全走査"
+  ],
+  "inference_ja": "実質金利、日米両側の材料が不足し金・ドル円の方向は判断保留。",
+  "mac_notification": "実機未確認",
+  "retry": "未取得資料と未確認差分を再試行し、取得失敗を新着なしとしない。"
+}
