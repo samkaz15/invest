@@ -1,0 +1,97 @@
+{
+  "as_of": "2026-12-29T19:10:05+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261229T091002Z-partial.json",
+  "document_ids": [
+    "nyfed-20261214-20270114-treasury-planned-operations"
+  ],
+  "sources_checked": [
+    {
+      "id": "nyfed_operations",
+      "period": "12月14日〜2027年1月14日計画、発表時刻不明",
+      "coverage": "NY連銀公式ページ本文と月間表を既存JSONと照合。再投資約124億ドル、準備管理約100億ドルはいずれも予定であり実績ではない。同一URLと内容のため新規保存なし。個別日程・前期間結果は未取得。",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "12月28日分入札を再試行",
+      "coverage": "既存2年債の公式PDFが今回も取得不可。個別表と脚注未確認。",
+      "retry": true
+    },
+    {
+      "id": "treasury_news",
+      "period": "前回以降〜19:10 JST、起点不明",
+      "coverage": "公式入口は開いたが個別資料・表・PDFと既存記録の完全差分未確認。",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "前回以降〜19:10 JST、起点不明",
+      "coverage": "公式入口は開いたが個別資料・表・PDFと既存記録の完全差分未確認。",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "period": "前回以降〜19:10 JST、起点不明",
+      "coverage": "公式入口は開いたが個別資料・表・PDFと既存記録の完全差分未確認。",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "period": "前回以降〜19:10 JST、起点不明",
+      "coverage": "公式入口は開いたが個別資料・表・PDFと既存記録の完全差分未確認。",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "period": "前回以降〜19:10 JST、起点不明",
+      "coverage": "公式入口は開いたが個別資料・表・PDFと既存記録の完全差分未確認。",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "前回以降〜19:10 JST、起点不明",
+      "coverage": "公式入口は開いたが個別資料・表・PDFと既存記録の完全差分未確認。",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "period": "前回以降〜19:10 JST、起点不明",
+      "coverage": "公式入口は開いたが個別資料・表・PDFと既存記録の完全差分未確認。",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "period": "前回以降〜19:10 JST、起点不明",
+      "coverage": "公式入口は開いたが個別資料・表・PDFと既存記録の完全差分未確認。",
+      "retry": true
+    }
+  ],
+  "facts": [
+    "NY連銀の現行計画は2026年12月14日〜2027年1月14日、再投資約124億ドル、追加の準備管理買入れ約100億ドル。既存 nyfed-20261214-20270114-treasury-planned-operations と一致。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "条件付き推論：買入れが実施され他の条件が一定なら民間に残る国債量や準備預金に影響し得る。発行・償還・財政資金・民間需要の変化が影響を相殺し得る。"
+  ],
+  "historical_comparisons": [
+    "2020年3月のFRB流動性対策は同時代の方針資料だが、今回の計画との比較には当初のインフレ・実質金利・準備需給・エネルギー構造の検証が必要。市場反応をコピーしない。1973年と2007年のケースは後年の説明を含む初期要約。"
+  ],
+  "scenarios": [
+    "日・週・月のUSD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは相手国と米国の比較資料不足で方向保留。"
+  ],
+  "invalidations": [
+    "実際の取引が計画を下回る、償還や国債発行・財政資金変動が買入れの影響を相殺する場合、需給仮説を再検討する。"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "各情報源の未確認期間、個別原文・表・脚注とメール経路の完全照合",
+    "NY連銀の日程・実施結果",
+    "既存入札PDFの全文訳・ハッシュ",
+    "歴史の物価・実質金利・流動性・エネルギー比較と期限到来レビュー",
+    "DB反映・朝まとめへの引渡し"
+  ],
+  "database_sync": "既知のrun 673日時nullエラー以降の成功は未確認。",
+  "pc_notification": "実機未確認",
+  "retry": "未取得と不一致の可能性を再試行し、取得失敗を新着なしと扱わない。"
+}
