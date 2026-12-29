@@ -1,0 +1,98 @@
+{
+  "as_of": "2026-12-29T17:10:04+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261229T071028Z-partial-check.json",
+  "document_ids": [
+    "us_treasury_auction_20261228_91282csc6_partial"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_auctions",
+      "period": "2026-12-28対象PDFを再試行",
+      "coverage": "既存2年債部分レコードを確認。公式PDF取得失敗、表・脚注の補完は未了。",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "直近表示、網羅範囲未確認",
+      "coverage": "NY連銀data hubの12月28日レポ・逆レポ・貸出表を確認。アウトライトの最新表示は12月21日で、取引不在を断定できない。",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "最新ページ、欠損期間不明",
+      "coverage": "週報入口に到達。新規の個別表・原本数値未取得。",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "period": "直近、範囲未確認",
+      "coverage": "一覧はLoading表示でデータ未取得。",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "period": "一覧表示分、欠損期間不明",
+      "coverage": "一覧を確認、個別本文の差分検証未了。",
+      "retry": true
+    },
+    {
+      "id": "treasury_news",
+      "period": "今回未確認",
+      "coverage": "今回の個別資料差分未確認。前回確認も部分的。",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "今回未確認",
+      "coverage": "今回の個別資料差分未確認。前回確認も部分的。",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "period": "今回未確認",
+      "coverage": "今回の個別資料差分未確認。前回確認も部分的。",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "period": "今回未確認",
+      "coverage": "今回の個別資料差分未確認。前回確認も部分的。",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "period": "今回未確認",
+      "coverage": "今回の個別資料差分未確認。前回確認も部分的。",
+      "retry": true
+    }
+  ],
+  "facts": [
+    "既存2年債入札レコードは最高落札利回り4.864％、応札倍率2.47倍を記録。ただし今回PDF取得に失敗し、数値は過去の部分記録に基づく。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "条件付き推論：新規発行と買戻し、FRB買い切り、レポは異なる。発行増が他条件一定で投資家吸収額を増やす場合、資金需給に影響し得る。入札倍率だけでは金利方向を確定できない。"
+  ],
+  "historical_comparisons": [
+    "2020年3月の同時代FRB資料は流動性支援と保有増額方針を示す。今回のレポ取引表と資産買い切りは異なり、規模や状況を同一視できない。",
+    "1973-74年の石油ショックと2007-09年の住宅・信用危機は後年の史料要約であり当時の予測情報として使用不可。当時と現在のインフレ・実質金利・流動性・エネルギー構造の比較数値が不足。"
+  ],
+  "scenarios": [
+    "日・週・月のUSD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは双方の金利・景気資料不足で判断保留。"
+  ],
+  "invalidations": [
+    "入札需給への影響仮説は他条件一定の仮定が崩れ、償還・買戻し・民間需要・FRB保有の変化が発行増を相殺する場合に再評価。"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "10情報源の完全差分と既存メール経路のハッシュ照合",
+    "既存入札PDF原本・表・脚注・全文訳",
+    "当時と現在の物価、金利、資金需給、エネルギーの比較可能な実測値",
+    "期限到来した履歴の事後レビュー",
+    "朝まとめへの引渡し確認"
+  ],
+  "database_sync": "以前確認したrun 673の日時nullエラー以降のPostgreSQL成功は未確認。今回workflow一覧は取得できず。",
+  "pc_notification": "実機未確認",
+  "retry": "全欠損を再試行し、取得失敗を新着なしと扱わない。"
+}
