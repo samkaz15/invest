@@ -1,0 +1,58 @@
+{
+  "as_of": "2026-12-30T05:09:27+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261229T190927Z-partial.json",
+  "document_ids": [
+    "treasury-20261229-fiscal-sponsorship-reporting-mail-url-supplement"
+  ],
+  "sources_checked": [
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "一覧が読み込み中のまま。",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/buy-backs/",
+      "coverage": "取得失敗。",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/wpsr_2026_12_23.php",
+      "coverage": "取得失敗。",
+      "retry": true
+    },
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases/sb0722/",
+      "coverage": "既存記録の発表ページ再取得失敗。",
+      "retry": true
+    }
+  ],
+  "missing_sources": [
+    "残る指定情報源の今回の個別資料と24時間重複差分",
+    "入札・FRB売買・原油表、戦争・選挙・通商の一次資料",
+    "歴史比較、既存記録全件照合、事後レビュー"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "資料不足で通貨ペア方向判断保留"
+    }
+  ],
+  "invalidations": [
+    "日米金利、原油・国債需給と一次資料を再確認"
+  ],
+  "review_after": null,
+  "retry": "未取得資料と未照合期間を再試行。",
+  "github": "本分析・報告を保存。",
+  "database": "前回の補完記録コミット0b0d2defの同期がfailure。原因未確認、PostgreSQL反映成功を確認できない。",
+  "database_run": "https://github.com/samkaz15/invest/actions/runs/52593367141",
+  "pc_notification": "実機未確認"
+}
