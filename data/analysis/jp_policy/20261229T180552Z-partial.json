@@ -1,0 +1,37 @@
+{
+  "as_of": "2026-12-30T03:05:52+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261229T170552Z-partial.json",
+  "period": "前回2026-12-30 02:05:52 JST以降、および過去未取得分",
+  "sources": [
+    {
+      "source": "財務省30年債発行予定",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228b.htm",
+      "published_at": null,
+      "published_date": "2026-12-28",
+      "retrieved_at": "2026-12-30T03:05:52+09:00",
+      "result": "公式本文・表と既存mof-20261228-jgb-30y-january-planを比較。1月7日入札、1月8日発行、2056年12月20日償還、予定額6000億円程度が一致。公表時刻不明、入札や実売買の結果ではない。",
+      "dedup": "URL、公表日、主要内容が一致。全文ハッシュ未確認。",
+      "retry": false
+    },
+    {
+      "source": "日銀オペ・国債補完供給、財務省償還予定",
+      "result": "12月29日オペ、12月国債補完供給、1月償還予定のXLSXを再取得したがアクセス不可。表・金額・公表時刻未確認。",
+      "retry": true
+    }
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx"
+  ],
+  "new_documents": [],
+  "missing": [
+    "上記3件に加え前回未取得の12月28日オペXLSX",
+    "講演・会見・会合の全資料と既存データの網羅的差分",
+    "Mac実機通知"
+  ],
+  "pc_notification": "実機未確認",
+  "retry": "未取得資料と未照合期間を再試行。取得失敗を新着なしと区別。"
+}
