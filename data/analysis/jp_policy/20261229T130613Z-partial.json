@@ -1,0 +1,43 @@
+{
+  "as_of": "2026-12-29T22:06:13+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261229T120608Z-partial.json",
+  "period": "前回21:06 JST以降および未取得分",
+  "sources": [
+    {
+      "source": "財務省30年利付国債1月債発行予定",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228b.htm",
+      "published_date": "2026-12-28",
+      "published_at": null,
+      "retrieved_at": "2026-12-29T22:06:13+09:00",
+      "result": "公式本文・表の入札予定1月7日、発行予定額6000億円程度等は既存mof-20261228-jgb-30y-january-planと一致。本文には同日午後2時から第II非価格競争入札を実施予定とあるが、実施結果ではない。公表時刻不明。",
+      "dedup": "既存URLと公表日、要約数値を照合し二重保存せず。全文の内容ハッシュは未照合。",
+      "retry": false
+    },
+    {
+      "source": "日銀オペ・国債補完供給",
+      "result": "12月28日、29日分オファー結果及び12月の銘柄表を再取得したがアクセス不可。全表と公表時刻未確認。",
+      "retry": true
+    },
+    {
+      "source": "財務省償還予定",
+      "url": "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx",
+      "result": "2027年1月分の表の再取得失敗。金額・内訳未確認。",
+      "retry": true
+    },
+    {
+      "source": "日銀講演・会見・政策と財務省新着",
+      "result": "公式入口を確認。個別資料と既存全レコードの完全差分は未了。",
+      "retry": true
+    }
+  ],
+  "new_documents": [],
+  "notification_eligible_new_count": 0,
+  "missing": [
+    "上記4件のXLSX内容と公表時刻",
+    "公開資料と全既存レコードのURL・時刻・内容の網羅照合",
+    "Mac実機の通知成否"
+  ],
+  "pc_notification": "実機未確認",
+  "retry": "未取得資料と未確認期間を再試行し、エラーを新着なしとしない。"
+}
