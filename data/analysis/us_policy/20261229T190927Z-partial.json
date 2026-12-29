@@ -1,0 +1,68 @@
+{
+  "as_of": "2026-12-30T04:09:27+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261229T180927Z-partial.json",
+  "document_ids": [
+    "treasury-20261229-fiscal-sponsorship-reporting-mail-url-supplement"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases/sb0722/",
+      "coverage": "前回取得した公式発表URLを既存メールと照合済み。本回の再取得は失敗。新IDとsupersedesでURL補完、旧文書維持。",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "一覧が読み込み中のまま。個別資料未確認。",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/buy-backs/",
+      "coverage": "取得失敗。",
+      "retry": true
+    },
+    {
+      "id": "federal_register",
+      "url": "https://www.federalregister.gov/public-inspection/2026-26568/fiscal-sponsorship-reporting",
+      "coverage": "規則案本文・PDFの再取得失敗。",
+      "retry": true
+    }
+  ],
+  "missing_sources": [
+    "残りの指定情報源の今回の個別資料と24時間重複差分",
+    "入札・FRB売買・原油表、戦争・選挙・通商の一次資料",
+    "歴史比較、既存記録全件照合、事後レビュー"
+  ],
+  "facts": [
+    {
+      "classification": "FACT",
+      "url": "https://home.treasury.gov/news/press-releases/sb0722/",
+      "published_at": null,
+      "published_date": "2026-12-29",
+      "retrieved_at": "2026-12-30T03:09:27+09:00",
+      "summary": "財務省とIRSによる財政スポンサー報告規則案。既存メール記録の公開発表URLを補完、追加通知対象ではない。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "規則案から国債・原油・金への直接変更は確認できない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "両国の資料不足で通貨ペア方向は保留"
+    }
+  ],
+  "invalidations": [
+    "日米金利、原油・国債需給と関連一次資料を再確認"
+  ],
+  "review_after": null,
+  "retry": "未取得資料と未照合期間を再試行。",
+  "github": "補完JSONと日本語訳を保存。",
+  "database": "補完JSONコミットの同期はqueued。直前の別コミットのsyncはfailure、原因未確認。",
+  "pc_notification": "実機未確認"
+}
