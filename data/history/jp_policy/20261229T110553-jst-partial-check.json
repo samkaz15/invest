@@ -1,0 +1,47 @@
+{
+  "as_of_jst": "2026-12-29T11:05:53+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261229T100551-jst-partial-check.json",
+  "contracts_read": [
+    "docs/CONSTITUTION.md",
+    "docs/agents/jp-policy-mac-notifications.md"
+  ],
+  "source_checks": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/index.htm",
+      "result": "オペ過去データ一覧を確認。12月29日の文字列は見つからず。全オペの不存在を意味しない。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/index.htm",
+      "result": "講演・会見一覧を確認。全資料と既存記録の差分照合未完了。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "入札カレンダーを確認。12月29日の文字列は見つからず。個別資料の網羅的な照合は未完了。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+      "result": "Internal Error、表未取得。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "result": "Internal Error、表未取得。",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx",
+      "result": "Internal Error、表未取得。",
+      "retry": true
+    }
+  ],
+  "new_documents": [],
+  "dedup": "既存記録の全走査・個別資料との完全照合は未実施。",
+  "missing": [
+    "日銀2件・財務省1件のExcel表",
+    "全個別資料・PDFの差分、既存知識の全照合"
+  ],
+  "inference_ja": "両国の実質金利・需給の資料が不足するため金・ドル円の方向は判断保留。",
+  "mac_notification": "実機未確認",
+  "retry": "未取得資料と差分を再試行。取得失敗を新着なしと扱わない。"
+}
