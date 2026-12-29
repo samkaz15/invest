@@ -1,0 +1,74 @@
+{
+  "as_of": "2026-12-30T03:09:27+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261229T170927Z-partial.json",
+  "document_ids": [
+    "treasury-20261229-fiscal-sponsorship-reporting-mail"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases/sb0722/",
+      "coverage": "12月29日の報道発表本文を取得し既存メール記録と件名、日付、主要内容を照合。同一発表。公表時刻不明。",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "coverage": "入口を確認。個別入札結果未取得。",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "動的一覧に個別案件が表示されず。",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "coverage": "入口のみ。表・PDF未取得。",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "coverage": "入口のみ。個別声明差分未確認。",
+      "retry": true
+    }
+  ],
+  "missing_sources": [
+    "財務省買戻し、NY連銀個別結果、ホワイトハウス、FEC、CFIUSの今回の個別資料",
+    "全10情報源の24時間重複差分とメール記録の完全ハッシュ照合",
+    "連邦官報の規則案本文・PDF、歴史ケースと事後レビュー"
+  ],
+  "facts": [
+    {
+      "classification": "FACT",
+      "url": "https://home.treasury.gov/news/press-releases/sb0722/",
+      "published_date": "2026-12-29",
+      "published_at": null,
+      "retrieved_at": "2026-12-30T03:09:27+09:00",
+      "summary": "財務省とIRSは財政スポンサー契約の年次報告に関する規則案を公表。最終規則ではない。既存メールと主要内容が一致。",
+      "dedup": "メール経路の同一発表を確認し重複知識文書を作成せず。既存記録の公開発表URL補完は新ID＋supersedesで次回対応。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "今回確認した規則案から金利、原油、国債の直接的な変更は確認できない。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "両通貨圏の資料不足により方向判断保留。"
+    }
+  ],
+  "invalidations": [
+    "対象市場に影響する一次資料・日米金利・需給を確認し再評価。"
+  ],
+  "review_after": null,
+  "retry": "未取得資料と未照合期間、既存記録への公式URL補完を再試行。取得失敗を新着なしと区別。",
+  "database": "今回新規知識文書なし、同期未確認。",
+  "pc_notification": "実機未確認"
+}
