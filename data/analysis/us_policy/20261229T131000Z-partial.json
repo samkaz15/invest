@@ -1,0 +1,94 @@
+{
+  "as_of": "2026-12-29T22:10:00+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261229T121005Z-partial.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period": "前回21:10 JST以降および既存未完了期間。最終完全取得時点は不明。",
+      "coverage": "入口を確認、各個別本文・表・PDFと既存記録の完全差分は未確認。",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "前回21:10 JST以降および既存未完了期間。最終完全取得時点は不明。",
+      "coverage": "入口確認、2年債入札PDFを再試行したが取得できず。",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "前回21:10 JST以降および既存未完了期間。最終完全取得時点は不明。",
+      "coverage": "入口を確認、各個別本文・表・PDFと既存記録の完全差分は未確認。",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "period": "前回21:10 JST以降および既存未完了期間。最終完全取得時点は不明。",
+      "coverage": "入口を確認、各個別本文・表・PDFと既存記録の完全差分は未確認。",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "前回21:10 JST以降および既存未完了期間。最終完全取得時点は不明。",
+      "coverage": "入口を確認、各個別本文・表・PDFと既存記録の完全差分は未確認。",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "period": "前回21:10 JST以降および既存未完了期間。最終完全取得時点は不明。",
+      "coverage": "入口を確認、各個別本文・表・PDFと既存記録の完全差分は未確認。",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "period": "前回21:10 JST以降および既存未完了期間。最終完全取得時点は不明。",
+      "coverage": "入口で動的な一覧を取得できず。",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "前回21:10 JST以降および既存未完了期間。最終完全取得時点は不明。",
+      "coverage": "入口を確認、各個別本文・表・PDFと既存記録の完全差分は未確認。",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "period": "前回21:10 JST以降および既存未完了期間。最終完全取得時点は不明。",
+      "coverage": "入口を確認、各個別本文・表・PDFと既存記録の完全差分は未確認。",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "period": "前回21:10 JST以降および既存未完了期間。最終完全取得時点は不明。",
+      "coverage": "入口を確認、各個別本文・表・PDFと既存記録の完全差分は未確認。",
+      "retry": true
+    }
+  ],
+  "facts": [
+    "直近100件のGitHub Actionsを確認した範囲で、US knowledge database syncの最新はrun 52507838520（2026-12-29T20:09:48+09:00開始）で失敗。以前確認したログは日時nullに対する文字列操作のAttributeError。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "条件付き推論：国債の発行・買戻し・FRB買い切りは民間の保有可能量と資金需給に異なる影響を及ぼす。実施額・償還・投資家需要の確認がなければ方向は特定できない。"
+  ],
+  "historical_comparisons": [
+    "1973年供給制約・2007年信用収縮・2020年の金融市場支援との比較は、当初および現在の物価・実質金利・流動性・エネルギー構造を十分確認できていない。後年資料を当時の情報と混同しない。"
+  ],
+  "scenarios": [
+    "日・週・月のUSD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは両国の証拠不足により方向判断を保留。"
+  ],
+  "invalidations": [
+    "需給仮説は実際の発行・償還・買戻し・FRB買入れと投資家需要の確認によって再評価。"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "10情報源の個別原文・表・脚注・PDFとメール経路との完全照合",
+    "入札結果PDFの未訳部分と原本ハッシュ",
+    "史料付き比較と期限到来分析の事後レビュー",
+    "PostgreSQL反映及び朝まとめへの引渡し"
+  ],
+  "database_sync": "確認範囲の最新run 52507838520は失敗。https://github.com/samkaz15/invest/actions/runs/52507838520",
+  "pc_notification": "実機未確認",
+  "retry": "不足資料と同期を再試行。取得失敗を新着なしと区別。"
+}
