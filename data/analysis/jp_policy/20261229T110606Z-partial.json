@@ -1,0 +1,47 @@
+{
+  "as_of": "2026-12-29T20:06:06+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261229T100604Z-partial.json",
+  "period": "19:06以降と前回以前の未取得分",
+  "sources": [
+    {
+      "source": "財務省 国庫短期証券1429回・1430回",
+      "result": "公式の両個別HTML本文・表を既存mof-20261228-tbill-1429-plan及びmof-20261228-tbill-1430-planと照合し、URL・公表日・入札予定日・発行予定日・償還予定日・金額が一致。公表時刻は不明。発行予定であり入札結果や実売買ではない。",
+      "urls": [
+        "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261228b.htm",
+        "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261228c.htm"
+      ],
+      "retry": false
+    },
+    {
+      "source": "日銀オペ・国債補完供給",
+      "result": "既知の12月28日・29日オペ結果と12月の銘柄表を再取得したがアクセス不可。本文・表・発表時刻は未確認。",
+      "failed_urls": [
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+      ],
+      "retry": true
+    },
+    {
+      "source": "財務省償還予定",
+      "url": "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx",
+      "result": "2027年1月分のXLSX取得失敗。償還額・内訳・公表時刻未確認。",
+      "retry": true
+    },
+    {
+      "source": "日銀講演・会見・決定会合と財務省新着",
+      "result": "公式一覧を開いたが各個別資料の全文と既存ファイルとの完全差分は未確認。",
+      "retry": true
+    }
+  ],
+  "new_documents": [],
+  "notification_eligible_new_count": 0,
+  "missing": [
+    "4件のXLSX内容・表・公表時刻",
+    "全資料の内容を既存レコードと完全照合",
+    "Mac実機通知の成否"
+  ],
+  "pc_notification": "実機未確認",
+  "retry": "未取得資料と前回からの差分を再試行。取得不能を新着なしとみなさない。"
+}
