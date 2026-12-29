@@ -1,0 +1,47 @@
+{
+  "as_of": "2026-12-30T00:05:55+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261229T140702Z-partial.json",
+  "period": "2026-12-29 23:07:02 JST以降と過去の欠損分",
+  "sources": [
+    {
+      "source": "日銀ニュース",
+      "url": "https://www.boj.or.jp/whatsnew/index.htm",
+      "result": "一覧を取得。個別発表と既存全記録の差分照合は未了。",
+      "retry": true
+    },
+    {
+      "source": "財務省新着",
+      "url": "https://www.mof.go.jp/public_relations/whats_new/202612.html",
+      "result": "一覧を取得。表示の最上部は12月28日、更新遅延や一覧欠落の有無は不明。",
+      "retry": true
+    },
+    {
+      "source": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "入口を確認。12月28・29日オペ詳細と12月補完供給のXLSX本文にアクセスできず、金額・銘柄は未確認。",
+      "retry": true
+    },
+    {
+      "source": "財務省償還予定",
+      "url": "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx",
+      "result": "1月分XLSXの再取得失敗。内訳未確認。",
+      "retry": true
+    }
+  ],
+  "new_documents": [],
+  "notification_eligible_new_count": 0,
+  "missing": [
+    "4件のXLSX本文・表と公表時刻",
+    "既存知識の全件照合と未確認期間",
+    "日銀の個別講演・会見・会合資料の網羅確認"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx"
+  ],
+  "pc_notification": "Mac実機未確認",
+  "retry": "取得失敗を新着なしとせず、未取得資料と未照合期間を再試行。"
+}
