@@ -1,0 +1,97 @@
+{
+  "as_of": "2026-12-29T20:10:04+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261229T101005Z-partial.json",
+  "document_ids": [
+    "treasury-yield-curve-notice-20261229-055623jst"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "period": "前回19:10 JST以降、完全確認の起点未確定",
+      "coverage": "公式入口を開いたが個別文書・表・PDFの完全差分は未了。",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "period": "前回19:10 JST以降、完全確認の起点未確定",
+      "coverage": "公式入口を開いたが個別文書・表・PDFの完全差分は未了。",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "period": "前回19:10 JST以降、完全確認の起点未確定",
+      "coverage": "公式入口の取得を試行したがアクセス不可。",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "period": "前回19:10 JST以降、完全確認の起点未確定",
+      "coverage": "公式入口を開いたが個別文書・表・PDFの完全差分は未了。",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "period": "前回19:10 JST以降、完全確認の起点未確定",
+      "coverage": "公式入口を開いたが個別文書・表・PDFの完全差分は未了。",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "period": "前回19:10 JST以降、完全確認の起点未確定",
+      "coverage": "公式入口を開いたが個別文書・表・PDFの完全差分は未了。",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "period": "前回19:10 JST以降、完全確認の起点未確定",
+      "coverage": "公式入口は読み込まれたが動的な一覧が取得できない。",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "period": "前回19:10 JST以降、完全確認の起点未確定",
+      "coverage": "公式入口を開いたが個別文書・表・PDFの完全差分は未了。",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "period": "前回19:10 JST以降、完全確認の起点未確定",
+      "coverage": "公式入口を開いたが個別文書・表・PDFの完全差分は未了。",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "period": "前回19:10 JST以降、完全確認の起点未確定",
+      "coverage": "公式入口を開いたが個別文書・表・PDFの完全差分は未了。",
+      "retry": true
+    }
+  ],
+  "facts": [
+    "既存メール通知は米国債利回り曲線の更新を記録するが利回り数値は未確認。財務省の動的表は今回も空欄で取得できず。公表日時不明。"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "条件付き推論：利回りの数値を確認できれば名目金利の変化を検討できるが、実質金利と期待インフレを分ける必要がある。"
+  ],
+  "historical_comparisons": [
+    "1973年石油危機・2007年信用危機・2020年FRB政策との比較は当初の物価、金利、流動性、エネルギー構造と現在値の検証不足で保留。後年の解説を当時の情報として扱わない。"
+  ],
+  "scenarios": [
+    "USD/JPY・EUR/USD・USD/CHF・USD/CAD・AUD/USDは両側の資料不足のため日・週・月の方向判断保留。"
+  ],
+  "invalidations": [
+    "利回り変化を通じた仮説は実測利回り、相手国金利、実質金利及び期待インフレの確認で再評価。"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "全10情報源の個別文書・表・脚注・PDFと既存記録の完全差分",
+    "財務省利回り表の数値およびメール通知と公開資料の完全照合",
+    "過去入札PDF原本・未訳・脚注",
+    "史料比較と事後レビュー",
+    "PostgreSQL同期と朝まとめへの引渡し"
+  ],
+  "database_sync": "run 673の日時null失敗以降の反映成功は未確認。",
+  "pc_notification": "実機未確認",
+  "retry": "不足資料を再試行。取得失敗は新着なしと区別。"
+}
