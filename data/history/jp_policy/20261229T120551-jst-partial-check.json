@@ -1,0 +1,44 @@
+{
+  "as_of_jst": "2026-12-29T12:05:51+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261229T110553-jst-partial-check.json",
+  "contracts_read": [
+    "docs/CONSTITUTION.md",
+    "docs/agents/jp-policy-mac-notifications.md"
+  ],
+  "source_checks": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/juq/d_release/jp/jp20261229.xlsx",
+      "result": "日銀検索で12月29日の当座預金増減要因・金融調節の予想資料を発見。XLSX取得はInternal Errorで表は未確認。予想を実績と扱わない。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+      "result": "Internal Error、表未取得。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "result": "Internal Error、表未取得。",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx",
+      "result": "Internal Error、表未取得。",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "入札カレンダーを確認。個別資料全件の差分照合は未完了。"
+    }
+  ],
+  "new_documents": [],
+  "dedup": "既存記録の全走査・個別資料との完全照合は未実施。",
+  "missing": [
+    "日銀の当座預金予想とオペ・補完供給、財務省償還予定のExcel計4件",
+    "全個別資料・PDF差分、既存知識の全照合"
+  ],
+  "inference_ja": "両国の実質金利・需給の資料不足につき金・ドル円の方向は判断保留。",
+  "mac_notification": "実機未確認",
+  "retry": "未取得資料と差分を再試行。取得失敗を新着なしとしない。"
+}
