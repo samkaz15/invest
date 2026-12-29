@@ -1,0 +1,52 @@
+{
+  "as_of": "2026-12-30T01:05:51+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261229T150555Z-partial.json",
+  "period": "前回2026-12-30 00:05:55 JST以降および未取得分",
+  "sources": [
+    {
+      "source": "日銀ニュース",
+      "url": "https://www.boj.or.jp/whatsnew/index.htm",
+      "result": "一覧を取得。個別資料と既存全記録の完全照合未了。",
+      "retry": true
+    },
+    {
+      "source": "財務省新着",
+      "url": "https://www.mof.go.jp/public_relations/whats_new/202612.html",
+      "result": "一覧を取得。個別資料の差分照合未了。",
+      "retry": true
+    },
+    {
+      "source": "日銀12月29日オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+      "result": "本文取得失敗、表・時刻未確認。",
+      "retry": true
+    },
+    {
+      "source": "日銀国債補完供給",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "result": "本文取得失敗、銘柄・金額未確認。",
+      "retry": true
+    },
+    {
+      "source": "財務省1月償還予定",
+      "url": "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx",
+      "result": "本文取得失敗、内訳未確認。",
+      "retry": true
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "上記3件のXLSXと前回未取得の12月28日オペXLSX",
+    "全個別資料と既存記録の時刻・内容照合",
+    "Mac実機通知の成否"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx"
+  ],
+  "pc_notification": "実機未確認",
+  "retry": "取得失敗と未照合を新着なしとせず次回再試行。"
+}
