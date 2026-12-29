@@ -1,0 +1,44 @@
+{
+  "as_of_jst": "2026-12-29T09:06:32+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261229T080551-jst-partial-check.json",
+  "contracts_read": [
+    "docs/CONSTITUTION.md",
+    "docs/agents/jp-policy-mac-notifications.md"
+  ],
+  "new_documents": [
+    "data/knowledge/jp/jp_boj_lending_rates_202611_20261229.json"
+  ],
+  "source_checks": [
+    {
+      "url": "https://www.boj.or.jp/statistics/dl/loan/yaku/yaku2611.pdf",
+      "result": "11月の貸出約定平均金利PDF全2ページを視覚確認し要約保存。全系列は転記していない。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+      "result": "Internal Error、表は未取得",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "result": "Internal Error、表は未取得",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx",
+      "result": "Internal Error、表は未取得",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "カレンダーを確認。個別資料全件の差分は未照合。"
+    }
+  ],
+  "missing": [
+    "上記Excel3件",
+    "既存knowledgeの全ファイル照合",
+    "各発表の未確認差分"
+  ],
+  "mac_notification": "実機未確認",
+  "retry": "未取得資料と差分を再試行する"
+}
