@@ -1,0 +1,87 @@
+{
+  "as_of": "2026-12-29T14:09:27+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261229T041024Z-auction-partial.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "coverage": "入口を確認。個別資料・表・脚注・PDFの差分照合は未完了。",
+      "period": "最新保存済み公表時刻が特定できず未確定",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "coverage": "入口を確認。個別資料・表・脚注・PDFの差分照合は未完了。",
+      "period": "最新保存済み公表時刻が特定できず未確定",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "coverage": "入口を確認。個別資料・表・脚注・PDFの差分照合は未完了。",
+      "period": "最新保存済み公表時刻が特定できず未確定",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "coverage": "入口を確認。個別資料・表・脚注・PDFの差分照合は未完了。",
+      "period": "最新保存済み公表時刻が特定できず未確定",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "coverage": "入口を確認。個別資料・表・脚注・PDFの差分照合は未完了。",
+      "period": "最新保存済み公表時刻が特定できず未確定",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "coverage": "入口を確認。個別資料・表・脚注・PDFの差分照合は未完了。",
+      "period": "最新保存済み公表時刻が特定できず未確定",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "coverage": "入口を確認。個別資料・表・脚注・PDFの差分照合は未完了。",
+      "period": "最新保存済み公表時刻が特定できず未確定",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "coverage": "入口を確認。個別資料・表・脚注・PDFの差分照合は未完了。",
+      "period": "最新保存済み公表時刻が特定できず未確定",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "coverage": "入口を確認。個別資料・表・脚注・PDFの差分照合は未完了。",
+      "period": "最新保存済み公表時刻が特定できず未確定",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "coverage": "入口を確認。個別資料・表・脚注・PDFの差分照合は未完了。",
+      "period": "最新保存済み公表時刻が特定できず未確定",
+      "retry": true
+    }
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [
+    "日・週・月の為替と金は両側の資料不足で判断保留。"
+  ],
+  "invalidations": [],
+  "review_after": null,
+  "missing_sources": [
+    "各情報源の個別資料と完全差分",
+    "前回の国債入札4件の内訳・脚注の原文訳文とPDF原本ハッシュ",
+    "既存メール経路の全件重複照合",
+    "史料付き歴史比較・期限到来レビュー"
+  ],
+  "database_sync": "５年債保存コミット40b1a732のUS knowledge database syncはfailure。日時検証でNoneType.replaceのAttributeError。どのレコードのどの日時かはログで未特定。PostgreSQL反映は未確認。",
+  "translation_workflow": "同コミットのUS mail Japanese artifactsもfailure。過去の既存翻訳ファイルとの不変競合について再確認が必要。",
+  "pc_notification": "実機未確認",
+  "retry": "未取得資料、DBと翻訳ワークフローを再確認。取得失敗を新着なしとしない。"
+}
