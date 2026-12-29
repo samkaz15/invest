@@ -1,0 +1,52 @@
+{
+  "as_of": "2026-12-29T12:10:48+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261229T020927Z-partial-check.json",
+  "document_ids": [
+    "us_treasury_auction_20261228_91282csc6_partial",
+    "us_treasury_auction_20261228_912797xp7_partial",
+    "us_treasury_auction_20261228_912797wm5_partial"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_auctions",
+      "result": "12月28日入札の2年債・26週物・13週物の公式PDF各1頁の表と脚注を視覚確認。部分原文・部分訳を保存。発表時刻不明。",
+      "urls": [
+        "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261228_1.pdf",
+        "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261228_2.pdf",
+        "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261228_3.pdf"
+      ]
+    },
+    {
+      "id": "other_nine",
+      "result": "指定の残り9情報源の入口のみ確認、個別資料差分は未完了"
+    }
+  ],
+  "facts": [
+    "2年債の最高利回り4.864％、倍率2.47倍",
+    "26週物最高割引率4.510％、投資利回り4.679％、倍率3.02倍",
+    "13週物最高割引率4.365％、投資利回り4.475％、倍率2.92倍"
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 発行額と需要の相対関係は国債利回り・資金需給に影響し得るが、市場予想と比較対象が未確認。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    "日・週・月の方向は基準値・日米両国の金利や景気が不足し判断保留。"
+  ],
+  "invalidations": [
+    "追加資料で応札状況や市場予想との乖離が異なれば需給評価を見直す。"
+  ],
+  "review_after": null,
+  "missing_sources": [
+    "各PDF内訳・脚注の原文/訳文の保存補完、PDFハッシュ",
+    "12月28日の他の入札原本",
+    "残り9情報源の個別一次資料・表、期間ごとの完全差分",
+    "既存メール経路全件との重複確認",
+    "履歴ケース、期限到来レビュー、相手通貨資料"
+  ],
+  "database_sync": "3件のGitHub保存コミットに対し同期は進行中・取消・待機で反映成功未確認。",
+  "pc_notification": "実機未確認",
+  "retry": "各文書の未保存部分は新IDとsupersedesで補完。未取得資料とDB同期を再確認。"
+}
