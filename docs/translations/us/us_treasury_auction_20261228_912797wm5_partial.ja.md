@@ -1,0 +1,9 @@
+# 米国13週物短期国債入札結果
+
+発表：2026年12月28日（米国、時刻不明）／取得：2026年12月29日12:09 JST
+
+証券：13週物短期国債。CUSIP：912797WM5。募集額：950億ドル。最高落札割引率：4.365％。投資利回り：4.475％。応札倍率：2.92倍。
+
+原文：Security Description: 13-Week Bill; CUSIP: 912797WM5; Offering Amount ($): 95,000,000,000; High rate (%): 4.365; Investment rate (%): 4.475; Bid-to-Cover Ratio: 2.92.
+
+[米財務省の原資料](https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261228_3.pdf)。部分訳。表の内訳、日付、価格、脚注は未収録で再取得・翻訳が必要。PDF原本は未保存。
