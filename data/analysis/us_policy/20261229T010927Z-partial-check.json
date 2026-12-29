@@ -1,0 +1,118 @@
+{
+  "as_of": "2026-12-29T10:09:27+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261229T000927Z-partial-check.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2026-12-29T10:09:27+09:00",
+      "coverage": "入口のみ。個別資料・表・脚注・PDFの差分照合未完了。",
+      "period": "最新保存済み公表時刻を特定できず確認期間未確定",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2026-12-29T10:09:27+09:00",
+      "coverage": "入口のみ。個別資料・表・脚注・PDFの差分照合未完了。",
+      "period": "最新保存済み公表時刻を特定できず確認期間未確定",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2026-12-29T10:09:27+09:00",
+      "coverage": "入口のみ。個別資料・表・脚注・PDFの差分照合未完了。",
+      "period": "最新保存済み公表時刻を特定できず確認期間未確定",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2026-12-29T10:09:27+09:00",
+      "coverage": "入口のみ。個別資料・表・脚注・PDFの差分照合未完了。",
+      "period": "最新保存済み公表時刻を特定できず確認期間未確定",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2026-12-29T10:09:27+09:00",
+      "coverage": "入口のみ。個別資料・表・脚注・PDFの差分照合未完了。",
+      "period": "最新保存済み公表時刻を特定できず確認期間未確定",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2026-12-29T10:09:27+09:00",
+      "coverage": "入口のみ。個別資料・表・脚注・PDFの差分照合未完了。",
+      "period": "最新保存済み公表時刻を特定できず確認期間未確定",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2026-12-29T10:09:27+09:00",
+      "coverage": "入口のみ。個別資料・表・脚注・PDFの差分照合未完了。",
+      "period": "最新保存済み公表時刻を特定できず確認期間未確定",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2026-12-29T10:09:27+09:00",
+      "coverage": "入口と米商業原油在庫の系列表を確認。その他の表・差分は未確認。",
+      "period": "最新保存済み公表時刻を特定できず確認期間未確定",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2026-12-29T10:09:27+09:00",
+      "coverage": "入口のみ。個別資料・表・脚注・PDFの差分照合未完了。",
+      "period": "最新保存済み公表時刻を特定できず確認期間未確定",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2026-12-29T10:09:27+09:00",
+      "coverage": "入口のみ。個別資料・表・脚注・PDFの差分照合未完了。",
+      "period": "最新保存済み公表時刻を特定できず確認期間未確定",
+      "retry": true
+    }
+  ],
+  "facts": [
+    {
+      "classification": "FACT",
+      "detail": "米商業原油在庫（戦略備蓄除く）は12月18日週423,309千バレル、12月11日週422,481千バレル。公表日12月23日で今回の新着と扱わない。",
+      "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCESTUS1&f=W",
+      "published_at": "2026-12-23",
+      "published_time": "不明",
+      "retrieved_at": "2026-12-29T10:09:27+09:00"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "classification": "INFERENCE",
+      "detail": "在庫変化は需給の一部を示すが、輸出入、精製稼働率、需要、既存予想を確認せず価格方向は判断できない。"
+    }
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "missing_sources": [
+    "入札・買い戻しの個別表、OFAC動的一覧、NY連銀オペ表",
+    "EIAの在庫以外の表、週報本文と脚注",
+    "既存メール記録との完全な重複照合",
+    "史料ケース、期限到来レビュー、通貨両側資料"
+  ],
+  "database_sync": "未確認",
+  "pc_notification": "未確認",
+  "retry": "未取得範囲を再試行しエラーを新着なしとは扱わない。"
+}
