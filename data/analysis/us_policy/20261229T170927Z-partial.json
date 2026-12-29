@@ -1,0 +1,64 @@
+{
+  "as_of": "2026-12-30T02:09:27+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261229T160927Z-partial.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "coverage": "月次計画とその説明を確認。個別予定リンクは同じページに戻り、個別結果と公表時刻は未確認。",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "coverage": "一覧が読み込み中のままで個別制裁は未確認。",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/buy-backs/",
+      "coverage": "取得失敗。",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/wpsr_2026_12_23.php",
+      "coverage": "取得失敗、表・PDF未確認。",
+      "retry": true
+    }
+  ],
+  "missing_sources": [
+    "今回の残る6情報源の個別文書、全10情報源の24時間重複差分",
+    "国債入札・買戻し・FRBの個別結果と公表時刻、原油表",
+    "既存メール経路との完全なURL・時刻・ハッシュ照合、歴史比較と事後レビュー"
+  ],
+  "facts": [
+    {
+      "classification": "FACT",
+      "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "published_at": null,
+      "retrieved_at": "2026-12-30T02:09:27+09:00",
+      "summary": "12月14日〜1月14日の国債買入れ予定は再投資約124億ドル、準備管理約100億ドル。前回確認済み。実績ではない。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "買入れが実施されれば国債需給や準備預金に影響し得るが、実績と他国の資料が不足。"
+  ],
+  "historical_comparisons": [],
+  "scenarios": [
+    {
+      "horizon": "日・週・月",
+      "status": "通貨ペアの方向判断は資料不足により保留"
+    }
+  ],
+  "invalidations": [
+    "実際の売買、国債発行・償還、日米金利の確認で再評価"
+  ],
+  "review_after": null,
+  "retry": "未取得資料と未照合期間を再試行し、取得失敗を新着なしと区別。",
+  "database": "知識文書新規保存なし。PostgreSQL未確認。",
+  "pc_notification": "実機未確認"
+}
