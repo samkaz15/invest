@@ -1,0 +1,52 @@
+{
+  "as_of_jst": "2026-12-29T15:05:52+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261229T140555-jst-partial-check.json",
+  "contracts_read": [
+    "docs/CONSTITUTION.md",
+    "docs/agents/jp-policy-mac-notifications.md"
+  ],
+  "source_checks": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/juq/d_release/jd/2026/jd20261228.xlsx",
+      "result": "確報表はInternal Error。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/juq/d_release/jp/jp20261229.xlsx",
+      "result": "予想表はInternal Error。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+      "result": "オペ表はInternal Error。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "result": "補完供給表はInternal Error。",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx",
+      "result": "償還予定表はInternal Error。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "result": "講演会見一覧を確認。個別資料の全差分未照合。"
+    },
+    {
+      "url": "https://www.mof.go.jp/public_relations/whats_new/2026jgbs.html",
+      "result": "国債新着一覧を確認。個別資料の全差分未照合。"
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "Excel表5件",
+    "個別資料・既存知識の完全な差分・重複照合"
+  ],
+  "inference_ja": "日米の実質金利・需給資料不足につき金・ドル円の方向は判断保留。",
+  "mac_notification": "実機未確認",
+  "retry": "未取得資料を再試行。取得失敗を新着なしとしない。"
+}
