@@ -1,0 +1,47 @@
+{
+  "id": "us_treasury_auction_20261228_91282csd4_partial",
+  "source_url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261228_4.pdf",
+  "title_en": "5-Year Note Treasury Auction Results",
+  "title_ja": "米国５年債入札結果",
+  "published_at": null,
+  "published_date_local": "2026-12-28",
+  "published_time_unknown": true,
+  "received_at": "2026-12-29T13:10:24+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "treasuries"
+  ],
+  "original_text": "Security Description: 5-Year Note; CUSIP: 91282CSD4; Offering Amount ($): 70,000,000,000; High yield (%): 4.888; Bid-to-Cover Ratio: 2.26.",
+  "translation_ja": "証券：５年債。CUSIP：91282CSD4。募集額：700億ドル。最高落札利回り：4.888％。応札倍率：2.26倍。",
+  "facts_ja": [
+    "証券：５年債。CUSIP：91282CSD4。募集額：700億ドル。最高落札利回り：4.888％。応札倍率：2.26倍。"
+  ],
+  "inference_ja": "入札は需給の一観測。市場予想や日米両側の金利が不足するため金・為替の方向は判断保留。",
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "応募・落札内訳、発行日・償還日、価格、脚注の原文・訳文",
+    "PDF原本のハッシュ・埋込情報の安全確認",
+    "既存メール経路全件の重複照合"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米国財務省の５年債入札は最高落札利回り4.888％、応札倍率は2.26倍だった。",
+  "pdf": {
+    "page_count": 1,
+    "visual_review_complete": true,
+    "privacy_review_complete": false,
+    "sha256": null,
+    "pages": [
+      {
+        "page": 1,
+        "original_text": "Security Description: 5-Year Note; CUSIP: 91282CSD4; Offering Amount ($): 70,000,000,000; High yield (%): 4.888; Bid-to-Cover Ratio: 2.26.",
+        "translation_ja": "証券：５年債。CUSIP：91282CSD4。募集額：700億ドル。最高落札利回り：4.888％。応札倍率：2.26倍。",
+        "extraction_status": "partial",
+        "translation_status": "partial"
+      }
+    ],
+    "original_saved": false,
+    "reason": "原本のハッシュおよび埋込情報を確認できない"
+  },
+  "dedup": "GitHubコード検索でCUSIP一致なし。全記録走査は未実施。"
+}
