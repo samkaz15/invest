@@ -1,0 +1,30 @@
+{
+  "id": "treasury-20261229-fiscal-sponsorship-reporting-mail-url-supplement",
+  "source_url": "https://home.treasury.gov/news/press-releases/sb0722/",
+  "source_url_note": "前回調査で公式発表本文と既存メールの件名・日付・主要内容を照合。今回の再取得は失敗。",
+  "title_en": "Treasury, IRS Issue Proposed Regulations on New Reporting for Fiscal Sponsorship Arrangements",
+  "title_ja": "米財務省とIRS、財政スポンサー契約の報告規則案を公表",
+  "published_at": null,
+  "published_date": "2026-12-29",
+  "received_at": "2026-12-29T23:25:32+09:00",
+  "topics": [
+    "other_us"
+  ],
+  "original_text": "The Department of the Treasury and the Internal Revenue Service today issued proposed regulations that would require public charities serving as fiscal sponsors to report information about certain fiscal sponsorship arrangements on their annual information returns.\n\n“Public money and tax-exempt status demand public accountability,” said U.S. Secretary of the Treasury Scott Bessent. “Treasury and the IRS are continuing to improve transparency, strengthen tax administration, and provide clearer reporting on the activities of tax-exempt organizations involved in fiscal sponsorship arrangements. Today’s proposed rules help to prevent nonprofit status from being used to enable or conceal fraud, abuse, and illegal extremist activity.”\n\n“The proposed rules improve transparency for donors to tax-exempt charities,” said IRS Chief Executive Officer Frank J. Bisignano. “With the rules in place, the public will have a better view into how exempt organizations use donated funds to support the activities of other entities they sponsor. The rules will similarly aid the IRS in ensuring that donated funds are being used to further the entity’s charitable purpose.”\n\nIf finalized as proposed, the regulations would require fiscal sponsors to report a limited set of information for tax years beginning in 2026, with the option of using a streamlined format to be described at a later date. Full reporting on the new Schedule P would be required for tax years beginning in 2027 or later.\n\nThe proposed regulations define key terms related to fiscal sponsorship arrangements; specify when reporting would be required and when an exception would apply; identify the information fiscal sponsors would report for each sponsored project; and provide examples of arrangements that would and would not be reportable.\n\nBecause most Form 990 information is available for public inspection, the proposal would provide the public with more project-specific information about how charitable funds are used. The additional information would help Treasury and the IRS understand the scope of fiscal sponsorship activity, including activities and grants outside the United States; assess the risk of noncompliance; and allocate examination and other resources.\n\nBackground: Tax law generally requires most tax-exempt organizations to file an annual information return reporting information about their finances and activities. Current Form 990 rules do not require fiscal sponsors to separately identify and report each fiscal sponsorship arrangement. The proposed regulations would add reporting requirements but would not establish or imply any conclusion for purposes of any other provision of the Code.\n\nFiscal sponsorship is an umbrella term for several types of arrangements in which a public charity receives and administers funds for a charitable project organized or carried out by another person or organization. The Treasury Department and the IRS estimate that there are approximately 1,000 fiscal sponsors. The proposed regulations would establish the definitions used to determine which arrangements must be reported while advancing Treasury’s broader Form 990 transparency initiative, which includes plans for clearer reporting on government contracts, government grants, and fiscal sponsorship arrangements.",
+  "translation_ja": "財務省と内国歳入庁（IRS）は、財政スポンサーを務める公益慈善団体に、一定のスポンサー契約について年次情報申告書での報告を求める規則案を公表した。\n\nベッセント財務長官は、公的資金と免税資格には公的説明責任が伴うとし、透明性と税務行政を強化し、免税団体の活動について報告を明確にすると述べた。規則案は非営利資格が詐欺、乱用、違法な過激活動の実行や隠蔽に利用されることを防ぐ助けになるとの見解を示した。\n\nビシニャーノIRS最高経営責任者は、免税慈善団体への寄付者にとって透明性が高まり、団体が支援先の活動に寄付金をどう使うかが見えやすくなり、慈善目的に沿う利用をIRSが確認する助けになると述べた。\n\n案どおり最終化されれば、2026年に始まる課税年度について限定的な情報の報告を求め、後日説明される簡略形式を選択できる。2027年以降に始まる課税年度には新しい付表Pによる完全な報告が必要となる。\n\n案は関連する主要用語を定義し、報告義務と例外の適用時を示し、各支援事業について報告する情報を特定し、報告対象となる契約とならない契約の例を示す。\n\nフォーム990の情報の大部分は一般に公開されるため、慈善資金の使途に関する事業別情報が増える。財務省とIRSは米国外の活動や助成を含むスポンサー活動の規模を理解し、法令不遵守のリスクを評価し、調査等の資源を配分するのに役立つとしている。\n\n背景：税法は通常、ほとんどの免税団体に財務と活動に関する年次情報申告を求める。現行のフォーム990規則は各スポンサー契約の個別識別と報告を求めていない。規則案は報告要件を追加するが、税法の他の条項の適用について結論を確立したり示唆したりしない。\n\n財政スポンサーとは、公益慈善団体が他の人や組織による慈善事業のために資金を受け取り管理する諸形態の総称である。財務省とIRSはスポンサー数を約1000と推計する。案は報告対象を決める定義を設け、政府契約、政府助成、スポンサー契約の報告明確化を含むフォーム990の透明性向上策を進める。",
+  "facts_ja": [
+    "規則は提案段階。メールの公表時刻は不明。規則案リンクは取得できず本文は未確認。",
+    "米国債・金・原油・関税との関連は本文から確認できない。"
+  ],
+  "inference_ja": [],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "元メールの原文と訳文の逐語対応は未完了。",
+    "連邦官報の規則案本文・全ページ・表・脚注・PDFは未取得。",
+    "公式発表ページは今回再取得失敗。"
+  ],
+  "notification_eligible": false,
+  "supersedes": "treasury-20261229-fiscal-sponsorship-reporting-mail",
+  "source_verified_at": "2026-12-30T03:09:27+09:00"
+}
