@@ -1,0 +1,46 @@
+{
+  "as_of": "2026-12-29T18:06:06+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261229T080625Z-partial.json",
+  "period": "前回17:06 JST以降、ただしそれ以前の未確認期間も継続",
+  "sources": [
+    {
+      "source": "日銀 オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "公式一覧に12月28日・29日のオファー／落札結果及び29日掲載の国債補完供給銘柄表を確認。各XLSXは取得ツールがアクセス不可と返し、本文・全表・公表時刻は未確認。",
+      "failed_urls": [
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+        "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx"
+      ],
+      "retry": true
+    },
+    {
+      "source": "日銀講演会見",
+      "url": "https://www.boj.or.jp/about/press/index.htm",
+      "result": "公式一覧の最新講演は12月24日、会見掲載は12月21日。個別PDFの更新差分や一覧外は未確認。",
+      "retry": true
+    },
+    {
+      "source": "日銀ニュース",
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "result": "12月29日の貸出金利と28日の主な意見を一覧で確認。対応する既存レコードのファイル名を確認、今回本文全件・ハッシュ照合未了。",
+      "retry": true
+    },
+    {
+      "source": "財務省",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "12月一覧を取得。12月29日記載は見当たらないが、1月の個別入札・買戻し資料と改定の完全差分は未確認。",
+      "retry": true
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "オペXLSX３件の内容と表、掲載時刻",
+    "個別資料の全件と既存レコードのURL・日時・内容照合",
+    "Mac実機通知の成否"
+  ],
+  "notification_eligible_new_count": 0,
+  "pc_notification": "実機未確認",
+  "retry": "上記XLSXを再取得し結果を確認。取得失敗を新着なしと扱わない。"
+}
