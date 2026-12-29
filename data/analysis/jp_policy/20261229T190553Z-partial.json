@@ -1,0 +1,40 @@
+{
+  "as_of": "2026-12-30T04:05:53+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261229T180552Z-partial.json",
+  "period": "前回2026-12-30 03:05:52 JST以降および未取得分",
+  "sources": [
+    {
+      "source": "日銀金融政策決定事項一覧",
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+      "result": "検索結果で入口を発見。個別資料・掲載時刻・既存記録の完全差分は未確認。",
+      "retry": true
+    },
+    {
+      "source": "日銀・財務省の未取得XLSX",
+      "result": "12月28日と29日のオペ、12月補完供給、1月償還予定の4件は検索ツールで再取得失敗。表・公表時刻・金額未確認。",
+      "retry": true
+    },
+    {
+      "source": "財務省2年債窓口販売条件",
+      "url": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/shinmado20261225.htm",
+      "result": "検索で12月25日付資料を発見。募集開始日と公表日を混同せず、個別本文と既存全レコード照合は未了。",
+      "retry": true
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "4件のXLSX本文",
+    "上記個別文書の本文・時刻および既存記録との完全照合",
+    "講演・会見・会合・入札の未確認期間",
+    "Mac通知実機確認"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx"
+  ],
+  "pc_notification": "実機未確認",
+  "retry": "欠損を新着なしと扱わず再試行。"
+}
