@@ -1,0 +1,65 @@
+{
+  "as_of": "2026-12-30T09:09:27+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261229T230926Z-partial.json",
+  "document_ids": [
+    "white-house-20261228-cuba-strike-excerpt-20261230"
+  ],
+  "sources_checked": [
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
+      "period": "2026-12-28の1資料",
+      "result": "公式本文を読み冒頭1文を原文・訳文として保存。公表時刻不明、独立検証未了。",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/data-hub",
+      "period": "2026-12-29の表示結果",
+      "result": "レポ結果の表示を検索で発見。国債買切りの表は技術障害表示で取得できない。検索結果は本文の代用とせず再取得。",
+      "retry": true
+    }
+  ],
+  "missing_sources": [
+    "全10情報源の個別一次資料の完全差分、同一URL・公表時刻・ハッシュを用いた既存メール経路全件照合",
+    "ホワイトハウス資料の残りの全文訳、独立検証",
+    "入札・買戻し・NY連銀国債買切り・制裁・原油表及びPDF",
+    "期限到来レビューの対象一覧と時系列",
+    "DB同期、Mac、朝のまとめへの反映"
+  ],
+  "facts": [
+    {
+      "document_id": "white-house-20261228-cuba-strike-excerpt-20261230",
+      "text": "米政府はハバナ港の施設を米軍が攻撃・破壊したと主張。被害は未検証。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "供給や航路の途絶が実際に確認されれば、輸送費・物価への波及があり得る。ただし実際の影響は未確認。"
+  ],
+  "historical_comparisons": [
+    {
+      "cases": [
+        "oil-shock-1973-1974",
+        "great-recession-2007-2009",
+        "fed-response-2020-03-15"
+      ],
+      "status": "前々回に初期要約を参照。現在と当時のインフレ・金利・流動性・エネルギー構造比較は未実施。"
+    }
+  ],
+  "scenarios": {
+    "days": "航路・供給に関する一次資料を確認",
+    "weeks": "供給の持続的途絶があれば物価波及を再検討",
+    "months": "価格転嫁・政策金利・実質金利の実績を確認",
+    "pairs": "両国の金利・景気に関する資料不足のため判断保留"
+  },
+  "invalidations": [
+    "供給や航路の途絶がなく、輸送費への波及も確認できない場合"
+  ],
+  "review_after": null,
+  "retry": "未取得箇所を再試行。取得不備は新着なしと区別。",
+  "db_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "取込未確認"
+}
