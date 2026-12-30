@@ -1,0 +1,28 @@
+{
+  "id": "boj-20261230-jgb-settlement-november-2026",
+  "title_ja": "日銀、11月の国債振替決済を公表",
+  "summary_ja": "11月の国債振替決済は1営業日平均3万8674件、額面150万9937億円でした。",
+  "notification_eligible": true,
+  "source_url": "https://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+  "published_at": "2026-12-30T11:00:00+09:00",
+  "retrieved_at": "2026-12-30T12:06:19+09:00",
+  "topics": [
+    "jgb",
+    "settlement"
+  ],
+  "facts_ja": [
+    "国債振決口座振替決済は額面・片道ベースで、11月の1営業日平均が3万8674件、150万9937億円。前年比はそれぞれ1.7％増、0.3％増。",
+    "これは決済統計であり、国債入札額、日銀の国債買入額や投資家の純購入額ではない。"
+  ],
+  "inference_ja": [
+    "決済の規模は市場活動の観察材料になるが、額面金額だけでは需給の逼迫、価格や金利・ドル円・金の方向は判断できない。"
+  ],
+  "missing_parts": [
+    "PDFの表紙・目次と印刷ページ4の国債振替表・注記を確認。他のページ、図表や統計の全面検証は未了。",
+    "公表後の市場反応、投資家別売買、米国の比較情報は未確認。"
+  ],
+  "rights": "日銀の著作権ページを確認し、原文を全文複製せず要約と公式URLのみ保存。",
+  "rights_url": "https://www.boj.or.jp/about/copyright.htm",
+  "supersedes": null,
+  "dedup": "GitHubリポジトリの再帰ツリー上の関連ファイル名を確認。全既存ファイル本文・内容ハッシュの照合は未実施。"
+}
