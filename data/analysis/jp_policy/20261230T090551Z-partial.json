@@ -1,0 +1,56 @@
+{
+  "as_of": "2026-12-30T18:05:51+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261230T080551Z-partial.json",
+  "period": "前回2026-12-30 17:05:51 JST以降および以前の未取得分。網羅的な差分確認は未了。",
+  "sources": [
+    {
+      "source": "日銀オペ一覧",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "retrieved_at": "2026-12-30T18:05:51+09:00",
+      "result": "12月30日のオファー／落札結果および補完供給売却銘柄の掲載を再確認。両XLSXは取得できず種別・額・銘柄・内容変更は未確認。",
+      "retry": true
+    },
+    {
+      "source": "日銀ニュース",
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "retrieved_at": "2026-12-30T18:05:51+09:00",
+      "result": "12月30日の決済動向など一覧を再確認。個別資料と全差分は未確認。",
+      "retry": true
+    },
+    {
+      "source": "日銀講演・会見",
+      "url": "https://www.boj.or.jp/about/press/index.htm",
+      "retrieved_at": "2026-12-30T18:05:51+09:00",
+      "result": "一覧入口を取得。個別本文の網羅確認は未了。",
+      "retry": true
+    },
+    {
+      "source": "財務省入札カレンダー",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "retrieved_at": "2026-12-30T18:05:51+09:00",
+      "result": "一覧入口を取得。個別入札・買戻しの完全差分と既存記録の全件照合は未了。",
+      "retry": true
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "12月30日オペおよび国債補完供給XLSXの表",
+    "12月28・29日のオペXLSX",
+    "決済動向PDFの残ページ・図表",
+    "財務省償還予定XLSX",
+    "講演・会合・入札・買戻しの全差分と既存記録の網羅照合",
+    "Mac実機通知"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261230.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+    "https://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+    "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx"
+  ],
+  "inference": "個別表の取得不足により金利・国債需給・金・ドル円の方向は判断保留。",
+  "retry": "取得失敗と新着なしを区別し次回再試行。",
+  "pc_notification": "Mac実機未確認"
+}
