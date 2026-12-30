@@ -1,0 +1,31 @@
+{
+  "id": "treasury-bill-rates-update-20261230-email",
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_bill_rates&field_tdr_date_value=2026",
+  "title_en": "Daily Treasury Bill Rates Update",
+  "title_ja": "米国庫短期証券の利回りの更新通知",
+  "published_at": null,
+  "received_at": "2026-12-31T05:56:20+09:00",
+  "topics": [
+    "treasuries",
+    "monetary_policy"
+  ],
+  "original_text": "You are subscribed to Daily Treasury Bill Rates for U.S. Department of the Treasury. This information has recently been updated, and is now available.",
+  "translation_ja": "米財務省の米国庫短期証券の利回りの情報が更新され、利用できるようになりました。",
+  "facts_ja": [
+    "メールは更新を通知しているが対象日・具体的な金利値は記載していない。",
+    "公式ページは取得したが最新日の数値表は表示されず未確認。"
+  ],
+  "inference_ja": [],
+  "content_scope": "full_translation",
+  "translation_status": "complete",
+  "missing_parts": [
+    "リンク先の対象日・数値表・公表時刻は未確認。",
+    "全既存レコードとの完全な重複照合は未了。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米国財務省が短期証券利回りの更新を通知、最新日の数値は未確認で再取得が必要です。",
+  "supersedes": null,
+  "retry_urls": [
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_bill_rates&field_tdr_date_value=2026"
+  ]
+}
