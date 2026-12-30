@@ -1,0 +1,106 @@
+{
+  "as_of": "2026-12-30T10:09:27+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261230T000927Z-partial.json",
+  "document_ids": [
+    "white-house-20261228-cuba-energy-supplement-20261230"
+  ],
+  "sources_checked": [
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
+      "period": "2026年12月28日付資料",
+      "result": "米政府がエネルギー施設・商船航路への脅威を主張した2文の原文と訳を旧記録をsupersedesする補完として保存。実際の途絶・被害は未検証。",
+      "retry": true
+    },
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "result": "入口のみ",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "result": "入口のみ",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "result": "入口のみ",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "result": "入口のみ",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/data-hub",
+      "result": "入口のみ、国債売買表未確認",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "result": "入口のみ、個別制裁未確認",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "result": "入口のみ、数値表未確認",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "result": "入口のみ、州認証未確認",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "result": "入口のみ",
+      "retry": true
+    }
+  ],
+  "missing_sources": [
+    "最新記録から24時間を重ねた差分起点、10情報源の個別資料と表",
+    "キューバ資料のその他本文、リンク資料、独立検証、メール経路全件重複照合",
+    "過去の期限到来レビュー、時系列・構造比較",
+    "DB同期・PC通知・朝まとめ取込"
+  ],
+  "facts": [
+    {
+      "document_id": "white-house-20261228-cuba-energy-supplement-20261230",
+      "text": "政府の資料は石油・ガス精製施設および航路への脅威を主張する。実際の途絶は未確認。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "供給や航路の実際の途絶があれば輸送費・物価に波及し得るが、現時点では確認できない。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "3ケースは初期要約。今回、当初インフレ・金利・流動性・エネルギー構造との比較は未実施。"
+    }
+  ],
+  "scenarios": {
+    "days": "運航と供給の実態を確認",
+    "weeks": "持続的途絶なら輸送費と物価を検討",
+    "months": "政策金利・実質金利への波及を検討",
+    "currency_pairs": "双方の資料不足のため判断保留"
+  },
+  "invalidations": [
+    "途絶・輸送費波及が確認できない場合"
+  ],
+  "review_after": null,
+  "retry": "未確認資料と照合・事後レビューを再試行",
+  "db_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "取込未確認"
+}
