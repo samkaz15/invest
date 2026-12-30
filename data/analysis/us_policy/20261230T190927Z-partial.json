@@ -1,0 +1,135 @@
+{
+  "as_of": "2026-12-30T19:09:27Z",
+  "status": "partial",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "status": "landing_page_opened_only",
+      "checked_at": "2026-12-30T19:09:27Z",
+      "coverage_start": null,
+      "coverage_end": null,
+      "missing": "個別資料・表と対象期間の確認未了。再取得が必要。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "status": "landing_page_opened_only",
+      "checked_at": "2026-12-30T19:09:27Z",
+      "coverage_start": null,
+      "coverage_end": null,
+      "missing": "個別資料・表と対象期間の確認未了。再取得が必要。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "status": "landing_page_opened_only",
+      "checked_at": "2026-12-30T19:09:27Z",
+      "coverage_start": null,
+      "coverage_end": null,
+      "missing": "個別資料・表と対象期間の確認未了。再取得が必要。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "status": "landing_page_opened_only",
+      "checked_at": "2026-12-30T19:09:27Z",
+      "coverage_start": null,
+      "coverage_end": null,
+      "missing": "個別資料・表と対象期間の確認未了。再取得が必要。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "status": "landing_page_opened_only",
+      "checked_at": "2026-12-30T19:09:27Z",
+      "coverage_start": null,
+      "coverage_end": null,
+      "missing": "個別資料・表と対象期間の確認未了。再取得が必要。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "status": "landing_page_opened_only",
+      "checked_at": "2026-12-30T19:09:27Z",
+      "coverage_start": null,
+      "coverage_end": null,
+      "missing": "個別資料・表と対象期間の確認未了。再取得が必要。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "status": "landing_page_opened_only",
+      "checked_at": "2026-12-30T19:09:27Z",
+      "coverage_start": null,
+      "coverage_end": null,
+      "missing": "個別資料・表と対象期間の確認未了。再取得が必要。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "status": "landing_page_opened_only",
+      "checked_at": "2026-12-30T19:09:27Z",
+      "coverage_start": null,
+      "coverage_end": null,
+      "missing": "個別資料・表と対象期間の確認未了。再取得が必要。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "status": "landing_page_opened_only",
+      "checked_at": "2026-12-30T19:09:27Z",
+      "coverage_start": null,
+      "coverage_end": null,
+      "missing": "個別資料・表と対象期間の確認未了。再取得が必要。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "status": "landing_page_opened_only",
+      "checked_at": "2026-12-30T19:09:27Z",
+      "coverage_start": null,
+      "coverage_end": null,
+      "missing": "個別資料・表と対象期間の確認未了。再取得が必要。"
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [],
+  "review_after": null,
+  "missing_parts": [
+    "既存文書のURL・時刻・ハッシュ照合未完了",
+    "各情報源の個別原文・表・PDFおよび確認期間未確定",
+    "歴史ケースの比較と事後レビュー未実施",
+    "PostgreSQL同期・朝のまとめへの提供・PC通知未確認"
+  ],
+  "retry": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "conclusion": "新着なしとは判定できない"
+}
