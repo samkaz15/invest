@@ -1,0 +1,107 @@
+{
+  "as_of": "2026-12-30T18:09:26+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261230T080927Z-partial.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "requested_period": "前回2026-12-30 17:09:27 JSTから24時間重複を含む範囲を予定。情報源別の最新保存時刻と網羅性は未確認。",
+      "result": "一覧を確認。最新表示は12月29日の税務規則案、本文は前々回確認済み。その他の分野の全差分は未確認。",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "requested_period": "前回2026-12-30 17:09:27 JSTから24時間重複を含む範囲を予定。情報源別の最新保存時刻と網羅性は未確認。",
+      "result": "入口のみ。入札の個別結果・表は未取得。",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "requested_period": "前回2026-12-30 17:09:27 JSTから24時間重複を含む範囲を予定。情報源別の最新保存時刻と網羅性は未確認。",
+      "result": "今回未確認。",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "requested_period": "前回2026-12-30 17:09:27 JSTから24時間重複を含む範囲を予定。情報源別の最新保存時刻と網羅性は未確認。",
+      "result": "会議カレンダーのみ。個別の声明・議事要旨は今回未確認。",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "requested_period": "前回2026-12-30 17:09:27 JSTから24時間重複を含む範囲を予定。情報源別の最新保存時刻と網羅性は未確認。",
+      "result": "今回未確認。",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "requested_period": "前回2026-12-30 17:09:27 JSTから24時間重複を含む範囲を予定。情報源別の最新保存時刻と網羅性は未確認。",
+      "result": "今回未確認。",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "requested_period": "前回2026-12-30 17:09:27 JSTから24時間重複を含む範囲を予定。情報源別の最新保存時刻と網羅性は未確認。",
+      "result": "一覧がLoading actions表示で個別制裁資料を取得できず。",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "requested_period": "前回2026-12-30 17:09:27 JSTから24時間重複を含む範囲を予定。情報源別の最新保存時刻と網羅性は未確認。",
+      "result": "週報入口のみ。最新の本文・表は取得できず。",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "requested_period": "前回2026-12-30 17:09:27 JSTから24時間重複を含む範囲を予定。情報源別の最新保存時刻と網羅性は未確認。",
+      "result": "今回未確認。",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "requested_period": "前回2026-12-30 17:09:27 JSTから24時間重複を含む範囲を予定。情報源別の最新保存時刻と網羅性は未確認。",
+      "result": "公式入口とプレスリリース一覧を確認。個別本文と期間網羅は未確認。",
+      "retry": true
+    }
+  ],
+  "missing_sources": [
+    "個別一次資料・表と情報源ごとの最新差分起点",
+    "メール経路を含む既存記録とのURL・公表時刻・原文ハッシュ照合",
+    "軍事・航路の政府主張の独立検証、声明集の未読部分・第三者発言の権利",
+    "歴史3事例との比較・期限到来レビュー",
+    "PostgreSQL反映、PC通知、朝まとめ取込"
+  ],
+  "facts": [],
+  "reported": [],
+  "causal_channels": [
+    "新たな事象の一次資料が不足し判断保留"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "史料との比較未完了"
+    }
+  ],
+  "scenarios": {
+    "days": "保留",
+    "weeks": "保留",
+    "months": "保留",
+    "currency_pairs": "両通貨の資料不足により保留"
+  },
+  "invalidations": [],
+  "review_after": null,
+  "retry": "未取得・未確認を再試行し新着なしと区別する。",
+  "db_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "取込未確認"
+}
