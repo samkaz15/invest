@@ -1,0 +1,30 @@
+{
+  "id": "white-house-20261228-cuba-energy-supplement-20261230",
+  "source_url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
+  "title_en": "Fact Sheet: President Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American Homeland",
+  "title_ja": "米政府のキューバ関連発表：エネルギー施設と航路への言及",
+  "published_at": null,
+  "published_date": "2026-12-28",
+  "received_at": "2026-12-30T10:09:27+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "war",
+    "oil"
+  ],
+  "original_text": "Vital energy infrastructure and shipping lanes were also at risk. Cuba’s proximity to the Gulf Coast placed major oil and gas refineries and critical merchant shipping routes under threat, from New Orleans through the Panama Canal and into the Atlantic.",
+  "translation_ja": "重要なエネルギー施設と航路も危険にさらされていた。キューバがメキシコ湾岸に近いことにより、ニューオーリンズからパナマ運河を経て大西洋へ至る主要な石油・ガス精製施設と重要な商船航路が脅威にさらされた。",
+  "facts_ja": [
+    "米政府は対象地域の精製施設と商船航路が脅威にさらされたと主張した。実際の供給・運航の途絶や脅威の程度は独立検証していない。"
+  ],
+  "inference_ja": [
+    "実際の途絶が確認されれば輸送費や物価に影響し得るが、本資料は途絶や方向を証明しない。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "元の1文は旧記録を参照。本補完文と旧記録以外の本文、独立検証、関連PDFの有無は未確認。",
+    "メール経路全件の同一URL・内容ハッシュ照合は未完了。"
+  ],
+  "notification_eligible": false,
+  "supersedes": "white-house-20261228-cuba-strike-excerpt-20261230"
+}
