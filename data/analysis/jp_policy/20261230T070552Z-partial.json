@@ -1,0 +1,62 @@
+{
+  "as_of": "2026-12-30T16:05:52+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261230T060551Z-partial.json",
+  "period": "前回2026-12-30 15:05:51 JST以降と既存未取得分。完全な差分照合は未了。",
+  "sources": [
+    {
+      "source": "日銀オペ一覧",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "retrieved_at": "2026-12-30T16:05:52+09:00",
+      "published_at": null,
+      "result": "国債補完供給の売却銘柄一覧の掲載日が前回確認時の12月29日から12月30日へ変化。月次XLSX自体を再取得できず、銘柄・金額や内容変更を確認できない。時刻不明。",
+      "retry": true
+    },
+    {
+      "source": "日銀12月30日オファー・落札結果",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261230.xlsx",
+      "retrieved_at": "2026-12-30T16:05:52+09:00",
+      "published_at": null,
+      "result": "再取得失敗。種別・額・実行状況を判定できない。",
+      "retry": true
+    },
+    {
+      "source": "日銀ニュース一覧",
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "retrieved_at": "2026-12-30T16:05:52+09:00",
+      "result": "12月30日の決済動向等の一覧を再確認。詳細資料・全差分は未確認。",
+      "retry": true
+    },
+    {
+      "source": "財務省入札カレンダー",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "retrieved_at": "2026-12-30T16:05:52+09:00",
+      "result": "一覧を取得。個別入札・買戻しの網羅的確認は未了。",
+      "retry": true
+    }
+  ],
+  "new_documents": [],
+  "facts": [
+    "日銀オペ一覧で補完供給売却銘柄の掲載日が12月30日と表示される。"
+  ],
+  "inference": "掲載日変更のみから実際の売却銘柄、売買額や金利・金・ドル円への影響は判断できない。国債売現先と永久的な売却を区別する。",
+  "missing": [
+    "12月30日オペXLSX",
+    "更新表示された国債補完供給XLSX",
+    "12月28・29日のオペXLSX",
+    "決済動向PDFの残ページ・図表",
+    "財務省償還予定XLSX",
+    "講演・会合・入札・買戻しの全差分および既存記録の網羅照合",
+    "Mac実機通知"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261230.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+    "https://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+    "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx"
+  ],
+  "retry": "取得失敗は新着なしと扱わず再試行",
+  "pc_notification": "実機未確認"
+}
