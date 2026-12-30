@@ -1,0 +1,69 @@
+{
+  "as_of": "2026-12-31T04:06:10+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261230T180616Z-partial.json",
+  "period": "前回2026-12-31 03:06:16 JST以降及び以前の未取得分。完全差分照合は未了。",
+  "sources": [
+    {
+      "source": "日銀ニュース",
+      "url": "https://www.boj.or.jp/whatsnew/index.htm",
+      "result": "日銀ニュース一覧を再取得。個別本文・公表時刻・既存記録の網羅照合は未実施。",
+      "retry": true
+    },
+    {
+      "source": "財務省12月入札カレンダー",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "財務省12月入札一覧を再取得。個別入札・買入消却の差分照合は未了。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+      "result": "今回再取得を試みたがアクセスエラー。表は未読。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+      "result": "今回再取得を試みたがアクセスエラー。表は未読。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261230.xlsx",
+      "result": "今回再試行せず。前回以前の未取得対象。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "result": "今回再試行せず。前回以前の未取得対象。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+      "result": "今回再試行せず。前回以前の未取得対象。",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx",
+      "result": "今回再取得を試みたがアクセスエラー。表は未読。",
+      "retry": true
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "日銀12月28〜30日オペと国債補完供給の表",
+    "決済動向PDFの既確認ページ以外",
+    "財務省償還予定表",
+    "講演・会見・会合・入札・買戻しの完全な差分及び既存レコード本文照合",
+    "Mac実機通知"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261230.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+    "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx"
+  ],
+  "inference": "未取得資料があり、需給・金利・金・ドル円の方向判断は保留。",
+  "retry": "未取得は新着なしとせず次回再試行。",
+  "pc_notification": "実機未確認"
+}
