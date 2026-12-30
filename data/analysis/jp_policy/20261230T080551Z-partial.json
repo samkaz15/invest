@@ -1,0 +1,56 @@
+{
+  "as_of": "2026-12-30T17:05:51+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261230T070552Z-partial.json",
+  "period": "前回2026-12-30 16:05:52 JST以降および過去の未取得分。完全な差分範囲は未確認。",
+  "sources": [
+    {
+      "source": "日銀オペ一覧",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "retrieved_at": "2026-12-30T17:05:51+09:00",
+      "result": "一覧入口を取得。個別XLSXの再取得に失敗し、前回掲載日更新の内容変更と12月30日のオペ額・種別は判定できない。",
+      "retry": true
+    },
+    {
+      "source": "日銀ニュース一覧",
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "retrieved_at": "2026-12-30T17:05:51+09:00",
+      "result": "一覧入口を取得。個別資料や既存記録との網羅的照合は未完了。",
+      "retry": true
+    },
+    {
+      "source": "日銀決済動向PDF",
+      "url": "https://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+      "retrieved_at": "2026-12-30T17:05:51+09:00",
+      "result": "再取得失敗。以前確認した一部以外のページ・図表は未確認。",
+      "retry": true
+    },
+    {
+      "source": "財務省償還予定",
+      "url": "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx",
+      "retrieved_at": "2026-12-30T17:05:51+09:00",
+      "result": "XLSX再取得失敗。表未読。",
+      "retry": true
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "12月30日のオペおよび国債補完供給XLSX",
+    "12月28・29日のオペXLSX",
+    "決済動向PDFの残ページ・図表",
+    "財務省償還予定XLSX",
+    "講演・会合・入札・買戻しの全差分と既存記録の網羅照合",
+    "Mac実機通知"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261230.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+    "https://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+    "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx"
+  ],
+  "inference": "個別表の欠損により、需給・金利・金・ドル円の方向は判断保留。",
+  "retry": "取得失敗は新着なしと区別して再試行",
+  "pc_notification": "実機未確認"
+}
