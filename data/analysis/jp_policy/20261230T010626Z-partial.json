@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-12-30T10:06:26+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261230T000620Z-partial.json",
+  "period": "2026-12-30T09:06:20+09:00以降および未取得資料",
+  "sources": [
+    {
+      "source": "日銀11月貸出約定平均金利",
+      "url": "https://www.boj.or.jp/statistics/dl/loan/yaku/yaku2611.pdf",
+      "published_at": "2026-12-29T08:50:00+09:00",
+      "retrieved_at": "2026-12-30T10:06:26+09:00",
+      "result": "日本語URLのPDFを取得し2ページを画像で確認。国内銀行11月新規総合2.104％、長期2.328％、短期1.736％、ストック総合1.653％が既存記録の主要値と一致。全文ハッシュ未比較。新規と残高の区分に注意。",
+      "existing_id": "jp_boj_lending_rates_202611_20261229",
+      "missing": "全系列の数値転記や相場予想・米国側比較は未実施。",
+      "inference": "借入金利の上昇が続く場合、借入費用を通じて需要を抑制し得る。金・ドル円の方向は他条件に依存する。"
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "4件の表計算資料の本文・表",
+    "講演・会見・政策決定・オペ・入札・買戻しの完全な差分",
+    "Mac実機通知"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx"
+  ],
+  "retry": "4件はウェブ取得ツールで再取得失敗。未照合期間も再試行。取得失敗を新着なしとしない。",
+  "rights": "全文の複製なし",
+  "pc_notification": "実機未確認"
+}
