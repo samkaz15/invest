@@ -1,0 +1,42 @@
+{
+  "id": "treasury-20261230-year-review-email-oil-partial",
+  "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/437ebc6",
+  "title_en": "Treasury Delivers Under President Trump",
+  "title_ja": "米財務省の2026年総括：イラン原油関連制裁の記述",
+  "published_at": null,
+  "published_date_text": "2026-12-30（公表時刻・タイムゾーン不明）",
+  "received_at": "2026-12-30T23:35:27+09:00",
+  "topics": [
+    "oil",
+    "sanctions",
+    "other_us"
+  ],
+  "original_text": "Under Secretary Bessent’s leadership, Treasury launched Operation Economic Outcast in August 2026 to isolate Iran from the global financial system and sever the lifelines that fund its terrorist activities, weapons programs, and regional destabilization. Since then, Treasury’s Office of Foreign Assets Control (OFAC) has sanctioned more than 319 targets, including thirty-three vessels, across networks tied to oil, shadow banking, crypto, shipping, weapons procurement, and terror proxy financing.\n\nIran has not loaded any crude oil onto vessels since August 25, 2026, the day after Operation Economic Outcast was announced. The U.S. government has also neutralized most of the regime’s remaining shadow fleet.",
+  "translation_ja": "ベッセント財務長官の指揮の下、財務省は2026年8月、イランを世界の金融システムから孤立させ、同国のテロ活動、兵器計画、地域の不安定化に資金を提供する生命線を断つため、オペレーション・エコノミック・アウトキャストを開始した。その後、財務省外国資産管理局（OFAC）は、原油、シャドーバンキング、暗号資産、海運、武器調達、テロ代理勢力への資金供与に関連するネットワークに対し、船舶33隻を含む319超の対象に制裁を科した。\n\nイランは、オペレーション・エコノミック・アウトキャストが発表された翌日の2026年8月25日以降、船舶に原油を積み込んでいない。また、米国政府は同政権に残された影の船団の大半を無力化した。",
+  "facts_ja": [
+    "米財務省が2026年の施策を総括するメールで、イランの原油積載や船団に関する主張を記載した。主張は独立検証されていない。",
+    "公表文の公開ページは取得できず、メール本文から該当部分を抜粋した。"
+  ],
+  "inference_ja": [
+    "仮に原油輸出の制約が実際の供給減につながれば価格やインフレに影響し得るが、他国供給・需要・既存織り込みによって結果は変わる。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "メールの残りの原油・制裁関連箇条書きおよび他の本文の翻訳・完全な関連性判定。",
+    "公開の総括文書は取得失敗。リンク先の個別一次資料、PDFの全ページ・図表・脚注の確認と翻訳。",
+    "既存メール経路の全レコードとのURL・公表時刻・内容ハッシュの完全な重複照合。",
+    "同一送信元の他の未処理メールの判定。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米財務省、イラン原油関連制裁の取組を総括し輸出への影響を主張、独立検証は未確認。",
+  "supersedes": null,
+  "retrieved_at": "2026-12-30T23:50:14+09:00",
+  "dedup": "公開URLおよびタイトルでGitHubコード検索し一致なし。ただし検索範囲・索引の完全性は未確認。",
+  "related_public_urls": [
+    "https://home.treasury.gov/news/press-releases/sb0653",
+    "https://home.treasury.gov/system/files/206/Fact-Sheet-FAQs-COINS-Act-NPRM.pdf"
+  ],
+  "pdf_saved": false,
+  "pdf_save_reason": "未取得・再配布および個人情報の確認未了。"
+}
