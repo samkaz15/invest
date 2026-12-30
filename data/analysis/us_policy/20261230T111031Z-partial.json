@@ -1,0 +1,133 @@
+{
+  "as_of": "2026-12-30T20:10:31+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261230T100936Z-partial.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "requested_period": "2026-12-29T19:09:36+09:00〜2026-12-30T20:10:31+09:00を暫定確認対象としたが各ソースの最新保存公表時刻は未確認。入口だけの確認は当該期間の網羅を意味しない。",
+      "result": "一覧と12月29日の税免除団体の財政スポンサー報告規則案の本文を閲覧。公表時刻不明。優先テーマとの関連・重複照合は未完了。規則案であり決定ではない。",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "requested_period": "2026-12-29T19:09:36+09:00〜2026-12-30T20:10:31+09:00を暫定確認対象としたが各ソースの最新保存公表時刻は未確認。入口だけの確認は当該期間の網羅を意味しない。",
+      "result": "入口のみ。個別の入札結果・発行表は取得できず。",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "requested_period": "2026-12-29T19:09:36+09:00〜2026-12-30T20:10:31+09:00を暫定確認対象としたが各ソースの最新保存公表時刻は未確認。入口だけの確認は当該期間の網羅を意味しない。",
+      "result": "入口表は列見出しのみ。個別結果未取得。",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "requested_period": "2026-12-29T19:09:36+09:00〜2026-12-30T20:10:31+09:00を暫定確認対象としたが各ソースの最新保存公表時刻は未確認。入口だけの確認は当該期間の網羅を意味しない。",
+      "result": "会合一覧を閲覧。12月8–9日会合の声明リンクあり、議事要旨リンクは表示されず。個別声明・議事要旨の差分未検証。",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "requested_period": "2026-12-29T19:09:36+09:00〜2026-12-30T20:10:31+09:00を暫定確認対象としたが各ソースの最新保存公表時刻は未確認。入口だけの確認は当該期間の網羅を意味しない。",
+      "result": "入口の制度説明を閲覧。個別の現物買入・売却結果未取得。",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "requested_period": "2026-12-29T19:09:36+09:00〜2026-12-30T20:10:31+09:00を暫定確認対象としたが各ソースの最新保存公表時刻は未確認。入口だけの確認は当該期間の網羅を意味しない。",
+      "result": "措置一覧の最新表示は12月24日付。声明等別区分と個別本文は今回未確認。",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "requested_period": "2026-12-29T19:09:36+09:00〜2026-12-30T20:10:31+09:00を暫定確認対象としたが各ソースの最新保存公表時刻は未確認。入口だけの確認は当該期間の網羅を意味しない。",
+      "result": "一覧がLoading actionsのまま。制裁・許可の個別資料未取得。",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "requested_period": "2026-12-29T19:09:36+09:00〜2026-12-30T20:10:31+09:00を暫定確認対象としたが各ソースの最新保存公表時刻は未確認。入口だけの確認は当該期間の網羅を意味しない。",
+      "result": "入口の最新週欄は空。アーカイブでは12月23日公表分、対象週12月18日を確認。個別数表および最新週報未取得。",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "requested_period": "2026-12-29T19:09:36+09:00〜2026-12-30T20:10:31+09:00を暫定確認対象としたが各ソースの最新保存公表時刻は未確認。入口だけの確認は当該期間の網羅を意味しない。",
+      "result": "入口の州認証に関する説明を閲覧。州当局の個別認証資料は未調査。",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "requested_period": "2026-12-29T19:09:36+09:00〜2026-12-30T20:10:31+09:00を暫定確認対象としたが各ソースの最新保存公表時刻は未確認。入口だけの確認は当該期間の網羅を意味しない。",
+      "result": "入口とプレス一覧を確認。表示された最新記事は8月7日付。別の規則・政策一覧は未検証。",
+      "retry": true
+    }
+  ],
+  "missing_sources": [
+    "各源の完全な差分、個別入札・買戻し・NY連銀売買・OFAC制裁と週報の本文・表・PDF",
+    "メール経路を含む公開URL・公表時刻・原文ハッシュ照合",
+    "原文・翻訳の不変知識レコード、期限到来レビュー",
+    "当初および現在のインフレ、実質金利、財政、流動性、エネルギー構造の当時利用可能な資料",
+    "PostgreSQL同期、朝のまとめ取込、PC通知の状態"
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "description": "財務省・IRSは財政スポンサー取引の報告を求める規則案を12月29日付で公表。時刻不明。",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0722/",
+      "published_at": null,
+      "retrieved_at": "2026-12-30T20:10:31+09:00"
+    },
+    {
+      "label": "FACT",
+      "description": "EIAの12月23日公表のアーカイブは12月18日終了週を対象とする。",
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/wpsr_2026_12_23.php",
+      "published_at": null,
+      "retrieved_at": "2026-12-30T20:10:31+09:00"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "新しい国債・原油・制裁資料の検証不足により、今回の事象を起点とする因果評価は保留。"
+  ],
+  "historical_comparisons": [
+    {
+      "case": "1973-1974 oil shock",
+      "status": "後年のFRB史料に基づく初期要約。供給制約とインフレ・景気の両立困難を挙げるが、現在と当時の構造・実質金利等は未確認のため比較保留。"
+    },
+    {
+      "case": "2007-2009 great recession",
+      "status": "後年の解説による需要・信用収縮の初期要約。当時のvintage未取得。現在との比較保留。"
+    },
+    {
+      "case": "2020-03-15 Fed response",
+      "status": "当時のFRB実施要領に基づく資産購入・市場機能の初期要約。現時点の売買資料不足により比較保留。"
+    }
+  ],
+  "scenarios": {
+    "days": "保留",
+    "weeks": "保留",
+    "months": "保留",
+    "currency_pairs": "両通貨側の金利・景気資料不足のためUSD/JPY、EUR/USD、USD/CHF、USD/CAD、AUD/USDは判断保留。"
+  },
+  "invalidations": [
+    "個別一次資料・両国の金利と景気資料を取得し、仮説を策定後に反証条件を記録する。"
+  ],
+  "review_after": null,
+  "retry": "全ての未取得・未確認を次回再試行。新着なしと扱わない。",
+  "db_sync": "未確認",
+  "pc_notification": "実機未確認",
+  "morning_summary": "保存後の取込は未確認"
+}
