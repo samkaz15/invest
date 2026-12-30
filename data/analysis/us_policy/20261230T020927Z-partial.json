@@ -1,0 +1,77 @@
+{
+  "as_of": "2026-12-30T11:09:27+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261230T010927Z-partial.json",
+  "document_ids": [
+    "eia-wpsr-summary-20261223-week-ending-20261218"
+  ],
+  "sources_checked": [
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/summary.txt",
+      "period": "2026年12月18日終了週、12月23日公表",
+      "published_at": null,
+      "retrieved_at": "2026-12-30T11:09:27+09:00",
+      "result": "公式アーカイブ本文を読み、既存EIA記録と対象週、公表日、原文主要内容を照合。一致につき再保存しない。CSV表は取得失敗。最新差分全体は未確認。",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "period": "起点未確認",
+      "result": "入口のみ。個別入札未取得。",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "period": "起点未確認",
+      "result": "入口のみ。国債売買表未取得。",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period": "起点未確認",
+      "result": "一覧はLoading actions表示。個別資料未取得。",
+      "retry": true
+    }
+  ],
+  "missing_sources": [
+    "財務省報道・買戻し、FOMC、ホワイトハウス、FEC、CFIUSは今回未確認",
+    "各情報源の24時間重複を含む差分・既存メール全件照合",
+    "EIA表CSV、入札・国債オペ・制裁の個別本文と表",
+    "キューバ関連資料の残りの訳・独立検証",
+    "歴史事例の現状との構造比較及び期限到来レビュー",
+    "PostgreSQL同期・PC通知・朝まとめ取込"
+  ],
+  "facts": [
+    {
+      "document_id": "eia-wpsr-summary-20261223-week-ending-20261218",
+      "text": "12月18日終了週の商業原油在庫は前週比80万バレル増の4億2330万バレル。12月23日公表の既存記録であり今回の新着ではない。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "在庫増加は短期需給の材料だが、輸入・処理量・需要と事前予想も必要で、価格や金利の方向は特定できない。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "初期3ケースとの比較に必要な当初物価・金利・流動性・エネルギー構造は未照合。"
+    }
+  ],
+  "scenarios": {
+    "days": "供給・需要の追加統計を確認",
+    "weeks": "在庫と生産・輸入・需要の継続動向を確認",
+    "months": "物価と金利の実績を確認",
+    "currency_pairs": "両通貨の資料不足により判断保留"
+  },
+  "invalidations": [
+    "在庫変動が輸入・製油所稼働等の一時要因で説明される場合、持続的需給変化との解釈は弱まる"
+  ],
+  "review_after": null,
+  "retry": "未取得・未照合を再試行。新着なしと混同しない。",
+  "db_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "取込未確認"
+}
