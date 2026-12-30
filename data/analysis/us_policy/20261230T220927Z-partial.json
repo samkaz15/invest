@@ -1,0 +1,136 @@
+{
+  "as_of": "2026-12-30T22:09:27Z",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261230T210927Z-partial.json",
+  "document_ids": [],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "status": "入口を取得。対象期間と個別資料の全面照合は未完了。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "status": "入口を取得。対象期間と個別資料の全面照合は未完了。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "status": "入口を取得。対象期間と個別資料の全面照合は未完了。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "status": "入口を取得。対象期間と個別資料の全面照合は未完了。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "status": "入口を取得。対象期間と個別資料の全面照合は未完了。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "status": "入口を取得。対象期間と個別資料の全面照合は未完了。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "status": "入口を取得。対象期間と個別資料の全面照合は未完了。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "status": "入口を取得。対象期間と個別資料の全面照合は未完了。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "status": "入口を取得。対象期間と個別資料の全面照合は未完了。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "status": "入口を取得。対象期間と個別資料の全面照合は未完了。",
+      "coverage_start": null,
+      "coverage_end": null
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_30/download/summary.txt",
+      "published_date": "2026-12-30",
+      "published_time": "不明",
+      "previously_retrieved_at": "2026-12-30T20:09:33Z",
+      "summary_ja": "前回確認したEIA要約では12月25日までの週の商業原油在庫は前週比500万バレル増の4億2830万バレル。今回の同資料再取得はアクセス不可。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "label": "INFERENCE",
+      "text": "在庫増は需給緩和の一指標だが、需要・輸出入・織り込みに左右され、相場方向は確定できない。"
+    }
+  ],
+  "historical_comparisons": [
+    {
+      "case": "oil-shock-1973-1974",
+      "source_kind": "retrospective",
+      "text": "禁輸・減産の供給制約と週次在庫増は異なる。現在と当時のインフレ、実質金利、流動性、輸出入構造の定量比較は未了。"
+    }
+  ],
+  "scenarios": [],
+  "invalidations": [
+    "需要・生産・輸出入の変動により需給評価は変化し得る。"
+  ],
+  "review_after": null,
+  "missing_parts": [
+    "EIA週報要約再取得不可、全文訳・詳細表・PDFおよび個別知識文書保存は未了。",
+    "各情報源の資料本文・対象期間と既存記録の完全な照合は未了。",
+    "過去分析の事後レビュー、DB同期、朝のまとめへの提供、PC通知は未確認。"
+  ],
+  "retry": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ]
+}
