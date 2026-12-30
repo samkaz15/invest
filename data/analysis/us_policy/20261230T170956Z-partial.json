@@ -1,0 +1,120 @@
+{
+  "as_of": "2026-12-31T02:09:56+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261230T160951Z-partial.json",
+  "document_ids": [
+    "treasury-20261230-year-review-email-oil-partial"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "requested_period": "暫定2026-12-31 01:09:51〜02:09:56 JST及び過去未取得分。最新保存公表時刻と24時間重複の網羅照合は未完了。",
+      "result": "入口を再取得。個別資料・表の完全な差分確認は未了。",
+      "retry": true
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "requested_period": "暫定2026-12-31 01:09:51〜02:09:56 JST及び過去未取得分。最新保存公表時刻と24時間重複の網羅照合は未完了。",
+      "result": "入口を再取得。個別資料・表の完全な差分確認は未了。",
+      "retry": true
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "requested_period": "暫定2026-12-31 01:09:51〜02:09:56 JST及び過去未取得分。最新保存公表時刻と24時間重複の網羅照合は未完了。",
+      "result": "入口を再取得。個別資料・表の完全な差分確認は未了。",
+      "retry": true
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "requested_period": "暫定2026-12-31 01:09:51〜02:09:56 JST及び過去未取得分。最新保存公表時刻と24時間重複の網羅照合は未完了。",
+      "result": "入口を再取得。個別資料・表の完全な差分確認は未了。",
+      "retry": true
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "requested_period": "暫定2026-12-31 01:09:51〜02:09:56 JST及び過去未取得分。最新保存公表時刻と24時間重複の網羅照合は未完了。",
+      "result": "入口を再取得。個別資料・表の完全な差分確認は未了。",
+      "retry": true
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "requested_period": "暫定2026-12-31 01:09:51〜02:09:56 JST及び過去未取得分。最新保存公表時刻と24時間重複の網羅照合は未完了。",
+      "result": "入口を再取得。個別資料・表の完全な差分確認は未了。",
+      "retry": true
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "requested_period": "暫定2026-12-31 01:09:51〜02:09:56 JST及び過去未取得分。最新保存公表時刻と24時間重複の網羅照合は未完了。",
+      "result": "入口を再取得。個別資料・表の完全な差分確認は未了。",
+      "retry": true
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "requested_period": "暫定2026-12-31 01:09:51〜02:09:56 JST及び過去未取得分。最新保存公表時刻と24時間重複の網羅照合は未完了。",
+      "result": "週報入口と検索を再確認したが最新週報の本文・表および公表時刻を確認できず。",
+      "retry": true
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "requested_period": "暫定2026-12-31 01:09:51〜02:09:56 JST及び過去未取得分。最新保存公表時刻と24時間重複の網羅照合は未完了。",
+      "result": "入口を再取得。個別資料・表の完全な差分確認は未了。",
+      "retry": true
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "requested_period": "暫定2026-12-31 01:09:51〜02:09:56 JST及び過去未取得分。最新保存公表時刻と24時間重複の網羅照合は未完了。",
+      "result": "入口を再取得。個別資料・表の完全な差分確認は未了。",
+      "retry": true
+    }
+  ],
+  "missing_sources": [
+    "入札・買戻し・FRB売買・制裁・原油週報の個別一次本文・表・PDF",
+    "メール経路との公開URL・公表時刻・原文ハッシュの照合",
+    "歴史比較に必要な当時と現在の経済データ・期限到来レビュー",
+    "PostgreSQL同期、朝のまとめ取込及びPC通知",
+    "メール原文の残りの翻訳、公開本文、リンク先PDFと重複照合。",
+    "今回、入札・買戻し・NY連銀売買・制裁・原油週報等の個別資料と数表は未取得。"
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "document_id": "treasury-20261230-year-review-email-oil-partial",
+      "description": "米財務省の2026年総括メールはイラン原油関連制裁と供給について記述。内容は政府の主張であり独立検証未了。",
+      "published_at": null,
+      "received_at": "2026-12-30T23:35:27+09:00"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE：制裁が実際に世界の原油供給を減らす場合、エネルギー価格を通じて物価に影響し得る。代替供給、需要、既存織り込み次第で効果は変化する。"
+  ],
+  "historical_comparisons": [
+    {
+      "status": "初期ケース3件の今回再検証と当時・現在の構造比較は未実施。"
+    }
+  ],
+  "scenarios": {
+    "days": "保留",
+    "weeks": "保留",
+    "months": "保留",
+    "currency_pairs": "両国側の一次情報不足のため保留"
+  },
+  "invalidations": [
+    "制裁対象以外を含む供給量・輸出量が減少しない場合や代替供給が補う場合、供給不足という仮説は弱まる。"
+  ],
+  "review_after": null,
+  "retry": "未取得・未確認を次回再試行し、新着なしと扱わない。",
+  "db_sync": "未確認",
+  "pc_notification": "未確認",
+  "morning_summary": "取込未確認"
+}
