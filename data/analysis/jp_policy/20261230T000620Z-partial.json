@@ -1,0 +1,35 @@
+{
+  "as_of": "2026-12-30T09:06:20+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261229T230617Z-partial.json",
+  "period": "2026-12-30T08:06:17+09:00以降及び既存欠損",
+  "sources": [
+    {
+      "source": "日銀2026年11月貸出約定平均金利",
+      "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
+      "published_at": "2026-12-29T08:50:00+09:00",
+      "retrieved_at": "2026-12-30T09:06:20+09:00",
+      "result": "日銀の英語版PDFに含まれる表と日本語注記を取得。国内銀行の新規総合2.104％、長期2.328％、短期1.736％、残高総合1.653％は既存記録の主要数値と一致。同一統計・公表時刻を確認し重複登録しない。",
+      "existing_id": "jp_boj_lending_rates_202611_20261229",
+      "missing": "日本語版PDFの直接取得不可。英語版PDFの画像・図表の新規視覚確認は未実施。全文ハッシュ未比較。",
+      "inference": "貸出金利の上昇が持続すれば借入費用を通じ需要に影響し得るが、金やドル円の方向は判断できない。"
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "日本語版PDF直接取得",
+    "4件のXLSX本文・表",
+    "講演・会見・政策決定・オペ・入札・買戻しの完全な差分",
+    "Mac実機通知"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/dl/loan/yaku/yaku2611.pdf",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx"
+  ],
+  "retry": "取得失敗と未照合部分を次回再試行し、新着なしと断定しない。",
+  "rights": "原文の全文複製なし",
+  "pc_notification": "実機未確認"
+}
