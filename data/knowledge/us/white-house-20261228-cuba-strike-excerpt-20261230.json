@@ -1,0 +1,31 @@
+{
+  "id": "white-house-20261228-cuba-strike-excerpt-20261230",
+  "source_url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
+  "title_en": "Fact Sheet: President Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American Homeland",
+  "title_ja": "米政府、キューバの軍事施設への攻撃を発表",
+  "published_at": null,
+  "published_date": "2026-12-28",
+  "received_at": "2026-12-30T09:09:27+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "war",
+    "oil"
+  ],
+  "original_text": "At his direction, the United States Military and U.S. Southern Command conducted a precision strike against Cuba’s offensive drone and missile program, eliminating the military facility and naval shipyard in the Port of Havana where the regime was building, assembling, and testing attack drones.",
+  "translation_ja": "大統領の指示により、米軍と米南方軍はキューバの攻撃用ドローン・ミサイル計画を対象に精密攻撃を実施し、攻撃用ドローンの製造・組立て・試験が行われていたハバナ港の軍事施設と海軍造船所を破壊した。",
+  "facts_ja": [
+    "ホワイトハウスは米軍によるハバナ港の軍事施設と造船所への攻撃及び破壊を発表した。被害や脅威の規模は政府の主張であり独立検証していない。"
+  ],
+  "inference_ja": [
+    "原油輸送や供給への実際の途絶が確認された場合に限り、輸送費・物価に波及する可能性がある。方向と規模は未確認。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "冒頭の対象1文以外の本文は原文・訳文を未保存。全文翻訳と既存メール経路との完全重複照合は未完了。",
+    "独立検証、運航と供給への影響、PDF有無を未確認。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米政府はキューバの施設を攻撃と発表、被害や原油供給への影響は独立検証されていない",
+  "supersedes": null
+}
