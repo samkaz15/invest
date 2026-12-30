@@ -1,0 +1,41 @@
+{
+  "as_of": "2026-12-30T13:06:00+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261230T030619Z-partial.json",
+  "period": "前回2026-12-30 12:06 JST以降を中心に確認。一覧・全文の差分網羅は未確認",
+  "sources": [
+    {
+      "source": "日銀公表予定",
+      "url": "https://www.boj.or.jp/about/calendar/index.htm",
+      "result": "検索結果で12月28日の主な意見公表予定を確認。予定情報であり公表済み本文の代用ではない。"
+    },
+    {
+      "source": "日銀ニュース",
+      "url": "https://www.boj.or.jp/whatsnew.htm",
+      "result": "直接取得失敗。別の検索結果の一覧は年代混在のため差分の判定には使わない。"
+    },
+    {
+      "source": "財務省国債カレンダー",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/index.html",
+      "result": "直接取得失敗。12月28日付の発行予定2件は検索結果で発見したが本文・表および既存記録との照合は未完了。入札結果・実売買ではない。"
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "前回の決済動向PDFの残ページ・図表（再取得不可）",
+    "日銀オペ・補完供給と財務省償還予定のXLSX4件（再取得不可）",
+    "講演・会見・会合・入札・オペの完全差分、既存知識のURL・時刻・本文による網羅照合",
+    "Mac実機通知"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx",
+    "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228a.htm",
+    "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228b.htm"
+  ],
+  "retry": "直接取得失敗を新着なしと扱わず次回再試行",
+  "pc_notification": "実機未確認"
+}
