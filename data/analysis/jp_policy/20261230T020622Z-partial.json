@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-12-30T11:06:22+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261230T010626Z-partial.json",
+  "period": "2026-12-30T10:06:26+09:00以降と未取得分",
+  "sources": [
+    {
+      "source": "財務省5年利付国債第190回の窓口販売条件",
+      "url": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/shinmado20261211.htm",
+      "published_date": "2026-12-11",
+      "published_at": null,
+      "retrieved_at": "2026-12-30T11:06:22+09:00",
+      "result": "本文・表を確認。表面利率2.1％、募集価格100円43銭、募集期間12月15〜30日は既存記録のURL・公表日・主要内容と一致。発行条件であり入札や実売買の結果ではない。全文ハッシュ未照合。",
+      "existing_id": "mof-20261211-jgb5-190-retail-terms",
+      "inference": "応募実績と他の需給要因が不明のため市場方向の判断は保留。"
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "日銀オペ・国債補完供給及び財務省償還予定の表計算資料4件",
+    "講演・会見・決定会合・入札・オペ等の完全差分",
+    "Mac実機通知"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx"
+  ],
+  "retry": "各XLSXの直接取得は再度失敗。未照合期間とともに再試行し、新着なしと扱わない。",
+  "rights": "全文複製なし",
+  "pc_notification": "実機未確認"
+}
