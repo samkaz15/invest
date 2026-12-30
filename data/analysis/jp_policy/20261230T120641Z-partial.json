@@ -1,0 +1,72 @@
+{
+  "as_of": "2026-12-30T21:06:41+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261230T110552Z-partial.json",
+  "period": "前回2026-12-30 20:05:52 JST以降および以前の未取得資料。完全な差分確認は未了。",
+  "sources": [
+    {
+      "source": "日銀ニュース一覧",
+      "url": "https://www.boj.or.jp/whatsnew/index.htm",
+      "result": "入口を確認。個別講演・会合の完全な差分・全文照合は未了。",
+      "retry": true
+    },
+    {
+      "source": "財務省12月入札カレンダー",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "一覧を取得。入札及び買入消却の個別結果・完全な差分は未照合。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+      "result": "再取得を試みたが利用可能な取得ツールがアクセスエラーを返した。内容未確認。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+      "result": "再取得を試みたが利用可能な取得ツールがアクセスエラーを返した。内容未確認。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261230.xlsx",
+      "result": "再取得を試みたが利用可能な取得ツールがアクセスエラーを返した。内容未確認。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "result": "再取得を試みたが利用可能な取得ツールがアクセスエラーを返した。内容未確認。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+      "result": "再取得を試みたが利用可能な取得ツールがアクセスエラーを返した。内容未確認。",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx",
+      "result": "再取得を試みたが利用可能な取得ツールがアクセスエラーを返した。内容未確認。",
+      "retry": true
+    }
+  ],
+  "new_documents": [],
+  "existing_records_checked": [
+    "data/knowledge/jp/boj-20261230-jgb-settlement-november-2026.json"
+  ],
+  "missing": [
+    "12月28〜30日の日銀オペXLSX、国債補完供給の銘柄表",
+    "国債振替決済PDFの既確認ページ以外",
+    "財務省償還予定表",
+    "講演・会合・入札・買戻し全差分と既存記録のURL・公表時刻・内容の網羅照合",
+    "Mac実機通知"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261230.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+    "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx"
+  ],
+  "inference": "新規一次資料の内容と両国の金利等の確認不足により、需給・金利・金・ドル円の方向判断は保留。",
+  "retry": "未取得資料を再試行。取得失敗を新着なしとは扱わない。",
+  "pc_notification": "実機未確認"
+}
