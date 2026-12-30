@@ -1,0 +1,49 @@
+{
+  "as_of": "2026-12-30T15:05:51+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261230T050600Z-partial.json",
+  "period": "2026-12-30 14:06 JST以降を中心に確認。欠損の遡及分を含む。",
+  "sources": [
+    {
+      "source": "日銀オペ一覧",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "retrieved_at": "2026-12-30T15:05:51+09:00",
+      "result": "12月30日のオファー／落札結果XLSX掲載を確認。ファイル本文の取得に失敗し、オペの種別・金額・実行状況は未確認。公表時刻不明。",
+      "retry": true
+    },
+    {
+      "source": "日銀ニュース一覧",
+      "url": "https://www.boj.or.jp/whatsnew/",
+      "retrieved_at": "2026-12-30T15:05:51+09:00",
+      "result": "12月30日決済動向、12月29日貸出約定平均金利などの見出しを確認。既存の前回一覧照合範囲に含まれる。本文の網羅確認は未了。",
+      "retry": true
+    },
+    {
+      "source": "財務省12月入札カレンダー",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "retrieved_at": "2026-12-30T15:05:51+09:00",
+      "result": "一覧を取得。個別発表の全件・既存記録との網羅照合は未了。",
+      "retry": true
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "12月30日のオペXLSX本文・表（新たな再試行対象）",
+    "12月28・29日のオペおよび12月国債補完供給XLSX",
+    "11月決済動向PDFの残ページ・図表",
+    "財務省償還予定XLSX",
+    "政策・講演・会合・財務省入札と買戻しの完全差分",
+    "Mac実機通知"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261230.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+    "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx"
+  ],
+  "inference": "オペの詳細未取得につき、国債需給や金利・金・ドル円への方向を判断できない。",
+  "retry": "取得失敗を新着なしと扱わず再試行。",
+  "pc_notification": "実機未確認"
+}
