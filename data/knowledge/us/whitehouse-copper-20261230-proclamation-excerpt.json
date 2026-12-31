@@ -1,0 +1,32 @@
+{
+  "id": "whitehouse-copper-20261230-proclamation-excerpt",
+  "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+  "title_en": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
+  "title_ja": "米国、精製銅輸入への追加関税を布告",
+  "published_at": null,
+  "published_date": "2026-12-30",
+  "received_at": "2026-12-31T22:10:36+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "tariffs",
+    "other_us"
+  ],
+  "original_text": "Except as otherwise provided in this proclamation, all imports of refined copper products, as set forth in the Annex to this proclamation, shall be subject to a 15 percent tariff. This tariff shall be effective with respect to goods entered for consumption, or withdrawn from warehouse for consumption, on or after 12:01 a.m. eastern time on January 1, 2027, and shall continue in effect until 11:59 p.m. eastern time on December 31, 2027, unless such action is expressly reduced, modified, or terminated.\nThis tariff is in addition to any other duties, fees, exactions, and charges applicable to such imported refined copper products, unless stated otherwise below.\nExcept as otherwise provided in this proclamation, all imports of refined copper products, as set forth in the Annex to this proclamation, shall be subject to a 30 percent tariff with respect to goods entered for consumption, or withdrawn from warehouse for consumption, on or after 12:01 a.m. eastern time on January 1, 2028. This tariff shall continue in effect unless such action is expressly reduced, modified, or terminated.\nThis tariff is in addition to any other duties, fees, exactions, and charges applicable to such imported refined copper products, unless stated otherwise below.",
+  "translation_ja": "本布告に別段の定めがある場合を除き、本布告の附属書に定める精製銅製品のすべての輸入に15％の関税を課す。この関税は、米国東部時間2027年1月1日午前0時1分以降に消費のため輸入申告され、または保税倉庫から消費のため引き取られる貨物に適用され、明示的に引下げ、変更または終了されない限り、米国東部時間2027年12月31日午後11時59分まで有効とする。\n以下に別段の定めがない限り、この関税は当該輸入精製銅製品に適用される他の関税、手数料、賦課金および料金に追加される。\n本布告に別段の定めがある場合を除き、本布告の附属書に定める精製銅製品のすべての輸入に、米国東部時間2028年1月1日午前0時1分以降に消費のため輸入申告され、または保税倉庫から消費のため引き取られる貨物について30％の関税を課す。この関税は、明示的に引下げ、変更または終了されない限り有効とする。\n以下に別段の定めがない限り、この関税は当該輸入精製銅製品に適用される他の関税、手数料、賦課金および料金に追加される。",
+  "facts_ja": [
+    "ホワイトハウスの2026年12月30日付布告の第1・2項は、附属書対象の精製銅製品につき2027年に15%、2028年から30%の追加関税を規定。例外があり、発表時刻は不明。",
+    "商務長官は関税が国内産業を強化したとの見解を示した。これは政府側の見解で、独立検証ではない。"
+  ],
+  "inference_ja": [
+    "関税の価格転嫁があれば、銅を使う製品の費用を通じ物価に上向きの圧力となり得るが、輸入代替、対象例外、需要と金融政策次第で影響は変わる。為替や債券の方向は判断保留。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "布告のその他の条項と附属書・品目表の全文・訳は未収録。適用除外・払戻し条件を網羅的に検証していない。",
+    "既存資料全件の本文とハッシュの照合は未了。正式な発表時刻は不明。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米国は精製銅に二〇二七年一月から一五％、二八年から三〇％の関税を課すと決定した。",
+  "supersedes": null
+}
