@@ -1,0 +1,32 @@
+{
+  "id": "eia-commercial-crude-week-20261225-excerpt",
+  "source_url": "https://www.eia.gov/dnav/pet/PET_SUM_SNDW_A_EPC0_SAX_MBBL_W.htm",
+  "title_en": "Stocks of Crude Oil, Commercial (Excl. Lease Stock)",
+  "title_ja": "米国の商業原油在庫、12月25日週",
+  "published_at": null,
+  "published_date": "2026-12-30",
+  "received_at": "2026-12-31T15:09:27+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "oil"
+  ],
+  "original_text": "U.S. | 12/18/26 | 423,309; 12/25/26 | 428,269. Unit: thousand barrels.",
+  "translation_ja": "米国の商業原油在庫（リース在庫を除く、単位：千バレル）：2026年12月18日 423,309、12月25日 428,269。前週差は4,960千バレル増。",
+  "facts_ja": [
+    "12月25日週の商業原油在庫は4億2826万9000バレルで、前週比496万バレル増。",
+    "同表の公表日は2026年12月30日。公表時刻は確認できていない。"
+  ],
+  "inference_ja": [
+    "在庫だけで原油価格の方向は判断できず、輸出入・生産・精製・需要と市場の織り込みが必要。"
+  ],
+  "content_scope": "excerpt",
+  "translation_status": "partial",
+  "missing_parts": [
+    "全地域の行、脚注、関連週報の本文・PDFの完全訳は未収録。",
+    "既存記録はファイル名を確認したが、全本文・ハッシュの照合は未了。",
+    "本表以外の関連データは別途再確認する。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "米国商業原油在庫は十二月二十五日週に前週比四百九十六万バレル増えたと公表された。",
+  "supersedes": null
+}
