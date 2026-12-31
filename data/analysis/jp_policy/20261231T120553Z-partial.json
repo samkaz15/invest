@@ -1,0 +1,61 @@
+{
+  "as_of": "2026-12-31T21:05:53+09:00",
+  "status": "partial",
+  "previous_run": "data/analysis/jp_policy/20261231T110551Z-partial.json",
+  "period": "前回以降及び未取得分。対象期間の完全照合未了。",
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/whatsnew/index.htm",
+      "result": "一覧取得。対象期間の個別資料・既存記録の全面照合未了。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "日次オペ入口取得。表の内容は未確認。",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "result": "入札一覧取得。個別結果・買戻しの網羅的照合未了。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261230.xlsx",
+      "result": "再取得失敗。表未読。",
+      "retry": true
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+      "result": "再取得失敗。表未読。",
+      "retry": true
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx",
+      "result": "再取得失敗。表未読。",
+      "retry": true
+    }
+  ],
+  "new_documents": [],
+  "missing": [
+    "日銀12月28〜30日オペと国債補完供給の表",
+    "財務省償還予定表",
+    "決済動向PDFの未検証ページ・図表",
+    "貸出金利PDFの未記録系列",
+    "会合意見PDFの内容変更照合",
+    "既存記録全件の重複照合",
+    "Mac実機通知"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261230.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/slf/2026/slf202612.xlsx",
+    "https://www.mof.go.jp/jgbs/reference/appendix/syoukan/syoukan202701.xlsx",
+    "https://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+    "https://www.boj.or.jp/statistics/dl/loan/yaku/yaku2611.pdf",
+    "https://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
+  ],
+  "inference": "資料不足により金利・金・ドル円の方向判断は保留。",
+  "pc_notification": "実機未確認",
+  "retry": "未取得を新着なしとせず再試行。"
+}
