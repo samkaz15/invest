@@ -1,0 +1,35 @@
+{
+  "as_of": "2027-01-01T06:05:51+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20270101T050602-jst-partial-check.json",
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "status": "講演・会見の一覧を確認。表示上の最新講演は12月24日、最新会見掲載は12月21日。個別文書の全件照合は未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "status": "12月28〜30日のオファー・落札結果が一覧にあることを確認。各XLSXは再取得を試みたがアクセス失敗、内容未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/state_2026/",
+      "status": "一覧を取得。個別PDF・会合資料の網羅確認は未完。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "12月カレンダーを取得。個別の入札・買入結果の網羅照合は未完。"
+    }
+  ],
+  "new_documents": [],
+  "coverage": "既存知識一覧を確認したが公開URL・公表時刻・内容による全件重複判定は未了。取得失敗は新着なしとしない。",
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261230.xlsx"
+  ],
+  "missing_parts": [
+    "日銀オペ個別表、個別政策会合・講演・会見・国債入札結果、関連PDF・図表の網羅確認。"
+  ],
+  "github": "今回の新規通知対象JSONは未保存。",
+  "mac_notification": "実機未確認"
+}
