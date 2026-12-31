@@ -1,0 +1,25 @@
+{
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026",
+  "published_at": null,
+  "received_at": "2027-01-01T04:57:05+09:00",
+  "topics": [
+    "treasuries",
+    "monetary_policy"
+  ],
+  "inference_ja": "金利数値が未取得のため市場への影響は判断しない。",
+  "source": "U.S. Department of the Treasury",
+  "retrieved_at": "2027-01-01T05:03:56+09:00",
+  "id": "treasury-20261231-real-yield-curve-rate-page-partial",
+  "title_en": "Daily Treasury Real Yield Curve Rates: Treasury rates page excerpt",
+  "title_ja": "日次米国債実質利回り曲線の公開ページ（部分取得）",
+  "original_text": "Treasury Par Yield Curve Rates: These rates are commonly referred to as \"Constant Maturity Treasury\" rates, or CMTs. Yields are interpolated by the Treasury from the daily par yield curve. This curve, which relates the yield on a security to its time to maturity, is based on the closing market bid prices on the most recently auctioned Treasury securities in the over-the-counter market.",
+  "translation_ja": "財務省パー利回り曲線の金利：これらは一般に定満期国債金利（CMT）と呼ばれる。財務省は日次のパー利回り曲線から利回りを補間する。債券の利回りと残存期間の関係を表すこの曲線は、店頭市場で直近に入札された国債の引け時点の買い気配価格に基づく。",
+  "facts_ja": "取得画面にはデータ読込中と0行が表示され、指定系列の2026年12月31日の数値は取得できなかった。上記説明は名目パー利回りの一般的な算出説明であり、当該系列の数値ではない。",
+  "notification_eligible": false,
+  "translation_status": "partial",
+  "content_scope": "excerpt",
+  "missing_parts": [
+    "指定系列の金利表と数値、その他の説明および脚注の全文訳は未取得・未翻訳。"
+  ],
+  "retry_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026"
+}
