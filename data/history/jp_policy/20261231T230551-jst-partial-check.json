@@ -1,0 +1,36 @@
+{
+  "as_of": "2026-12-31T23:05:51+09:00",
+  "status": "partial",
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/whatsnew.htm",
+      "status": "取得失敗。新着の網羅的確認はできていない。再試行。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "status": "一覧ページ取得。個別オファー・結果表は未確認。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmsche_minu/index.htm",
+      "status": "会合一覧取得。個別資料・PDFの網羅確認未了。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "12月一覧取得。個別入札・買戻し表の網羅確認未了。"
+    }
+  ],
+  "existing_check": "GitHub mainのdata/knowledge/jpのファイル一覧を取得。2026-12-28公表の1月10年・30年債発行予定は対応する既存ファイル名を確認。本文・公開時刻による全件照合は未了。",
+  "new_documents": [],
+  "missing_parts": [
+    "前回の確認終了時刻と未処理期間を確定できず、講演・総裁会見・決定会合・入札およびオペ個別資料の完全性を確認していない。",
+    "日銀新着ページの取得失敗。PDF・図表は網羅的に取得していない。取得失敗を新着なしと扱わない。"
+  ],
+  "retry": [
+    "日銀新着ページ",
+    "日銀講演・会見・政策資料",
+    "日銀オペ個別結果表",
+    "財務省入札・買戻し個別資料"
+  ],
+  "github": "この履歴以外に新規知識レコードを作成していない。",
+  "mac_notification": "実機未確認"
+}
