@@ -1,0 +1,45 @@
+{
+  "id": "ofac-somalia-gl1-20261230",
+  "source_url": "https://ofac.treasury.gov/system/files/100/somalia_gl1.pdf",
+  "title_en": "Somalia General License No. 1",
+  "title_ja": "ソマリア関連制裁の一般許可第1号",
+  "published_at": null,
+  "published_date": "2026-12-30",
+  "received_at": "2027-01-01T01:09:27+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "sanctions",
+    "other_us"
+  ],
+  "original_text": "DEPARTMENT OF THE TREASURY\nWASHINGTON, D.C.\nOFFICE OF FOREIGN ASSETS CONTROL\nSomalia Sanctions Regulations\n31 CFR part 551\nGENERAL LICENSE NO. 1\nAuthorizing Certain Transactions Prohibited by Executive Order of December 30, 2026\n(a) Except as provided in paragraph (c) of this general license, all transactions prohibited by Executive Order (E.O.) of December 30, 2026 (“Addressing Threats to the United States Posed by the Situation in Somalia”) initiated on or before December 30, 2026 are authorized.\n(b) Except as provided in paragraph (c) of this general license, all financial transactions prohibited by E.O. of December 30, 2026 that are related to commercial activities are authorized through 12:01 a.m. eastern standard time, March 3, 2027.\n(c) This general license does not authorize any transactions otherwise prohibited by the Somalia Sanctions Regulations, 31 CFR part 551 (SSR), including transactions involving any person blocked pursuant to the SSR, unless separately authorized.\nBradley T. Smith\nDirector\nOffice of Foreign Assets Control\nDated: December 30, 2026",
+  "translation_ja": "米国財務省・外国資産管理局（ワシントンDC）\nソマリア制裁規則（米連邦規則集第31編第551部）\n一般許可第1号：2026年12月30日付大統領令により禁止される一定の取引を許可\n(a) 本一般許可の(c)項に定める場合を除き、2026年12月30日付大統領令「ソマリア情勢が米国にもたらす脅威への対処」によって禁止される取引のうち、2026年12月30日以前に開始されたすべての取引を許可する。\n(b) 本一般許可の(c)項に定める場合を除き、2026年12月30日付大統領令によって禁止される、商業活動に関連するすべての金融取引を、米国東部標準時2027年3月3日午前0時1分まで許可する。\n(c) 本一般許可は、ソマリア制裁規則（31 CFR第551部）により別途禁止される取引について、同規則に基づき資産凍結された者が関与する取引を含め、別途許可されない限り許可しない。\nブラッドリー・T・スミス、外国資産管理局長\n日付：2026年12月30日",
+  "facts_ja": [
+    "一般許可は2026年12月30日以前に開始された一定取引を許可し、商業活動関連の一定の金融取引を2027年3月3日米東部標準時午前0時1分まで許可する。",
+    "既存のソマリア制裁規則で別途禁止される取引には例外がある。公表時刻は不明。"
+  ],
+  "inference_ja": [
+    "原油供給や金取引への具体的影響は対象取引の実態が不明なため判断保留。"
+  ],
+  "content_scope": "full_text",
+  "translation_status": "complete",
+  "pdf": {
+    "page_count": 1,
+    "pages": [
+      {
+        "page": 1,
+        "original_text": "DEPARTMENT OF THE TREASURY\nWASHINGTON, D.C.\nOFFICE OF FOREIGN ASSETS CONTROL\nSomalia Sanctions Regulations\n31 CFR part 551\nGENERAL LICENSE NO. 1\nAuthorizing Certain Transactions Prohibited by Executive Order of December 30, 2026\n(a) Except as provided in paragraph (c) of this general license, all transactions prohibited by Executive Order (E.O.) of December 30, 2026 (“Addressing Threats to the United States Posed by the Situation in Somalia”) initiated on or before December 30, 2026 are authorized.\n(b) Except as provided in paragraph (c) of this general license, all financial transactions prohibited by E.O. of December 30, 2026 that are related to commercial activities are authorized through 12:01 a.m. eastern standard time, March 3, 2027.\n(c) This general license does not authorize any transactions otherwise prohibited by the Somalia Sanctions Regulations, 31 CFR part 551 (SSR), including transactions involving any person blocked pursuant to the SSR, unless separately authorized.\nBradley T. Smith\nDirector\nOffice of Foreign Assets Control\nDated: December 30, 2026",
+        "translation_ja": "米国財務省・外国資産管理局（ワシントンDC）\nソマリア制裁規則（米連邦規則集第31編第551部）\n一般許可第1号：2026年12月30日付大統領令により禁止される一定の取引を許可\n(a) 本一般許可の(c)項に定める場合を除き、2026年12月30日付大統領令「ソマリア情勢が米国にもたらす脅威への対処」によって禁止される取引のうち、2026年12月30日以前に開始されたすべての取引を許可する。\n(b) 本一般許可の(c)項に定める場合を除き、2026年12月30日付大統領令によって禁止される、商業活動に関連するすべての金融取引を、米国東部標準時2027年3月3日午前0時1分まで許可する。\n(c) 本一般許可は、ソマリア制裁規則（31 CFR第551部）により別途禁止される取引について、同規則に基づき資産凍結された者が関与する取引を含め、別途許可されない限り許可しない。\nブラッドリー・T・スミス、外国資産管理局長\n日付：2026年12月30日",
+        "processing_status": "complete",
+        "visual_checked": true
+      }
+    ],
+    "source_pdf_saved": false,
+    "source_pdf_save_reason": "バイナリ原本取得・埋込メタデータ安全確認未完",
+    "missing_parts": []
+  },
+  "missing_parts": [
+    "PDFバイナリ原本は取得・保存していない。関連大統領令の全文は別途確認が必要。"
+  ],
+  "notification_eligible": false,
+  "supersedes": null
+}
