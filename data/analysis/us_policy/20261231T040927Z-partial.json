@@ -1,0 +1,139 @@
+{
+  "as_of": "2026-12-31T04:09:27Z",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261231T030958Z-partial.json",
+  "document_ids": [
+    "ofac-somalia-20261230-mail-4381d3a"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "status": "入口取得。個別資料と差分期間の網羅性は未確認。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "status": "入口取得。個別資料と差分期間の網羅性は未確認。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "status": "入口取得。個別資料と差分期間の網羅性は未確認。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "status": "入口取得。個別資料と差分期間の網羅性は未確認。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "status": "入口取得。個別資料と差分期間の網羅性は未確認。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "status": "入口取得。個別資料と差分期間の網羅性は未確認。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "status": "入口取得。個別資料と差分期間の網羅性は未確認。個別発表及び大統領令・一般許可PDFは取得失敗。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "status": "入口取得。個別資料と差分期間の網羅性は未確認。12月30日要約の再取得失敗。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "status": "入口取得。個別資料と差分期間の網羅性は未確認。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "status": "入口取得。個別資料と差分期間の網羅性は未確認。",
+      "coverage_start": null,
+      "coverage_end": null
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "text": "既存財務省メール記録は、ソマリア関連大統領令への署名と一般許可第1号の発出を伝える。本文の対象範囲・適用条件はリンク先の取得失敗により未検証。",
+      "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4381d3a",
+      "published_at": null,
+      "received_at": "2026-12-31T12:15:00+09:00",
+      "translation_ja": "本日、大統領は「ソマリア情勢が米国にもたらす脅威への対処」と題する新たな大統領令に署名しました。また、米国財務省外国資産管理局は、2026年12月30日付大統領令により禁止される一定の取引を許可するソマリア一般許可第1号を発出します。詳細は最近の措置のページをご覧ください。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "label": "INFERENCE",
+      "text": "対象と例外が確認できていないため原油供給、金取引、米国債への具体的影響は判断保留。"
+    }
+  ],
+  "historical_comparisons": [],
+  "scenarios": [],
+  "invalidations": [
+    "原文の対象範囲・施行日・許可条件の確認により関連性判断を修正する。"
+  ],
+  "review_after": null,
+  "missing_parts": [
+    "全10情報源の個別本文・表と差分期間の網羅的確認、既存記録との全面照合未了。取得不全は新着なしを意味しない。",
+    "ソマリア関連の個別発表および両PDF全ページ、表・脚注・訳文は未取得。",
+    "EIA週報要約再取得失敗。歴史ケース照合、事後レビュー、通貨双方の根拠と日週月シナリオ未了。",
+    "PostgreSQL同期、朝のまとめへの提供、PC通知は未確認。"
+  ],
+  "retry": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "retry_urls": [
+    "https://ofac.treasury.gov/recent-actions/20261230",
+    "https://ofac.treasury.gov/system/files/100/eo_20261230.pdf",
+    "https://ofac.treasury.gov/system/files/100/somalia_gl1.pdf",
+    "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_30/download/summary.txt"
+  ]
+}
