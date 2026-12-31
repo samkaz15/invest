@@ -1,0 +1,32 @@
+{
+  "id": "ofac-somalia-20261230-mail-4381d3a",
+  "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4381d3a",
+  "title_en": "Issuance of Executive Order Addressing Threats to the United States Posed by the Situation in Somalia; Issuance of Somalia General License",
+  "title_ja": "ソマリア情勢に関する大統領令と一般許可の発出",
+  "published_at": null,
+  "received_at": "2026-12-31T12:15:00+09:00",
+  "topics": [
+    "sanctions",
+    "other_us"
+  ],
+  "original_text": "Today, the President has signed a new Executive Order, \"Addressing Threats to the United States by the Situation in Somalia.\"\n\nAdditionally, the United States Department of the Treasury's Office of Foreign Assets Control (OFAC) is issuing Somalia General License 1, \"Authorizing Certain Transactions Prohibited by Executive Order of December 30, 2026.\"\n\nFor more information on this specific action, please visit our Recent Actions page.",
+  "translation_ja": "本日、大統領は「ソマリア情勢が米国にもたらす脅威への対処」と題する新たな大統領令に署名しました。\n\nまた、米国財務省外国資産管理局（OFAC）は、「2026年12月30日付大統領令により禁止される一定の取引を許可する」と題するソマリア一般許可第1号を発出します。\n\nこの措置の詳細については、最近の措置のページをご覧ください。",
+  "facts_ja": [
+    "メール本文が大統領令への署名と一般許可第1号の発出を伝えている。リンク先の独立した確認は取得失敗のため未了。",
+    "メール受信は2026年12月31日12時15分JST。発表時刻不明。"
+  ],
+  "inference_ja": [],
+  "content_scope": "full_translation",
+  "translation_status": "partial",
+  "notification_eligible": false,
+  "missing_parts": [
+    "一般許可および大統領令の各PDFとOFAC個別発表が取得不能。各ページ・図表・脚注・原文・訳文・適用条件は未確認。",
+    "リンク資料の全文を読めず、金・原油・米国債への間接的関連を判断できないため再判定する。",
+    "既存記録の検索は実施したが検索索引の完全性は未確認。"
+  ],
+  "retry_urls": [
+    "https://ofac.treasury.gov/system/files/100/eo_20261230.pdf",
+    "https://ofac.treasury.gov/system/files/100/somalia_gl1.pdf",
+    "https://ofac.treasury.gov/recent-actions/20261230"
+  ]
+}
