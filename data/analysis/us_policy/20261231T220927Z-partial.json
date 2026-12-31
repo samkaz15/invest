@@ -1,0 +1,135 @@
+{
+  "as_of": "2027-01-01T07:09:27+09:00",
+  "status": "partial",
+  "document_ids": [
+    "eia-wpsr-summary-20261230"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2027-01-01T07:09:27+09:00",
+      "coverage": "前回06:09から今回07:09 JSTおよび24時間重複範囲の個別資料は網羅未確認",
+      "status": "入口確認。個別発表・表の網羅確認は未完。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2027-01-01T07:09:27+09:00",
+      "coverage": "前回06:09から今回07:09 JSTおよび24時間重複範囲の個別資料は網羅未確認",
+      "status": "入口確認。個別発表・表の網羅確認は未完。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2027-01-01T07:09:27+09:00",
+      "coverage": "前回06:09から今回07:09 JSTおよび24時間重複範囲の個別資料は網羅未確認",
+      "status": "入口確認。個別発表・表の網羅確認は未完。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2027-01-01T07:09:27+09:00",
+      "coverage": "前回06:09から今回07:09 JSTおよび24時間重複範囲の個別資料は網羅未確認",
+      "status": "入口確認。個別発表・表の網羅確認は未完。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2027-01-01T07:09:27+09:00",
+      "coverage": "前回06:09から今回07:09 JSTおよび24時間重複範囲の個別資料は網羅未確認",
+      "status": "入口確認。個別発表・表の網羅確認は未完。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2027-01-01T07:09:27+09:00",
+      "coverage": "前回06:09から今回07:09 JSTおよび24時間重複範囲の個別資料は網羅未確認",
+      "status": "入口確認。個別発表・表の網羅確認は未完。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2027-01-01T07:09:27+09:00",
+      "coverage": "前回06:09から今回07:09 JSTおよび24時間重複範囲の個別資料は網羅未確認",
+      "status": "入口確認。個別発表・表の網羅確認は未完。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2027-01-01T07:09:27+09:00",
+      "coverage": "前回06:09から今回07:09 JSTおよび24時間重複範囲の個別資料は網羅未確認",
+      "status": "入口と週報要約本文を確認、詳細表・PDF未完"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2027-01-01T07:09:27+09:00",
+      "coverage": "前回06:09から今回07:09 JSTおよび24時間重複範囲の個別資料は網羅未確認",
+      "status": "入口確認。個別発表・表の網羅確認は未完。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2027-01-01T07:09:27+09:00",
+      "coverage": "前回06:09から今回07:09 JSTおよび24時間重複範囲の個別資料は網羅未確認",
+      "status": "入口確認。個別発表・表の網羅確認は未完。"
+    }
+  ],
+  "missing_sources": [
+    "10情報源の個別資料・表・PDFを含む差分の網羅確認",
+    "財務省入札・買戻しとNY連銀売買の個別実績",
+    "州の選挙認証",
+    "過去分析のreview_after全件と価格データ",
+    "通貨ペア両側の最新資料",
+    "2026年12月31日の個別国債入札結果。検索で得られた2025年のPDFは対象外。"
+  ],
+  "facts": [
+    {
+      "type": "FACT",
+      "detail": "EIA要約は12月25日終了週の商業原油在庫が前週比500万バレル増の4億2830万バレルと記載。",
+      "published_date": "2026-12-30",
+      "published_time": "不明",
+      "retrieved_at": "2027-01-01T07:09:27+09:00",
+      "url": "https://ir.eia.gov/wpsr/summary.txt"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 在庫増が持続的な需給緩和を示し原油価格を抑えればエネルギー物価圧力を弱め、金利見通しへ波及し得る。予想との差、輸出入・稼働率を確認する必要がある。"
+  ],
+  "historical_comparisons": [
+    {
+      "case": "oil-shock-1973-1974",
+      "common": "エネルギー供給と物価の関係",
+      "difference": "1973年は禁輸・減産を伴った供給制約で、今回の在庫増と状況は異なる。初期インフレ、実質金利、流動性、当時と現在の輸出入構造は比較資料不足。後年の解説を当時情報として使わない。"
+    }
+  ],
+  "scenarios": {
+    "days": "在庫増が市場予想を上回れば原油需給に緩和方向の材料となり得るが、予想は未取得。",
+    "weeks": "在庫増が続き需要が弱ければエネルギー物価圧力を弱め得る。",
+    "months": "エネルギー価格の変化が持続すればインフレと金利見通しに波及し得る。USD/JPY、EUR/USDなどは両側の資料不足で判断保留。"
+  },
+  "invalidations": [
+    "需要増または供給障害",
+    "在庫増が輸入や稼働率の一時要因",
+    "米国外の金融政策や実質金利が反対方向に変化"
+  ],
+  "review_after": "2027-01-02T07:09:27+09:00",
+  "retry_urls": [
+    "https://home.treasury.gov/news/press-releases",
+    "https://www.treasurydirect.gov/auctions/results/",
+    "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+    "https://www.whitehouse.gov/presidential-actions/",
+    "https://ofac.treasury.gov/recent-actions",
+    "https://www.eia.gov/petroleum/supply/weekly/",
+    "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+    "https://www.cfius.gov/"
+  ],
+  "db_status": "同期 run 53030236000 は失敗を確認。現在のPostgreSQL反映は未確認。",
+  "pc_notification": "実機未確認",
+  "history_status": "史料付き3件は初期要約であり、全経済史や予測精度の検証済みを意味しない。",
+  "prior_review": "20261231T210927Z-partial は review_after 未到来。過去分析全件の点検は未完。"
+}
