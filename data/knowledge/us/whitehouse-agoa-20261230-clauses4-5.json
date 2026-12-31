@@ -1,0 +1,32 @@
+{
+  "id": "whitehouse-agoa-20261230-clauses4-5",
+  "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/",
+  "title_en": "To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes",
+  "title_ja": "米国、南アフリカとルワンダのAGOA受益資格を終了",
+  "published_at": null,
+  "published_date": "2026-12-30",
+  "received_at": "2027-01-01T04:09:26+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "tariffs",
+    "other_us"
+  ],
+  "original_text": "(4) The designations of Rwanda and South Africa as beneficiary sub-Saharan African countries for purposes of section 506A of the Trade Act are terminated, effective January 1, 2027.\n(5) In order to reflect in the HTSUS that beginning January 1, 2027, Rwanda and South Africa shall no longer be designated as beneficiary sub-Saharan African countries, general note 16(a) to the HTSUS is modified by deleting “Republic of Rwanda” and “Republic of South Africa” from the list of beneficiary sub-Saharan African countries. U.S. note 7(a) to subchapter II of chapter 98 of the HTSUS is modified by deleting “Rwanda,” and “South Africa,” from the list of beneficiary countries. U.S. note 1 to subchapter XIX of chapter 98 of the HTSUS is modified by deleting “Rwanda,” and “South Africa,” from the list of beneficiary countries.",
+  "translation_ja": "(4) 貿易法第506A条の適用上、ルワンダおよび南アフリカを受益対象サハラ以南アフリカ諸国とする指定を、2027年1月1日をもって終了する。\n(5) 2027年1月1日以降、ルワンダおよび南アフリカが受益対象サハラ以南アフリカ諸国に指定されなくなることを米国統一関税率表に反映するため、同表の一般注記16(a)にある受益対象サハラ以南アフリカ諸国の一覧から「ルワンダ共和国」および「南アフリカ共和国」を削除する。同表第98類第II節の米国注記7(a)の受益国一覧から「ルワンダ」および「南アフリカ」を削除する。同表第98類第XIX節の米国注記1の受益国一覧からも「ルワンダ」および「南アフリカ」を削除する。",
+  "facts_ja": [
+    "大統領布告はルワンダと南アフリカのAGOA上の受益国指定を2027年1月1日付で終了すると規定。",
+    "米国の発表時刻は不明。附属書・対象品目別の税率は未確認。"
+  ],
+  "inference_ja": [
+    "優遇終了が適用対象製品の輸入費用を高めれば輸入者や現地の輸出業者に影響し得るが、代替関税・調達先・品目が不明のため金利・為替方向は保留。"
+  ],
+  "translation_status": "partial",
+  "content_scope": "excerpt",
+  "missing_parts": [
+    "布告全体の残りの条項・附属書の表及び脚注は未翻訳。発表時刻・対象品目別の実適用税率未確認。",
+    "一次資料の既存全レコードのURL・内容ハッシュ照合は未完。"
+  ],
+  "notification_eligible": true,
+  "summary_ja_40": "大統領は南アとルワンダのアフリカ向け優遇資格を二〇二七年一月から終了すると決定。",
+  "supersedes": null
+}
