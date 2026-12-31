@@ -1,0 +1,30 @@
+{
+  "id": "whitehouse-20261231-seven-laws",
+  "source_url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/",
+  "title_en": "President Trump Signed 7 Congressional Bills Into Law",
+  "title_ja": "米大統領、車両安全保障法など7法案に署名",
+  "published_at": null,
+  "published_date": "2026-12-31",
+  "received_at": "2027-01-01T03:09:30+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "investment_policy",
+    "other_us"
+  ],
+  "original_text": "On Wednesday, December 30, 2026, the President signed into law:\nH.R. 1628, the “761st Tank Battalion Congressional Gold Medal Act,” which awards a Congressional Gold Medal to the 761st Tank Battalion, collectively, in recognition of their crucial role in the success of Allied Forces in Europe and for the example they set as the first Black soldiers to go to war as part of an American armored unit;\nH.R. 2001, the “Action for Dental Health Act,” which authorizes a program of grants to States to address dental workforce needs;\nH.R. 5182, which makes technical amendments related to title 54, United States Code, National Park Service and Related Programs, as necessary to keep the title in the Code current and improve the clarity of enacted statute;\nH.R. 7273, the “NASA Authorization Act,” which reauthorizes the National Aeronautics and Space Administration for Fiscal Year 2027;\nH.R. 8730, the “Connected Vehicle Security Act of 2026,” which prohibits the importation, sale, or introduction into the United States of connected motor vehicles and related hardware and software that is controlled by or originates in certain adversarial countries;\nH.R. 11424, the “Sam Graves Water Resources Development Act of 2026,” which authorizes construction of Army Corps of Engineers water resources projects for flood risk management, navigation, hurricane and storm damage risk reduction, and ecosystem restoration; modifies previously authorized projects; and contains other water related provisions; and\nS. 257, the “Promoting Resilient Supply Chains Act of 2025,” which requires the Department of Commerce to establish a Supply Chain Resilience Working Group, and develop a National Strategy on critical supply chain resiliency and manufacturing.",
+  "translation_ja": "2026年12月30日水曜日、大統領は以下の法案に署名し、法律とした。\nH.R.1628「第761戦車大隊議会名誉黄金勲章法」：欧州における連合軍の成功への重要な役割と、米国の機甲部隊の一員として初めて戦場に赴いた黒人兵士として模範を示したことをたたえ、第761戦車大隊全体に議会名誉黄金勲章を授与する。\nH.R.2001「歯科保健行動法」：歯科人材の需要に対応するため州への助成プログラムを認める。\nH.R.5182：米国法典第54編「国立公園局および関連プログラム」を現行の状態に保ち、制定法の明確性を改善するため必要な技術的改正を行う。\nH.R.7273「NASA授権法」：2027会計年度の米航空宇宙局について授権を更新する。\nH.R.8730「2026年コネクテッド車両安全保障法」：一定の敵対国が支配し、またはそれらの国を原産とする通信機能付き自動車および関連ハードウェア・ソフトウェアの米国への輸入、販売または導入を禁止する。\nH.R.11424「2026年サム・グレーブズ水資源開発法」：洪水リスク管理、航行、ハリケーン・暴風雨被害の軽減、生態系の回復を目的とする陸軍工兵隊の水資源事業の建設を認可し、既存認可事業を変更するほか、その他の水関連規定を含む。\nS.257「2025年強靱なサプライチェーン促進法」：商務省にサプライチェーン強靱化作業部会の設置と、重要なサプライチェーンの強靱性および製造に関する国家戦略の策定を求める。",
+  "facts_ja": [
+    "ホワイトハウスは2026年12月30日に7法案が署名されたと31日付で公表。発表時刻は不明。",
+    "通信機能付き車両・関連機器の対象には一定の敵対国に関する禁止があると公表。原法の定義・施行条件は未確認。"
+  ],
+  "inference_ja": [
+    "対象の範囲次第では車両や部品の調達を組み替え、供給費用に影響し得る。物価・金利・為替の方向は不明。"
+  ],
+  "translation_status": "complete",
+  "content_scope": "full_text",
+  "missing_parts": [
+    "この発表に含まれない各法律の原文、定義、施行日、例外・規則は未取得。"
+  ],
+  "notification_eligible": false,
+  "supersedes": null
+}
