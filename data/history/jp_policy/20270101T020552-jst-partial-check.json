@@ -1,0 +1,31 @@
+{
+  "as_of": "2027-01-01T02:05:52+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20270101T010554-jst-partial-check.json",
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "status": "一覧を再取得。12月28・29・30日オペXLSXの直接再取得は3件とも失敗。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "status": "講演・会見一覧を再取得。個別文書の網羅確認は未完。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "入札一覧を取得。個別結果・買戻しの網羅確認未完。"
+    }
+  ],
+  "existing_check": "GitHub mainの日本知識レコード名を確認。前回までの未処理期間と公開URL・内容の全件照合は未確定。",
+  "new_documents": [],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261230.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx"
+  ],
+  "missing_parts": [
+    "各XLSXの取引内容・表、個別講演・会見・政策・国債資料とその図表・PDFの網羅確認。二次情報は発見の補助であり公式の結果として扱わない。取得失敗を新着なしと扱わない。"
+  ],
+  "mac_notification": "実機未確認",
+  "github": "新規知識レコードは未保存。"
+}
