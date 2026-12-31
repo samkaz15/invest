@@ -1,0 +1,192 @@
+{
+  "as_of": "2026-12-31T15:09:26Z",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261231T140928Z-partial.json",
+  "document_ids": [
+    "ofac-somalia-20261230-mail-4381d3a",
+    "eia-commercial-crude-week-20261225-excerpt",
+    "whitehouse-copper-20261230-proclamation-excerpt",
+    "eia-wpsr-summary-20261230"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "status": "入口を確認。差分期間の個別資料の全件照合未完。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "status": "入口を確認。差分期間の個別資料の全件照合未完。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "status": "今回未確認。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "status": "今回未確認。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "status": "今回未確認。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "status": "入口を確認。差分期間の個別資料の全件照合未完。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "status": "入口を確認。差分期間の個別資料の全件照合未完。一覧は動的表示で内容が読み取れない。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "status": "入口を確認。差分期間の個別資料の全件照合未完。12月30日週報要約全文を取得・訳出。9ページ詳細表PDFは1ページの一部を取得、全訳・視覚確認未完。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "status": "今回未確認。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "status": "今回未確認。",
+      "coverage_start": null,
+      "coverage_end": null
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "text": "既存財務省メール記録は、ソマリア関連大統領令への署名と一般許可第1号の発出を伝える。本文の対象範囲・適用条件はリンク先の取得失敗により未検証。",
+      "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4381d3a",
+      "published_at": null,
+      "received_at": "2026-12-31T12:15:00+09:00",
+      "translation_ja": "本日、大統領は「ソマリア情勢が米国にもたらす脅威への対処」と題する新たな大統領令に署名しました。また、米国財務省外国資産管理局は、2026年12月30日付大統領令により禁止される一定の取引を許可するソマリア一般許可第1号を発出します。詳細は最近の措置のページをご覧ください。"
+    },
+    {
+      "label": "FACT",
+      "source_url": "https://www.eia.gov/dnav/pet/PET_SUM_SNDW_A_EPC0_SAX_MBBL_W.htm",
+      "published_at": null,
+      "published_date": "2026-12-30",
+      "retrieved_at": "2026-12-31T15:09:27+09:00",
+      "text": "12月25日週の商業原油在庫は4億2826万9000バレル、前週比496万バレル増。",
+      "translation_ja": "米国の商業原油在庫（リース在庫を除く、千バレル）：12月18日423,309、12月25日428,269。"
+    },
+    {
+      "label": "FACT",
+      "text": "12月30日付ホワイトハウス布告の第1・2項は、附属書対象の精製銅製品に2027年から15%、2028年から30%の追加関税を規定。附属書と例外条件の全容は未確認。政府による産業強化の評価は独立検証していない。",
+      "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+      "published_at": null,
+      "published_date": "2026-12-30",
+      "retrieved_at": "2026-12-31T22:10:36+09:00",
+      "translation_ja": "本布告に別段の定めがある場合を除き、本布告の附属書に定める精製銅製品のすべての輸入に15％の関税を課す。この関税は、米国東部時間2027年1月1日午前0時1分以降に消費のため輸入申告され、または保税倉庫から消費のため引き取られる貨物に適用され、明示的に引下げ、変更または終了されない限り、米国東部時間2027年12月31日午後11時59分まで有効とする。\n以下に別段の定めがない限り、この関税は当該輸入精製銅製品に適用される他の関税、手数料、賦課金および料金に追加される。\n本布告に別段の定めがある場合を除き、本布告の附属書に定める精製銅製品のすべての輸入に、米国東部時間2028年1月1日午前0時1分以降に消費のため輸入申告され、または保税倉庫から消費のため引き取られる貨物について30％の関税を課す。この関税は、明示的に引下げ、変更または終了されない限り有効とする。\n以下に別段の定めがない限り、この関税は当該輸入精製銅製品に適用される他の関税、手数料、賦課金および料金に追加される。"
+    },
+    {
+      "label": "FACT",
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_30/download/summary.txt",
+      "published_at": null,
+      "published_date": "2026-12-30",
+      "retrieved_at": "2027-01-01T00:09:26+09:00",
+      "text": "EIAは12月25日週の商業原油在庫が500万バレル増加、原油輸入が日量42万バレル減少したと報告。要約値は丸め値。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "label": "INFERENCE",
+      "text": "対象と例外が確認できていないため原油供給、金取引、米国債への具体的影響は判断保留。"
+    },
+    {
+      "label": "INFERENCE",
+      "text": "在庫増は他条件が同じなら需給緩和の材料だが、輸出入・精製・需要、事前の市場予想次第で原油価格や金利の反応は決まる。"
+    },
+    {
+      "label": "INFERENCE",
+      "text": "関税が価格に転嫁されれば、銅を使用する製品の費用と物価に上向きの圧力となり得る。輸入代替、例外、需要や金融政策に左右され、為替・債券価格の方向は不明。"
+    }
+  ],
+  "historical_comparisons": [
+    {
+      "status": "insufficient_current_data",
+      "text": "3件の初期ケースを再確認。1973年は石油供給制約、2007〜09年は信用・需要収縮、2020年は国債等の購入と金融緩和。前2件は後年の解説であり当時の情報として使わない。現在の初期インフレ、実質金利、財政、エネルギー構造と織込みが不足し同一視できない。時系列・精度検証なし。"
+    }
+  ],
+  "scenarios": [],
+  "invalidations": [
+    "原文の対象範囲・施行日・許可条件の確認により関連性判断を修正する。"
+  ],
+  "review_after": null,
+  "missing_parts": [
+    "10情報源の差分期間、個別資料・表と既存記録の網羅的照合未了。取得失敗を新着なしと扱わない。",
+    "OFACソマリア関連発表、両PDF、EIA週報要約の再取得失敗。各ページ・表・脚注・全文訳は未完。",
+    "国債入札・買戻し・NY連銀の個別結果表、歴史比較、通貨双方の資料、日週月シナリオ、事後レビュー未了。",
+    "先に確認したDB同期は失敗。現在のPostgreSQL反映・朝のまとめ・PC通知は未確認。",
+    "銅布告の附属書、その他の条項と例外、他の12月30日付布告の全文訳は未完。",
+    "今回も個別資料と既存記録の完全照合ができておらず、新規なしとは判断しない。前回から新たな知識JSONの保存なし。",
+    "EIA週報要約は今回取得できたが、詳細表9ページの全文訳と視覚確認は未完。5情報源以外は今回未確認。"
+  ],
+  "retry": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "retry_urls": [
+    "https://ofac.treasury.gov/recent-actions/20261230",
+    "https://ofac.treasury.gov/system/files/100/eo_20261230.pdf",
+    "https://ofac.treasury.gov/system/files/100/somalia_gl1.pdf",
+    "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_30/download/summary.txt",
+    "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+    "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/",
+    "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/"
+  ],
+  "sync_status": {
+    "result": "failure",
+    "run_url": "https://github.com/samkaz15/invest/actions/runs/52970733149",
+    "postgresql": "今回新規レコードの反映は未確認"
+  }
+}
