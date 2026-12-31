@@ -1,0 +1,23 @@
+{
+  "as_of": "2027-01-01T04:37:54+09:00",
+  "status": "partial",
+  "processed_document": "treasury-trump-accounts-20261231-43827a3-mail",
+  "received_at": "2027-01-01T04:35:50+09:00",
+  "classification": "investment_policy; 金・関税・原油・国債に関する具体的記載なし",
+  "github_record": "saved",
+  "translation": "saved",
+  "public_source_status": "公開本文は取得失敗。メール本文は取得。問い合わせ・個人化情報は除外。",
+  "notification_eligible": false,
+  "database_sync": {
+    "status": "in_progress",
+    "url": "https://github.com/samkaz15/invest/actions/runs/53026874131",
+    "previous_status": "failure",
+    "previous_url": "https://github.com/samkaz15/invest/actions/runs/53022930365",
+    "postgresql": "反映未確認"
+  },
+  "retry": [
+    "公開本文の再取得",
+    "DB同期結果の確認"
+  ],
+  "mac_notification": "実機未確認"
+}
