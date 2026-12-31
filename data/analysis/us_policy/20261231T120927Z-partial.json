@@ -1,0 +1,164 @@
+{
+  "as_of": "2026-12-31T12:09:27Z",
+  "status": "partial",
+  "previous_run": "data/analysis/us_policy/20261231T110927Z-partial.json",
+  "document_ids": [
+    "ofac-somalia-20261230-mail-4381d3a",
+    "eia-commercial-crude-week-20261225-excerpt"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "status": "入口取得。差分期間の個別資料・表と既存記録の網羅的照合未了。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "status": "入口取得。差分期間の個別資料・表と既存記録の網羅的照合未了。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "status": "入口取得。差分期間の個別資料・表と既存記録の網羅的照合未了。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "status": "入口取得。差分期間の個別資料・表と既存記録の網羅的照合未了。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "status": "入口取得。差分期間の個別資料・表と既存記録の網羅的照合未了。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "status": "入口取得。差分期間の個別資料・表と既存記録の網羅的照合未了。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "status": "入口取得。差分期間の個別資料・表と既存記録の網羅的照合未了。個別発表と両PDFの再取得失敗。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "status": "入口取得。差分期間の個別資料・表と既存記録の網羅的照合未了。週報要約の再取得失敗。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "status": "入口取得。差分期間の個別資料・表と既存記録の網羅的照合未了。",
+      "coverage_start": null,
+      "coverage_end": null
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "status": "入口取得。差分期間の個別資料・表と既存記録の網羅的照合未了。",
+      "coverage_start": null,
+      "coverage_end": null
+    }
+  ],
+  "missing_sources": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "facts": [
+    {
+      "label": "FACT",
+      "text": "既存財務省メール記録は、ソマリア関連大統領令への署名と一般許可第1号の発出を伝える。本文の対象範囲・適用条件はリンク先の取得失敗により未検証。",
+      "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4381d3a",
+      "published_at": null,
+      "received_at": "2026-12-31T12:15:00+09:00",
+      "translation_ja": "本日、大統領は「ソマリア情勢が米国にもたらす脅威への対処」と題する新たな大統領令に署名しました。また、米国財務省外国資産管理局は、2026年12月30日付大統領令により禁止される一定の取引を許可するソマリア一般許可第1号を発出します。詳細は最近の措置のページをご覧ください。"
+    },
+    {
+      "label": "FACT",
+      "source_url": "https://www.eia.gov/dnav/pet/PET_SUM_SNDW_A_EPC0_SAX_MBBL_W.htm",
+      "published_at": null,
+      "published_date": "2026-12-30",
+      "retrieved_at": "2026-12-31T15:09:27+09:00",
+      "text": "12月25日週の商業原油在庫は4億2826万9000バレル、前週比496万バレル増。",
+      "translation_ja": "米国の商業原油在庫（リース在庫を除く、千バレル）：12月18日423,309、12月25日428,269。"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    {
+      "label": "INFERENCE",
+      "text": "対象と例外が確認できていないため原油供給、金取引、米国債への具体的影響は判断保留。"
+    },
+    {
+      "label": "INFERENCE",
+      "text": "在庫増は他条件が同じなら需給緩和の材料だが、輸出入・精製・需要、事前の市場予想次第で原油価格や金利の反応は決まる。"
+    }
+  ],
+  "historical_comparisons": [
+    {
+      "status": "insufficient_current_data",
+      "text": "初期3ケースを確認。1973年石油ショックは供給制約の後年の史料、2007〜09年は信用・需要危機の後年の史料、2020年3月のFRB方針は当時の公表資料。現在の供給影響や初期条件が未確認で具体的な類似性は判断できない。後年の解説を当時の情報として扱わない。"
+    }
+  ],
+  "scenarios": [],
+  "invalidations": [
+    "原文の対象範囲・施行日・許可条件の確認により関連性判断を修正する。"
+  ],
+  "review_after": null,
+  "missing_parts": [
+    "10情報源の差分期間、個別資料・表と既存記録の網羅的照合未了。取得失敗を新着なしと扱わない。",
+    "OFACソマリア関連発表、両PDF、EIA週報要約の再取得失敗。各ページ・表・脚注・全文訳は未完。",
+    "国債入札・買戻し・NY連銀の個別結果表、歴史比較、通貨双方の資料、日週月シナリオ、事後レビュー未了。",
+    "先に確認したDB同期は失敗。現在のPostgreSQL反映・朝のまとめ・PC通知は未確認。"
+  ],
+  "retry": [
+    "treasury_news",
+    "treasury_auctions",
+    "treasury_buybacks",
+    "fed_fomc",
+    "nyfed_operations",
+    "white_house",
+    "ofac",
+    "eia_petroleum",
+    "fec_results",
+    "cfius"
+  ],
+  "retry_urls": [
+    "https://ofac.treasury.gov/recent-actions/20261230",
+    "https://ofac.treasury.gov/system/files/100/eo_20261230.pdf",
+    "https://ofac.treasury.gov/system/files/100/somalia_gl1.pdf",
+    "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_30/download/summary.txt"
+  ],
+  "sync_status": {
+    "run_url": "https://github.com/samkaz15/invest/actions/runs/52913798195",
+    "result": "failure",
+    "error": "日時のnull値にreplaceを呼び出したAttributeError。対象となったレコード名はログ上未特定。",
+    "postgresql": "未確認"
+  }
+}
