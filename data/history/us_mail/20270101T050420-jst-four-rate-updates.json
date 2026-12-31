@@ -1,0 +1,32 @@
+{
+  "recorded_at": "2027-01-01T05:04:20+09:00",
+  "status": "partial",
+  "summary": "財務省の4通のメール本文を読み、個別JSONと日本語訳、リンク先ページの部分記録をそれぞれGitHub mainに保存した。",
+  "github_saved": true,
+  "records": [
+    "data/knowledge/us/treasury-20261231-long-term-rate-update-email.json",
+    "data/knowledge/us/treasury-20261231-long-term-rate-page-partial.json",
+    "data/knowledge/us/treasury-20261231-real-long-term-rate-update-email.json",
+    "data/knowledge/us/treasury-20261231-real-long-term-rate-page-partial.json",
+    "data/knowledge/us/treasury-20261231-real-yield-curve-rate-update-email.json",
+    "data/knowledge/us/treasury-20261231-real-yield-curve-rate-page-partial.json",
+    "data/knowledge/us/treasury-20261231-yield-curve-rate-update-email.json",
+    "data/knowledge/us/treasury-20261231-yield-curve-rate-page-partial.json"
+  ],
+  "missing_parts": "4種類の公式ページはいずれも読み込み中・0行で、2026年12月31日の金利表と数値を取得できていない。メールに数値はない。各ページの全文・脚注の翻訳は未完。",
+  "retry_urls": [
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_long_term_rate&field_tdr_date_value=2026",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_long_term&field_tdr_date_value=2026",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+  ],
+  "retry_instruction": "表を再取得し、新IDとsupersedesで不足を補完する。",
+  "database": {
+    "status": "unconfirmed",
+    "workflow_url": "https://github.com/samkaz15/invest/actions/runs/53030236000",
+    "workflow_status_at_check": "pending",
+    "previous_known_failure": "https://github.com/samkaz15/invest/actions/runs/53029896442"
+  },
+  "mac_notification": "実機通知の成否は未確認。",
+  "morning_summary": "メール内容、部分翻訳、数値欠損、GitHubとDBの結果を朝のまとめに提供する。"
+}
