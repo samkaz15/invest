@@ -1,0 +1,47 @@
+{
+  "as_of": "2027-01-01T00:05:54+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20261231T230551-jst-partial-check.json",
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/",
+      "status": "ホームを取得。個別の新着を網羅確認していない。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "status": "講演・会見一覧を取得。個別本文の期間全体の確認は未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "status": "オペ一覧取得。個別結果表の全件取得未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/state_2026/",
+      "status": "金融市場調節方針一覧を取得。個別PDFの全ページ確認は未完。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "12月の入札一覧を取得。個別結果・買戻し表の網羅確認未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/whatsnew.htm",
+      "status": "再取得失敗。"
+    }
+  ],
+  "existing_check": "日本の保存文書一覧を確認。12月28日の10年・30年債発行予定等に対応する名前を確認。既存レコードの全内容・公表時刻と新資料の網羅照合は未完。",
+  "new_documents": [],
+  "coverage": "前回までの完全な確認範囲が不明のため、過去の未処理範囲を確定できない。",
+  "retry": [
+    "日銀新着ページ",
+    "講演・会見個別資料",
+    "金融政策決定会合の個別PDF",
+    "日銀オペ結果表",
+    "財務省の入札・買戻し結果表"
+  ],
+  "missing_parts": [
+    "個別PDFの全ページ、表・図版、オペ・入札の詳細。取得できない部分を新着なしと扱わない。",
+    "新規知識レコードの全件照合・公開時刻・修正の有無は未確定。"
+  ],
+  "mac_notification": "実機未確認",
+  "github": "新規知識JSONは未作成。"
+}
