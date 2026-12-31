@@ -1,0 +1,31 @@
+{
+  "id": "whitehouse-somalia-eo-20261230-section2-excerpt",
+  "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/",
+  "title_en": "Addressing Threats to the United States Posed by the Situation in Somalia",
+  "title_ja": "米国のソマリア送金に関する大統領令（第2条抜粋）",
+  "published_at": null,
+  "published_date": "2026-12-30",
+  "received_at": "2027-01-01T02:09:27+09:00",
+  "received_at_kind": "web_retrieved",
+  "topics": [
+    "sanctions",
+    "other_us"
+  ],
+  "original_text": "Sec. 2. Prohibition on Payments and Transfers. (a) Any payment or transfer of funds, directly or indirectly, to Somalia from or through the United States, or by a United States person, wherever located, is prohibited.\n(b) The prohibition described in subsection (a) of this section shall not apply to payments or transfers made as part of or related to:\n(i) the conduct of the official business of the United States Government by its employees, grantees, or contractors;\n(ii) the provision of humanitarian assistance in Somalia by United States persons or entities authorized for that purpose by the Secretary of the Treasury, in consultation with the Secretary of State;\n(iii) commercial activities in Somalia by United States persons or entities authorized for that purpose by the Secretary of the Treasury, in consultation with the Secretary of State; or\n(iv) any other activity authorized pursuant to subsection (c) of this section or section 4 of this order.\n(c) The prohibition described in subsection (a) of this section applies except to the extent provided by statutes, or in regulations, orders, directives, or licenses that may be issued pursuant to this order.\n(d) The prohibition described in subsection (a) of this section applies notwithstanding any contract entered into before the date of this order.\n(e) Any transaction that evades or avoids, has the purpose of evading or avoiding, causes a violation of, or attempts to violate the prohibition described in subsection (a) of this section is prohibited.\n(f) Any conspiracy formed to violate the prohibition described in subsection (a) of this section is prohibited.",
+  "translation_ja": "第2条　支払いおよび送金の禁止。(a) 米国から、または米国を経由して、もしくは所在地を問わず米国人が、ソマリアに対して直接または間接に行う一切の支払いまたは資金移転を禁止する。\n(b) (a)項の禁止は、次の活動の一部として、またはこれに関連して行われる支払い・送金には適用しない。\n(i) 米国政府の職員、補助金受給者または契約先による米国政府の公務の遂行。\n(ii) 国務長官と協議して財務長官がその目的のために認可した米国人または団体によるソマリアでの人道支援の提供。\n(iii) 国務長官と協議して財務長官がその目的のために認可した米国人または団体によるソマリアでの商業活動。\n(iv) 本条(c)項または本命令第4条に基づいて認可されたその他の活動。\n(c) (a)項の禁止は、法律または本命令に基づき発出され得る規則、命令、指示もしくは許可による定めの範囲を除いて適用する。\n(d) (a)項の禁止は、本命令の日付より前に締結された契約があっても適用する。\n(e) (a)項の禁止を回避し、もしくは逃れ、回避・潜脱を目的とし、違反を生じさせ、または違反を試みる取引を禁止する。\n(f) (a)項の禁止に違反するために形成された共謀を禁止する。",
+  "facts_ja": [
+    "第2条は一定の米国から・米国経由の対ソマリア支払いと、米国人による対ソマリア送金を禁止し、政府公務や認可済み人道・商業活動等について例外を設ける。",
+    "一般許可第1号には別途期限と条件がある。発表時刻は未確認。"
+  ],
+  "inference_ja": [
+    "対象取引の実態が不明なため原油・金・米国債に対する具体的影響は保留。"
+  ],
+  "translation_status": "partial",
+  "content_scope": "excerpt",
+  "missing_parts": [
+    "第1条及び第3〜7条は未訳。政府による背景認識は独立検証していない。",
+    "官報掲載時刻・発効時刻未確認。"
+  ],
+  "notification_eligible": false,
+  "supersedes": null
+}
