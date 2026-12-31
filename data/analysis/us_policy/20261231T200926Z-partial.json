@@ -1,0 +1,122 @@
+{
+  "as_of": "2027-01-01T05:09:26+09:00",
+  "status": "partial",
+  "document_ids": [
+    "eia-wpsr-summary-20261230",
+    "eia-commercial-crude-week-20261225-excerpt"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "period": "既存記録の最新公表時刻から24時間重複、網羅的な起点は未確定",
+      "status": "入口を確認。対象期間の個別本文・表の網羅確認は未了。"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "period": "既存記録の最新公表時刻から24時間重複、網羅的な起点は未確定",
+      "status": "入口を確認。対象期間の個別本文・表の網羅確認は未了。"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "period": "既存記録の最新公表時刻から24時間重複、網羅的な起点は未確定",
+      "status": "入口を確認。対象期間の個別本文・表の網羅確認は未了。"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "period": "既存記録の最新公表時刻から24時間重複、網羅的な起点は未確定",
+      "status": "入口を確認。対象期間の個別本文・表の網羅確認は未了。"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "period": "既存記録の最新公表時刻から24時間重複、網羅的な起点は未確定",
+      "status": "入口を確認。対象期間の個別本文・表の網羅確認は未了。"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "period": "既存記録の最新公表時刻から24時間重複、網羅的な起点は未確定",
+      "status": "入口を確認。対象期間の個別本文・表の網羅確認は未了。"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "period": "既存記録の最新公表時刻から24時間重複、網羅的な起点は未確定",
+      "status": "入口を確認。対象期間の個別本文・表の網羅確認は未了。"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "period": "既存記録の最新公表時刻から24時間重複、網羅的な起点は未確定",
+      "status": "一覧と12月30日公表週報の要約本文を確認。表・PDF未確認。"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "period": "既存記録の最新公表時刻から24時間重複、網羅的な起点は未確定",
+      "status": "入口を確認。対象期間の個別本文・表の網羅確認は未了。"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "period": "既存記録の最新公表時刻から24時間重複、網羅的な起点は未確定",
+      "status": "入口を確認。対象期間の個別本文・表の網羅確認は未了。"
+    }
+  ],
+  "missing_sources": [
+    "全10情報源の指定期間における個別資料の網羅確認",
+    "EIA週報詳細表及びPDF",
+    "Treasury入札・買戻し、NY連銀売買の個別結果",
+    "選挙州認証と通貨の両側に必要な最新資料",
+    "過去分析のreview_after全件確認と価格データ"
+  ],
+  "facts": [
+    {
+      "fact": "EIAの12月30日公表、12月25日終了週の要約本文によると、米商業原油在庫は前週比500万バレル増の4億2830万バレル。",
+      "source_url": "https://ir.eia.gov/wpsr/summary.txt",
+      "published_at": "2026-12-30 時刻不明",
+      "retrieved_at": "2027-01-01T05:09:26+09:00",
+      "type": "FACT"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 在庫増が需給緩和を示す場合、原油価格を通じたエネルギー物価圧力が和らぎ得る。ただし輸入、精製、季節性及び市場の事前織り込みの確認が必要。"
+  ],
+  "historical_comparisons": [
+    {
+      "case": "oil-shock-1973-1974",
+      "note": "供給と物価の関係は比較対象だが、当時は禁輸・減産による供給制約。現在の供給動向、初期インフレ、実質金利、流動性と輸出入構造の比較資料は不足。後年の解説は当時の情報としない。"
+    }
+  ],
+  "scenarios": {
+    "days": "在庫増が予想外で需要減と併存すれば原油の下押し要因となり得る。事前予想と価格反応は未取得。",
+    "weeks": "供給増が持続し需要が弱ければ物価圧力が弱まり得る。",
+    "months": "エネルギー価格の変化が持続し他の物価にも波及した場合、政策金利見通しを通じ金利に影響し得る。USD/JPY、EUR/USD等は両国の資料不足により判断保留。"
+  },
+  "invalidations": [
+    "在庫増が輸入や一時要因で反転する",
+    "需要の増加または供給障害",
+    "実質金利や他国側の材料が逆方向に変化する"
+  ],
+  "review_after": "2027-01-02T05:09:26+09:00",
+  "retry_urls": [
+    "https://home.treasury.gov/news/press-releases",
+    "https://www.treasurydirect.gov/auctions/results/",
+    "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+    "https://www.whitehouse.gov/presidential-actions/",
+    "https://ofac.treasury.gov/recent-actions",
+    "https://www.eia.gov/petroleum/supply/weekly/",
+    "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+    "https://www.cfius.gov/"
+  ],
+  "db_status": "別途同期の成功は未確認。直近の同期に失敗あり。",
+  "pc_notification": "実機未確認",
+  "note": "歴史3件は初期要約で予測精度は未検証。GitHub収録済み資料の再保存を避けた。"
+}
