@@ -1,0 +1,36 @@
+{
+  "as_of": "2027-01-01T03:05:53+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20270101T020552-jst-partial-check.json",
+  "sources": [
+    {
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/index.htm",
+      "status": "入口を再確認。12月28日・29日・30日のオペ結果XLSXを再取得しようとしたが3件とも失敗。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/",
+      "status": "講演・会見一覧を取得。個別原文の全件確認未完。"
+    },
+    {
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/state_2026/",
+      "status": "方針一覧を取得。資料の全ページ・図表は未確認。"
+    },
+    {
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2612.htm",
+      "status": "入札一覧を取得。個別入札・買戻し結果の網羅確認未完。"
+    }
+  ],
+  "existing_check": "data/knowledge/jpのファイル一覧を確認。12月25日の四半期国債買入予定、28日の会合主な意見・10年30年国債予定等に既存ファイルあり。URLと内容の全件照合は未完。",
+  "new_documents": [],
+  "coverage": "未処理期間は確定できていない。",
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261230.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261229.xlsx",
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261228.xlsx"
+  ],
+  "missing_parts": [
+    "個別オペ結果の原表、講演・会見・政策決定・入札等の個別資料、未取得PDFと図表の網羅確認。取得失敗を新着なしと扱わない。"
+  ],
+  "mac_notification": "実機未確認",
+  "github": "新規知識JSONは未保存。"
+}
