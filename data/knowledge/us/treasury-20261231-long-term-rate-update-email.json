@@ -1,0 +1,25 @@
+{
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_long_term_rate&field_tdr_date_value=2026",
+  "published_at": null,
+  "received_at": "2027-01-01T04:56:34+09:00",
+  "topics": [
+    "treasuries",
+    "monetary_policy"
+  ],
+  "inference_ja": "金利数値が未取得のため市場への影響は判断しない。",
+  "source": "U.S. Department of the Treasury",
+  "retrieved_at": "2027-01-01T05:03:56+09:00",
+  "id": "treasury-20261231-long-term-rate-update-email",
+  "title_en": "U.S. Department of the Treasury Daily Treasury Long-Term Rates Update",
+  "title_ja": "米財務省、日次米国債長期金利の更新を通知",
+  "original_text": "You are subscribed to Daily Treasury Long-Term Rates for U.S. Department of the Treasury. This information has recently been updated, and is now available.",
+  "translation_ja": "米国財務省の「日次米国債長期金利」を購読しています。この情報は最近更新され、利用可能になりました。",
+  "facts_ja": "メールは更新を通知したが、金利水準や変化幅は記載していない。リンク先の対象日数値も未取得。",
+  "notification_eligible": true,
+  "summary_ja_40": "米財務省は長期国債金利の更新を通知したが、対象日の金利数値は取得できず確認待ち。",
+  "translation_status": "complete",
+  "content_scope": "full_translation",
+  "missing_parts": [
+    "リンク先の金利表は未取得。別文書として部分記録し再試行する。"
+  ]
+}
