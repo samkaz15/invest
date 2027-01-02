@@ -1,0 +1,35 @@
+{
+  "run_at_jst": "2027-01-02T23:05:52+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20270102T220601-jst-partial-check.json",
+  "checks": [
+    {
+      "source": "財務省30年債発行予定",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228b.htm",
+      "published_date": "2026-12-28",
+      "published_time_jst": null,
+      "retrieved_at_jst": "2027-01-02T23:05:52+09:00",
+      "fact": "1月7日入札、1月8日発行、発行予定額約6000億円。予定であり実際の発行・売買・入札結果ではない。",
+      "dedup": "同一URL・同日・内容の既存mof-20261228-jgb-30y-january-planを確認し追加保存なし。",
+      "inference": "実際の発行額、償還額と投資家需要、日銀オペを確認するまで金利・金・ドル円の方向は判断できない。",
+      "missing": "リンクされたPDFの有無未確認。"
+    },
+    {
+      "source": "日銀オペ結果",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261230.xlsx",
+      "result": "再取得を試みたがウェブ取得ツールでアクセス不可。各シート・表は未確認。"
+    }
+  ],
+  "missing_parts": [
+    "日銀12月30日オペXLSX全シート及び既存記録の照合",
+    "財務省の他の入札・発行・買戻し個別資料の網羅確認",
+    "日銀の講演・会見・決定会合の期間内全資料確認",
+    "PDF・図表の欠損確認"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261230.xlsx",
+    "https://www.mof.go.jp/jgbs/auction/calendar/2701.htm"
+  ],
+  "notification": "Mac実機未確認",
+  "new_records": 0
+}
