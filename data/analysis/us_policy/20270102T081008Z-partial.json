@@ -1,0 +1,165 @@
+{
+  "as_of": "2027-01-02T17:10:08+09:00",
+  "status": "partial",
+  "document_ids": [
+    "eia-wpsr-summary-20261230"
+  ],
+  "sources_checked": [
+    {
+      "id": "treasury_news",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "checked_at": "2027-01-02T17:10:08+09:00",
+      "coverage": "前回16:10 JST以降及び24時間重複分の網羅照合未完",
+      "status": "入口取得、個別資料・表の網羅照合未完"
+    },
+    {
+      "id": "treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/results/",
+      "checked_at": "2027-01-02T17:10:08+09:00",
+      "coverage": "前回16:10 JST以降及び24時間重複分の網羅照合未完",
+      "status": "入口取得、入札API取得失敗"
+    },
+    {
+      "id": "treasury_buybacks",
+      "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+      "checked_at": "2027-01-02T17:10:08+09:00",
+      "coverage": "前回16:10 JST以降及び24時間重複分の網羅照合未完",
+      "status": "入口取得、個別資料・表の網羅照合未完"
+    },
+    {
+      "id": "fed_fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked_at": "2027-01-02T17:10:08+09:00",
+      "coverage": "前回16:10 JST以降及び24時間重複分の網羅照合未完",
+      "status": "入口取得、個別資料・表の網羅照合未完"
+    },
+    {
+      "id": "nyfed_operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+      "checked_at": "2027-01-02T17:10:08+09:00",
+      "coverage": "前回16:10 JST以降及び24時間重複分の網羅照合未完",
+      "status": "入口とSOMAページ取得、保有表未描画"
+    },
+    {
+      "id": "white_house",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "checked_at": "2027-01-02T17:10:08+09:00",
+      "coverage": "前回16:10 JST以降及び24時間重複分の網羅照合未完",
+      "status": "入口取得、個別資料・表の網羅照合未完"
+    },
+    {
+      "id": "ofac",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "checked_at": "2027-01-02T17:10:08+09:00",
+      "coverage": "前回16:10 JST以降及び24時間重複分の網羅照合未完",
+      "status": "入口取得、動的一覧未取得"
+    },
+    {
+      "id": "eia_petroleum",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "checked_at": "2027-01-02T17:10:08+09:00",
+      "coverage": "前回16:10 JST以降及び24時間重複分の網羅照合未完",
+      "status": "入口と12月25日週要約を取得、詳細表・PDF未確認"
+    },
+    {
+      "id": "fec_results",
+      "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+      "checked_at": "2027-01-02T17:10:08+09:00",
+      "coverage": "前回16:10 JST以降及び24時間重複分の網羅照合未完",
+      "status": "入口取得、個別資料・表の網羅照合未完"
+    },
+    {
+      "id": "cfius",
+      "url": "https://www.cfius.gov/",
+      "checked_at": "2027-01-02T17:10:08+09:00",
+      "coverage": "前回16:10 JST以降及び24時間重複分の網羅照合未完",
+      "status": "入口取得、個別資料・表の網羅照合未完"
+    }
+  ],
+  "missing_sources": [
+    "10情報源の個別資料・表・PDFを含む差分の網羅確認",
+    "財務省入札・買戻しとNY連銀売買の個別実績",
+    "州の選挙認証",
+    "過去分析のreview_after全件と価格データ",
+    "通貨ペア両側の最新資料",
+    "2026年12月31日の個別国債入札結果。検索で得られた2025年のPDFは対象外。",
+    "自動車関税布告の附属書・官報告示・既存JSONとの重複確認・全文翻訳と保存。検索APIはincomplete_results=true。",
+    "もう一件の自動車関税布告の本文と発効条件",
+    "自動車投資優遇布告の全本文翻訳・重複照合・JSON保存・施行詳細。",
+    "今回の10情報源はいずれも入口確認にとどまり、19:10以降の個別資料の網羅、既存メール経路との完全照合は未完。",
+    "今回も資料とメール経路の完全な重複照合、布告の全文翻訳・附属書・PDFと各機関の個別発表の網羅は未完。",
+    "Fiscal Data入札APIの取得失敗。今回の布告本文・歴史原資料・既存メール全レコードの再確認は未完。",
+    "NY連銀SOMA保有表の本体が描画されず検索表示数値を未検証。今回、財務省入札API・自動車布告本文・歴史原資料・既存メール全記録は未再取得。",
+    "今回も既存メール全記録・両側通貨資料・布告の完全翻訳・個別入札買戻し・FRBオペの網羅確認は未完。",
+    "本実行でも財務省入札API取得失敗。布告全文、附属書、歴史史料及びメール全記録照合は未完。",
+    "今回も入札API取得に失敗、OFAC一覧・SOMA表・布告全文翻訳・既存メール完全照合未完。"
+  ],
+  "facts": [
+    {
+      "type": "FACT",
+      "detail": "EIA要約は12月25日終了週の商業原油在庫が前週比500万バレル増の4億2830万バレルと記載。",
+      "published_date": "2026-12-30",
+      "published_time": "不明",
+      "retrieved_at": "2027-01-01T09:09:30+09:00",
+      "url": "https://ir.eia.gov/wpsr/summary.txt"
+    },
+    {
+      "type": "FACT",
+      "detail": "2026年12月31日付の米大統領布告はカナダ産の対象乗用車と中核部品について35%の従価関税を定め、USMCA適格品は米国以外の内容価値に適用すると記載。適用開始日は官報通知で指定され、本確認時点で未確認。",
+      "published_date": "2026-12-31",
+      "published_time": "不明",
+      "retrieved_at": "2027-01-01T11:10:26+09:00",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/"
+    },
+    {
+      "type": "FACT",
+      "detail": "2026年12月31日付別布告は米国内の自動車・エンジン生産能力の純増を伴う投資計画に対し、商務長官の承認等を条件に対象輸入品の関税調整制度を設けるよう規定。本文に10%の税率又はUSMCA適格自動車の米国外部分への20%等を記載。制度の運用詳細・発効時刻は未確認。",
+      "published_date": "2026-12-31",
+      "published_time": "不明",
+      "retrieved_at": "2027-01-01T12:10:11+09:00",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/"
+    }
+  ],
+  "reported": [],
+  "causal_channels": [
+    "INFERENCE: 在庫増が持続的な需給緩和を示し原油価格を抑えればエネルギー物価圧力を弱め、金利見通しへ波及し得る。予想との差、輸出入・稼働率を確認する必要がある。"
+  ],
+  "historical_comparisons": [
+    {
+      "case": "oil-shock-1973-1974",
+      "common": "エネルギー供給と物価の関係",
+      "difference": "1973年は禁輸・減産を伴った供給制約で、今回の在庫増と状況は異なる。初期インフレ、実質金利、流動性、当時と現在の輸出入構造は比較資料不足。後年の解説を当時情報として使わない。"
+    }
+  ],
+  "scenarios": {
+    "days": "在庫増が市場予想を上回れば原油需給に緩和方向の材料となり得るが、予想は未取得。",
+    "weeks": "在庫増が続き需要が弱ければエネルギー物価圧力を弱め得る。",
+    "months": "エネルギー価格の変化が持続すればインフレと金利見通しに波及し得る。USD/JPY、EUR/USDなどは両側の資料不足で判断保留。"
+  },
+  "invalidations": [
+    "需要増または供給障害",
+    "在庫増が輸入や稼働率の一時要因",
+    "米国外の金融政策や実質金利が反対方向に変化"
+  ],
+  "review_after": "2027-01-02T09:09:30+09:00",
+  "retry_urls": [
+    "https://home.treasury.gov/news/press-releases",
+    "https://www.treasurydirect.gov/auctions/results/",
+    "https://www.treasurydirect.gov/auctions/announcements-data-results/buy-backs/",
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
+    "https://www.whitehouse.gov/presidential-actions/",
+    "https://ofac.treasury.gov/recent-actions",
+    "https://www.eia.gov/petroleum/supply/weekly/",
+    "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
+    "https://www.cfius.gov/",
+    "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
+    "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/",
+    "https://www.newyorkfed.org/markets/soma-holdings"
+  ],
+  "db_status": "既存run 53030236000は以前失敗を確認。今回のDB状況未確認。",
+  "pc_notification": "実機未確認",
+  "history_status": "史料付き3件は初期要約であり、全経済史や予測精度の検証済みを意味しない。",
+  "prior_review": "前回分析のreview_after到来。検証対象価格・市場予想及び反証データ未取得のため未評価。他の期限到来分の網羅調査も未完。",
+  "previous_run": "data/analysis/us_policy/20270102T071005Z-partial.json"
+}
