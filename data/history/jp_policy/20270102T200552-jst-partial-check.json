@@ -1,0 +1,26 @@
+{
+  "run_at_jst": "2027-01-02T20:05:52+09:00",
+  "status": "partial",
+  "checks": [
+    {
+      "source": "日本銀行ホーム",
+      "url": "https://www.boj.or.jp/",
+      "result": "掲載された新着・金融政策・講演一覧を確認。直近の該当表示は12月28日以前。ホーム表示のみで全分野の新着確認は未完。"
+    },
+    {
+      "source": "財務省入札カレンダー",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/index.htm",
+      "result": "2027年1月へのリンクを確認。入札結果・発行・買戻し全件の確認は未完。"
+    }
+  ],
+  "existing_records": "data/knowledge/jp/ の一覧取得済み。個別本文・URL・公表時刻との網羅照合は未完。",
+  "missing_parts": [
+    "日銀オペ結果・買入売却一覧の確認",
+    "財務省の発行・入札結果・買戻し一覧の確認",
+    "既存各JSONの内容照合",
+    "期間内の個別PDF・図表の確認"
+  ],
+  "retry": "上記未確認項目を次回再取得し、取得失敗を新着なしと扱わない。",
+  "notification": "Mac実機通知は未確認",
+  "new_records": "未確認のため作成せず"
+}
