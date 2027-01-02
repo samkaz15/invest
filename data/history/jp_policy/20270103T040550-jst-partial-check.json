@@ -1,0 +1,30 @@
+{
+  "run_at_jst": "2027-01-03T04:05:50+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20270103T030551-jst-partial-check.json",
+  "checks": [
+    {
+      "source": "日本銀行 決済動向2026年11月",
+      "url": "https://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+      "published_at": "2026-12-30T11:00:00+09:00",
+      "retrieved_at_jst": "2027-01-03T04:05:50+09:00",
+      "fact": "印刷5ページの国債DVP決済進捗表を視覚確認。11月の14時までの累積割合は件数90.1%、金額90.0%。対象は国債振替のうちDVP決済であり国債の売買・入札や日銀購入の金額ではない。",
+      "dedup": "同じ原文・公表日時の既存boj-20261230-jgb-settlement-november-2026を確認。異なる情報を新規発表扱いせず今回の確認履歴に記載。",
+      "inference": "決済進捗単独では需給の逼迫や金利・金・ドル円の方向を判断できない。",
+      "missing": "全18ページ中、表紙・目次と印刷4・5ページ以外のページ・図表・注記の網羅検証は今回未実施。"
+    }
+  ],
+  "missing_parts": [
+    "日銀12月30日オペXLSX全シート及び既存記録の照合",
+    "財務省の入札・発行・買戻し個別資料の網羅確認",
+    "日銀の講演・会見・決定会合の期間内全資料確認",
+    "決済統計PDFの未確認ページ及び図表"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261230.xlsx",
+    "https://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+    "https://www.mof.go.jp/jgbs/auction/calendar/2701.htm"
+  ],
+  "notification": "Mac実機未確認",
+  "new_records": 0
+}
