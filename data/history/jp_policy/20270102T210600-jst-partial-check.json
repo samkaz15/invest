@@ -1,0 +1,31 @@
+{
+  "run_at_jst": "2027-01-02T21:06:00+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20270102T200552-jst-partial-check.json",
+  "checks": [
+    {
+      "source": "日本銀行ホーム",
+      "url": "https://www.boj.or.jp/",
+      "result": "ホーム掲載の金融政策・講演会見一覧を確認。画面上の最新該当は12月28日の主な意見、講演は12月24日。全資料の網羅確認ではない。"
+    },
+    {
+      "source": "日本銀行オペ一覧",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "日次オファー／落札結果一覧の最新掲載日は2026年12月30日。オファーなしの日は表示されない旨を確認。12月30日のXLSX本体は未取得・未照合。"
+    },
+    {
+      "source": "財務省2027年1月入札カレンダー",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2701.htm",
+      "result": "1月5日の3か月国庫短期証券・10年債は予定。買入消却欄は空欄。発表時刻・最終更新時刻不明で、実施済みや新規変更とは判断しない。"
+    }
+  ],
+  "existing_records": "前回取得したdata/knowledge/jp/一覧を参照。各JSON本文・URL・公表時刻による完全照合は未完。",
+  "missing_parts": [
+    "12月30日の日銀日次オペXLSXの各シート、表及び既存記録との照合",
+    "財務省の各発行予定・入札結果・買入消却の差分、公開時刻と既存記録の照合",
+    "対象期間における個別資料・PDFの全ページ確認"
+  ],
+  "retry": "未確認の資料・表・PDF及び既存記録を次回再確認。未取得を新着なしと判断しない。",
+  "notification": "Mac実機未確認",
+  "new_records": "未確認のため追加なし"
+}
