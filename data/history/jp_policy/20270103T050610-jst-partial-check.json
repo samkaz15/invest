@@ -1,0 +1,41 @@
+{
+  "run_at_jst": "2027-01-03T05:06:10+09:00",
+  "status": "partial",
+  "previous_run": "data/history/jp_policy/20270103T040550-jst-partial-check.json",
+  "checks": [
+    {
+      "source": "日銀公表一覧",
+      "url": "https://www.boj.or.jp/",
+      "result": "ホームの入口を取得。講演・会見・政策決定の個別文書すべての照合は未完。"
+    },
+    {
+      "source": "日銀オペ",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/",
+      "result": "一覧を取得。12月30日のXLSXは再取得を試みたがウェブ取得ツールでアクセス不可。各シート・表は未確認。"
+    },
+    {
+      "source": "財務省国債入札",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/2701.htm",
+      "result": "1月の入札カレンダーを取得。個別資料と既存記録の網羅的な照合は未完。"
+    },
+    {
+      "source": "日銀決済動向",
+      "url": "https://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+      "published_at": "2026-12-30T11:00:00+09:00",
+      "result": "PDF入口を取得。前回の印刷4・5ページの確認を参照。今回、残りページの視覚確認は未実施。既存JSONの全面照合も未完。"
+    }
+  ],
+  "missing_parts": [
+    "日銀12月30日オペXLSX全シート及び既存記録の照合",
+    "財務省の入札・発行・買戻し個別資料の網羅確認",
+    "日銀の講演・会見・決定会合の期間内全資料確認",
+    "決済統計PDFの未確認ページ及び図表"
+  ],
+  "retry_urls": [
+    "https://www.boj.or.jp/statistics/boj/fm/ope/d_release/ope/2026/ope20261230.xlsx",
+    "https://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+    "https://www.mof.go.jp/jgbs/auction/calendar/2701.htm"
+  ],
+  "notification": "Mac実機未確認",
+  "new_records": "網羅照合未完のため確定不可"
+}
